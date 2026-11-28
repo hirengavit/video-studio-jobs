@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s149" data-in="cut" data-section="PART 7 · PLEDGE" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="topic-strip" text-anchor="middle">
+    <rect x="300" y="180" width="400" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="active-band" x="300" y="180" width="400" height="120" rx="36" fill="#fde9a6"/>
+    <g id="pledge-pill">
+      <text x="500" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Pledge</text>
+      <text x="500" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">गिरवी</text>
+    </g>
+    <g id="forfeiture-pill">
+      <rect id="forfeiture-band" x="760" y="180" width="400" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="forfeiture-label">
+      <text x="960" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Forfeiture</text>
+      <text x="960" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">ज़ब्ती</text>
+    </g>
+    <g id="nomination-pill">
+      <rect x="1220" y="180" width="400" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1420" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Nomination</text>
+      <text x="1420" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">नामांकन</text>
+    </g>
+  </g>
+  <g id="a">
+    <g id="left">
+      <rect x="140" y="350" width="800" height="630" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M164 362 H916" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+      <use href="piece:icon-pledge-shield" transform="translate(212 500) scale(0.9)"/>
+      <path d="M412 590 H467 L448 574 M467 590 L448 606" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="payment" x="499" y="608" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">premature payment</text>
+      <g id="verdict">
+        <circle cx="245" cy="807" r="30" fill="#fbf7ee" stroke="#4b4f58" stroke-width="4"/>
+        <path d="m234 796 22 22m0-22-22 22" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+        <text x="304" y="821" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#4b4f58">अपने आप नहीं मिलता</text>
+      </g>
+    </g>
+    <g id="right">
+      <rect x="980" y="350" width="800" height="630" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1004 362 H1756" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+      <text x="1060" y="532" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Premature closure</text>
+      <text x="1060" y="610" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">वाला forfeiture</text>
+      <text id="pledgee-rule" x="1060" y="733" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#8a5d00">सिर्फ उस pledgee का</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.00, 'pop', '#forfeiture-pill', {from: 0.88}],
+    [1.00, 'fade', '#forfeiture-label', {dur: 0.24}],
+    [2.63, 'pop', '#nomination-pill', {from: 0.88}],
+    [3.93, 'fade', '#left', {dur: 0.34}],
+    [4.93, 'fade', '#payment', {dur: 0.25}],
+    [6.93, 'strike', '#payment', {color: '#4b4f58', width: 5, dur: 0.32, dim: 0.72}],
+    [6.93, 'fade', '#verdict', {dur: 0.38}],
+    [7.80, 'color', '#active-band', {to: '#f3ead6', dur: 0.28}],
+    [7.80, 'color', '#forfeiture-band', {to: '#fde9a6', dur: 0.28}],
+    [7.80, 'fade', '#right', {dur: 0.40}],
+    [10.13, 'words', '#pledgee-rule', {gap: 0.20, dist: 9, from: 'down'}]
+  ]
+}
+</script>
+</section>
