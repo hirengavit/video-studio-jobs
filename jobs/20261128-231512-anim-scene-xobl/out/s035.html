@@ -6,9 +6,9 @@
 <g id="left" transform="translate(540 0)">
 <rect x="-380" y="320" width="760" height="660" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
 <path d="M-362 326H362" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
-<g id="guardian" transform="translate(-146 365) scale(.7)"><g clip-path="url(#guard-clip)"><use href="piece:person-icons"/></g></g>
+<g id="guardian" transform="translate(-394 365) scale(.7)"><g clip-path="url(#guard-clip)"><use href="piece:person-icons"/></g></g>
 <text x="0" y="652" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">Guardian ने खोला</text>
-<path id="left-arrow" d="M0 704v74m-18-18 18 18 18-18" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="left-arrow" d="M0 704v74" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/><path id="left-point" d="M-18 760L0 778l18-18" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="left-result"><rect x="-330" y="827" width="660" height="95" rx="47.5" fill="#2e7d4f"/>
 <text x="0" y="891" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680" fill="#fff">minority में guardian चलाता है</text></g></g>
 <g id="right" transform="translate(1380 0)">
@@ -16,7 +16,7 @@
 <path d="M-362 326H362" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
 <g id="child" transform="translate(-236 365) scale(.7)"><g clip-path="url(#child-clip)"><use href="piece:person-icons"/></g></g>
 <text x="0" y="652" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">Minor ने खुद खोला</text>
-<path id="right-arrow" d="M0 704v74m-18-18 18 18 18-18" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="right-arrow" d="M0 704v74" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/><path id="right-point" d="M-18 760L0 778l18-18" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 <g id="right-result"><rect x="-330" y="827" width="660" height="95" rx="47.5" fill="#2e7d4f"/>
 <text x="0" y="891" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680" fill="#fff">minor ही चलाता है</text></g></g>
 </svg>
@@ -24,11 +24,13 @@
 ({on:[
 [2.63,"slide","#left",{from:"down",dist:80,spring:"snap"}],
 [2.76,"reveal","#guardian",{from:"down",dur:0.42}],
-[4.24,"draw","#left-arrow",{dur:0.45}],
+[4.24,"draw","#left-arrow",{dur:0.30}],
+[4.54,"fade","#left-point",{dur:0.15}],
 [5.92,"pop","#left-result",{spring:"snap",from:0.82}],
 [7.83,"slide","#right",{from:"down",dist:80,spring:"snap"}],
 [7.96,"reveal","#child",{from:"down",dur:0.42}],
-[9.39,"draw","#right-arrow",{dur:0.40}],
+[9.39,"draw","#right-arrow",{dur:0.30}],
+[9.69,"fade","#right-point",{dur:0.15}],
 [10.04,"pop","#right-result",{spring:"snap",from:0.82}]
 ]})
 </script>
