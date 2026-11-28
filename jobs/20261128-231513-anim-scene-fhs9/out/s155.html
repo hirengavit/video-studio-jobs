@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s155" data-in="cut" data-section="PART 8 · TRANSFER, NOMINATION, DEATH" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="transfer">
+ <g id="transfer-form">
+  <use href="piece:complaint-form-sheet" transform="translate(200 300) scale(1.3)"/>
+  <text id="form-first" x="434" y="377" text-anchor="middle" font-family="Inter" font-weight="700" font-size="45" fill="#ffffff">Form-5</text>
+  <text id="form-final" x="434" y="377" text-anchor="middle" font-family="Inter" font-weight="700" font-size="45" fill="#ffffff">GSPR Form-5</text>
+ </g>
+ <g id="depositor">
+  <use href="piece:name-plate" transform="translate(820 210) scale(0.9)"/>
+  <text x="894" y="277" font-family="Inter" font-weight="700" font-size="48" fill="#2b2622">Depositor</text>
+  <text x="894" y="330" font-family="Noto Sans Devanagari" font-size="36" fill="#6f6a63">जमाकर्ता</text>
+ </g>
+ <text id="general" x="820" y="481" font-family="Inter" font-weight="700" font-size="56" fill="#2b2622">General Rules</text>
+ <text id="general-hi" x="820" y="537" font-family="Noto Sans Devanagari" font-size="40" fill="#6f6a63">सामान्य नियम</text>
+ <text id="term" x="820" y="705" font-family="Inter" font-weight="700" font-size="92" fill="#2b2622">GSPR Form-5</text>
+ <text id="term-hi" x="820" y="805" font-family="Noto Sans Devanagari, Inter" font-size="40" fill="#6f6a63">General Rules का फ़ॉर्म-5</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.74, 'type', '#general', {cps: 26}],
+    [1.24, 'fade', '#general-hi', {dur: 0.34}],
+    [2.00, 'slide', '#transfer-form', {from: 'left', dist: 94}],
+    [2.18, 'type', '#form-first', {cps: 24}],
+    [4.68, 'swap', '#form-first', {to: '#form-final', dur: 0.32, dist: 11}],
+    [4.68, 'type', '#term', {cps: 22}],
+    [5.18, 'fade', '#term-hi', {dur: 0.4}],
+    [6.84, 'underline', '#term', {words: 'Form-5', color: '#f2b705', width: 8, gap: 12, dur: 0.42}],
+  ],
+}
+</script>
+</section>
