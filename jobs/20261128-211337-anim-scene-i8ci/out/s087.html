@@ -43,7 +43,9 @@
  update(t, section, $) {
    const u = Math.max(0, Math.min(1, (t - 0.72) / 0.70));
    const fade = Math.max(0, Math.min(1, (t - 0.72) / 0.40));
-   $('#checks')[0].setAttribute('opacity', (1 - fade) ** 3);
+   const checks = $('#checks')[0];
+   checks.setAttribute('opacity', (1 - fade) ** 3);
+   checks.setAttribute('display', fade === 1 ? 'none' : 'inline');
    const rest = 1 - u * u * (3 - 2 * u);
    $('#scheme-form')[0].setAttribute('transform', 'translate(' + (1020 * rest) + ' ' + (-50 * rest) + ')');
    $('#sheet-title')[0].setAttribute('y', 347 + 6 * rest);
