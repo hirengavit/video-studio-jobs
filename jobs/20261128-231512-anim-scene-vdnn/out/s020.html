@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s020" data-in="cut" data-section="PART 1 · HOW MUCH TO DEPOSIT" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="check">
+      <rect x="120" y="180" width="1680" height="100" rx="18" fill="#f3ead6"/>
+      <rect id="minimum-band" x="255" y="195" width="560" height="70" rx="14" fill="#fde9a6"/>
+      <text x="535" y="247" fill="#23211f" font-family="Inter" font-weight="700" font-size="48" text-anchor="middle">Minimum ₹1,000</text>
+      <circle cx="960" cy="231" r="6" fill="#6f6a63"/>
+      <text x="1385" y="247" fill="#23211f" font-family="Inter" font-weight="700" font-size="48" text-anchor="middle">Multiples ₹100</text>
+      <g id="amount-1"><rect x="120" y="340" width="300" height="260" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="270" y="493" text-anchor="middle" fill="#23211f" font-family="Inter" font-weight="700" font-size="64">₹1,000</text></g>
+      <g id="tick-1"><rect x="205" y="649" width="130" height="82" rx="41" fill="#e7f2e8"/><path d="M247 690 l15 15 33 -34" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <g id="amount-2"><rect x="465" y="340" width="300" height="260" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="615" y="493" text-anchor="middle" fill="#23211f" font-family="Inter" font-weight="700" font-size="64">₹1,100</text></g>
+      <g id="tick-2"><rect x="550" y="649" width="130" height="82" rx="41" fill="#e7f2e8"/><path d="M592 690 l15 15 33 -34" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <g id="amount-3"><rect x="810" y="340" width="300" height="260" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="960" y="493" text-anchor="middle" fill="#23211f" font-family="Inter" font-weight="700" font-size="64">₹2,500</text></g>
+      <g id="tick-3"><rect x="895" y="649" width="130" height="82" rx="41" fill="#e7f2e8"/><path d="M937 690 l15 15 33 -34" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/></g>
+      <g id="amount-4"><rect x="1155" y="340" width="300" height="260" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="1305" y="493" text-anchor="middle" fill="#23211f" font-family="Inter" font-weight="700" font-size="64">₹950</text></g>
+      <g id="cross-four"><circle cx="1305" cy="690" r="41" fill="#f0eff0" stroke="#4b4f58" stroke-width="4"/><path d="M1290 675 l30 30 m0 -30 l-30 30" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/></g>
+      <path id="strike-four" d="M1209 474 H1401" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      <g id="reason-four"><text x="1305" y="837" fill="#4b4f58" font-family="Inter" font-weight="700" font-size="44" text-anchor="middle">minimum</text><text x="1305" y="892" fill="#4b4f58" font-family="Noto Sans Devanagari" font-weight="700" font-size="44" text-anchor="middle">से कम</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  { on: [
+    [0, 'pop', '#amount-1', {from:0.9}],
+    [1.04, 'pop', '#amount-2', {from:0.9}],
+    [2.78, 'pop', '#amount-3', {from:0.9}],
+    [3.72, 'pop', '#tick-1', {from:0.78}],
+    [3.84, 'pop', '#tick-2', {from:0.78}],
+    [3.96, 'pop', '#tick-3', {from:0.78}],
+    [4.30, 'pop', '#amount-4', {from:0.9}],
+    [5.82, 'pop', '#cross-four', {from:0.8}],
+    [5.82, 'draw', '#strike-four', {dur:0.26}],
+    [7.50, 'fade', '#reason-four', {dur:0.28}],
+    [7.50, 'fade', '#minimum-band', {dur:0.28}]
+  ] }
+  </script>
+</section>
