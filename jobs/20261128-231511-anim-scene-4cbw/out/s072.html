@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s072" data-in="cut" data-section="PART 4 · KVP DOUBLING" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" aria-label="KVP doubles in 115 months, equal to nine years and seven months">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="fact">
+      <use href="piece:stamp-edge-card" transform="translate(480 250) scale(1.5)"/>
+      <text x="960" y="358" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="720" fill="#fff">KVP</text>
+      <text id="double" x="960" y="526" text-anchor="middle" font-family="Inter, sans-serif" font-size="170" font-weight="790" fill="#fff">×2</text>
+      <text id="months" x="960" y="646" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="710" fill="#fff">115 months</text>
+      <text id="hindi-months" x="960" y="718" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="580" fill="#fde9a6">115 महीने</text>
+    </g>
+    <g id="conversion">
+      <text id="years" x="938" y="964" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">= 9 साल</text>
+      <text id="rest" x="957" y="964" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">7 महीने</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.78, 'stamp', '#double', {from:1.23, rot:-4}],
+      [1.92, 'type', '#months', {cps:19}],
+      [2.40, 'fade', '#hindi-months', {dur:0.40}],
+      [4.80, 'pulse', '#months', {amount:0.09}],
+      [6.28, 'fade', '#years', {dur:0.42}],
+      [7.46, 'words', '#rest', {gap:0.86, dist:14, from:'down', spring:'soft'}]
+    ]
+  }
+  </script>
+</section>
