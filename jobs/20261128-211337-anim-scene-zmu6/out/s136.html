@@ -19,7 +19,7 @@
     <g id="row1-pill">
       <rect id="row1-bg" x="900" y="390" width="740" height="145" rx="29" fill="#fde9a6"/>
       <text id="row1-line1" x="1270" y="453" fill="#8a5d00" font-size="48" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle">6 महीने तक बंद नहीं</text>
-      <text id="row1-line2" x="1270" y="516" fill="#8a5d00" font-size="44" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle">फिर 1 साल तक Savings Account ब्याज</text>
+      <text id="row1-line2" x="1230" y="516" fill="#8a5d00" font-size="44" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle">फिर 1 साल तक Savings Account ब्याज</text>
     </g>
     <path id="row1-tick" d="M1703 465l11 11 23-26" fill="none" stroke="#25734a" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
@@ -37,7 +37,12 @@
 {
   update(t, section, $) {
     const p = Math.max(0, Math.min(1, (t - 0.18) / 0.32));
-    $("#row1-bg")[0].setAttribute("height", 145 + 4 * (1 - (1 - p) ** 3));
+    const e = 1 - (1 - p) ** 3;
+    const bg = $("#row1-bg")[0];
+    bg.setAttribute("x", 900 - 90 * e);
+    bg.setAttribute("width", 740 + 100 * e);
+    bg.setAttribute("height", 145 + 4 * e);
+    $("#row1-line1")[0].setAttribute("x", 1270 - 40 * e);
   },
   on: [
     [0.18, "fade", "#row1-line2", {dur: 0.32}],
