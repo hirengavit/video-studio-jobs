@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s025" data-section="PART 2 · WHO CAN OPEN" data-series="POSB" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}'>
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><clipPath id="adult-crop"><rect x="220" y="384" width="100" height="168"/></clipPath></defs>
+<g id="nsc-pill"><rect x="400" y="190" width="320" height="94" rx="47" fill="#9e1b1b"/><text x="560" y="255" text-anchor="middle" font-family="Inter" font-size="54" font-weight="700" fill="#fff">NSC</text></g>
+<g id="kvp-pill"><rect x="1200" y="190" width="320" height="94" rx="47" fill="#9e1b1b"/><text x="1343" y="255" text-anchor="middle" font-family="Inter" font-size="54" font-weight="700" fill="#fff">KVP</text><rect x="1416" y="217" width="76" height="42" rx="21" fill="#7d1414"/><text x="1454" y="247" font-family="Inter" font-weight="700" font-size="30" text-anchor="middle" fill="#fff">×2</text></g>
+<text id="same-symbol" x="960" y="257" text-anchor="middle" font-family="Inter" font-size="70" font-weight="700" fill="#2b2622">=</text>
+<text id="same-hindi" x="960" y="337" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="600" fill="#6f6a63">पात्रता एक जैसी</text>
+<g id="row-one">
+  <rect x="160" y="380" width="1600" height="180" rx="20" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+  <g clip-path="url(#adult-crop)"><use id="resident-icon" href="piece:person-icons" transform="translate(191 388) scale(0.55)"/></g>
+  <text id="resident" x="420" y="460" font-family="Inter" font-size="56" font-weight="700" fill="#2b2622">Resident citizen</text>
+  <text id="adult-term" x="876" y="460" font-family="Inter" font-size="56" font-weight="700" fill="#2b2622">· Adult</text>
+  <text id="resident-hindi" x="420" y="525" font-family="Noto Sans Devanagari" font-size="40" fill="#6f6a63">भारत का निवासी नागरिक · वयस्क</text>
+  <g id="eligible"><rect x="1235" y="425" width="410" height="87" rx="43.5" fill="#2e7d4f"/><text x="1440" y="482" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="42" font-weight="700" fill="#fff">खाता खोल सकता है</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.84, 'pop', '#same-symbol', {spring:'soft'}],
+    [2.06, 'fade', '#same-hindi', {dur:0.35}],
+    [3.94, 'slide', '#row-one', {from:'down', dist:48, spring:'soft'}],
+    [3.94, 'draw', '#resident-icon', {dur:0.65}],
+    [3.94, 'type', '#resident', {cps:30}],
+    [5.74, 'words', '#adult-term', {gap:0.10, dist:12}],
+    [6.24, 'fade', '#resident-hindi', {dur:0.32}],
+    [6.92, 'pop', '#eligible', {spring:'soft'}],
+  ],
+}
+</script>
+</section>
