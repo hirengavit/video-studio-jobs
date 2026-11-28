@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s189" data-section="CLOSE" data-series="POSB" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}'>
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="nsc"><use href="piece:security-certificate" transform="translate(140 300) scale(0.9)"/><rect x="225" y="359" width="298" height="41" rx="6" fill="#9e1b1b"/><text x="374" y="392" text-anchor="middle" font-family="Inter" font-size="39" font-weight="750" fill="#ffffff">NSC</text></g>
+<g id="kvp"><use href="piece:security-certificate" transform="translate(1312 300) scale(0.9)"/><rect x="1397" y="359" width="298" height="41" rx="6" fill="#9e1b1b"/><text x="1546" y="392" text-anchor="middle" font-family="Inter" font-size="39" font-weight="750" fill="#ffffff">KVP</text><rect x="1658" y="527" width="77" height="52" rx="20" fill="#fde9a6"/><text x="1696.5" y="565" text-anchor="middle" font-family="Inter" font-size="39" font-weight="750" fill="#8a5d00">×2</text></g>
+<g id="maturity"><rect x="760" y="620" width="180" height="100" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="850" y="659" text-anchor="middle" font-family="Inter" font-size="38" font-weight="750" fill="#2b2622">maturity</text><text x="850" y="701" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="34" font-weight="600" fill="#6f6a63">परिपक्वता</text></g>
+<g id="closure"><rect x="980" y="620" width="180" height="100" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1070" y="659" text-anchor="middle" font-family="Inter" font-size="38" font-weight="750" fill="#2b2622">closure</text><text x="1070" y="701" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="34" font-weight="600" fill="#6f6a63">खाता बंद</text></g>
+<g id="date">
+<use href="piece:round-postmark" transform="translate(841.44 308) scale(0.76)"/>
+<text x="960" y="475" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="50" font-weight="750" fill="#9e1b1b">तारीख</text>
+</g>
+<path id="to-nsc" d="M857 460 H624" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+<path id="to-kvp" d="M1148 460 H1296" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+<g id="confirmation">
+<use href="piece:stamp-edge-card" transform="translate(784 770) scale(0.55)"/>
+<text x="960" y="894" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="56" font-weight="800" fill="#ffffff">तारीख पक्की</text>
+</g>
+<path id="resolved" d="M854 922 Q958 915 1066 921" fill="none" stroke="#79c398" stroke-width="8" stroke-linecap="round"/>
+</svg>
+<script type="text/scene">
+{on:[
+[2.20,"slide","#kvp",{from:"right",dist:100,spring:"soft"}],
+[3.44,"pop","#maturity"],
+[4.76,"pop","#closure"],
+[7.44,"stamp","#date",{from:1.28,rot:-5}],
+[8.42,"draw","#to-nsc",{dur:0.5}],
+[8.42,"draw","#to-kvp",{dur:0.5}],
+[9.82,"pop","#confirmation"],
+[13.08,"draw","#resolved",{dur:0.5}]
+]}
+</script>
+</section>
