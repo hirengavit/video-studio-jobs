@@ -4,6 +4,7 @@
 <g id="category" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">
 <use id="category-book" href="piece:td-passbook-white" transform="translate(116 556) scale(0.7)"/>
 <text id="category-heading" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="290" text-anchor="middle" font-size="60" font-weight="760">TD records में सही category लिखिए</text>
+<path id="category-underline" d="M988.75 313.2 Q1121.9 316.65 1255.05 311.82" fill="none" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
 <g id="category-tiles" fill="none" stroke="#af9c72" stroke-width="5" stroke-dasharray="14 11" stroke-linecap="round">
 <rect id="tile-1" x="385" y="480" width="340" height="240" rx="30"/>
 <rect id="tile-2" x="755" y="480" width="340" height="240" rx="30"/>
@@ -16,11 +17,15 @@
 <g id="checks" font-family="'Noto Sans Devanagari', Inter, sans-serif">
 <text id="paper-heading" x="130" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#9e1b1b" font-weight="790">Paper closure: payment की जाँच</text>
 <g id="officer-card">
+<style>
+[id$="officer-card"] [data-piece="stamp-term-card"] > [id$="icon-window"],
+[id$="officer-card"] [data-piece="stamp-term-card"] > [id$="card-line"] { opacity: 0; }
+</style>
 <defs><mask id="officer-stamp-perf" maskUnits="userSpaceOnUse" x="122" y="372" width="586" height="301">
 <rect x="130" y="380" width="570" height="285" fill="#fff"/>
 <rect x="130" y="380" width="570" height="285" fill="none" stroke="#000" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 15"/>
 </mask></defs>
-<g mask="url(#officer-stamp-perf)"><use href="piece:stamp-term-card" transform="translate(-267.5 350) scale(0.75)"/></g>
+<g mask="url(#officer-stamp-perf)"><use href="piece:stamp-term-card" transform="translate(110 350) scale(0.75)"/></g>
 <rect x="152.5" y="402.5" width="525" height="240" rx="4.5" fill="none" stroke="#b8403a" stroke-width="3"/>
 <text id="officer-en" x="415" y="507" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="56" font-weight="790">Authorised officer</text>
 <text id="officer-hi" x="415" y="594" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720">अधिकृत अधिकारी</text>
@@ -38,7 +43,6 @@
 </svg>
 <script type="text/scene">
 ({shots:[[0,"#category"],[4.26,"#checks"]],on:[
-[0,"underline","#category-heading",{words:"category",color:"#f2b705",width:8,dur:0.001}],
 [0,"pop","#years-1",{spring:"snap"}],
 [0.94,"pop","#years-2",{spring:"snap"}],
 [1.94,"pop","#years-3",{spring:"snap"}],
