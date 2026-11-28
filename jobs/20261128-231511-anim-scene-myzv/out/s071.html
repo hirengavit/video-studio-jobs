@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s071" data-section="PART 4 · KVP DOUBLING" data-series="POSB" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g font-family="Inter, sans-serif">
+      <text x="160" y="330" fill="#2b2622" font-size="140" font-weight="750">KVP</text>
+      <text id="kvp-hi" x="160" y="420" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="500">किसान विकास पत्र</text>
+      <g id="quarter">
+        <rect x="160" y="520" width="740" height="80" rx="24" fill="#f3ead6"/>
+        <text x="530" y="574" fill="#2b2622" font-size="42" font-weight="650" text-anchor="middle">October–December 2026 <tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">तिमाही</tspan></text>
+      </g>
+      <g id="rate">
+        <rect x="1100" y="260" width="620" height="360" rx="30" fill="#9e1b1b"/>
+        <text id="rate-value" x="1410" y="450" fill="#ffffff" font-size="150" font-weight="750" text-anchor="middle">7.5%</text>
+        <text id="rate-hi" x="1410" y="550" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="550" text-anchor="middle">सालाना</text>
+      </g>
+      <text id="rate-source" x="1410" y="680" fill="#6f6a63" font-size="34" font-weight="500" text-anchor="middle">Rates for Oct–Dec 2026 quarter</text>
+      <text id="compound" x="1100" y="800" fill="#2b2622" font-size="56" font-weight="700">Annual compounding</text>
+      <text id="compound-hi" x="1100" y="880" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="500">सालाना चक्रवृद्धि</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.50, 'fade', '#kvp-hi', {dur: 0.35}],
+      [0.82, 'slide', '#quarter', {from: 'down', dist: 60, spring: 'soft'}],
+      [7.12, 'pop', '#rate', {spring: 'soft'}],
+      [7.12, 'count', '#rate-value', {to: 7.5, from: 0, dur: 0.95, suffix: '%', decimals: 1}],
+      [8.18, 'fade', '#rate-source', {dur: 0.3}],
+      [8.54, 'fade', '#rate-hi', {dur: 0.3}],
+      [9.62, 'type', '#compound', {cps: 35}],
+      [10.12, 'fade', '#compound-hi', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
