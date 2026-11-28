@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s214" data-section="PART 10 · FORMS AND RECORDS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="category" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+<use id="category-book" href="piece:td-passbook-white" transform="translate(116 556) scale(0.7)"/>
+<text id="category-heading" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="290" text-anchor="middle" font-size="60" font-weight="760">TD records में सही category लिखिए</text>
+<g id="category-tiles" fill="none" stroke="#af9c72" stroke-width="5" stroke-dasharray="14 11" stroke-linecap="round">
+<rect id="tile-1" x="385" y="480" width="340" height="240" rx="30"/>
+<rect id="tile-2" x="755" y="480" width="340" height="240" rx="30"/>
+<rect id="tile-3" x="1125" y="480" width="340" height="240" rx="30"/>
+<rect id="tile-4" x="1495" y="480" width="340" height="240" rx="30"/>
+</g><text id="years-1" x="555" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="790" fill="#9e1b1b">1 साल</text>
+<text id="years-2" x="925" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="790" fill="#9e1b1b">2 साल</text>
+<text id="years-3" x="1295" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="790" fill="#9e1b1b">3 साल</text>
+<text id="years-4" x="1665" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="790" fill="#9e1b1b">5 साल</text></g>
+<g id="checks" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+<text id="paper-heading" x="130" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#9e1b1b" font-weight="790">Paper closure: payment की जाँच</text>
+<g id="officer-card">
+<defs><mask id="officer-stamp-perf" maskUnits="userSpaceOnUse" x="122" y="372" width="586" height="301">
+<rect x="130" y="380" width="570" height="285" fill="#fff"/>
+<rect x="130" y="380" width="570" height="285" fill="none" stroke="#000" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 15"/>
+</mask></defs>
+<g mask="url(#officer-stamp-perf)"><use href="piece:stamp-term-card" transform="translate(-267.5 350) scale(0.75)"/></g>
+<rect x="152.5" y="402.5" width="525" height="240" rx="4.5" fill="none" stroke="#b8403a" stroke-width="3"/>
+<text id="officer-en" x="415" y="507" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="56" font-weight="790">Authorised officer</text>
+<text id="officer-hi" x="415" y="594" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720">अधिकृत अधिकारी</text>
+</g>
+<g id="check-card">
+<rect x="780" y="340" width="1010" height="360" rx="36" fill="#f3ead6" stroke="#ddcda7" stroke-width="3"/>
+<rect x="808" y="360" width="954" height="150" rx="23" fill="#fffdf8" stroke="#e3d5b6" stroke-width="2"/>
+<rect x="808" y="530" width="954" height="150" rx="23" fill="#fffdf8" stroke="#e3d5b6" stroke-width="2"/>
+<circle cx="870" cy="435" r="26" fill="#eef3e6" stroke="#8cad91" stroke-width="3"/>
+<circle cx="870" cy="605" r="26" fill="#eef3e6" stroke="#8cad91" stroke-width="3"/>
+</g>
+<text id="claimant-label" x="931" y="452" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="735">claimant की पहचान</text>
+<path id="row-one-tick" d="m854 434 11 12 23-26" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</svg>
+<script type="text/scene">
+({shots:[[0,"#category"],[4.26,"#checks"]],on:[
+[0,"underline","#category-heading",{words:"category",color:"#f2b705",width:8,dur:0.001}],
+[0,"pop","#years-1",{spring:"snap"}],
+[0.94,"pop","#years-2",{spring:"snap"}],
+[1.94,"pop","#years-3",{spring:"snap"}],
+[2.84,"pop","#years-4",{spring:"snap"}],
+[4.26,"words","#paper-heading",{gap:0.18,dist:12}],
+[6.74,"slide","#officer-card",{from:"left",dist:95,spring:"snap"}],
+[7.24,"fade","#officer-hi",{dur:0.22}],
+[8.07,"fade","#check-card",{dur:0.18}],
+[8.07,"words","#claimant-label",{gap:0.31,dist:12}],
+[8.93,"draw","#row-one-tick",{dur:0.24}]
+]})
+</script>
+</section>
+
