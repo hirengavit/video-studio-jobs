@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s134" data-in="cut" data-section="PART 7 · PLEDGE" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <use href="piece:passbook" transform="translate(200 300) scale(1.2)"/>
+ <g id="running">
+  <rect x="200" y="740" width="288" height="70" rx="35" fill="#2e7d4f"/>
+  <text x="344" y="787" text-anchor="middle" font-family="Noto Sans Devanagari" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#fff">खाता चालू</text>
+ </g>
+ <use id="coin" href="piece:icon-rupee-coin" transform="translate(735 398) scale(.6)"/>
+ <text id="withdraw" x="795" y="597" text-anchor="middle" font-family="Noto Sans Devanagari" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="650" fill="#2b2622">पैसा निकालना</text>
+ <g id="reject">
+  <circle cx="1020" cy="576" r="27" fill="none" stroke="#4b4f58" stroke-width="4"/>
+  <path d="M1009 565l22 22m0-22l-22 22" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+ </g>
+ <g id="application">
+  <use href="piece:complaint-form-sheet" transform="translate(1140 330) scale(.75)"/>
+  <text x="1275" y="758" text-anchor="middle" font-family="Inter" font-size="44" font-weight="700" fill="#2b2622">Application</text>
+  <text x="1275" y="820" text-anchor="middle" font-family="Noto Sans Devanagari" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" fill="#6f6a63"><tspan font-family="Inter">Depositor</tspan> देता है</text>
+ </g>
+ <g id="acceptance">
+  <use href="piece:complaint-form-sheet" transform="translate(1480 330) scale(.75)"/>
+  <text id="letter-name" x="1615" y="758" text-anchor="middle" font-family="Inter" font-size="44" font-weight="700" fill="#2b2622">Acceptance letter</text>
+  <text x="1615" y="820" text-anchor="middle" font-family="Noto Sans Devanagari" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" fill="#6f6a63"><tspan font-family="Inter">Pledgee</tspan> का</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0.56,'pop','#running',{from:0.86}],
+  [2.72,'fade','#coin, #withdraw',{dur:0.4}],
+  [4,'strike','#withdraw',{color:'#4b4f58',width:5,dim:.72}],
+  [4,'pop','#reject',{from:.84}],
+  [5.04,'slide','#application',{from:'down',dist:75,spring:'soft'}],
+  [8.02,'slide','#acceptance',{from:'down',dist:75,spring:'soft'}],
+  [8.72,'highlight','#letter-name',{color:'#fde9a6',opacity:.95,pad:10}]
+ ]
+}
+</script>
+</section>
