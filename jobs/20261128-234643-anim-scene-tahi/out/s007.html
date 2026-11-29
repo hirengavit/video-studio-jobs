@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s007" data-in="cut" data-section="INTRODUCTION · NSC AND KVP" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="nsc-card">
+      <use href="piece:stamp-edge-card" transform="translate(120 230) scale(1.25)"/>
+      <text x="520" y="360" text-anchor="middle" font-family="Inter" font-size="110" font-weight="700" fill="#ffffff">NSC</text>
+      <text id="nsc-years" x="520" y="500" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#ffffff">5 years</text>
+      <text id="nsc-hindi" x="520" y="590" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#fde9a6">जमा से 5 साल</text>
+    </g>
+    <text id="deposit-date" x="520" y="800" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" fill="#6f6a63">जमा की तारीख से</text>
+    <g id="kvp-card">
+      <use href="piece:stamp-edge-card" transform="translate(1000 230) scale(1.25)"/>
+      <text id="kvp-name" x="1400" y="360" text-anchor="middle" font-family="Inter" font-size="110" font-weight="700" fill="#ffffff">KVP</text>
+      <text id="double" x="1220" y="500" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#ffffff">×2</text>
+      <text id="months" x="1300" y="500" text-anchor="start" font-family="Inter" font-size="72" font-weight="700" fill="#ffffff">· 115 months</text>
+      <text id="kvp-hindi" x="1400" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="44" font-weight="700" fill="#fde9a6">maturity पर दोगुना</text>
+      <text id="kvp-hindi-next" x="1400" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="44" font-weight="700" fill="#fde9a6">115 महीने में दोगुना</text>
+    </g>
+    <g id="quarter-pill">
+      <rect x="1015" y="751" width="770" height="80" rx="40" fill="#f0ece5" stroke="#ddd5c9" stroke-width="2"/>
+      <text id="purchase-quarter" x="1400" y="804" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">October–December 2026 तिमाही में खुले</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1}]],
+    on: [
+      [0.00,'fade','#quarter-pill',{dur:0.26}],
+      [0.10,'words','#purchase-quarter',{gap:0.57,dist:10}],
+      [3.74,'highlight','#kvp-name',{color:'#f2b705',opacity:0.30,dur:0.42,pad:12}],
+      [5.56,'pop','#months',{from:0.87,spring:'snap'}],
+      [6.26,'swap','#kvp-hindi',{to:'#kvp-hindi-next',dur:0.43,dist:42}],
+      [7.34,'pulse','#double',{amount:0.10}]
+    ]
+  }
+  </script>
+</section>
