@@ -10,7 +10,7 @@
 <text id="row-count" x="728" y="206" font-family="Inter" font-size="34" font-weight="750" fill="#fde9a6">· 18 rows</text>
 <text x="1647" y="204" text-anchor="end" font-family="Inter" font-size="32" font-weight="600" fill="#fde9a6">G.S.R. 723(E) · rates as notified</text>
 <text x="440" y="293" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="36" font-weight="700" fill="#fff">उम्र (age)</text>
-<rect id="remaining-marker" x="660" y="240" width="480" height="80" fill="#fde9a6"/>
+<rect id="remaining-marker" x="660" y="240" width="480" height="80" fill="#7d1414"/>
 <text id="remaining-heading" x="900" y="293" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="36" font-weight="700" fill="#fff">18 तक बचे साल</text>
 <text x="1602" y="293" text-anchor="end" font-family="Inter" font-size="36" font-weight="700" fill="#fff">Upfront contribution (₹)</text>
 <g id="contribution-table-body" font-family="Inter" font-size="44" font-weight="650" fill="#2b2622">
@@ -69,9 +69,12 @@
     [0.70,'fade','#row-nine-band',{dur:0.24}],
     [3.12,'color','#amount-9',{to:'#8a5d00',dur:0.23}],
     [5.34,'draw','#age-arrow',{dur:0.70}],
-    [7.96,'fade','#remaining-marker',{dur:0.27}],
-    [7.96,'color','#remaining-heading',{to:'#8a5d00',dur:0.27}],
-  ]
+  ],
+  update(t, section, $) {
+    const active = t >= 7.96;
+    $('#remaining-marker')[0]?.setAttribute('fill', active ? '#fde9a6' : '#7d1414');
+    $('#remaining-heading')[0]?.setAttribute('fill', active ? '#8a5d00' : '#fff');
+  }
 }
 </script>
 </section>
