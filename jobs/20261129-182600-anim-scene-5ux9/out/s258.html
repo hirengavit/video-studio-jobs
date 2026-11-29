@@ -14,7 +14,7 @@
       <path id="fy-boundary" d="M960 522 V633" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
     </g>
     <g id="april-stamp">
-      <circle cx="960" cy="422" r="88" fill="#fbf7ee"/>
+      <circle id="april-highlight" cx="960" cy="422" r="88" fill="#fbf7ee"/>
       <use href="piece:round-postmark" transform="translate(852 283.54) scale(.6923077)"/>
       <text id="april-date" x="960" y="436" text-anchor="middle" font-size="35" font-weight="800" fill="#9e1b1b">1 APRIL</text>
       <text id="april-date-final" x="960" y="420" text-anchor="middle" font-size="34" font-weight="850" fill="#9e1b1b"><tspan x="960">1 APRIL</tspan><tspan x="960" y="458" font-size="29">2021</tspan></text>
@@ -30,8 +30,8 @@
       <rect x="1500" y="160" width="300" height="70" rx="22" fill="#9e1b1b"/>
       <text x="1650" y="207" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="42" font-weight="750" fill="#fff">उदाहरण</text>
     </g>
-    <g id="migration-label">
-      <text x="334" y="449" font-family="Inter,sans-serif" font-size="42" font-weight="820" fill="#2b2622">Migration</text>
+    <g>
+      <text id="migration-label" x="334" y="449" font-family="Inter,sans-serif" font-size="42" font-weight="820" fill="#2b2622">Migration</text>
     </g>
     <path id="migration-pin" d="M300 476C294 460 279 448 279 428a21 21 0 0 1 42 0c0 20-15 32-21 48Zm0-38a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z" fill="#9e1b1b" fill-rule="evenodd" stroke="#9e1b1b" stroke-width="2"/>
     <text id="migration-date" x="224" y="722" font-family="Inter,sans-serif" font-size="52" font-weight="850" fill="#2b2622">10 May 2020</text>
@@ -49,7 +49,8 @@
       [1.92,'type','#migration-date',{cps:13}],
       [5.24,'draw','#migration-arrow',{dur:.63}],
       [7.40,'swap','#april-date',{to:'#april-date-final',dur:.35,dist:15}],
-      [8.26,'pulse','#april-stamp',{amount:.035}]
+      [8.26,'pulse','#april-stamp',{amount:.035}],
+      [8.26,'color','#april-highlight',{to:'#fde9a6',dur:.26}]
     ]
   })
   </script>
