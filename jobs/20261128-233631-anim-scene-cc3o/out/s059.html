@@ -21,9 +21,11 @@
     <text id="year-one" x="733" y="300" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">पहले साल का ब्याज</text>
     <text id="base" x="1110" y="300" font-family="Georgia, 'DejaVu Serif', serif" font-size="56" fill="#2b2622">₹10,000 ×</text>
     <text id="percent" x="1452" y="300" font-family="Georgia, 'DejaVu Serif', serif" font-size="56" fill="#2b2622">7.7%</text>
+    <rect id="year-one-marker" x="1642" y="254" width="102" height="62" rx="6" fill="#fde9a6"/>
     <text id="year-one-result" x="1613" y="300" font-family="Georgia, 'DejaVu Serif', serif" font-size="44" fill="#2b2622">= ₹770</text>
     <text id="year-two" x="733" y="400" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">दूसरे साल का आधार</text>
     <text id="year-two-working" x="1110" y="400" font-family="Georgia, 'DejaVu Serif', serif" font-size="46" fill="#2b2622">₹10,000 + ₹770 = ₹10,770</text>
+    <path id="year-two-marker" d="M1445 418Q1518 421 1597 416" fill="none" stroke="#a16c00" stroke-width="4" stroke-linecap="round"/>
   </g>
 </svg>
 <script type="text/scene">
@@ -31,10 +33,10 @@
   camera: [[0,{zoom:1}]],
   on: [
     [0.90,'type','#year-one-result',{cps:24}],
-    [1.16,'highlight','#year-one-result',{words:'₹770',color:'#ffd54a',opacity:0.46,pad:5,dur:0.38}],
+    [1.16,'reveal','#year-one-marker',{from:'left',dur:0.38}],
     [2.78,'fade','#year-two',{dur:0.34}],
     [5.36,'type','#year-two-working',{cps:24}],
-    [6.96,'underline','#year-two-working',{words:'₹10,770',color:'#a16c00',width:4,gap:3,dur:0.54}]
+    [6.96,'draw','#year-two-marker',{dur:0.54}]
   ]
 }
 </script>
