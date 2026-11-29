@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s026" data-section="PART 2 · WHO CAN OPEN" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="who">
+<defs><clipPath id="guardian-crop"><rect x="218" y="592" width="123" height="150"/></clipPath><clipPath id="adult-crop"><rect x="220" y="384" width="100" height="168"/></clipPath></defs>
+<g id="nsc-pill"><rect id="nsc-fill" x="400" y="190" width="320" height="94" rx="47" fill="#9e1b1b"/><text x="560" y="255" text-anchor="middle" font-family="Inter" font-size="54" font-weight="700" fill="#fff">NSC</text></g>
+<g id="kvp-pill"><rect id="kvp-fill" x="1200" y="190" width="320" height="94" rx="47" fill="#9e1b1b"/><text x="1343" y="255" text-anchor="middle" font-family="Inter" font-size="54" font-weight="700" fill="#fff">KVP</text><rect id="kvp-multiplier" x="1416" y="217" width="76" height="42" rx="21" fill="#7d1414"/><text x="1454" y="247" font-family="Inter" font-weight="700" font-size="30" text-anchor="middle" fill="#fff">×2</text></g>
+<text id="same-symbol" x="960" y="257" text-anchor="middle" font-family="Inter" font-size="70" font-weight="700" fill="#2b2622">=</text>
+<text id="same-hindi" x="960" y="337" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="600" fill="#6f6a63">पात्रता एक जैसी</text>
+<g id="row-one">
+  <rect id="row-one-paper" x="160" y="380" width="1600" height="180" rx="20" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+  <g clip-path="url(#adult-crop)"><use id="resident-icon" href="piece:person-icons" transform="translate(191 388) scale(0.55)"/></g>
+  <text id="resident" x="420" y="460" font-family="Inter" font-size="56" font-weight="700" fill="#2b2622">Resident citizen</text>
+  <text id="adult-term" x="876" y="460" font-family="Inter" font-size="56" font-weight="700" fill="#2b2622">· Adult</text>
+  <text id="resident-hindi" x="420" y="525" font-family="Noto Sans Devanagari" font-size="40" fill="#6f6a63">भारत का निवासी नागरिक · वयस्क</text>
+  <g id="eligible"><rect id="eligible-fill" x="1235" y="425" width="410" height="87" rx="43.5" fill="#2e7d4f"/><text x="1440" y="482" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="42" font-weight="700" fill="#fff">खाता खोल सकता है</text></g>
+</g>
+<g id="row-two">
+  <rect x="160" y="590" width="1600" height="160" rx="20" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+  <g id="guardian" clip-path="url(#guardian-crop)"><use href="piece:person-icons" transform="translate(-10 595) scale(0.5)"/></g>
+  <text x="420" y="655" font-family="Inter" font-size="49" font-weight="700" fill="#2b2622">Guardian → Minor</text>
+  <text id="minor-hindi" x="420" y="716" font-family="Noto Sans Devanagari" font-size="39" fill="#6f6a63">नाबालिग की ओर से अभिभावक</text>
+</g>
+<g id="row-three">
+  <rect x="160" y="780" width="1600" height="120" rx="20" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+  <text id="unsound-mind" x="420" y="829" font-family="Inter" font-size="46" font-weight="700" fill="#2b2622">Guardian → Unsound mind</text>
+  <text id="unsound-hindi" x="420" y="880" font-family="Noto Sans Devanagari" font-size="38" fill="#6f6a63">विकृत चित्त व्यक्ति की ओर से</text>
+</g>
+<g id="condition-row">
+  <rect x="160" y="920" width="1600" height="80" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text id="condition" x="203" y="975" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">शर्त: guardian और जिसकी ओर से खाता है, दोनों resident citizens</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.28,'slide','#row-two',{from:'down',dist:47,spring:'fast'}],
+    [1.28,'draw','#guardian',{dur:.4}],
+    [1.78,'fade','#minor-hindi',{dur:.25}],
+    [3.54,'slide','#row-three',{from:'down',dist:47,spring:'fast'}],
+    [3.54,'type','#unsound-mind',{cps:31}],
+    [4.60,'fade','#unsound-hindi',{dur:.27}],
+    [6.32,'color','#nsc-fill, #kvp-fill, #eligible-fill, #resident, #adult-term, #same-symbol',{to:'#6f6a63',dur:.32}],
+    [6.32,'color','#kvp-multiplier',{to:'#554e48',dur:.32}],
+    [6.32,'color','#row-one-paper',{to:'#6f6a63',prop:'stroke',dur:.32}],
+    [7.36,'reveal','#condition-row',{from:'left',dur:.42}],
+    [8.90,'highlight','#condition',{words:'guardian और जिसकी ओर से',color:'#fde9a6',opacity:.87,dur:.45,pad:6}],
+  ],
+}
+</script>
+</section>
