@@ -111,7 +111,7 @@
   ],
   update(t,section,$){
     for(const id of ['effective-ring','issue-ring']){
-      const g=$('#'+id);
+      const g=section.querySelector('#'+id);
       if(g) for(const lines of g.querySelectorAll('[id$="cancel-lines"]')) lines.style.display='none';
     }
   }
