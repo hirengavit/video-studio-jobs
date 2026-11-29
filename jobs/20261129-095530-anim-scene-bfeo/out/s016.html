@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · MSSC · THE ACCOUNT" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="mssc-passbook">
+  <path d="M400 900H880" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+  <use href="piece:passbook" transform="translate(460 420) scale(1.5)"/>
+  <text x="658" y="606" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">MSSC</text>
+ </g>
+ <g id="last-date">
+  <use href="piece:round-postmark" transform="translate(1259.6 580) scale(0.9)"/>
+  <text x="1400" y="726" text-anchor="middle" font-family="Inter, sans-serif" font-size="25" font-weight="800" letter-spacing="1" fill="#9e1b1b">LAST DATE</text>
+  <text x="1400" y="771" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="780" fill="#2b2622">31 March</text>
+  <text x="1400" y="816" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="780" fill="#2b2622">2025</text>
+ </g>
+ <text id="source" x="1400" y="956" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="620" fill="#6f6a63">SB Order 03/2025, 28 March 2025</text>
+ <g id="april-strip">
+  <rect x="1000" y="220" width="800" height="180" rx="24" fill="#fffaf0" stroke="#e9d9b3" stroke-width="3"/>
+  <rect x="1025" y="246" width="8" height="128" rx="4" fill="#f2b705"/>
+  <text id="april-date" x="1060" y="294" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">1 April 2025 से</text>
+  <text id="no-new-deposit" x="1060" y="362" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">कोई नई MSSC deposit नहीं</text>
+ </g>
+ <text id="old-certificates" x="755" y="366" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पुराने certificates</text>
+ <text id="cancelled" x="790" y="366" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#4b4f58" opacity="0.68">रद्द</text>
+ <path id="cancelled-strike" d="M783 358 Q812 360 840 356" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+ <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path id="valid-tick-outline" d="M716 759l23 23 51-58" stroke="#fbf7ee" stroke-width="25"/>
+  <path id="valid-tick" d="M716 759l23 23 51-58" stroke="#267249" stroke-width="15"/>
+ </g>
+ <path id="maturity-arrow" d="M823 560H1498m-24-22 24 22-24 22" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <g id="maturity-flag">
+  <path d="M1500 500H1795L1772 555L1795 610H1500Z" fill="#9e1b1b"/>
+  <path d="M1500 493v135" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+  <text x="1634" y="573" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#fff">maturity तक</text>
+ </g>
+ <text id="maturity-rule" x="1160" y="509" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">scheme के नियमों पर</text>
+ <text id="early-closure-note" x="1160" y="664" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">या नियम से पहले बंद</text>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [0,"out","#april-strip",{dur:0.30,scale:0.98}],
+  [0,"out","#last-date",{dur:0.30,scale:0.98}],
+  [0,"out","#source",{dur:0.30,scale:0.98}],
+  [0.30,"draw","#maturity-arrow",{dur:1.20}],
+  [2.48,"pop","#maturity-flag",{spring:"soft",from:0.94}],
+  [3.42,"fade","#maturity-rule",{dur:0.33}],
+  [5.90,"fade","#early-closure-note",{dur:0.32}]
+ ]
+}
+</script>
+</section>
