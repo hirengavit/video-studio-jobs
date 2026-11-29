@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s121" data-section="PART 5 · TDS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="staff-setting">
+<text x="120" y="200" font-family="Inter,sans-serif" font-size="60" font-weight="820" fill="#9e1b1b">Staff</text>
+<text x="120" y="255" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="640" fill="#6f6a63">कर्मचारी</text>
+<use href="piece:finacle-screen" transform="translate(120 300)"/>
+<text x="214" y="406" font-family="Inter,sans-serif" font-size="44" font-weight="820" fill="#2b2622">CIF</text>
+<g id="field-cover">
+<rect x="188" y="461" width="762" height="58" rx="8" fill="#fff"/>
+<text id="scss" x="214" y="506" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="770" fill="#2b2622">SCSS की तय setting</text>
+</g>
+<g id="approved">
+<circle cx="904" cy="490" r="26" fill="#e6f0e7"/>
+<path id="tick" d="M889 490l10 10 20-22" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="notax-chip">
+<rect x="1180" y="380" width="580" height="220" rx="24" fill="#edf0f1" stroke="#4b4f58" stroke-width="4"/>
+<text id="notax" x="1425" y="526" text-anchor="middle" font-family="Inter,sans-serif" font-size="110" font-weight="850" fill="#4b4f58">NOTAX</text>
+<path id="cross" d="M1650 464l50 50m0-50-50 50" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+</g>
+<text id="warning" x="1470" y="720" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="780" fill="#4b4f58">CIF पर आम NOTAX नहीं</text>
+</g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [1.10,"fade","#field-cover",{dur:.18}],
+    [1.10,"type","#scss",{cps:7}],
+    [4.18,"fade","#approved",{dur:.20}],
+    [4.18,"draw","#tick",{dur:.27}],
+    [6.64,"pop","#notax-chip",{from:.96}],
+    [7.38,"strike","#notax",{color:"#4b4f58",width:9,dur:.28,dim:.80}],
+    [7.38,"draw","#cross",{dur:.27}],
+    [7.68,"words","#warning",{gap:.12,dist:0}]
+  ]
+})
+</script>
+</section>
