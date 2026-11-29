@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s167" data-in="cut" data-section="PART 7 · PM CARES" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="pmcares-recap-track">
+  <text x="160" y="220" font-family="Noto Sans Devanagari" font-size="60" font-weight="800" fill="#9e1b1b">अब पैसा</text>
+  <rect id="age-track" x="200" y="520" width="1520" height="40" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+  <rect id="growth-to-18" x="260" y="524" width="840" height="32" rx="12" fill="#9e1b1b"/>
+  <rect id="mis-track" x="1100" y="524" width="0" height="32" rx="12" fill="#f2b705"/>
+  <g id="stop-start">
+   <circle cx="260" cy="540" r="19" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+   <text x="260" y="494" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="52" font-weight="720" fill="#2b2622">शुरुआत</text>
+  </g>
+  <g id="stop-18">
+   <circle cx="1100" cy="540" r="19" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+   <text x="1100" y="494" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="720" fill="#2b2622">18 साल</text>
+  </g>
+  <g id="upfront-card">
+   <rect x="160" y="620" width="440" height="280" rx="23" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="199" y="653" width="70" height="8" rx="4" fill="#9e1b1b"/>
+   <text x="198" y="726" font-size="44" font-weight="750" fill="#2b2622">Upfront</text>
+   <text x="198" y="779" font-size="44" font-weight="750" fill="#2b2622">contribution</text>
+   <text id="upfront-hi" x="198" y="844" font-family="Noto Sans Devanagari" font-size="36" font-weight="660" fill="#6f6a63">अग्रिम अंशदान</text>
+  </g>
+  <g id="corpus-card">
+   <rect x="880" y="620" width="440" height="280" rx="23" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="919" y="653" width="70" height="8" rx="4" fill="#9e1b1b"/>
+   <text id="corpus-amount" x="1100" y="740" text-anchor="middle" font-size="74" font-weight="800" fill="#9e1b1b">₹10 lakh</text>
+   <text id="corpus-en" x="1100" y="794" text-anchor="middle" font-size="43" font-weight="750" fill="#2b2622">corpus</text>
+   <text id="corpus-hi" x="1100" y="855" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="38" font-weight="660" fill="#6f6a63">कोष बनता है</text>
+  </g>
+
+  <g id="stop-23">
+   <circle cx="1640" cy="540" r="19" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+   <text id="stop-label-23" x="1640" y="494" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="720" fill="#2b2622">23 साल</text>
+  </g>
+  <g id="monthly-card">
+   <path d="M1064 265H1736Q1760 265 1760 289V414Q1760 438 1736 438H1064Q1040 438 1040 414V289Q1040 265 1064 265Z" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <text id="monthly-help" x="1076" y="319" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">हर महीने मदद</text>
+   <text id="mis-english" x="1076" y="368" font-family="Inter,sans-serif" font-size="38" font-weight="800" fill="#2b2622">Monthly Income Account Scheme</text>
+   <text id="mis-hindi" x="1076" y="414" font-family="Noto Sans Devanagari,sans-serif" font-size="36" font-weight="680" fill="#6f6a63">मासिक आय खाता योजना · की ब्याज दर पर</text>
+  </g>
+  <g id="paid-card">
+   <rect x="1360" y="620" width="440" height="280" rx="23" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="1399" y="653" width="70" height="8" rx="4" fill="#9e1b1b"/>
+   <text id="corpus-paid" x="1580" y="782" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="49" font-weight="800" fill="#2b2622">corpus मिलता है</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+   [.96,"pop","#stop-23",{from:.96}],
+   [2.22,"slide","#monthly-card",{from:"up",dist:18,spring:"soft"}],
+   [4.00,"words","#mis-english",{gap:.27,dist:10}],
+   [4.50,"fade","#mis-hindi",{dur:.25}],
+   [8.36,"slide","#paid-card",{from:"down",dist:16,spring:"soft"}],
+   [9.14,"highlight","#stop-label-23",{color:"#f2b705",opacity:.40,pad:6,dur:.35}]
+ ],
+ update(t,section,$){
+  const p=Math.max(0,Math.min(1,(t-.96)/.75));
+  $("#mis-track").forEach(e=>e.setAttribute("width",540*p));
+ }
+})
+</script>
+</section>
