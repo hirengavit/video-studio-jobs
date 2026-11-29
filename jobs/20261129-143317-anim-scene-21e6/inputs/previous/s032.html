@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s032" data-section="PART 2 · MSSC · DEPOSIT LIMITS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="example">
+    <rect x="140" y="620" width="1640" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="ceiling-bar-edge"><rect id="limit-bar" x="240" y="690" width="1440" height="85" rx="17" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+    <defs><clipPath id="limit-bar-inside"><rect x="242" y="692" width="1436" height="81" rx="15"/></clipPath></defs>
+    <g clip-path="url(#limit-bar-inside)">
+      <rect id="first-fill" x="242" y="692" width="861.6" height="81" fill="#b83733"/>
+      <rect id="second-fill" x="1103.6" y="692" width="574.4" height="81" fill="#7d1414"/>
+    </g>
+    </g>
+    <text id="bar-ceiling" x="1680" y="582" text-anchor="end" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="49" font-weight="750" fill="#9e1b1b">सीमा ₹2,00,000</text>
+    <g id="account-one">
+      <text x="240" y="223" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="680" fill="#6f6a63">किसी महिला ने</text>
+      <rect x="240" y="260" width="860" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="275" y="337" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="57" font-weight="750" fill="#2b2622">खाता 1</text>
+      <path d="M275 365H1065" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text id="first-amount" x="275" y="440" font-family="Inter,sans-serif" font-size="60" font-weight="780" fill="#2b2622">₹1,20,000</text>
+    </g>
+    <g id="account-gap-chip">
+      <rect x="946" y="169" width="388" height="67" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <path d="M1140 236V362" fill="none" stroke="#9c978b" stroke-width="3" stroke-dasharray="5 6"/>
+      <text x="1140" y="215" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="710" fill="#6f6a63">3 महीने का gap</text>
+    </g>
+    <g id="account-two">
+      <rect x="1180" y="260" width="500" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1215" y="337" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="57" font-weight="750" fill="#2b2622">खाता 2</text>
+      <path d="M1215 365H1645" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="second-amount" x="1215" y="440" font-family="Inter,sans-serif" font-size="60" font-weight="780" fill="#2b2622">₹80,000</text>
+    <rect x="1123" y="867" width="265" height="83" rx="4" fill="#f2b705" opacity=".44"/>
+    <text id="deposit-sum" x="960" y="920" text-anchor="middle" font-family="Georgia,Inter,serif" font-size="60" font-weight="720" fill="#2b2622">₹1,20,000 + ₹80,000 = ₹2,00,000</text>
+    <text id="limit-stays" x="1668" y="664" text-anchor="end" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="740" fill="#2b2622">सीमा नहीं बढ़ती</text>
+    <rect id="interest-tail" x="1690" y="690" width="110" height="85" rx="12" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/>
+    <g id="interest-label">
+      <path d="M1745 777V822" fill="none" stroke="#8a5d00" stroke-width="3" stroke-dasharray="6 6"/>
+      <text x="1787" y="864" text-anchor="end" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="750" fill="#8a5d00">जुड़ा ब्याज</text>
+    </g>
+    <text id="earned-label" x="1787" y="923" text-anchor="end" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="730" fill="#2b2622">= कमाया हुआ</text>
+    <text id="not-new-deposit" x="1787" y="981" text-anchor="end" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="730" fill="#4b4f58">नई deposit</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  on:[
+    [1.84,"fade","#limit-stays",{dur:.28}],
+    [1.84,"pulse","#ceiling-bar-edge",{amount:.024}],
+    [5.08,"grow","#interest-tail",{axis:"x",origin:"left",spring:"soft"}],
+    [5.08,"fade","#interest-label",{dur:.30}],
+    [6.26,"fade","#earned-label",{dur:.28}],
+    [8.62,"fade","#not-new-deposit",{dur:.28}],
+    [9.82,"strike","#not-new-deposit",{color:"#4b4f58",width:5,dur:.27,dim:.7}]
+  ]
+}
+</script>
+</section>
