@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s014" data-duration="11.84" data-in="cut" data-section="PART 1 · READING AN ORDER" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="reg180-quote">
+ <rect x="160" y="150" width="1600" height="630" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <path d="M185 152 H1735 Q1757 152 1758 176 V179 H162 V176 Q163 152 185 152Z" fill="#9e1b1b"/>
+ <text x="220" y="229" font-size="44" font-weight="810" fill="#9e1b1b">Regulation 180 · Post Office Regulations, 2024</text>
+ <path d="M220 255 H1485" stroke="#ead9a8" stroke-width="4"/>
+ <g fill="#f2b705" opacity=".34">
+  <rect x="320" y="278" width="398" height="65" rx="5"/>
+  <rect x="884" y="278" width="522" height="65" rx="5"/>
+  <rect x="317" y="351" width="631" height="65" rx="5"/>
+  <rect x="1032" y="351" width="418" height="65" rx="5"/>
+ </g>
+ <g id="reg180-text" font-family="Georgia,'Times New Roman',serif" font-size="50" fill="#2b2622">
+  <text id="reg180-line1" x="220" y="327">The Director General issues procedural guidelines</text>
+  <text id="reg180-line2" x="220" y="400">and administrative instructions for savings schemes</text>
+  <text id="reg180-line3" x="220" y="473">in accordance with Central Government instructions.</text>
+ </g>
+ <g id="reg180-postmark">
+  <circle cx="1620" cy="362" r="110" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+  <circle cx="1620" cy="362" r="98" fill="none" stroke="#9e1b1b" stroke-width="2.5"/>
+  <text x="1620" y="350" text-anchor="middle" font-size="44" font-weight="800" fill="#9e1b1b">REG.</text>
+  <text x="1620" y="411" text-anchor="middle" font-size="57" font-weight="830" fill="#9e1b1b">180</text>
+ </g>
+ <rect id="reg180-gist-slot" x="195" y="560" width="1530" height="190" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3" stroke-dasharray="10 10"/>
+ <g id="gist-written">
+  <text x="240" y="602" fill="#8a5d00" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="770">सार (gist) · आधिकारिक पाठ नहीं</text>
+  <text x="240" y="660" fill="#2b2622" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="640">महानिदेशक, केंद्र सरकार के निर्देशों के अनुसार, बचत योजनाओं के लिए</text>
+  <text x="240" y="715" fill="#2b2622" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="640">procedure के guidelines और प्रशासनिक निर्देश देते हैं।</text>
+ </g>
+</g>
+<g id="exam-strip">
+ <rect x="160" y="820" width="1600" height="170" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+ <path d="M635 848V962" stroke="#ead9a8" stroke-width="3"/>
+ <text x="207" y="918" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#8a5d00">Exam के लिए एक line</text>
+ <g id="exam-lines">
+  <text id="exam-first" x="682" y="892" font-family="Inter,sans-serif" font-size="48" font-weight="770" fill="#2b2622">Regulation 180 = financial services</text>
+  <text id="exam-second" x="682" y="953" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="770" fill="#2b2622">के administrative instructions</text>
+  <path id="exam-under" d="M756 969H1510" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" fill="none"/>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.32,'highlight','#reg180-line3',{words:'Central Government instructions',color:'#f2b705',opacity:.34,pad:6,dur:.28}],
+  [3.34,'fade','#gist-written',{dur:.26}],
+  [4.06,'slide','#exam-strip',{from:'down',dist:30,spring:'fast'}],
+  [5.96,'words','#exam-first',{gap:.29,dist:7,spring:'fast'}],
+  [8.78,'fade','#exam-second',{dur:.24}],
+  [9.34,'fade','#exam-under',{dur:.25}],
+ ],
+ update(t,section,$){
+  if(t<9.34)return;
+  const el=$('#exam-second')[0], line=$('#exam-under')[0]; if(!el||!line)return;
+  const phrase='administrative instructions', i=el.textContent.indexOf(phrase);
+  const a=el.getStartPositionOfChar(i).x, b=el.getEndPositionOfChar(i+phrase.length-1).x;
+  if(b>a)line.setAttribute('d','M'+a+' 967Q'+((a+b)/2)+' 974 '+b+' 967');
+ },
+})
+</script>
+</section>
