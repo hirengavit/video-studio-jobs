@@ -6,11 +6,13 @@
     <use href="piece:passbook" transform="translate(140 285) scale(1.5)"/>
     <text x="338" y="471" fill="#2b2622" text-anchor="middle" font-family="Inter, sans-serif" font-weight="750" font-size="52">MSSC</text>
   </g>
+  <defs><clipPath id="r4-content-clip"><rect id="r4-clip-area" x="580" y="180" width="1220" height="324" rx="20"/></clipPath></defs>
   <g id="r4-list">
     <rect id="r4-shell" x="580" y="180" width="1220" height="324" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
     <path d="M600 182H1780Q1798 182 1798 200V306H582V200Q582 182 600 182Z" fill="#9e1b1b"/>
     <text x="635" y="260" fill="#fff" font-family="Inter, sans-serif" font-weight="750" font-size="66">MSSC</text>
     <text x="872" y="258" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="650" font-size="48">समय से पहले खाता बंद करना</text>
+    <g clip-path="url(#r4-content-clip)">
     <rect id="r4-plate-1" x="620" y="335" width="1140" height="152" rx="14" fill="#f3ead6"/>
     <rect id="r4-plate-2" x="620" y="510" width="1140" height="152" rx="14" fill="#f3ead6"/>
     <rect id="r4-plate-3" x="620" y="685" width="1140" height="265" rx="14" fill="#f3ead6"/>
@@ -28,6 +30,7 @@
       <path id="r4-tick-1" d="m656 412 13 13 24-27"/>
       <path id="r4-tick-2" d="m656 587 13 13 24-27"/>
       <path id="r4-tick-3" d="m656 780 13 13 24-27"/>
+    </g>
     </g>
   </g>
 </svg>
@@ -50,7 +53,7 @@
       const a = Math.max(0, Math.min(1, (t-start)/0.20));
       return 1 - (1-a)*(1-a);
     };
-    for (const el of $("#r4-shell")) {
+    for (const el of [...$("#r4-shell"), ...$("#r4-clip-area")]) {
       el.setAttribute("height", 324 + 175*rise(4.42) + 321*rise(8.36));
     }
   },
