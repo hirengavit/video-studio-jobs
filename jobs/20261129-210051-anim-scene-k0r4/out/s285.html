@@ -33,9 +33,9 @@
    <text id="above-row-4-hi" x="1050" y="809" font-family="Noto Sans Devanagari,sans-serif" font-size="36" font-weight="690" fill="#6f6a63">विधिक वारिस प्रमाणपत्र</text>
    <text id="heir-authority" x="230" y="843" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="740" fill="#2b2622">revenue authority · Tahsildar से नीचे नहीं</text>
   </g>
-  <g id="july-amendment" transform="translate(0 6)">
+  <g id="july-amendment">
    <use href="piece:round-postmark" transform="translate(1566 113) scale(.55)"/>
-   <text x="1652" y="216" text-anchor="middle" textLength="100" lengthAdjust="spacingAndGlyphs" font-family="Inter,sans-serif" font-size="24" font-weight="810" fill="#9e1b1b">JULY 2023</text>
+   <text x="1652" y="216" text-anchor="middle" textLength="128" lengthAdjust="spacingAndGlyphs" font-family="Inter,sans-serif" font-size="24" font-weight="810" fill="#9e1b1b">JULY 2023</text>
    <text x="1652" y="247" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="23" font-weight="810" fill="#9e1b1b">संशोधन</text>
   </g>
 
@@ -55,19 +55,22 @@
  dur:12.11,
  camera:[[0,{zoom:1}]],
  on:[
-  [.44,"color","#above-row-4-back",{to:"#fde9a6",dur:.25}],
   [3.86,"fade","#heir-authority",{dur:.25}],
   [4.21,"underline","#heir-authority",{words:"Tahsildar",color:"#8a5d00",width:4,gap:1,dur:.31}],
   [5.86,"fade","#dispute-strip",{dur:.22}],
   [5.86,"words","#dispute-when",{gap:.33,dist:6}],
-  [9.12,"color","#above-row-4-back",{to:"#fff",dur:.26}],
-  [9.12,"color","#above-row-3-back",{to:"#fde9a6",dur:.26}],
   [9.12,"color","#above-row-1-en, #above-row-2-en, #above-row-4-en, #heir-authority",{to:"#6f6a63",dur:.24}],
   [9.86,"words","#dispute-only",{gap:.22,dist:5}],
   [9.86,"fade","#court-tick",{dur:.20}],
   [9.86,"draw","#court-tick-mark",{dur:.32}]
  ],
  update(t,section,$){
+  const ramp=(x)=>Math.max(0,Math.min(1,x / .25));
+  const next=ramp(t-9.12), before=ramp(t-.44)*(1-next);
+  for(const [id,f] of [["above-row-3-back",next],["above-row-4-back",before]]) {
+   const c=[255-2*f,255-22*f,255-89*f].map(Math.round);
+   for(const el of $("#"+id)) el.setAttribute("fill","rgb("+c.join(",")+")");
+  }
   const u=Math.max(0,Math.min(1,(t-3.73)/.26)), q=u*u*(3-2*u);
   for(const id of ["above-row-4-en","above-row-4-hi"]) for(const el of $("#"+id)) el.setAttribute("transform","translate(0 "+(-19*q)+")");
  }
