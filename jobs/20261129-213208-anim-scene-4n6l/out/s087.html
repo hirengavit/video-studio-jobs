@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s087" data-in="cut" data-section="PART 4 · PAPERLESS KYC" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="auth">
+ <g id="auth-scanner">
+  <rect x="140" y="260" width="500" height="440" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <use href="piece:fingerprint-scanner" transform="translate(150 247) scale(1.2)"/>
+ </g>
+ <text id="auth-caption" x="390" y="765" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="730" fill="#6f6a63">Aadhaar authentication</text>
+ <g id="auth-card">
+  <rect x="720" y="220" width="1080" height="710" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect id="auth-deposit-band" x="740" y="243" width="1040" height="313" rx="19" fill="#fde9a6"/>
+  <rect id="auth-withdraw-band" x="740" y="601" width="1040" height="306" rx="19" fill="#fde9a6"/>
+  <path d="M751 580H1769" stroke="#ead9a8" stroke-width="3"/>
+  <text id="auth-deposit" x="775" y="330" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="820" fill="#9e1b1b">जमा</text>
+  <text id="auth-no-slip" x="775" y="433" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="780" fill="#2b2622">pay-in-slip नहीं</text>
+  <text id="auth-any-amount" x="775" y="517" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="710" fill="#6f6a63">रकम कितनी भी हो</text>
+  <text id="auth-withdraw" x="775" y="681" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="820" fill="#9e1b1b">निकासी</text>
+  <text id="auth-withdraw-limit" x="775" y="790" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">₹20,000 तक</text>
+  <text id="auth-no-voucher" x="1175" y="790" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="780" fill="#2b2622">· voucher नहीं</text>
+  <g id="auth-limit-tag"><rect x="1500" y="630" width="223" height="70" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1612" y="678" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="39" font-weight="800" fill="#9e1b1b">सीमा</text></g>
+ </g>
+</g>
+<g id="o4">
+ <g id="order-card" transform="translate(260 280)">
+  <use href="piece:sb-order-card"/>
+  <text id="o4-number" x="90" y="245" font-family="Inter,sans-serif" font-size="94" font-weight="810" fill="#2b2622">SB ORDER 03/2026</text>
+  <text id="o4-keyword" x="90" y="374" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="740" fill="#2b2622">Aadhaar से POSA निकासी</text>
+  <text id="o4-keyword-detail" x="90" y="451" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="740" fill="#2b2622">₹20,000 तक voucher नहीं</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#auth'],[9.20,'#o4']],
+ on:[
+  [0,'words','#auth-any-amount',{gap:.27,dist:7}],
+  [1.62,'out','#auth-deposit-band',{dur:.27,scale:false}],
+  [1.62,'fade','#auth-withdraw-band',{dur:.27}],
+  [1.62,'fade','#auth-withdraw',{dur:.25}],
+  [3.86,'pop','#auth-withdraw-limit',{from:.96}],
+  [3.86,'highlight','#auth-withdraw-limit',{color:'#f2b705',opacity:.42,pad:7,dur:.28}],
+  [5.32,'words','#auth-no-voucher',{gap:.20,dist:7}],
+  [6.44,'pop','#auth-limit-tag',{from:.96}],
+  [9.20,'fade','#order-card',{dur:.23}],
+  [9.20,'type','#o4-number',{cps:23}],
+  [10.16,'words','#o4-keyword',{gap:.15,dist:8}],
+  [10.44,'words','#o4-keyword-detail',{gap:.13,dist:7}],
+ ],
+})
+</script>
+</section>
