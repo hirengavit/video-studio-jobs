@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s017" data-duration="9.29" data-in="cut" data-section="PART 1 · MSSC · THE ACCOUNT" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="term-heading" x="960" y="260" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">हर deposit: 2 साल का term</text>
+  <g id="quarter-card" transform="translate(140 450)">
+    <use href="piece:mssc-quarter-strip"/>
+    <rect class="quarter-tint" x="52" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="252" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="452" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="652" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="852" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="1052" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="1252" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="quarter-tint" x="1452" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <g id="deposit-pin">
+      <path d="M140 217V236" fill="none" stroke="#9e1b1b" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="140" cy="218" r="9" fill="#9e1b1b" stroke="#ffffff" stroke-width="2"/>
+    </g>
+    <text id="deposit-date" x="184" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">deposit की तारीख</text>
+    <text id="maturity" x="1500" y="285" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">maturity</text>
+  </g>
+  <text id="example-note" x="960" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">एक example</text>
+</svg>
+<script type="text/scene">
+({
+  on: [
+    [0.46, "words", "#term-heading", {gap:0.10,dist:12}],
+    [1.90, "fade", ".quarter-tint", {dur:0.28,stagger:0.08}],
+    [4.32, "fade", "#deposit-date", {dur:0.32}],
+    [4.32, "pop", "#deposit-pin"],
+    [7.15, "fade", "#example-note", {dur:0.32}]
+  ]
+})
+</script>
+</section>
