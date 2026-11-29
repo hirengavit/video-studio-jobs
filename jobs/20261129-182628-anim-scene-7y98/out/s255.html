@@ -65,6 +65,7 @@
         const smooth = v => { const a = Math.max(0, Math.min(1, v)); return a*a*(3-2*a); };
         const band = $('#row-focus')[0];
         band.setAttribute('y', 389 + 140*smooth(t/.34));
+        band.setAttribute("width", 1648 - 1280*smooth(t/.34) + 720*smooth((t-3.42)/.43));
         band.setAttribute('height', 118 + 140*smooth((t-1.68)/.33));
       }
     })
