@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s006" data-in="cut" data-section="MSSC AND PM CARES · OVERVIEW" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+<defs><filter id="dim-cover" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values=".12"/></filter></defs>
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<path d="M100 562H1840" stroke="#ead9a8" stroke-width="3"/>
+<path d="M154 511H466M154 891H466" stroke="#d8c6a3" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(214 253) scale(.8)">
+ <use href="piece:passbook" width="240" height="320"/>
+ <text x="132" y="127" text-anchor="middle" font-family="Inter" font-weight="800" font-size="42" fill="#2b2622">MSSC</text>
+</g>
+<g transform="translate(214 633) scale(.8)">
+ <g opacity=".65" filter="url(#dim-cover)"><use href="piece:passbook" width="240" height="320"/></g>
+ <g id="active-cares"><use href="piece:passbook" width="240" height="320"/></g>
+ <text x="132" y="126" text-anchor="middle" font-family="Inter" font-weight="800" font-size="25" fill="#2b2622">PM CARES</text>
+</g>
+<g id="mssc-1">
+<rect x="560" y="266" width="400" height="220" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="760" y="352" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="700" font-size="44" fill="#2b2622">2 साल का</text>
+<text id="mssc-1-bottom" x="760" y="419" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="800" font-size="44" fill="#9e1b1b">certificate</text>
+</g>
+<g id="mssc-2">
+<rect x="1000" y="266" width="400" height="220" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="1200" y="352" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="700" font-size="44" fill="#2b2622">हर quarter</text>
+<text id="mssc-2-bottom" x="1200" y="419" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="800" font-size="44" fill="#9e1b1b">ब्याज जुड़ता</text>
+</g>
+<g id="mssc-3">
+<rect x="1440" y="266" width="400" height="220" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="1640" y="352" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="700" font-size="44" fill="#2b2622">बीच में एक</text>
+<text id="mssc-3-bottom" x="1640" y="419" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="800" font-size="44" fill="#9e1b1b">withdrawal</text>
+</g>
+<g id="cares-1">
+<rect x="560" y="646" width="400" height="220" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="760" y="732" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="700" font-size="44" fill="#2b2622">18 पर</text>
+<text id="cares-1-bottom" x="760" y="799" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-weight="800" font-size="44" fill="#9e1b1b">₹10 lakh की पूँजी</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [.94,'slide','#mssc-1',{from:'right',dist:52,spring:'soft'}],
+  [3.04,'slide','#mssc-2',{from:'right',dist:52,spring:'soft'}],
+  [5.54,'slide','#mssc-3',{from:'right',dist:44,spring:'soft'}],
+  [8.04,'fade','#active-cares',{dur:.32}],
+  [8.04,'slide','#cares-1',{from:'right',dist:52,spring:'soft'}],
+  [10.74,'highlight','#cares-1-bottom',{words:'₹10 lakh',color:'#f2b705',opacity:.45,dur:.45,pad:8}]
+ ]
+}
+</script>
+</section>
