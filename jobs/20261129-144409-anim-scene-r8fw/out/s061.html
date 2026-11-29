@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s061" data-section="PART 4 · MSSC · PARTIAL WITHDRAWAL" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="120" y="180" width="1680" height="250" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="158" y="263" font-family="Inter,sans-serif" font-size="48" font-weight="750" fill="#9e1b1b"><tspan>Partial withdrawal · </tspan><tspan font-family="'Noto Sans Devanagari',Inter,sans-serif">आंशिक निकासी</tspan></text>
+    <text x="1765" y="260" text-anchor="end" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="600" fill="#6f6a63">सार</text>
+    <g id="rule-limit">
+      <rect x="155" y="307" width="555" height="84" rx="16" fill="#f3ead6"/>
+      <text x="432.5" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">eligible balance का 40%</text>
+    </g>
+    <g id="rule-once">
+      <rect x="728" y="307" width="170" height="84" rx="16" fill="#f3ead6"/>
+      <text x="813" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">एक बार</text>
+    </g>
+    <g id="rule-year"><rect x="916" y="307" width="200" height="84" rx="16" fill="#f3ead6"/><text x="1016" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">1 साल बाद</text></g>
+    <g id="rule-maturity"><rect x="1134" y="307" width="350" height="84" rx="16" fill="#f3ead6"/><text x="1309" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">maturity से पहले</text></g>
+    <g id="form-three-chip">
+      <rect x="1502" y="307" width="250" height="84" rx="16" fill="#f3ead6"/>
+      <text x="1627" y="365" text-anchor="middle" font-family="Inter" font-size="44" font-weight="750" fill="#2b2622">Form 3</text>
+    </g>
+  </g>
+  <g id="after" transform="translate(140 570)">
+    <use href="piece:mssc-quarter-strip"/>
+    <g id="withdrawal-year">
+      <path d="M850 215V236" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="850" cy="218" r="11" fill="#9e1b1b" stroke="#fff" stroke-width="2"/>
+      <text x="850" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">withdrawal</text>
+    </g>
+    <path id="continues-arrow" d="M851 236H1581L1561 219L1581 236L1561 253" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="account-continues" x="1220" y="375" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#2b2622">खाता चलता रहता है</text>
+    <circle id="maturity-pin" cx="1600" cy="218" r="14" fill="#9e1b1b" stroke="#ffffff" stroke-width="3"/>
+    <text id="maturity-label" x="1600" y="58" text-anchor="end" font-family="Inter" font-size="40" font-weight="750" fill="#9e1b1b">original maturity</text>
+  </g>
+  <path id="new-term-ghost" d="M1740 472V450H1860V472" fill="none" stroke="#4b4f58" stroke-width="5" stroke-dasharray="11 9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="new-term-label" x="1858" y="520" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="730" fill="#4b4f58">नया 2 साल term</text>
+  <g id="form-three-sheet" transform="translate(1634 886) scale(.55)">
+    <use href="piece:form-sheet" width="240" height="320"/>
+    <text x="120" y="54" text-anchor="middle" font-family="Inter" font-size="57" font-weight="760" fill="#ffffff">Form 3</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [1.06,'fade','#maturity-label',{dur:.36}],
+    [1.06,'stamp','#maturity-pin',{from:1.52}],
+    [5.52,'draw','#new-term-ghost',{dur:.56}],
+    [5.52,'fade','#new-term-label',{dur:.36}],
+    [7.20,'strike','#new-term-label',{color:'#4b4f58',width:6,dur:.34,dim:.65}],
+    [9.44,'pop','#form-three-chip,#form-three-sheet',{from:.90,spring:'soft'}],
+  ]
+})
+</script>
+</section>
