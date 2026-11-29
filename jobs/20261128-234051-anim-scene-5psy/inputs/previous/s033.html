@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s033" data-section="PART 2 · WHO CAN OPEN" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="kvp">
+  <g transform="translate(160 275) scale(1.15)">
+    <use href="piece:security-certificate"/>
+    <rect x="96" y="66" width="328" height="44" rx="5" fill="#9e1b1b"/>
+    <text x="260" y="100" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="29" font-weight="750">KVP</text>
+  </g>
+  <text id="kvp-en" x="459" y="788" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="720">Kisan Vikas Patra</text>
+  <text id="kvp-hi" x="459" y="855" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="42" font-weight="500">किसान विकास पत्र</text>
+  <g transform="translate(1220 244)"><use id="wheat" href="piece:icon-wheat-sheaf"/></g>
+  <text id="only-farmers" x="1320" y="523" text-anchor="middle" fill="#4b4f58" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="650">सिर्फ किसानों के लिए</text>
+  <g id="eligible">
+    <rect x="880" y="604" width="880" height="274" rx="23" fill="#ffffff" stroke="#2e7d4f" stroke-width="5"/>
+    <circle cx="969" cy="709" r="40" fill="#2e7d4f"/>
+    <path d="M949 709 l13 13 26-28" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="resident" x="1040" y="727" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="680">कोई भी पात्र resident adult</text>
+    <text id="occupation" x="1040" y="807" fill="#2e7d4f" font-family="Noto Sans Devanagari, sans-serif" font-size="45" font-weight="600">किसी भी काम-धंधे वाला</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1,"type","#kvp-en",{cps:22}],
+    [1.5,"fade","#kvp-hi",{dur:.40}],
+    [3.56,"draw","#wheat",{dur:.7}],
+    [3.56,"fade","#only-farmers",{dur:.31}],
+    [4.40,"strike","#only-farmers",{color:"#4b4f58",width:5,dur:.36,dim:.76}],
+    [5.60,"slide","#eligible",{from:"down",dist:80}],
+    [5.60,"words","#resident",{gap:.11,dist:16}],
+    [8.68,"fade","#occupation",{dur:.36}]
+  ]
+}
+</script>
+</section>
