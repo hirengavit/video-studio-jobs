@@ -1,24 +1,20 @@
 <section class="vs-scene" id="s050" data-in="cut" data-section="PART 3 · NSC INTEREST AND MATURITY" data-series="POSB">
   <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <mask id="supporting-opacity" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080" style="mask-type:alpha">
+        <rect width="1920" height="1080" fill="#fff" opacity="0.45"/>
+        <rect id="primary-opacity" width="1920" height="1080" fill="#fff"/>
+      </mask>
+    </defs>
     <rect width="1920" height="1080" fill="#fbf7ee"/>
     <g id="maturity">
-      <g aria-hidden="true" opacity="0.45">
-        <use href="piece:stamp-edge-card" transform="translate(160 190)"/>
-        <text x="480" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#ffffff">NSC</text>
-        <text x="480" y="423" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="740" fill="#ffffff">5 years</text>
-        <text x="480" y="518" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="650" fill="#fde9a6">जमा से 5 साल</text>
-      </g>
-      <g id="term-card">
+      <g id="term-card" mask="url(#supporting-opacity)">
         <use href="piece:stamp-edge-card" transform="translate(160 190)"/>
         <text x="480" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#ffffff">NSC</text>
         <text id="five-years" x="480" y="423" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="740" fill="#ffffff">5 years</text>
         <text id="five-hindi" x="480" y="518" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="650" fill="#fde9a6">जमा से 5 साल</text>
       </g>
-      <g aria-hidden="true" opacity="0.45">
-        <text x="900" y="367" font-family="Inter, sans-serif" font-size="80" font-weight="750" fill="#9e1b1b">Maturity</text>
-        <text x="900" y="465" font-family="Noto Sans Devanagari, sans-serif" font-size="60" font-weight="600" fill="#6f6a63">परिपक्वता</text>
-      </g>
-      <g id="term-pair">
+      <g id="term-pair" mask="url(#supporting-opacity)">
         <text id="maturity-en" x="900" y="367" font-family="Inter, sans-serif" font-size="80" font-weight="750" fill="#9e1b1b">Maturity</text>
         <text id="maturity-hi" x="900" y="465" font-family="Noto Sans Devanagari, sans-serif" font-size="60" font-weight="600" fill="#6f6a63">परिपक्वता</text>
       </g>
@@ -55,7 +51,7 @@
     [1.60,'pop','#maturity-dot',{from:0.65,spring:'fast'}],
     [1.60,'fade','#maturity-pill',{dur:0.42}],
     [2.16,'type','#maturity-date',{cps:15}],
-    [4.94,'out','#term-card, #term-pair',{dur:0.40,scale:false}],
+    [4.94,'out','#primary-opacity',{dur:0.40,scale:false}],
     [5.40,'fade','#wrong-chip',{dur:0.44}],
     [9.06,'strike','#wrong-claim',{color:'#4b4f58',width:6,dur:0.42,dim:0.84}],
     [9.06,'pop','#wrong-cross',{from:0.62,spring:'fast'}],
