@@ -9,7 +9,7 @@
     </g>
     <path d="M300 860H1620" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
     <use id="left-book" href="piece:passbook" transform="translate(460 389) scale(1.5)"/>
-    <use id="right-book" href="piece:passbook" transform="translate(1100 389) scale(1.5)"/>
+    <use id="right-book" href="piece:passbook" class="pm-book" transform="translate(1100 389) scale(1.5)"/>
     <text id="left-label" x="658" y="576" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">MSSC</text>
     <text id="left-full-name" x="640" y="925" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Mahila Samman Savings Certificate</text>
     <text id="left-hindi-name" x="640" y="984" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">महिला सम्मान बचत पत्र</text>
@@ -24,10 +24,15 @@
     [1.38, "pulse", "#heading-two-pulse", {amount:0.14}],
     [2.70, "words", "#left-full-name", {gap:0.5,dist:12}],
     [3.30, "fade", "#left-hindi-name", {dur:0.32}],
-    [6.60, "type", "#left-label", {dur:0.42}],
-    [6.60, "color", "#right-book > g[id$='-cover'] > path:first-child", {to:"#d5cebf",dur:0.34}],
-    [9.06, "color", "#right-book > g[id$='-cover'] > path:first-child", {to:"#9e1b1b",dur:0.30}]
-  ]
+    [6.60, "type", "#left-label", {cps:10}]
+  ],
+  update(t, section, $) {
+    const cover = $(".pm-book")[0]?.querySelector("g[id$=cover] > path:first-child");
+    if (!cover) return;
+    const mix = Math.max(0,Math.min(1,(t-6.60)/0.34,(9.36-t)/0.30));
+    const rgb = [[158,213],[27,206],[27,191]].map(([a,b]) => Math.round(a+(b-a)*mix));
+    cover.setAttribute("fill", "rgb("+rgb.join(",")+")");
+  }
 })
 </script>
 </section>
