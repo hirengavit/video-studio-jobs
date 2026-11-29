@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="PART 4 · KVP DOUBLING" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="120" y="200" width="1060" height="700" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <clipPath id="rule-clip"><rect x="120" y="200" width="1060" height="700" rx="18"/></clipPath>
+    <rect x="120" y="200" width="1060" height="10" fill="#9e1b1b" clip-path="url(#rule-clip)"/>
+    <text id="headline" x="180" y="300" font-family="Noto Sans Devanagari, Inter" font-weight="700" font-size="56" fill="#9e1b1b">सबसे ज़रूरी नियम</text>
+    <text id="setup" x="180" y="440" font-family="Noto Sans Devanagari, Inter" font-weight="550" font-size="48" fill="#2b2622">खाता खुलते समय जो</text>
+    <rect x="174" y="482" width="402" height="68" rx="4" fill="#fde9a6"/>
+    <text id="period" x="180" y="520" font-family="Inter, Noto Sans Devanagari" font-weight="650" font-size="52" fill="#2b2622">maturity period लागू था</text>
+    <path id="arrow" d="M640 570 V655 M620 635 L640 655 L660 635" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="result" x="180" y="740" font-family="Noto Sans Devanagari, Inter" font-weight="650" font-size="48" fill="#2b2622">वही उस खाते की maturity तय करता है</text>
+    <path d="M709 780.5 Q739 783.5 768 779.4" fill="none" stroke="#8a5d00" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="new-terms" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="550">
+    <text x="1260" y="260">नए investments की</text>
+    <text x="1260" y="316">शर्तें बदलें</text>
+  </g>
+  <path id="old-tick" d="M1270 413 L1284 427 L1306 402" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="old-rule" x="1330" y="420" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">पुराना खाता: period वही</text>
+  <g id="certificate">
+    <use href="piece:security-certificate" transform="translate(1330 560) scale(0.8)"/>
+    <rect x="1407" y="613" width="262" height="35" rx="17.5" fill="#9e1b1b" stroke="#2b2622" stroke-width="2"/>
+    <text x="1538" y="641" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="800" fill="#ffffff">KVP</text>
+  </g>
+  <g id="quarter-tag">
+    <rect x="1280" y="900" width="520" height="80" rx="16" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="1310" cy="925" r="7" fill="#fbf7ee" stroke="#2b2622" stroke-width="2"/>
+    <text id="tag-text" x="1550" y="951" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">खरीद वाली तिमाही का period</text>
+  </g>
+  <path id="tag-string" d="M1340 830 C1290 846 1284 898 1310 925" fill="none" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round"/>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.70, 'fade', '#new-terms', {dur:0.34}],
+    [3.62, 'words', '#old-rule', {gap:0.42, dist:11}],
+    [4.98, 'draw', '#old-tick', {dur:0.34}],
+    [7.08, 'pop', '#certificate', {from:0.83, spring:'snap'}],
+    [9.36, 'draw', '#tag-string', {dur:0.42}],
+    [9.36, 'slide', '#quarter-tag', {from:'down', dist:42, spring:'snap'}],
+    [10.18, 'highlight', '#tag-text', {words:'period', color:'#f2b705', opacity:0.40, dur:0.36, pad:5}]
+  ]
+}
+</script>
+</section>
