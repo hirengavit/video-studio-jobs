@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s026" data-duration="11.26" data-section="PART 1 · READING AN ORDER" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="dates">
+  <text id="dates-title" x="120" y="198" font-family="Noto Sans Devanagari,sans-serif" font-size="54" font-weight="830" fill="#9e1b1b">तारीखों के दो उदाहरण</text>
+  <g id="date-badge-a"><circle cx="160" cy="402" r="39" fill="#9e1b1b"/><text x="160" y="419" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="850" fill="#fff">1</text></g>
+  <g id="date-badge-b"><circle cx="160" cy="791" r="39" fill="#9e1b1b"/><text x="160" y="808" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="850" fill="#fff">2</text></g>
+  <g id="date-order-a" transform="translate(220 237) scale(.6)">
+   <use href="piece:sb-order-card"/>
+   <text x="72" y="178" font-family="Inter,sans-serif" font-size="94" font-weight="830" fill="#2b2622">SB ORDER</text>
+   <rect x="331.67" y="205" width="316.67" height="145" rx="6.67" fill="#f2b705" opacity=".45"/>
+   <text id="date-order-a-number" x="72" y="319" font-family="Inter,sans-serif" font-size="115" font-weight="850" fill="#2b2622">18A/2023</text>
+   <g id="date-postmark-a">
+    <text id="date-order-a-day" x="1180" y="230" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="850" fill="#9e1b1b">8 APR</text>
+    <rect x="1091.67" y="238.33" width="176.67" height="81.67" rx="5" fill="#f2b705" opacity=".43"/>
+    <text id="date-order-a-year" x="1180" y="301" text-anchor="middle" font-family="Inter,sans-serif" font-size="63" font-weight="850" fill="#9e1b1b">2024</text>
+   </g>
+  </g>
+
+  <text id="date-a-label" x="1120" y="280" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">नाम का साल: 2023</text>
+  <text id="date-a-neq" x="1120" y="400" font-family="Inter,sans-serif" font-size="72" font-weight="850" fill="#9e1b1b">≠</text>
+  <text id="date-a-issue" x="1120" y="500" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">जारी: 8 April 2024</text>
+  <g id="date-order-b-fade">
+   <g id="date-order-b" transform="translate(220 623) scale(.6)">
+    <use href="piece:sb-order-card"/>
+    <text x="72" y="178" font-family="Inter,sans-serif" font-size="94" font-weight="830" fill="#2b2622">SB ORDER</text>
+    <text id="date-order-b-number" x="72" y="319" font-family="Inter,sans-serif" font-size="115" font-weight="850" fill="#2b2622">17/2025</text>
+    <g id="date-postmark-b">
+     <text id="date-order-b-day" x="1180" y="230" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="850" fill="#9e1b1b">31 DEC</text>
+     <text id="date-order-b-year" x="1180" y="301" text-anchor="middle" font-family="Inter,sans-serif" font-size="63" font-weight="850" fill="#9e1b1b">2025</text>
+    </g>
+   </g>
+  </g>
+  <text id="date-b-issue" x="1120" y="680" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="800" fill="#2b2622">जारी: 31 December 2025 = Cut-off</text>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:11.26,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.34,"fade","#date-a-label",{dur:.23}],
+  [3.90,"fade","#date-a-issue",{dur:.24}],
+  [4.32,"pop","#date-a-neq",{from:.89,spring:"fast"}],
+  [5.54,"pop","#date-order-b-fade",{from:.94,spring:"fast"}],
+  [8.92,"stamp","#date-postmark-b",{from:1.12,rot:0}],
+  [8.92,"type","#date-order-b-day",{cps:21}],
+  [9.19,"type","#date-order-b-year",{cps:18}],
+  [9.40,"fade","#date-b-issue",{dur:.24}],
+  [9.64,"highlight","#date-b-issue",{words:"Cut-off",color:"#f2b705",opacity:.43,pad:4,dur:.42}]
+ ]
+})
+</script>
+</section>
