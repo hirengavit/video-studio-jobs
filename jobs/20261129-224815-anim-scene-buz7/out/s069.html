@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s069" data-duration="13.39" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="checks">
+  <g id="checks-base">
+   <rect x="160" y="180" width="1600" height="790" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <text id="checks-title" x="212" y="258" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">PAN response की जाँचें · SB Order 02/2024</text>
+   <path d="M192 300 H1728 M192 430 H1728 M192 560 H1728 M192 690 H1728 M192 820 H1728" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  </g>
+  <rect id="check-band" x="170" y="306" width="1580" height="118" rx="13" fill="#f2b705" fill-opacity=".28"/>
+  <g id="check1">
+   <g id="check1-badge">
+    <circle cx="248" cy="365" r="35" fill="#9e1b1b"/>
+    <text x="248" y="381" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">1</text>
+   </g>
+   <text id="check1-term" x="310" y="385" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Existing and Valid</text>
+   <text id="check1-note" x="1100" y="384" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#4b4f58">अकेले काफ़ी नहीं</text>
+   <path id="check1-cross" d="M1630 347 L1666 383 M1666 347 L1630 383" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g id="check2">
+   <g id="check2-badge">
+    <circle cx="248" cy="495" r="35" fill="#9e1b1b"/>
+    <text x="248" y="511" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">2</text>
+   </g>
+   <text id="check2-term" x="310" y="515" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">नाम या जन्म तिथि न मिले → matching PAN नहीं</text>
+  </g>
+  <g id="check3">
+   <g id="check3-badge">
+    <circle cx="248" cy="625" r="35" fill="#9e1b1b"/>
+    <text x="248" y="641" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">3</text>
+   </g>
+   <text id="check3-term" x="310" y="614" font-family="Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">Non-individual PAN</text>
+   <text id="check3-hi" x="1000" y="614" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="755" fill="#2b2622">गैर-व्यक्तिगत PAN नहीं चलता</text>
+   <path id="check3-cross" d="M1630 578l36 36m0-36-36 36" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   <text id="check3-sub" x="310" y="672" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720" fill="#6f6a63">National Small Savings / राष्ट्रीय लघु बचत के खाते individuals के</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:13.39,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,"reveal","#check2",{from:"left",dur:.35}],
+  [3.35,"highlight","#check2-term",{words:"matching PAN नहीं",color:"#f2b705",opacity:.44,pad:4,dur:.38}],
+  [6.23,"reveal","#check3",{from:"left",dur:.36}],
+  [6.73,"fade","#check3-hi",{dur:.24}],
+  [7.83,"draw","#check3-cross",{dur:.30}],
+  [8.85,"words","#check3-sub",{gap:.25,dist:5}]
+ ],
+ update(t,section,$) {
+  const ease=(v)=>{const x=Math.max(0,Math.min(1,v));return x*x*(3-2*x);};
+  for(const e of $("#check-band")) e.setAttribute("y", String(306+130*ease(t/.33)+130*ease((t-6.23)/.33)));
+ }
+})
+</script>
+</section>
