@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s236" data-in="fade" data-section="RECAP · PARTS 8–10" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <use id="recap-envelope" href="piece:recap-envelope" transform="translate(210 170)"/>
+ <text x="960" y="245" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">RECAP · दोहराव</text>
+ <text x="960" y="323" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Parts 8–10 · भाग 8–10</text>
+ <text x="960" y="452" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="800" fill="#ffffff">1/2</text>
+ <path id="recap-rules" d="M330 527h1260M330 717h1260M330 907h1260" stroke="#ead9a8" stroke-width="2" fill="none"/>
+ <g id="recap-one">
+  <text x="330" y="423" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Irregular Account</text>
+  <text x="330" y="475" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">अनियमित खाता</text>
+ </g>
+ <g id="recap-fact-one">
+  <rect x="1080" y="377" width="540" height="115" rx="24" fill="#fde9a6"/>
+  <text x="1350" y="425" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">सिर्फ Ministry of Finance</text>
+  <text x="1350" y="475" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">नियमित करे</text>
+ </g>
+ <g id="recap-tick-one" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1660" cy="434" r="24" stroke-width="3"/>
+  <path d="m1649 434 8 9 15-18" stroke-width="6"/>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [5.32,'fade','#recap-one',{dur:.24}],
+  [6.84,'fade','#recap-fact-one',{dur:.24}],
+  [8.48,'draw','#recap-tick-one',{dur:.35}],
+ ],
+ update(t,section,$){
+  for(const n of ['row-1','row-2','row-3','row-4']) for(const el of $('#'+n)) el.setAttribute('visibility','hidden');
+ }
+})
+</script>
+</section>
