@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s057" data-section="PART 3 · NSC INTEREST AND MATURITY" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="trap">
+    <rect x="120" y="190" width="1680" height="210" rx="22" fill="#9e1b1b"/>
+    <text x="176" y="270" font-family="Noto Sans Devanagari, Inter" font-size="48" font-weight="700" fill="#fde9a6">परीक्षा का trap</text>
+    <text id="trap-line" x="176" y="354" font-family="Noto Sans Devanagari, Inter" font-size="52" font-weight="650" fill="#ffffff">Annual compounding का मतलब…</text>
+  </g>
+  <g id="wrong-card">
+    <path d="M120 482Q120 460 142 460H878Q900 460 900 482V938Q900 960 878 960H142Q120 960 120 938Z" fill="#fff" stroke="#d9d9df" stroke-width="4"/>
+    <path d="M143 465H877" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+    <text id="wrong-claim" x="510" y="659" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter" font-size="54" font-weight="700">हर साल cash में ब्याज</text>
+    <path id="wrong-strike" d="M237 643H783" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+    <g id="wrong-cross">
+      <circle cx="510" cy="804" r="58" fill="#f1f1f3" stroke="#4b4f58" stroke-width="5"/>
+      <path d="M490 784L530 824M530 784L490 824" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="right-card">
+    <path d="M1020 482Q1020 460 1042 460H1778Q1800 460 1800 482V938Q1800 960 1778 960H1042Q1020 960 1020 938Z" fill="#fff" stroke="#c7dece" stroke-width="4"/>
+    <path d="M1043 465H1777" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round"/>
+    <text x="1410" y="600" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="54" font-weight="700">ब्याज हर साल जुड़ता है</text>
+    <path d="M1110 655H1710" fill="none" stroke="#e0e8e0" stroke-width="3" stroke-linecap="round"/>
+    <text id="in-hand" x="1410" y="751" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="48" font-weight="650">हाथ में आता है:</text>
+    <g id="maturity">
+      <rect x="1132" y="798" width="556" height="105" rx="52.5" fill="#2e7d4f"/>
+      <text x="1386" y="868" text-anchor="middle" fill="#fff" font-family="Noto Sans Devanagari, Inter" font-size="60" font-weight="700">maturity पर</text>
+      <path d="M1573 849l12 12 25-26" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.06, 'fade', '#wrong-claim', {dur: 0.25}],
+    [2.48, 'draw', '#wrong-strike', {dur: 0.22}],
+    [2.48, 'stamp', '#wrong-cross', {from: 1.25, rot: -3}],
+    [3.42, 'slide', '#right-card', {from:'right', dist:72, spring:'fast'}],
+    [6.82, 'fade', '#in-hand', {dur: 0.27}],
+    [8.32, 'pop', '#maturity', {}],
+  ]
+}
+</script>
+</section>
