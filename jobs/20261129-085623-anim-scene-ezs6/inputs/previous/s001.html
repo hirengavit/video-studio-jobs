@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s001" data-in="fade" data-in-dur="0.4" data-section="MSSC AND PM CARES · OVERVIEW" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="pair">
+    <g fill="#9e1b1b" font-size="72" font-weight="700">
+      <text id="heading-first" x="934" y="230" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif">आज का topic:</text>
+      <g id="heading-two-pulse"><text id="heading-two" x="992" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif">दो</text></g>
+      <text id="heading-schemes" x="1044" y="230" font-family="Inter, sans-serif">schemes</text>
+    </g>
+    <path d="M300 860H1620" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+    <use id="left-book" href="piece:passbook" transform="translate(460 389) scale(1.5)"/>
+    <use id="right-book" href="piece:passbook" class="pm-book" transform="translate(1100 389) scale(1.5)"/>
+    <text id="left-label" x="658" y="576" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">MSSC</text>
+    <text id="left-full-name" x="640" y="925" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Mahila Samman Savings Certificate</text>
+    <text id="left-hindi-name" x="640" y="984" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">महिला सम्मान बचत पत्र</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  on: [
+    [0, "words", "#heading-first", {gap:0.1,dist:14}],
+    [0.3, "words", "#heading-two", {gap:0.1,dist:14}],
+    [0.4, "words", "#heading-schemes", {gap:0.1,dist:14}],
+    [1.38, "pulse", "#heading-two-pulse", {amount:0.14}],
+    [2.70, "words", "#left-full-name", {gap:0.5,dist:12}],
+    [3.30, "fade", "#left-hindi-name", {dur:0.32}],
+    [6.60, "type", "#left-label", {cps:10}]
+  ],
+  update(t, section, $) {
+    const cover = $(".pm-book")[0]?.querySelector("g[id$=cover] > path:first-child");
+    if (!cover) return;
+    const mix = Math.max(0,Math.min(1,(t-6.60)/0.34,(9.36-t)/0.30));
+    const rgb = [[158,213],[27,206],[27,191]].map(([a,b]) => Math.round(a+(b-a)*mix));
+    cover.setAttribute("fill", "rgb("+rgb.join(",")+")");
+  }
+})
+</script>
+</section>
