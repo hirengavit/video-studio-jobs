@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s038" data-in="cut" data-section="PART 2 · FEES" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="order">
+ <text x="120" y="210" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="820" fill="#9e1b1b">₹50 वाला नियम</text>
+ <g id="amendment-mark">
+  <use href="piece:round-postmark" transform="translate(158 230) scale(1.55)"/>
+  <text id="amendment-date" x="400" y="559" text-anchor="middle" font-size="57" font-weight="820" fill="#9e1b1b">9 APR 2021</text>
+ </g>
+ <text id="amendment-label" x="400" y="833" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="720" fill="#2b2622">संशोधन की तारीख</text>
+ <g id="order-card">
+  <use href="piece:sb-order-card" transform="translate(680 300) scale(.8)"/>
+  <text x="738" y="500" font-size="68" font-weight="820" fill="#9e1b1b">SB ORDER 08/2021</text>
+  <rect id="issued-band" x="1548" y="436" width="152" height="100" rx="16" fill="#fde9a6"/>
+  <g id="issued-group" text-anchor="middle" font-size="44" font-weight="820" fill="#9e1b1b">
+   <text id="issued-day" x="1624" y="479">30 APR</text>
+   <text id="issued-year" x="1624" y="526">2021</text>
+  </g>
+ </g>
+ <path id="order-arrow" d="M620 644 H656" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none"/>
+ <path id="order-arrow-tip" d="M648 632 L670 644 L648 656 Z" fill="#9e1b1b"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.84,'stamp','#amendment-mark',{from:1.05,rot:-2}],
+  [1.84,'type','#amendment-date',{cps:14}],
+  [4.72,'fade','#amendment-label',{dur:.25}],
+  [6.52,'draw','#order-arrow',{dur:.24}],
+  [6.65,'fade','#order-arrow-tip',{dur:.13}],
+  [6.52,'pop','#order-card',{from:.985}],
+  [10.02,'stamp','#issued-group',{from:1.05,rot:-2}],
+  [10.02,'type','#issued-day',{cps:15}],
+  [10.57,'type','#issued-year',{cps:12}],
+  [11.74,'fade','#issued-band',{dur:.24}],
+ ],
+}
+</script>
+</section>
