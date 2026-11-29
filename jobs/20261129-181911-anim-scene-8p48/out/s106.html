@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s106" data-section="PART 5 · TDS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="comparison" text-anchor="middle">
+<g id="tds-card">
+<rect x="120" y="200" width="740" height="360" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<path d="M154 206H826" stroke="#9e1b1b" stroke-width="11" stroke-linecap="round"/>
+<text x="490" y="400" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="60" font-weight="820" fill="#2b2622">TDS की सीमा</text>
+</g>
+<g id="tax-card">
+<rect x="1060" y="200" width="740" height="360" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<path d="M1094 206H1766" stroke="#9e1b1b" stroke-width="11" stroke-linecap="round"/>
+<text x="1430" y="400" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="60" font-weight="820" fill="#2b2622">tax छूट की सीमा</text>
+</g>
+<text id="not-equal" x="960" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="120" font-weight="760" fill="#4b4f58">≠</text>
+<g id="tax-note">
+<rect x="120" y="640" width="1680" height="300" rx="22" fill="#f3ead6"/>
+<rect x="145" y="665" width="9" height="250" rx="4.5" fill="#f2b705"/>
+<text id="no-cut" x="960" y="740" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="690" fill="#2b2622">TDS न कटे,</text>
+<text id="still-taxable" x="960" y="850" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="780" fill="#2b2622">तब भी ब्याज taxable हो सकता है</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [0,"pulse","#tds-card",{amount:.025}],
+    [1.56,"pop","#tax-card",{from:.96}],
+    [3.08,"stamp","#not-equal",{from:1.18,rot:-4}],
+    [3.86,"reveal","#tax-note",{from:"left",dur:.32}],
+    [3.86,"words","#no-cut",{gap:.31,dist:0}],
+    [5.44,"words","#still-taxable",{gap:.38,dist:0}],
+    [6.70,"underline","#still-taxable",{words:"taxable",color:"#8a5d00",width:6,dur:.26,gap:5}]
+  ]
+})
+</script>
+</section>
