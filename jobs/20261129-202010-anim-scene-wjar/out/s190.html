@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s190" data-duration="8.74" data-in="cut" data-section="PART 8 · IRREGULAR ACCOUNTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="order">
+  <use href="piece:sb-order-card" transform="translate(260 280)"/>
+  <text id="order-title" x="332" y="502" font-family="Inter,sans-serif" font-size="84" font-weight="820" fill="#9e1b1b">SB ORDER 05A/2024</text>
+  <g id="order-date" text-anchor="middle" font-family="Inter,sans-serif" font-weight="770" fill="#9e1b1b">
+   <text x="1440" y="513" font-size="51">11 OCT</text>
+   <text x="1440" y="568" font-size="46">2024</text>
+  </g>
+</g>
+
+<text id="one-thought" x="120" y="590" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="810" fill="#9e1b1b">एक बात साफ़</text>
+<g id="guardian-ppf">
+ <rect x="920" y="220" width="880" height="680" rx="26" fill="#fff" stroke="#2e7d4f" stroke-width="4"/>
+ <path d="M922 251V869" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round"/>
+ <text id="condition-first" x="983" y="382" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="770" fill="#2b2622">Guardian के साथ</text>
+ <text id="condition-second" x="983" y="465" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="755" fill="#2b2622">ठीक से खुला minor का</text>
+ <text id="condition-third" x="983" y="548" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="755" fill="#2b2622">PPF खाता</text>
+ <path id="guardian-divider" d="M983 615H1734" fill="none" stroke="#ead9a8" stroke-width="4"/>
+ <text id="ppf-rate" x="983" y="760" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">PPF की दर पाता रहता है</text>
+ <path id="ppf-good-check" d="m1667 744 18 19 44-50" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.90,'fade','#one-thought',{dur:.23}],
+  [2.16,'slide','#guardian-ppf',{from:'right',dist:43,spring:'fast'}],
+  [2.20,'words','#condition-first',{gap:.26,dist:8,spring:'fast'}],
+  [3.12,'words','#condition-second',{gap:.26,dist:8,spring:'fast'}],
+  [4.86,'words','#condition-third',{gap:.29,dist:8,spring:'fast'}],
+  [6.02,'words','#ppf-rate',{gap:.23,dist:8,spring:'fast'}],
+  [7.28,'highlight','#ppf-rate',{words:'PPF की दर',color:'#f2b705',opacity:.37,pad:5,dur:.28}],
+  [7.28,'draw','#ppf-good-check',{dur:.28}],
+ ],
+ update(t,section,$){
+  const u=Math.max(0,Math.min(1,t/.76)), e=u*u*(3-2*u);
+  for(const g of $('#order'))g.setAttribute('transform','translate('+(-23*e)+' '+(46*e)+') scale('+(1-.45*e)+')');
+ },
+})
+</script>
+</section>
