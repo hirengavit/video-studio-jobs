@@ -1,0 +1,79 @@
+<section class="vs-scene" id="s134" data-in="cut" data-section="PART 7 · PM CARES · MONEY" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="354" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="800" fill="#9e1b1b">Monthly interest</text>
+    <text x="960" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="650" fill="#6f6a63">मासिक ब्याज</text>
+    <g id="track-scene">
+      <use id="track-card" href="piece:pmcares-age-track" transform="translate(140 490)"/>
+      <g id="credit-flag">
+        <path d="M1180 687V710" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+        <rect x="1072" y="710" width="216" height="55" rx="15" fill="#9e1b1b"/>
+        <text x="1180" y="748" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="750" fill="#ffffff">credit</text>
+      </g>
+      <g id="start-note">
+        <text x="1730" y="564" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#643e00">1 महीने बाद: monthly ब्याज शुरू</text>
+        <path d="M1290 583H1657" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <g id="end-label">
+        <text x="1689" y="748" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#8a5d00">23 साल तक</text>
+      </g>
+    </g>
+  <text id="eligible-balance" x="1632" y="620" text-anchor="end" font-family="Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">eligible balance</text>
+  <g id="settled-closure">
+  <g id="form-two">
+    <use href="piece:form-sheet" transform="translate(1552 784) scale(0.9)"/>
+    <text x="1660" y="831" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#fff">Form 2</text>
+  </g>
+  <text id="close-account" x="1523" y="944" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">खाता बंद</text>
+  </g>
+  <g id="maturity-value">
+    <rect x="1450" y="286" width="420" height="100" rx="22" fill="#fde9a6" stroke="#e5bc55" stroke-width="3"/>
+    <text x="1660" y="353" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#643e00">₹10,00,000</text>
+  </g>
+  <text id="main-benefit-label" x="1660" y="442" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">मुख्य फ़ायदा</text>
+  <g id="trap-pill">
+    <rect x="856" y="180" width="208" height="64" rx="32" fill="#f2b705"/>
+    <text x="960" y="226" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="800" fill="#2b2622">ध्यान दें</text>
+  </g>
+  <circle id="halo-18" cx="1180" cy="606" r="15" fill="none" stroke="#f2b705" stroke-width="5" opacity="0"/>
+  <circle id="halo-23" cx="1660" cy="606" r="15" fill="none" stroke="#f2b705" stroke-width="5" opacity="0"/>
+  <g id="built-at">
+    <rect x="1062" y="704" width="236" height="67" rx="16" fill="#f3ead6"/>
+    <text x="1113" y="754" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#9e1b1b">18</text>
+    <text x="1211" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">बनता</text>
+  </g>
+  <g id="paid-at">
+    <rect x="1542" y="704" width="236" height="67" rx="16" fill="#fde9a6"/>
+    <text x="1591" y="754" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#643e00">23</text>
+    <text x="1692" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#643e00">मिलता</text>
+  </g>
+  <path id="milestone-underlines" d="M1152 763H1270 M1626 763H1753" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" fill="none"/>
+  <text id="different-milestones" x="1420" y="874" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" textLength="252" lengthAdjust="spacing" font-weight="750" fill="#9e1b1b">दो अलग पड़ाव</text>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [1.08,'stamp','#trap-pill',{from:1.12,rot:-2,spring:'soft'}],
+  [3.01,'out','#credit-flag',{dur:.23}],
+  [3.28,'pop','#built-at',{from:.90,spring:'soft'}],
+  [4.83,'out','#end-label',{dur:.23}],
+  [5.10,'pop','#paid-at',{from:.90,spring:'soft'}],
+  [7.18,'draw','#milestone-underlines',{dur:.34}],
+  [7.18,'fade','#different-milestones',{dur:.29}]
+ ],
+ update(t,section,$) {
+   const p=Math.min(1,Math.max(0,(t-7)/.30));
+   $('#settled-closure')[0].setAttribute('opacity',1-.70*p*p*(3-2*p));
+   for (const [n, start] of [[18,2.38],[23,5.10]]) {
+     const u=Math.min(1,Math.max(0,(t-start)/.50));
+     const k=Math.sin(Math.PI*u);
+     const [pin]=$('#pin-'+n);
+     const [halo]=$('#halo-'+n);
+     pin.setAttribute('r',9*(1+.30*k));
+     halo.setAttribute('r',15+11*u);
+     halo.setAttribute('opacity',.95*k);
+   }
+ }
+}
+</script>
+</section>
