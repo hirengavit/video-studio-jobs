@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s060" data-section="PART 4 · MSSC · PARTIAL WITHDRAWAL" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="120" y="180" width="1680" height="250" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="158" y="263" font-family="Inter,sans-serif" font-size="48" font-weight="750" fill="#9e1b1b"><tspan>Partial withdrawal · </tspan><tspan font-family="'Noto Sans Devanagari',Inter,sans-serif">आंशिक निकासी</tspan></text>
+    <text x="1765" y="260" text-anchor="end" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="600" fill="#6f6a63">सार</text>
+    <g id="rule-limit">
+      <rect x="155" y="307" width="555" height="84" rx="16" fill="#f3ead6"/>
+      <text x="432.5" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">eligible balance का 40%</text>
+    </g>
+    <g id="rule-once">
+      <rect x="728" y="307" width="170" height="84" rx="16" fill="#f3ead6"/>
+      <text x="813" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">एक बार</text>
+    </g>
+    <g id="rule-year"><rect x="916" y="307" width="200" height="84" rx="16" fill="#f3ead6"/><text x="1016" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">1 साल बाद</text></g>
+    <g id="rule-maturity"><rect x="1134" y="307" width="350" height="84" rx="16" fill="#f3ead6"/><text x="1309" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">maturity से पहले</text></g>
+  </g>
+  <g id="after" transform="translate(140 570)">
+    <use href="piece:mssc-quarter-strip"/>
+    <g id="withdrawal-year">
+      <path d="M850 215V236" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="850" cy="218" r="11" fill="#9e1b1b" stroke="#fff" stroke-width="2"/>
+      <text x="850" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">withdrawal</text>
+    </g>
+    <path id="continues-arrow" d="M851 236H1581L1561 219L1581 236L1561 253" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="account-continues" x="1220" y="375" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#2b2622">खाता चलता रहता है</text>
+  </g>
+  <g id="part">
+    <rect x="120" y="475" width="1680" height="525" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="200" y="620" width="1520" height="140" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <g id="withdrawn" transform="translate(200 0) scale(.28 1) translate(-200 0)">
+      <rect x="200" y="620" width="1520" height="140" rx="18" fill="#9e1b1b"/>
+    </g>
+    <rect id="remainder" x="625.6" y="620" width="182.4" height="140" fill="#4b4f58" opacity=".31"/>
+    <path d="M808 590V789" fill="none" stroke="#2b2622" stroke-width="5" stroke-dasharray="11 9" stroke-linecap="round"/>
+    <text x="808" y="566" text-anchor="middle" font-family="Inter" font-size="52" font-weight="800" fill="#2b2622">40%</text>
+    <text id="under-limit" x="200" y="860" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">40% से कम निकाला</text>
+    <text id="second-try" opacity=".65" x="200" y="940" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#4b4f58">बचा हिस्सा: दूसरी बार</text>
+    <path d="M192 931H586" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+    <g id="one-withdrawal">
+      <circle cx="240" cy="548" r="31" fill="#e3f1e8"/>
+      <path d="m226 548 10 11 19-23" stroke="#2e7d4f" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="290" y="566" font-family="Inter,sans-serif" font-size="49" font-weight="760" fill="#2e7d4f">1 withdrawal</text>
+    </g>
+    <g id="many-examples" fill="#4b4f58" fill-opacity=".11" stroke="#4b4f58" stroke-width="5" stroke-dasharray="11 9">
+      <rect x="958" y="652" width="140" height="74" rx="11"/>
+      <rect x="1130" y="652" width="140" height="74" rx="11"/>
+      <rect x="1302" y="652" width="140" height="74" rx="11"/>
+    </g>
+    <text id="many-label" x="1200" y="843" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="750" fill="#4b4f58">कई बार</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#part'],[6.17,'#after']],
+ on:[
+  [0.00,'pop','#one-withdrawal',{spring:'soft',from:.92}],
+  [2.44,'fade','#many-examples, #many-label',{dur:.30}],
+  [5.36,'strike','#many-label',{color:'#4b4f58',width:6,dur:.25}],
+  [7.41,'draw','#continues-arrow',{dur:1.20}],
+  [7.41,'fade','#account-continues',{dur:.32}],
+ ]
+}
+</script>
+</section>

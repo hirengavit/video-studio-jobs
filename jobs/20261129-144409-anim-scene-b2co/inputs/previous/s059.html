@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s059" data-section="PART 4 · MSSC · PARTIAL WITHDRAWAL" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="120" y="180" width="1680" height="250" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="158" y="263" font-family="Inter,sans-serif" font-size="48" font-weight="750" fill="#9e1b1b"><tspan>Partial withdrawal · </tspan><tspan font-family="'Noto Sans Devanagari',Inter,sans-serif">आंशिक निकासी</tspan></text>
+    <text x="1765" y="260" text-anchor="end" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="600" fill="#6f6a63">सार</text>
+    <g id="rule-limit">
+      <rect x="155" y="307" width="555" height="84" rx="16" fill="#f3ead6"/>
+      <text x="432.5" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">eligible balance का 40%</text>
+    </g>
+    <g id="rule-once">
+      <rect x="728" y="307" width="170" height="84" rx="16" fill="#f3ead6"/>
+      <text x="813" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">एक बार</text>
+    </g>
+    <g id="rule-year"><rect x="916" y="307" width="200" height="84" rx="16" fill="#f3ead6"/><text x="1016" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">1 साल बाद</text></g>
+    <g id="rule-maturity"><rect x="1134" y="307" width="350" height="84" rx="16" fill="#f3ead6"/><text x="1309" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">maturity से पहले</text></g>
+  </g>
+  <g id="strip" transform="translate(140 570)">
+    <use href="piece:mssc-quarter-strip"/>
+    <rect class="withdraw-window" x="852" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="withdraw-window" x="1052" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="withdraw-window" x="1252" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="withdraw-window" x="1452" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <g id="withdrawal-year">
+      <circle cx="850" cy="218" r="11" fill="#2e7d4f" stroke="#ffffff" stroke-width="2"/>
+      <text x="850" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="700" fill="#2e7d4f">withdrawal ✓</text>
+    </g>
+    <g id="six-months">
+      <circle cx="450" cy="218" r="11" fill="#4b4f58" stroke="#ffffff" stroke-width="2"/>
+      <text x="450" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#4b4f58">6 महीने</text>
+    </g>
+    <path id="six-cross" d="M430 198L470 238 M470 198L430 238" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    <text id="no-right" x="543" y="285" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#4b4f58">हक़ नहीं</text>
+  </g>
+  <g id="part">
+    <rect x="120" y="475" width="1680" height="525" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="200" y="620" width="1520" height="140" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <g id="withdrawn">
+      <rect x="200" y="620" width="1520" height="140" rx="18" fill="#9e1b1b"/>
+    </g>
+    <rect id="remainder" x="625.6" y="620" width="182.4" height="140" fill="#4b4f58" opacity=".31"/>
+    <path d="M808 590V789" fill="none" stroke="#2b2622" stroke-width="5" stroke-dasharray="11 9" stroke-linecap="round"/>
+    <text x="808" y="566" text-anchor="middle" font-family="Inter" font-size="52" font-weight="800" fill="#2b2622">40%</text>
+    <text id="under-limit" x="200" y="860" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">40% से कम निकाला</text>
+    <text id="second-try" x="200" y="940" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#4b4f58">बचा हिस्सा: दूसरी बार</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#strip'],[2.84,'#part']],
+ on:[
+  [0,'draw','#six-cross',{dur:.40}],
+  [1.18,'fade','#no-right',{dur:.30}],
+  [3.88,'grow','#withdrawn',{axis:'x',origin:'left',to:.28,spring:'soft'}],
+  [3.88,'fade','#under-limit',{dur:.34}],
+  [6.34,'fade','#remainder,#second-try',{dur:.32}],
+  [7.84,'strike','#second-try',{color:'#4b4f58',width:6,dur:.35,dim:.65}],
+ ]
+}
+</script>
+</section>
