@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s241" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <g id="wrong-row">
+  <g id="principal">
+   <rect x="120" y="170" width="440" height="260" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="340" y="293" text-anchor="middle" font-family="Inter,sans-serif" font-size="67" font-weight="800" fill="#2b2622">Principal</text>
+  </g>
+  <text id="principal-hi" x="340" y="365" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="49" font-weight="650" fill="#6f6a63">मूलधन</text>
+  <path id="arrow-one" d="M587 300h125m-23-19 23 19-23 19" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="hiarm">
+   <rect x="740" y="170" width="440" height="260" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="960" y="323" text-anchor="middle" font-family="Inter,sans-serif" font-size="70" font-weight="800" fill="#2b2622">HIARM</text>
+  </g>
+  <path id="arrow-two" d="M1207 300h125m-23-19 23 19-23 19" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="wrong-head">
+   <rect x="1360" y="170" width="440" height="260" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="1580" y="291" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="60" font-weight="800" fill="#2b2622">ब्याज head</text>
+   <text x="1580" y="361" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="43" font-weight="650" fill="#6f6a63">ब्याज के head में दर्ज</text>
+  </g>
+  <path id="cross-out-arrow" d="M1211 327l112-57" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+  <g id="wrong-x">
+   <circle cx="1751" cy="218" r="29" fill="#eeeef0" stroke="#4b4f58" stroke-width="3"/>
+   <path d="m1740 207 22 22m0-22-22 22" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g id="right-row">
+  <g id="principal-difference">
+   <rect x="120" y="470" width="440" height="250" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="340" y="611" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="50" font-weight="780" fill="#2b2622">Principal का अंतर</text>
+  </g>
+  <path id="auth-arrow" d="M587 595h125m-23-19 23 19-23 19" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="auth">
+   <rect x="740" y="470" width="760" height="250" rx="24" fill="#e7f1e9" stroke="#2e7d4f" stroke-width="4"/>
+   <text x="1102" y="575" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">Authorised transaction</text>
+  </g>
+  <text id="auth-hi" x="1102" y="651" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="49" font-weight="650" fill="#2b2622">अधिकृत लेनदेन</text>
+  <g id="auth-tick">
+   <circle cx="1439" cy="595" r="33" fill="#ffffff" stroke="#2e7d4f" stroke-width="4"/>
+   <path d="m1424 595 10 11 20-23" stroke="#2e7d4f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [0,'pulse','#principal',{amount:.07}],
+  [.5,'fade','#principal-hi',{dur:.23}],
+  [1.32,'draw','#arrow-one',{dur:.25}],
+  [1.32,'pop','#hiarm',{from:.96}],
+  [4.70,'draw','#arrow-two',{dur:.24}],
+  [4.70,'pop','#wrong-head',{from:.96}],
+  [4.94,'draw','#cross-out-arrow',{dur:.31}],
+  [4.94,'pop','#wrong-x',{from:.9}],
+  [8.42,'pop','#principal-difference',{from:.96}],
+  [10.22,'draw','#auth-arrow',{dur:.26}],
+  [10.22,'pop','#auth',{from:.96}],
+  [10.72,'fade','#auth-hi',{dur:.23}],
+  [11.62,'pop','#auth-tick',{from:.88}],
+ ]
+})
+</script>
+</section>
