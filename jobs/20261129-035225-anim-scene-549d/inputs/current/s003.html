@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="INTRODUCTION · NSC AND KVP" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="deposit">
+    <text x="350" y="270" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#2b2622">Depositor</text>
+    <text x="350" y="330" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="500" fill="#6f6a63">जमाकर्ता</text>
+    <g id="coin-in"><use href="piece:icon-rupee-coin" transform="translate(250 380)"/></g>
+    <text id="paid-in" x="350" y="650" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="650" fill="#2b2622">पैसा जमा</text>
+  </g>
+  <g id="maturity">
+    <path id="track" d="M620 480 H1274" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round"/>
+    <path id="tip" d="M1242 448 L1274 480 L1242 512" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="time-word" x="950" y="414" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="44" font-weight="600" fill="#2b2622">investment mature होने पर</text>
+  </g>
+  <g id="result">
+    <g id="coin-back"><use href="piece:icon-rupee-coin" transform="translate(1560 394) scale(0.8)"/></g>
+    <g id="coin-mid"><use href="piece:icon-rupee-coin" transform="translate(1495 412) scale(0.8)"/></g>
+    <g id="coin-front"><use href="piece:icon-rupee-coin" transform="translate(1430 430) scale(0.8)"/></g>
+    <text id="paid-out" x="1560" y="650" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="48" font-weight="650" fill="#2b2622">scheme में तय रकम</text>
+  </g>
+  <g id="terms-strip">
+    <rect x="120" y="820" width="1680" height="140" rx="24" fill="#f3ead6"/>
+    <text x="960" y="909" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="52" font-weight="650" fill="#2b2622">4 शब्द · पूरे lecture में</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.00, 'pop', '#coin-in', {from: 0.75}],
+    [1.00, 'fade', '#paid-in', {dur: 0.36}],
+    [2.80, 'draw', '#track', {dur: 0.48}],
+    [3.28, 'fade', '#tip', {dur: 0.13}],
+    [3.36, 'words', '#time-word', {gap: 0.09, dist: 13}],
+    [5.76, 'pop', '#coin-back', {from: 0.8}],
+    [5.88, 'pop', '#coin-mid', {from: 0.8}],
+    [6.00, 'pop', '#coin-front', {from: 0.8}],
+    [5.98, 'fade', '#paid-out', {dur: 0.36}],
+    [7.47, 'fade', '#terms-strip', {dur: 0.38}],
+  ],
+}
+</script>
+</section>
