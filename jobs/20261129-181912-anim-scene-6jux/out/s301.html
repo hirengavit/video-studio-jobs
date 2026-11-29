@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s301" data-duration="14.85" data-in="cut" data-section="PART 13 · ACCOUNTING AT CPRC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Operational transfer, SOL merger and SOL closure entries show in Finacle, but do not necessarily show in the post office or CPRC DTR">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="three-accounting-points">
+   <text id="three-points-title" x="960" y="205" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="830" fill="#9e1b1b">तीन और बातें</text>
+   <g id="r1">
+    <rect x="120" y="240" width="1680" height="230" rx="25" fill="none" stroke="#ead9a8" stroke-width="4" stroke-dasharray="11 11"/>
+    <rect id="r1-live" x="120" y="240" width="1680" height="230" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <circle cx="190" cy="307" r="37" fill="#9e1b1b"/>
+    <text x="190" y="322" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#fff">1</text>
+    <text id="account-transfer" x="260" y="325" font-family="Inter,sans-serif" font-size="43" font-weight="820" fill="#2b2622">Account transfer</text>
+    <text id="sol-merger" x="627" y="325" font-family="Inter,sans-serif" font-size="43" font-weight="820" fill="#2b2622">· SOL merger</text>
+    <text id="sol-closure" x="911" y="325" font-family="Inter,sans-serif" font-size="43" font-weight="820" fill="#2b2622">· SOL closure</text>
+    <text id="entries-label" x="1203" y="325" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="730" fill="#6f6a63">से बनी entries</text>
+    <text id="finacle-appears" x="260" y="385" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">Finacle में दिखती हैं</text>
+    <path id="finacle-tick" d="m698 369 13 13 26-30" fill="none" stroke="#27734d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="dtr-label" x="260" y="442" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">post office / CPRC के DTR में:</text>
+    <g id="dtr-verdict">
+     <rect x="966" y="391" width="332" height="68" rx="20" fill="#eeecee"/>
+     <text x="1132" y="439" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="840" fill="#2b2622">ज़रूरी नहीं</text>
+    </g>
+    <g id="finacle-monitor">
+     <use href="piece:finacle-screen" transform="translate(1480 267) scale(.30)"/>
+    </g>
+   </g>
+   <g id="r2">
+    <rect x="120" y="490" width="1680" height="230" rx="25" fill="none" stroke="#ead9a8" stroke-width="4" stroke-dasharray="11 11"/>
+    <circle cx="190" cy="557" r="37" fill="#9e1b1b"/>
+    <text x="190" y="572" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#fff">2</text>
+   </g>
+   <g id="r3">
+    <rect x="120" y="740" width="1680" height="230" rx="25" fill="none" stroke="#ead9a8" stroke-width="4" stroke-dasharray="11 11"/>
+    <circle cx="190" cy="807" r="37" fill="#9e1b1b"/>
+    <text x="190" y="822" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#fff">3</text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [0,"type","#three-points-title",{cps:27}],
+   [1.36,"fade","#r1-live",{dur:.30}],
+   [1.86,"fade","#account-transfer",{dur:.28}],
+   [3.76,"fade","#sol-merger",{dur:.28}],
+   [6.00,"fade","#sol-closure",{dur:.28}],
+   [6.80,"words","#entries-label",{gap:.10,dist:8,spring:"soft"}],
+   [8.00,"pop","#finacle-monitor",{from:.76,spring:"snap"}],
+   [8.00,"words","#finacle-appears",{gap:.23,dist:8,spring:"soft"}],
+   [9.40,"draw","#finacle-tick",{dur:.29}],
+   [10.18,"words","#dtr-label",{gap:.39,dist:9,spring:"soft"}],
+   [13.61,"stamp","#dtr-verdict",{from:1.14,rot:-4,spring:"snap"}]
+  ]
+ })
+ </script>
+</section>
