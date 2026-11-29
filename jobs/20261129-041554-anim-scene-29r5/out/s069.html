@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s069" data-in="cut" data-section="PART 3 · NSC INTEREST AND MATURITY" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="after">
+  <path id="maturity-track" d="M160 470H1100" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" fill="none"/>
+  <circle cx="160" cy="470" r="13" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="4"/>
+  <text id="deposit-date" x="160" y="413" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">24 Oct 2026</text>
+  <circle id="after-end-dot" cx="1100" cy="470" r="20" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="5"/>
+  <text id="maturity-date" x="1100" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">24 Oct 2031</text>
+  <g id="after-mature">
+    <rect x="988" y="530" width="224" height="74" rx="37" fill="#e5f3e7" stroke="#2e7d4f" stroke-width="3"/>
+    <text x="1100" y="580" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="750" fill="#2e7d4f">mature</text>
+  </g>
+  <text id="not-closed" x="1254" y="580" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पर बंद नहीं</text>
+  <path id="closure-extension" d="M1120 470H1760" stroke="#9e1b1b" stroke-width="8" stroke-dasharray="20 15" stroke-linecap="round" fill="none"/>
+  <text id="eligible-balance" x="890" y="400" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पात्र balance</text>
+  <text id="until-closure" x="1441" y="530" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">closure तक</text>
+  <g id="posa-term">
+    <text id="posa-english" x="600" y="748" font-family="Inter, sans-serif" font-size="72" font-weight="750" fill="#2b2622">Post Office Savings Account</text>
+    <text id="posa-hindi" x="600" y="840" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="620" fill="#6f6a63">डाकघर बचत खाता</text>
+  </g>
+  <g id="posa-postmark">
+    <use href="piece:round-postmark" transform="translate(1260 85) scale(1)"/>
+    <text x="1416" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="82" font-weight="800" fill="#9e1b1b">4%</text>
+    <text x="1416" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">POSA rate</text>
+  </g>
+  <text id="posa-quarter" x="1508" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="620" fill="#6f6a63">Rates for Oct–Dec 2026 quarter</text>
+  <g id="nsc-rate">
+    <rect x="200" y="155" width="610" height="165" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="505" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#9e1b1b">7.7%</text>
+    <text id="nsc-quarter" x="505" y="292" fill="#6f6a63" font-family="Inter, sans-serif" font-size="32" font-weight="620" text-anchor="middle">Rates for Oct–Dec 2026 quarter</text>
+  </g>
+  <g id="rate-arrow">
+    <path d="M830 280 C1000 273 1160 280 1230 330 Q1284 369 1298 438" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-dasharray="17 13" stroke-linecap="round"/>
+    <path d="M1299 441l-22-16 28-7Z" fill="#9e1b1b"/>
+  </g>
+  <text id="automatically" x="1050" y="239" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700" fill="#2b2622">अपने आप</text>
+  <path id="rate-strike" d="M879 324L1172 252" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  <g id="rate-cross">
+    <circle cx="1300" cy="439" r="28" fill="#ececf0" stroke="#4b4f58" stroke-width="3"/>
+    <path d="M1288 427l24 24m0-24l-24 24" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  on:[
+    [.40,'color','#posa-english',{to:'#6f6a63',dur:.33}],
+    [.40,'color','#posa-hindi',{to:'#777169',dur:.33}],
+    [2.40,'pop','#nsc-rate',{from:.9,spring:'soft'}],
+    [5.18,'reveal','#rate-arrow',{from:'left',dur:.57}],
+    [6.66,'fade','#automatically',{dur:.28}],
+    [7.76,'draw','#rate-strike',{dur:.26}],
+    [7.76,'pop','#rate-cross',{from:.78,spring:'soft'}]
+  ]
+}
+</script>
+</section>
