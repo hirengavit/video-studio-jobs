@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s037" data-in="cut" data-section="PART 3 · MSSC · INTEREST AND TAX" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="quarters">
+    <text x="960" y="252" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">हर 3 महीने: ब्याज खाते में</text>
+    <use href="piece:calendar-quarters" transform="translate(120 440) scale(1.2)"/>
+    <text x="330" y="541" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Q1</text>
+    <text class="month-span" x="330" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">3 महीने</text>
+    <g id="coin-1" class="interest-coin" transform="translate(455 611)"><circle r="21" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/><text x="0" y="10" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="800" fill="#8a5d00">₹</text></g>
+    <text x="750" y="541" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Q2</text>
+    <text class="month-span" x="750" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">3 महीने</text>
+    <g id="coin-2" class="interest-coin" transform="translate(875 611)"><circle r="21" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/><text x="0" y="10" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="800" fill="#8a5d00">₹</text></g>
+    <text x="1170" y="541" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Q3</text>
+    <text class="month-span" x="1170" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">3 महीने</text>
+    <g id="coin-3" class="interest-coin" transform="translate(1295 611)"><circle r="21" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/><text x="0" y="10" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="800" fill="#8a5d00">₹</text></g>
+    <text x="1590" y="541" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Q4</text>
+    <text class="month-span" x="1590" y="626" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">3 महीने</text>
+    <g id="coin-4" class="interest-coin" transform="translate(1715 611)"><circle r="21" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/><text x="0" y="10" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="800" fill="#8a5d00">₹</text></g>
+    <rect id="balance-q1" x="219" y="359" width="222" height="66" rx="8" fill="#8a5d00"/>
+    <rect id="balance-q2" x="639" y="343" width="222" height="82" rx="8" fill="#8a5d00"/>
+    <rect id="balance-q3" x="1059" y="326" width="222" height="99" rx="8" fill="#8a5d00"/>
+    <rect id="balance-q4" x="1479" y="307" width="222" height="118" rx="8" fill="#8a5d00"/>
+    <g id="grown-balance">
+      <text x="1435" y="298" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6b4800">बढ़े हुए balance पर</text>
+      <path d="M1448 287 Q1510 269 1544 300 M1527 294 L1544 300 L1538 283" fill="none" stroke="#6b4800" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g id="divide">
+    <rect id="divide-card" x="300" y="240" width="1320" height="620" rx="24" fill="#fff" stroke="#e9dcc0" stroke-width="3"/>
+    <text id="quarter-question" x="960" y="351" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">एक quarter की दर?</text>
+    <text id="divide-rate" x="911" y="520" text-anchor="end" font-family="Georgia, serif" font-size="130" fill="#2b2622">7.5</text>
+    <text id="divide-four" x="949" y="520" font-family="Georgia, serif" font-size="130" fill="#2b2622">÷ 4</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  shots: [[0,"#quarters"],[4.97,"#divide"]],
+  on: [
+    [0.00,"grow","#balance-q1",{axis:"y",origin:"bottom",spring:"soft"}],
+    [0.40,"grow","#balance-q2",{axis:"y",origin:"bottom",spring:"soft"}],
+    [0.80,"grow","#balance-q3",{axis:"y",origin:"bottom",spring:"soft"}],
+    [1.20,"grow","#balance-q4",{axis:"y",origin:"bottom",spring:"soft"}],
+    [3.22,"fade","#grown-balance",{dur:0.28}],
+    [7.25,"fade","#divide-rate",{dur:0.28}],
+    [8.19,"fade","#divide-four",{dur:0.28}],
+  ]
+})
+</script>
+</section>
