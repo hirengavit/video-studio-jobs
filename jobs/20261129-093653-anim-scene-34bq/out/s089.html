@@ -12,6 +12,7 @@
     </g>
     <g id="form-row-1" class="forms-row">
       <rect id="form-band-1" x="124" y="290" width="1672" height="230" fill="#f3ead6"/>
+      <rect id="form-focus-1" x="124" y="290" width="1672" height="230" fill="#fde9a6"/>
       <use href="piece:form-sheet" transform="translate(244 317) scale(0.55)"/>
       <text id="form-label-1" x="310" y="348" font-family="Inter, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Form 2</text>
       <text id="form-task-1" x="550" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif">maturity पर payment</text>
@@ -19,6 +20,7 @@
     </g>
     <g id="form-row-2" class="forms-row">
       <rect id="form-band-2" x="124" y="520" width="1672" height="230" fill="#ffffff"/>
+      <rect id="form-focus-2" x="124" y="520" width="1672" height="230" fill="#fde9a6"/>
       <use href="piece:form-sheet" transform="translate(244 547) scale(0.55)"/>
       <text id="form-label-2" x="310" y="578" font-family="Inter, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Form 3</text>
       <text id="form-task-2" x="550" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif">partial withdrawal</text>
@@ -26,6 +28,7 @@
     </g>
     <g id="form-row-3" class="forms-row">
       <rect id="form-band-3" x="124" y="750" width="1672" height="226" fill="#f3ead6" clip-path="url(#forms-body-clip)"/>
+      <rect id="form-focus-3" x="124" y="750" width="1672" height="226" fill="#fde9a6" clip-path="url(#forms-body-clip)"/>
       <use href="piece:form-sheet" transform="translate(244 777) scale(0.55)"/>
       <text id="form-label-3" x="310" y="808" font-family="Inter, sans-serif" font-size="32" fill="#fff" text-anchor="middle">Form 4</text>
       <text id="form-task-3" x="550" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif">6 महीने बाद आम premature closure</text>
@@ -37,13 +40,13 @@
 <script type="text/scene">
 ({
   on: [
-    [0.00, "color", "#form-band-1", {to:"#fde9a6",dur:0.26}],
-    [3.31, "color", "#form-band-1", {to:"#f3ead6",dur:0.23}],
+    [0.00, "fade", "#form-focus-1", {dur:0.26}],
+    [3.31, "out", "#form-focus-1", {dur:0.23,scale:1}],
     [3.31, "color", "#form-task-1", {to:"#6f6a63",dur:0.23}],
     [3.31, "color", "#form-para-1", {to:"#6f6a63",dur:0.23}],
-    [3.31, "color", "#form-band-2", {to:"#fde9a6",dur:0.26}],
-    [6.53, "color", "#form-band-2", {to:"#ffffff",dur:0.23}],
-    [6.53, "color", "#form-band-3", {to:"#fde9a6",dur:0.26}]
+    [3.31, "fade", "#form-focus-2", {dur:0.26}],
+    [6.53, "out", "#form-focus-2", {dur:0.23,scale:1}],
+    [6.53, "fade", "#form-focus-3", {dur:0.26}]
   ]
 })
 </script>
