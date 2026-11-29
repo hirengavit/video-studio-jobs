@@ -21,14 +21,14 @@
     <text id="in-hand" x="1180" y="748" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="46" font-weight="750" fill="#2b2622" opacity="0.54">हाथ में</text>
     <path id="in-hand-strike" d="M1115 739 Q1180 742 1246 737" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round"/>
     <g id="single-chip">
-      <rect x="950" y="835" width="460" height="115" rx="22" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
-      <text x="1180" y="909" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="53" font-weight="750" fill="#2b2622">खाता <tspan font-family="Inter,sans-serif">single</tspan></text>
+      <rect x="700" y="835" width="460" height="115" rx="22" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="930" y="909" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="53" font-weight="750" fill="#2b2622">खाता <tspan font-family="Inter,sans-serif">single</tspan></text>
     </g>
     <g id="mis-chip">
-      <rect id="mis-panel" x="1440" y="820" width="340" height="180" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
-      <text id="mis-term" x="1610" y="867" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="750" fill="#2b2622">Monthly Income</text>
-      <text id="mis-description" x="1610" y="923" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">Scheme की दर</text>
-      <text id="mis-rate" x="1610" y="970" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">7.4% सालाना</text>
+      <rect x="1180" y="880" width="560" height="160" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1460" y="923" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="700" textLength="520" lengthAdjust="spacingAndGlyphs" fill="#2b2622">Monthly Income Scheme</text>
+      <text x="1460" y="964" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="36" font-weight="700" fill="#2b2622">की दर</text>
+      <text id="mis-rate" x="1460" y="1014" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">7.4% सालाना</text>
     </g>
   </g>
   </g>
@@ -43,13 +43,6 @@
 {
   camera:[[0,{zoom:1}],[8.28,{zoom:1}],[10.35,{zoom:1.03},"inOut"],[12.15,{zoom:1.03}],[13.82,{zoom:1},"inOut"]],
   update(t, section, $) {
-    // Preserve the outgoing s127 chip first; make space before the added rate.
-    const p = Math.max(0, Math.min(1, (t - 2.32) / 1.05));
-    const k = p * p * (3 - 2 * p);
-    $("#mis-panel")[0].setAttribute("y", 820 - 20 * k);
-    $("#mis-panel")[0].setAttribute("height", 180 + 26 * k);
-    $("#mis-term")[0].setAttribute("y", 867 - 12 * k);
-    $("#mis-description")[0].setAttribute("y", 923 - 15 * k);
     // Centre the complete expression, retaining its timed two-part reveal.
     const [a] = $("#interest-principal"), [b] = $("#interest-divisor");
     const aWidth = a.getComputedTextLength(), bWidth = b.getComputedTextLength();
