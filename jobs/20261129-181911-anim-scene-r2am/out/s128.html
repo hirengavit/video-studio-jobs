@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s128" data-duration="13.87" data-in="cut" data-section="PART 6 · MSSC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="MSSC: single account in a woman's own name or in a minor girl's name through a guardian; SB Order 03/2025">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="who">
+   <g id="mssc-woman">
+    <rect x="120" y="200" width="780" height="740" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <ellipse cx="510" cy="486" rx="257" ry="216" fill="#fbf7ee"/>
+    <use href="piece:person-icons" transform="translate(308.4 144) scale(1.8)"/>
+    <path d="M182 697H838" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <text id="mssc-own-name" x="510" y="781" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="820" fill="#2b2622">महिला, अपने नाम</text>
+    <g id="mssc-single">
+     <rect x="326" y="814" width="368" height="84" rx="42" fill="#f3ead6"/>
+     <text x="510" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Single<tspan font-size="44" fill="#6f6a63"> · एकल</tspan></text>
+    </g>
+   </g>
+   <g id="mssc-guardian-entry">
+    <rect x="1020" y="200" width="780" height="740" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <ellipse cx="1410" cy="486" rx="257" ry="216" fill="#fbf7ee"/>
+    <use href="piece:person-icons" transform="translate(509.2 202) scale(1.6)"/>
+    <path d="M1082 697H1738" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <text id="mssc-guardian-label" x="1410" y="780" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Guardian<tspan font-size="44" fill="#6f6a63"> · अभिभावक</tspan></text>
+    <text id="mssc-minor-name" x="1410" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">minor बालिका के नाम</text>
+   </g>
+  </g>
+  <g id="order03">
+   <g id="mssc-order-piece">
+    <use href="piece:sb-order-card" transform="translate(260 280)"/>
+   </g>
+   <text id="mssc-order-no" x="332" y="509" font-family="Inter,sans-serif" font-size="79" font-weight="830" fill="#2b2622">SB ORDER 03/2025</text>
+   <g id="mssc-order-date">
+    <circle cx="1440" cy="510" r="120" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+    <circle cx="1440" cy="510" r="107" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+    <text x="1440" y="500" text-anchor="middle" font-family="Inter,sans-serif" font-size="45" font-weight="830" fill="#9e1b1b">28 Mar</text>
+    <text x="1440" y="560" text-anchor="middle" font-family="Inter,sans-serif" font-size="45" font-weight="830" fill="#9e1b1b">2025</text>
+   </g>
+   <text id="mssc-order-label" x="332" y="660" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="68" font-weight="810" fill="#9e1b1b">MSSC: नई जमा बंद</text>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  shots:[[0,"#who"],[7.57,"#order03"]],
+  on:[
+   [.68,"words","#mssc-own-name",{gap:.14,dist:11,spring:"soft"}],
+   [2.28,"pop","#mssc-single",{from:.80,spring:"snap"}],
+   [4.02,"pop","#mssc-guardian-entry",{from:.93,spring:"snap"}],
+   [4.40,"fade","#mssc-guardian-label",{dur:.28}],
+   [5.54,"words","#mssc-minor-name",{gap:.14,dist:11,spring:"soft"}],
+   [7.57,"reveal","#mssc-order-piece",{from:"left",dur:.58}],
+   [8.99,"type","#mssc-order-no",{cps:21}],
+   [10.63,"stamp","#mssc-order-date",{from:1.36,rot:-6,spring:"snap"}],
+   [12.00,"fade","#mssc-order-label",{dur:.27}]
+  ],
+  update(t,section,$){
+   const left=$("#mssc-woman")[0], right=$("#mssc-guardian-entry")[0];
+   for(const name of ["adult","child","guardian","group"]) for(const el of $("#"+name)){
+    if((left?.contains(el)&&name!=="adult")||(right?.contains(el)&&name!=="guardian")) el.setAttribute("display","none");
+   }
+   for(const name of ["postmark","label-row"]) for(const el of $("#"+name)) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
