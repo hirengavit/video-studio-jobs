@@ -56,7 +56,7 @@
    </g>
    <text id="first-birth" x="220" y="868" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#4b4f58">पहले जन्म में ही 2+ बालिकाएँ</text>
    <text id="second-birth" x="220" y="927" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#4b4f58">→ दूसरे जन्म की बालिका: extra खाता नहीं</text>
-   <path id="no-extra" d="m826 898 28 28m0-28-28 28" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+   <path id="no-extra" d="m179 902 22 22m0-22-22 22" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
   </g></g>
   <g id="trap">
    <rect id="trap-banner" x="160" y="170" width="1600" height="210" rx="25" fill="#f5efe1" stroke="#ead9a8" stroke-width="4"/>
@@ -86,7 +86,7 @@
   update(t,section,$){
    for(const name of ["adult","guardian","group"]) for(const el of $("#"+name)) el.setAttribute("display","none");
    const f=Math.max(0,Math.min(1,t/.28)), q=f*f*(3-2*f);
-   for(const el of $("#limit-reflow")) el.setAttribute("transform","translate("+(228*q)+" "+(-205*q)+") scale("+(1-.18*q)+")");
+   for(const el of $("#limit-reflow")) { el.setAttribute("opacity",String(Math.abs(2*f-1))); el.setAttribute("transform","translate("+(271*q)+" "+(-205*q)+") scale("+(1-.18*q)+")"); }
   }
  })
  </script>
