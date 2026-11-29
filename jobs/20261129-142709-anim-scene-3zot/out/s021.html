@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s021" data-section="PART 1 · MSSC · THE ACCOUNT" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="law-gist">
+    <rect x="140" y="180" width="1640" height="820" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1710" y="243" text-anchor="end" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="38" font-weight="700">सार</text>
+    <path d="M184 410H1736 M184 600H1736 M184 790H1736" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+    <g id="gist-num-1">
+      <circle cx="209" cy="290" r="26" fill="#9e1b1b"/>
+      <text x="209" y="304" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="36" font-weight="750">1</text>
+    </g>
+    <rect x="1132.5" y="271" width="217" height="67" rx="4" fill="#fde9a6" opacity="0.85"/>
+    <text id="gist-law-1" x="260" y="305" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#2b2622">Government Savings Promotion Act, 1873 — section 3A</text>
+    <text id="gist-hindi-1" x="260" y="376" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="650" fill="#514b45"><tspan font-family="Inter,sans-serif">schemes</tspan> बनाने का अधिकार</text>
+    <g id="gist-num-2">
+      <circle cx="209" cy="480" r="26" fill="#9e1b1b"/>
+      <text x="209" y="494" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="36" font-weight="750">2</text>
+    </g>
+    <text id="gist-law-2-prefix" x="260" y="495" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#2b2622">MSSC 2023 — G.S.R.</text>
+    <text id="gist-hindi-2" x="260" y="566" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="650" fill="#514b45"><tspan font-family="Inter,sans-serif">Gazette</tspan> में छपने के दिन से लागू</text>
+    <g id="gist-num-3">
+      <circle cx="209" cy="670" r="26" fill="#9e1b1b"/>
+      <text x="209" y="684" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="36" font-weight="750">3</text>
+    </g>
+    <text id="gist-law-3" x="260" y="685" font-family="Georgia,serif" font-size="46" font-weight="700" fill="#2b2622">Government Savings Promotion General Rules</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  update(t, section, $) {
+    const [row] = $('#gist-law-2-prefix');
+    const prefix = 'MSSC 2023 — G.S.R.';
+    const notice = ' 237(E),';
+    const date = ' 31 March 2023';
+    const typed = (text, start) => text.slice(0, Math.max(0, Math.floor((t - start) * 26)));
+    // Keep it one SVG text run: the browser measures the glyphs and uses a normal space.
+    const full = prefix + typed(notice, 0) + typed(date, 2.12);
+    if (row.textContent !== full) row.textContent = full;
+  },
+  on:[
+    [5.70,'fade','#gist-hindi-2',{dur:0.38}],
+    [7.70,'color','#gist-law-1,#gist-hindi-1,#gist-law-2-prefix,#gist-hindi-2',{to:'#6f6a63',dur:0.44}],
+    [7.70,'pop','#gist-num-3',{from:0.68,spring:'soft'}],
+    [11.50,'words','#gist-law-3',{gap:0.12,dist:16,spring:'soft'}],
+  ],
+}
+</script>
+</section>
