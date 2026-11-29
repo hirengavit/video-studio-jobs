@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s063" data-section="PART 4 · MSSC · PARTIAL WITHDRAWAL" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="cert">
+    <rect x="200" y="200" width="1520" height="760" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1648" y="268" text-anchor="end" font-family="Noto Sans Devanagari,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">सार</text>
+    <rect x="271" y="289" width="9" height="110" rx="5" fill="#f2b705"/>
+    <text x="310" y="334" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622"><tspan font-family="Inter,sans-serif">Guardian</tspan> का <tspan font-family="Inter,sans-serif">certificate</tspan></text>
+    <text x="310" y="397" font-family="Noto Sans Devanagari,sans-serif" font-size="43" font-weight="700" fill="#9e1b1b">अभिभावक का प्रमाण-पत्र</text>
+    <path d="M270 437H1650 M270 639H1650" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+    <g id="disc-1">
+      <circle cx="320" cy="542" r="35" fill="#9e1b1b"/>
+      <text x="320" y="557" text-anchor="middle" font-family="Inter,sans-serif" font-size="41" font-weight="800" fill="#fff">1</text>
+    </g>
+    <g id="disc-2">
+      <circle cx="320" cy="740" r="35" fill="#9e1b1b"/>
+      <text x="320" y="755" text-anchor="middle" font-family="Inter,sans-serif" font-size="41" font-weight="800" fill="#fff">2</text>
+    </g>
+    <rect x="718" y="523" width="395" height="76" rx="5" fill="#fde9a6" opacity=".86"/>
+    <rect x="1131" y="721" width="152" height="76" rx="5" fill="#fde9a6" opacity=".86"/>
+    <text id="purpose" x="390" y="559" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="700" fill="#2b2622">पैसा बालिका के उपयोग और भलाई के लिए</text>
+    <text id="alive" x="390" y="757" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="53" font-weight="700" fill="#2b2622">certificate की तारीख पर बालिका जीवित</text>
+    <g id="own-money">
+      <path d="M202 860H1718V938Q1718 958 1698 958H222Q202 958 202 938Z" fill="#f3ead6"/>
+      <text id="own-label" x="960" y="926" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700" fill="#2b2622">guardian का अपना पैसा</text>
+    </g>
+  </g>
+  <g id="counter">
+    <use id="counter-window-prop" href="piece:counter-window" width="680" height="460" transform="translate(450 255) scale(1.5)"/>
+    <g id="id-card">
+      <rect x="710" y="778" width="158" height="94" rx="10" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M712 804H866" stroke="#9e1b1b" stroke-width="5"/>
+      <rect x="724" y="815" width="33" height="36" rx="4" fill="#f3ead6" stroke="#6f6a63" stroke-width="2"/>
+      <path d="M769 820H825 M769 832H825 M769 844H810" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="id-check">
+      <circle cx="851" cy="854" r="23" fill="#e6f1e8" stroke="#2e7d4f" stroke-width="3"/>
+      <path id="id-tick" d="M841 853l7 7 13-14" fill="none" stroke="#2e7d4f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="verify-caption" x="960" y="960" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44" font-weight="750" fill="#2b2622">authorised postal officer: पहचान जाँच</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  shots:[[0,'#cert'],[4.66,'#counter']],
+  on:[
+    [0,'fade','#own-money',{dur:.28}],
+    [3.12,'strike','#own-label',{color:'#4b4f58',width:5,dur:.34,dim:.75}],
+    [5.74,'words','#verify-caption',{gap:.22,dist:12,spring:'soft'}],
+    [9.02,'pop','#id-card',{from:.85,spring:'soft'}],
+    [9.58,'fade','#id-check',{dur:.18}],
+    [9.58,'draw','#id-tick',{dur:.3}],
+  ],
+}
+</script>
+</section>
