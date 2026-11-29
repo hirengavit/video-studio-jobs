@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s274" data-duration="10.98" data-section="PART 12 · DECEASED CLAIMS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="heading">
+    <text x="260" y="226" font-family="Noto Sans Devanagari,Inter,sans-serif" font-weight="850" font-size="60" fill="#9e1b1b">पुराने orders · अब भी ज़रूरी</text>
+    <text id="subline" x="1168" y="226" font-family="Noto Sans Devanagari,sans-serif" font-weight="650" font-size="45" fill="#675844">हर एक अलग बदलाव से जुड़ा</text>
+    <path d="M260 253H1660" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="order" transform="translate(260 300)">
+    <use href="piece:sb-order-card"/>
+    <text id="prefix" x="72" y="125" font-family="Inter,sans-serif" font-weight="820" font-size="82" fill="#2b2622">SB ORDER</text>
+    <text id="number" x="72" y="244" font-family="Inter,sans-serif" font-weight="850" font-size="109" fill="#2b2622">08/2015</text>
+    <text id="year" x="1180" y="253" text-anchor="middle" font-family="Inter,sans-serif" font-weight="850" font-size="77" fill="#9e1b1b">2015</text>
+    <text id="term" x="72" y="341" font-family="Inter,sans-serif" font-weight="820" font-size="51" fill="#2b2622">Authorised agents</text>
+    <text id="termHindi" x="594" y="341" font-family="Noto Sans Devanagari,sans-serif" font-weight="740" font-size="46" fill="#675844">अधिकृत एजेंट</text>
+    <text id="limit" x="72" y="410" font-family="Noto Sans Devanagari,Inter,sans-serif" font-weight="770" font-size="51" fill="#2b2622">की cash संभालने की सीमा</text>
+    <g id="limit-amount">
+     <rect x="56" y="438" width="1220" height="105" rx="21" fill="#f3ead6"/>
+     <text x="83" y="519" font-family="Inter,sans-serif" font-weight="850" font-size="83" fill="#2b2622">₹20,000</text>
+    </g>
+    <text id="on-behalf" x="520" y="511" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="750" fill="#6f6a63">depositor की ओर से</text>
+  </g>
+  <text id="clarification" x="960" y="330" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="810" fill="#9e1b1b">बाद का स्पष्टीकरण</text>
+  <g id="sas-chip">
+   <rect x="960" y="380" width="840" height="180" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M962 401v138" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+   <text x="1010" y="457" font-family="Inter,sans-serif" font-size="66" font-weight="830" fill="#2b2622">SAS</text>
+   <text id="sas-expanded" x="1010" y="526" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="720" fill="#6f6a63">मानकीकृत एजेंसी प्रणाली</text>
+   <path id="sas-check" d="m1641 470 22 22 45-51" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="mpkby-chip">
+   <rect x="960" y="600" width="840" height="180" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M962 621v138" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+   <text x="1010" y="677" font-family="Inter,sans-serif" font-size="66" font-weight="830" fill="#2b2622">MPKBY</text>
+   <text id="mpkby-expanded" x="1010" y="746" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="720" fill="#6f6a63">महिला प्रधान क्षेत्रीय बचत योजना</text>
+   <path id="mpkby-check" d="m1641 690 22 22 45-51" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text id="both-agents" x="960" y="865" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="810" fill="#2b2622">दोनों agents पर लागू</text>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'pop','#limit-amount',{from:.94,spring:'fast'}],
+  [.90,'words','#on-behalf',{gap:.42,dist:8,spring:'fast'}],
+  [2.70,'words','#clarification',{gap:.36,dist:8,spring:'fast'}],
+  [4.84,'pop','#sas-chip',{from:.94,spring:'fast'}],
+  [5.34,'fade','#sas-expanded',{dur:.25}],
+  [6.86,'pop','#mpkby-chip',{from:.94,spring:'fast'}],
+  [7.36,'fade','#mpkby-expanded',{dur:.25}],
+  [8.26,'draw','#sas-check',{dur:.31}],
+  [8.35,'draw','#mpkby-check',{dur:.31}],
+  [8.26,'words','#both-agents',{gap:.38,dist:8,spring:'fast'}],
+ ],
+ update(t,section,$){
+  const u=Math.max(0,Math.min(1,(t-2.70)/.59)), e=u*u*(3-2*u);
+  for(const node of $('#order'))node.setAttribute('transform','translate('+(260-140*e)+' '+(300+20*e)+') scale('+(1-.45*e)+')');
+ },
+})
+</script>
+</section>
