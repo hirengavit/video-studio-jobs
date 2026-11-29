@@ -51,6 +51,7 @@
    <text x="160" y="898" font-family="Inter,sans-serif" font-size="46" font-weight="830" fill="#2b2622">Cheque Leaves</text>
    <text x="160" y="953" font-family="'Noto Sans Devanagari',sans-serif" font-size="39" font-weight="690" fill="#675844">चेक के पन्ने</text>
   </g>
+  <rect id="calendar-mark" x="1296" y="856" width="0" height="48" rx="4" fill="#f2b705" opacity=".42"/>
   <text id="cheque-note" x="1300" y="893" textLength="455" lengthAdjust="spacingAndGlyphs" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720" fill="#2b2622">calendar year में पहले 10 free</text>
   <text id="cheque-free" x="1060" y="898" font-family="Inter,sans-serif" font-size="48" font-weight="850" fill="#2b2622">10 free</text>
   <text id="cheque-fee" x="1060" y="955" textLength="166" lengthAdjust="spacingAndGlyphs" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="810" fill="#2b2622">फिर ₹2 / leaf</text>
@@ -68,12 +69,12 @@
   [.94,"fade","#band8",{dur:.22}],
   [.94,"fade","#row8",{dur:.24}],
   [3.32,"fade","#cheque-note",{dur:.25}],
-  [3.72,"highlight","#cheque-note",{words:"calendar year",color:"#f2b705",opacity:.42,pad:4}],
   [4.98,"pop","#cheque-free",{from:.90,spring:"fast"}],
   [7.18,"fade","#cheque-fee",{dur:.24}],
   [9.44,"fade","#cheque-tax",{dur:.24}]
  ],
  update(t,section,$){
+  for(const e of $("#calendar-mark")) e.setAttribute("width", String(238*Math.max(0,Math.min(1,(t-3.72)/.45))));
   for(const e of $("#band7")) e.style.opacity=1-Math.max(0,Math.min(1,(t-.94)/.22));
  }
 })
