@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s006" data-in="cut" data-section="INTRODUCTION · NSC AND KVP" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="nsc-card">
+      <use href="piece:stamp-edge-card" transform="translate(120 230) scale(1.25)"/>
+      <text x="520" y="360" text-anchor="middle" font-family="Inter" font-size="110" font-weight="700" fill="#ffffff">NSC</text>
+      <text id="nsc-years" x="520" y="500" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#ffffff">5 years</text>
+      <text id="nsc-hindi" x="520" y="590" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#fde9a6">जमा से 5 साल</text>
+    </g>
+    <text id="deposit-date" x="520" y="800" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" fill="#6f6a63">जमा की तारीख से</text>
+    <g id="kvp-card">
+      <use href="piece:stamp-edge-card" transform="translate(1000 230) scale(1.25)"/>
+      <text id="kvp-name" x="1400" y="360" text-anchor="middle" font-family="Inter" font-size="110" font-weight="700" fill="#ffffff">KVP</text>
+      <text id="double" x="1220" y="500" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#ffffff">×2</text>
+      <text id="kvp-hindi" x="1400" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter" font-size="44" font-weight="700" fill="#fde9a6">maturity पर दोगुना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1}]],
+    on: [
+      [2.02,'fade','#deposit-date',{dur:.42}],
+      [3.84,'pop','#nsc-years',{from:.82}],
+      [4.30,'fade','#nsc-hindi',{dur:.42}],
+      [4.82,'slide','#kvp-card',{from:'right',dist:54}],
+      [8.42,'stamp','#double',{from:1.36,rot:-5}],
+      [8.90,'fade','#kvp-hindi',{dur:.40}]
+    ]
+  }
+  </script>
+</section>
