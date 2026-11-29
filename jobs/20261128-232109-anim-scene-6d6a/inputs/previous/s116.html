@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s116" data-section="PART 6 · KVP PREMATURE CLOSURE" data-series="POSB" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="amount">
+      <text id="amount-question" x="960" y="230" text-anchor="middle" fill="#2b2622" font-size="64" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">रकम क्या?</text>
+      <rect x="160" y="330" width="540" height="390" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="820" y="330" width="940" height="390" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="amount-coin"><use href="piece:icon-rupee-coin" transform="translate(350 359) scale(0.8)"/></g>
+      <text id="principal-en" x="430" y="599" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="76" font-weight="700">Principal</text>
+      <text id="principal-hi" x="430" y="665" text-anchor="middle" fill="#6f6a63" font-size="48" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">मूलधन</text>
+      <text id="amount-plus" x="760" y="555" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="90" font-weight="600">+</text>
+      <text id="posa-en" x="1290" y="432" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="59" font-weight="700">Post Office Savings Account</text>
+      <text id="posa-hi" x="1290" y="496" text-anchor="middle" fill="#6f6a63" font-size="48" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">डाकघर बचत खाता</text>
+      <g id="amount-interest">
+        <line x1="880" y1="539" x2="1700" y2="539" stroke="#ead9a8" stroke-width="3"/>
+        <text id="interest-en" x="1290" y="618" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="74" font-weight="700">simple interest</text>
+        <text id="interest-hi" x="1290" y="683" text-anchor="middle" fill="#6f6a63" font-size="46" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">साधारण ब्याज</text>
+      </g>
+      <g id="amount-note">
+        <rect x="160" y="780" width="1600" height="170" rx="18" fill="#f3ead6"/>
+        <text x="960" y="880" text-anchor="middle" fill="#2b2622" font-size="55" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">दर: जो समय-समय पर लागू रही</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.50, 'words', '#amount-question', {gap: 0.44, dist: 10, spring: 'soft'}],
+      [1.66, 'pop', '#amount-coin', {from: 0.7, spring: 'soft'}],
+      [1.66, 'fade', '#principal-en', {dur: 0.30}],
+      [2.16, 'fade', '#principal-hi', {dur: 0.40}],
+      [2.76, 'pop', '#amount-plus', {from: 0.72, spring: 'soft'}],
+      [3.38, 'words', '#posa-en', {gap: 0.34, dist: 10, spring: 'soft'}],
+      [3.88, 'fade', '#posa-hi', {dur: 0.45}],
+      [5.74, 'fade', '#amount-interest > line', {dur: 0.30}],
+      [5.74, 'words', '#interest-en', {gap: 0.82, dist: 10, spring: 'soft'}],
+      [5.74, 'highlight', '#interest-en', {words: 'simple', color: '#f2b705', opacity: 0.37, dur: 0.42}],
+      [6.24, 'fade', '#interest-hi', {dur: 0.45}],
+      [7.14, 'fade', '#amount-note', {dur: 2.38}]
+    ]
+  }
+  </script>
+</section>
