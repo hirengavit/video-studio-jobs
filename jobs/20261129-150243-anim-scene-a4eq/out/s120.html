@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s120" data-in="cut" data-section="PART 7 · PM CARES · MONEY" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="age-gist">
+    <rect x="160" y="200" width="1600" height="780" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1704" y="261" text-anchor="end" font-family="Noto Sans Devanagari" font-size="37" font-weight="550" fill="#6f6a63">सार</text>
+    <text x="233" y="260" font-family="Inter, Noto Sans Devanagari" font-size="52" font-weight="700" fill="#9e1b1b">Table के लिए उम्र</text>
+    <path d="M232 292H1688" stroke="#ead9a8" stroke-width="3"/>
+    <g id="rule-1">
+      <circle cx="256" cy="402" r="7" fill="#9e1b1b"/>
+      <text id="rule-one-text" x="291" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">आने वाले जन्मदिन पर पूरी उम्र</text>
+    </g>
+    <g id="rule-2">
+      <circle cx="256" cy="542" r="7" fill="#9e1b1b"/>
+      <text id="rule-two-text" x="291" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">बचे महीने और दिन → अगला पूरा साल</text>
+    </g>
+    <rect id="examples-panel" opacity="0" x="232" y="600" width="1456" height="340" rx="16" fill="#f3ead6"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.68, 'fade', '#rule-1', {dur:.18}],
+    [2.68, 'words', '#rule-one-text', {gap:.10,dist:12,spring:'soft'}],
+    [3.20, 'highlight', '#rule-one-text', {words:'आने वाले जन्मदिन',color:'#f2b705',opacity:.40,dur:.38,pad:7}],
+    [8.70, 'fade', '#rule-2', {dur:.18}],
+    [8.70, 'words', '#rule-two-text', {gap:.16,dist:12,spring:'soft'}],
+    [10.80, 'highlight', '#rule-two-text', {words:'अगला पूरा साल',color:'#f2b705',opacity:.40,dur:.39,pad:7}]
+  ]
+}
+</script>
+</section>
