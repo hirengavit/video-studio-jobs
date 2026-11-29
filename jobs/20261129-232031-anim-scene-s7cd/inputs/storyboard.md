@@ -1,0 +1,135 @@
+# Storyboard — SB Orders (POSB), Postal Exams
+
+Hindi narration, calm-annotated-slides look. No character, no rigs, ever. Canvas #fbf7ee; the app draws the
+fixed frame (section label top left, series pill top right); scenes keep the area **y 130–1000, x 80–1840**
+for content. Every scene: `data-section` = its section label below.
+
+## Shared
+
+**Series tag: POSB** (top-right pill, every scene).
+
+**Section labels** (English, uppercase, change only with the section):
+| Scenes | Section label |
+|---|---|
+| s001–s008 | INTRODUCTION |
+| s009–s029 | PART 1 · READING AN ORDER |
+| s030–s049 | PART 2 · FEES |
+| s050–s052 | RECAP · PARTS 1–2 |
+| s053–s073 | PART 3 · KYC AND PAN |
+| s074–s100 | PART 4 · PAPERLESS KYC |
+| s101–s104 | RECAP · PARTS 3–4 |
+| s105–s126 | PART 5 · TDS |
+| s127–s154 | PART 6 · MSSC |
+| s155–s168 | PART 7 · PM CARES |
+| s169–s172 | RECAP · PARTS 5–7 |
+| s173–s203 | PART 8 · IRREGULAR ACCOUNTS |
+| s204–s219 | PART 9 · E-BANKING AND ATM |
+| s220–s235 | PART 10 · FREEZING |
+| s236–s239 | RECAP · PARTS 8–10 |
+| s240–s272 | PART 11 · CORRECTIONS |
+| s273–s290 | PART 12 · DECEASED CLAIMS |
+| s291–s293 | RECAP · PARTS 11–12 |
+| s294–s320 | PART 13 · ACCOUNTING AT CPRC |
+| s321–s335 | PART 14 · FORMS AND TERMS |
+| s336–s340 | RECAP · PARTS 13–14 |
+| s341–s371 | PART 15 · REGISTER |
+| s372–s383 | KEY POINTS |
+| s384 | CLOSE |
+
+**Recurring layouts (drawn in each scene, same every time):**
+- **Order card** = `sb-order-card` piece: white document card, number big in Inter Bold ("SB ORDER 05/2025"),
+  round red postmark at right with the issue date, one Hindi keyword line beneath. Every order named for the first
+  time in a scene gets it, so number + year show together. Standard place: centred at (960, 560), card 1400×560.
+  When an order appears beside other content it moves to a left column (x 120–820) at scale 0.55.
+- **Document card** (exact text): white #ffffff, #ead9a8 border, Georgia 44–52 px, source line beneath in grey
+  Inter 34 px, Hindi "सार (gist)" line under it; highlight band (#fde9a6) sweeps behind the phrase being said.
+  Full width x 160–1760.
+- **Table card**: white card, red header row (Inter bold white, Hindi pale yellow beneath), rows build one per
+  spoken beat, ~1 s of voice per row; the row being spoken gets the soft-yellow band, earlier rows stay ink.
+  At most 5 rows per screen; longer tables split across scenes (block 1, block 2…).
+- **Key term**: perforated-edge red stamp card, English term Inter Bold 96–120 px white, Hindi translation
+  ~0.5 s later, 56 px pale yellow, beneath.
+- **Recap**: envelope card (`recap-card` component), 3–5 keywords, English term + Hindi beneath, each ticks green
+  as said.
+- **Trap line**: `exam-trap` banner; hold one extra second after every "trap" line and after ₹86,171.
+- Wrong/rejected: slate #4b4f58 strike + slate cross; allowed/correct: green #2e7d4f tick. Red is never "wrong".
+
+**Pieces (library: reuse = true):** `passbook`, `pda-passbook`, `atm-card`, `cheque-leaf`, `mssc-quarter-strip`,
+`calendar-quarters`, `person-icons`, `system-screen-icon`, `complaint-form-sheet`, `registered-list-sheet`,
+`form-register`; components as named per scene. Scene lists for every piece are in shared.json.
+
+**New pieces (made once):**
+- `sb-order-card` — white card 1400×560, #ead9a8 border 4 px, radius 18; red top edge strip 18 px; blank number
+  line (y 120–260), blank keyword line (y 330–420); right side an empty round postmark ring (#9e1b1b, r 120,
+  double ring, centre x 1180 y 230) with blank centre for the date; blank small label row bottom-left. No text.
+  Anchors: base, top, postmark. Used in every part wherever an order is named.
+- `round-postmark` — red double ring r 110 with two wavy cancel lines to its right, blank centre; for a date,
+  verdict or "effective from". Anchors: base, centre. Many scenes.
+- `finacle-screen` — flat ink monitor 900×560 with sand bezel, cream screen area 820×420 with a blank top menu
+  bar (for a menu code like HCAACTD, CASBAO) and three blank field rows; no lettering. Anchors: base, screen.
+  Parts 4, 6, 8, 10, 11, 13.
+- `fingerprint-scanner` — small flat ink biometric device 360×240 (sand body, slate glass pad with a green
+  ready light). Anchors: base, top. Part 4.
+- `consent-form-sheet` — white A4 form 420×560, red header band blank, six field lines, signature box and
+  thumb box at bottom; no lettering. Anchors: base, top, grip. Parts 3, 4, 14.
+- `rupee-stack` — flat ink stack of three rupee notes (sand/green-grey) with a ₹ coin; no number. Anchors:
+  base, top. Parts 2, 5, 6, 9.
+- `approval-arrow-chain` is NOT a piece: chains are drawn per scene from `cause-chain`/`step-list`.
+
+**Real photos** (cut-outs: white border, soft shadow, 1–2° tilt, small caption): library
+`post-office-counter-scale` (s384); new ones in materials.json: `posb-passbook-india` (s030, s367),
+`biometric-fingerprint-scanner` (s086), `chennai-gpo-building` (s161). Every such scene also works drawn
+(passbook piece, fingerprint-scanner, ink building icon).
+
+## Continuity
+
+No character; one place throughout: the cream lecture page with the fixed frame. Scenes inside one teaching
+point cut (`data-in="cut"`) and often continue the same card (`Continues: sNNN`), adding the next row or highlight.
+A new Part opens with a `wipe` from right; a recap opens with a `fade`; everything else is `cut`. A table or list
+that spans several scenes keeps the same card position and row heights in each, so the cut is invisible.
+Reading direction left → right; time and chains flow left → right, then down.
+`state.json` is empty: nothing physical changes across scenes.
+
+## s316
+Continues: s315
+Section label: PART 13 · ACCOUNTING AT CPRC
+In: cut · wide · row 5 → CPRC; then what the DDO files from.
+Layout: shot #table = s315. Shot #ddo: title "DDO का return" (DDO Inter Bold) 60 red at (960, 200). Row A white card x 120–1800, y 260–520: three sand chips Inter Bold 56: "DTR" (x 160–620), "Cash Book" (660–1160), "Cash Account" (1200–1760) at y 330–420; Hindi 44 "में दिखी रकम के हिसाब से" at y 480; green tick at x 1720. Row B y 560–760 and row C y 800–990 (s317).
+shots: [[0,'#table'],[3.24,'#ddo']]
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | still | — | row 5 "CPRC" stamp; amber outline draws round row 5 |
+| 3.24 | | — | #ddo: title typed; row A card; "DTR" chip pop |
+| 4.94 | | — | "Cash Book" pop |
+| 6.04 | | — | "Cash Account" pop |
+| 7.02 | | — | Hindi line words |
+
+## s317
+Continues: s316
+Section label: PART 13 · ACCOUNTING AT CPRC
+In: cut · wide · not from Finacle's TDS report alone; no manual posting in APT or CSI-SAP.
+Layout: #ddo. Row B card: `finacle-screen` (scale 0.32) at x 160–450 with "TDS report" Inter Bold 44 in its menu bar; "सिर्फ Finacle की TDS report से" 48 at x 520. Row C card: "APT / CSI-SAP में" (terms Inter Bold) "POSB लेनदेन हाथ से post" 48; slate cross + "नहीं" Inter Bold 52 slate at right.
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | still | — | row A green tick draw |
+| 2.06 | | — | row B fade; finacle-screen pop; text words |
+| 4.88 | | — | strike row B text (slate); slate cross draw |
+| 5.70 | | — | row C fade; 6.04 "APT" pop; 8.02 "/ CSI-SAP में" pop |
+| 8.78 | | — | "POSB लेनदेन हाथ से post" words |
+| 12.24 | | — | slate cross draw; "नहीं" pop |
+
+## s318
+Continues: no
+Section label: PART 13 · ACCOUNTING AT CPRC
+In: cut · wide · if the DDO already filed CPRC's TDS, a correction; vendor/PLI-agent TDS follow their own instructions.
+Layout: two white row cards x 120–1800: #a y 200–560, #b y 620–980. #a: left x 180–1000 "DDO" Inter Bold 56 + "ने CPRC वाले TDS का" / "return भर दिया हो" Hindi 48; red arrow x 1030–1180; right soft-yellow chip x 1200–1760 (#fde9a6, amber text) "correction return" Inter Bold 48 / "भरना होगा" 48. #b: left "Vendor payments · PLI agents" Inter Bold 56 / "वाला TDS" 44; arrow; sand chip "अपने निर्देशों से चलता है" 48 (s319).
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | still | — | #a card + "DDO" pop |
+| 1.10 | | — | "ने CPRC वाले TDS का" words; 3.26 "return भर दिया हो" |
+| 4.52 | | — | arrow draw |
+| 5.20 | | — | chip fade; "correction return" type; 5.74 "भरना होगा" |
+| 7.12 | | — | #b fade; "Vendor payments" pop |
+| 8.86 | | — | "· PLI agents" pop |
+| 10.54 | | — | "वाला TDS" fade |
+
