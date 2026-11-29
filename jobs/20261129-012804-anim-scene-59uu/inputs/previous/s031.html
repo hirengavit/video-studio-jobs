@@ -1,0 +1,73 @@
+<section class="vs-scene" id="s031" data-section="PART 2 · WHO CAN OPEN" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="diff">
+ <text id="diff-heading" x="160" y="230" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">फ़र्क एक line में</text>
+ <g id="diff-a">
+<rect x="160" y="320" width="760" height="660" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="diff-a-header">
+ <path d="M182 320H898Q920 320 920 342V433H160V342Q160 320 182 320Z" fill="#9e1b1b"/>
+ <text x="540" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="750" fill="#fff">Joint A-Type</text>
+ <text x="540" y="413" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="600" fill="#fde9a6">संयुक्त A</text>
+</g>
+<g id="diff-a-holder-1">
+<use href="piece:name-plate" transform="translate(332 450) scale(.8)"/>
+<text x="555" y="534" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 1</text>
+</g>
+<g id="diff-a-holder-2">
+<use href="piece:name-plate" transform="translate(332 610) scale(.8)"/>
+<text x="555" y="694" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 2</text>
+</g>
+<g id="diff-a-holder-3">
+<use href="piece:name-plate" transform="translate(332 770) scale(.8)"/>
+<text x="555" y="854" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 3</text>
+</g>
+<path id="a-holder-bracket" d="M309 443H285V913H309 M771 443H795V913H771" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="a-operates-together" x="540" y="961" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#2b2622">सब मिलकर चलाते हैं</text>
+</g>
+ <g id="diff-b">
+<rect x="1000" y="320" width="760" height="660" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="diff-b-header">
+ <path d="M1022 320H1738Q1760 320 1760 342V433H1000V342Q1000 320 1022 320Z" fill="#9e1b1b"/>
+ <text x="1380" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="750" fill="#fff">Joint B-Type</text>
+ <text x="1380" y="413" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="600" fill="#fde9a6">संयुक्त B</text>
+</g>
+<g id="diff-b-holder-1">
+<use href="piece:name-plate" transform="translate(1172 450) scale(.8)"/>
+<text x="1395" y="534" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 1</text>
+</g>
+<g id="diff-b-holder-2">
+<use href="piece:name-plate" transform="translate(1172 610) scale(.8)"/>
+<rect id="holder-two-band" x="1212" y="627" width="358" height="101" rx="12" fill="#fde9a6"/>
+<text x="1395" y="694" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 2</text>
+</g>
+<g id="diff-b-holder-3">
+<use href="piece:name-plate" transform="translate(1172 770) scale(.8)"/>
+<text x="1395" y="854" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">Holder 3</text>
+</g>
+
+<text id="b-operates-alone" x="1380" y="961" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="43" font-weight="700" fill="#2b2622">कोई एक भी अलग से चला सकता है</text>
+</g>
+</g>
+<g id="age">
+  <g id="age-document">
+    <rect x="200" y="220" width="1520" height="340" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M220 226H1700" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+    <text id="age-law-quote" x="960" y="400" text-anchor="middle" font-family="Georgia, serif" font-size="54" font-weight="600" fill="#2b2622">“…has attained the age of 10 years”</text>
+  </g>
+  <text id="age-law-source" x="960" y="608" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="550" fill="#6f6a63">Government Savings Promotion General Rules, 2018</text>
+  <text id="age-kicker" x="960" y="700" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">minor की उम्र, ध्यान से</text>
+</g>
+</svg>
+<script type="text/scene">
+{shots:[[0,'#diff'],[4.92,'#age']],on:[
+ [1.24,'pulse','#diff-b-holder-2',{amount:.055}],
+ [1.24,'fade','#holder-two-band',{dur:.25}],
+ [2.90,'words','#b-operates-alone',{gap:.15,dist:10,spring:'soft'}],
+ [4.92,'type','#age-kicker',{cps:19}],
+ [8.32,'slide','#age-document',{from:'down',dist:42,spring:'soft'}],
+ [8.32,'fade','#age-law-source',{dur:.35}],
+ [10.10,'highlight','#age-law-quote',{words:'has attained the age of 10 years',color:'#f2b705',opacity:.45,pad:8,dur:.46}]
+]}
+</script>
+</section>
