@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="trig">
+  <g id="pan-mini">
+   <rect x="120" y="200" width="580" height="360" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M144 200H676Q700 200 700 224V371H120V224Q120 200 144 200Z" fill="#9e1b1b"/>
+   <text x="172" y="280" font-family="Inter,sans-serif" font-size="68" font-weight="850" fill="#fff">PAN</text>
+   <text x="172" y="340" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="730" fill="#fde9a6">स्थायी खाता संख्या</text>
+   <text x="172" y="451" font-family="Inter,sans-serif" font-size="59" font-weight="850" fill="#2b2622">Form 97</text>
+   <text x="172" y="513" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="43" font-weight="720" fill="#675844">1 April 2026 से</text>
+  </g>
+  <g id="trigger-table">
+   <rect x="760" y="200" width="1040" height="600" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M784 200H1776Q1800 200 1800 224V335H760V224Q760 200 784 200Z" fill="#9e1b1b"/>
+   <text x="807" y="270" font-family="Inter,sans-serif" font-size="59" font-weight="850" fill="#fff">PAN triggers</text>
+   <text id="trig-hi" x="808" y="319" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="43" font-weight="730" fill="#fde9a6">PAN कब ज़रूरी</text>
+   <path d="M785 489H1775M785 649H1775" fill="none" stroke="#ead9a8" stroke-width="3"/>
+   <g id="trigger1">
+    <rect id="trigger1-band" x="782" y="351" width="996" height="126" rx="18" fill="#fde9a6" opacity=".66"/>
+    <rect id="balance-mark" x="1178" y="388" width="212" height="63" rx="4" fill="#e8ae1c" opacity=".45"/>
+    <text id="balance" x="816" y="431" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="47" font-weight="810" fill="#2b2622">Balance कभी भी ₹50,000 से ज़्यादा</text>
+   </g>
+
+   <g id="trigger2">
+    <rect id="trigger2-band" x="782" y="511" width="996" height="126" rx="18" fill="#fde9a6" opacity="0"/>
+    <rect id="credits-mark" y="550" height="62" width="0" rx="4" fill="#e8ae1c" opacity="0"/>
+    <text id="credits" x="816" y="591" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="810" fill="#2b2622">एक financial year में credits ₹1 lakh से ज़्यादा</text>
+   </g>
+   <g id="trigger3">
+    <rect id="trigger3-band" x="782" y="671" width="996" height="116" rx="18" fill="#fde9a6" opacity="0"/>
+    <text id="withdrawals" x="816" y="749" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="810" fill="#2b2622">एक महीने में निकासी + transfer ₹10,000 से ज़्यादा</text>
+   </g>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:9.40,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.68,'reveal','#trigger2',{from:'left',dur:.38}],
+  [5.02,'reveal','#trigger3',{from:'left',dur:.38}],
+  [7.34,'highlight','#withdrawals',{words:'₹10,000',color:'#e8ae1c',opacity:.45,dur:.28}]
+ ],
+ update(t,section,$){
+   const z=(at,d)=>Math.max(0,Math.min(1,(t-at)/d));
+   const a=z(.68,.35),b=z(5.02,.35);
+   for(const [id,v] of [['trigger1-band',.66*(1-a)],['balance-mark',.45*(1-a)],['trigger2-band',.66*a*(1-b)],['trigger3-band',.66*b]]) {
+     for(const el of $('#'+id)) el.setAttribute('opacity',String(v));
+   }
+   const text=$('#credits')[0], mark=$('#credits-mark')[0];
+   if(text&&mark){
+     const i=text.textContent.indexOf('₹1 lakh'), f=text.getSubStringLength(0,i), w=text.getSubStringLength(i,7);
+     mark.setAttribute('x',String(816+f-4));
+     mark.setAttribute('width',String((w+8)*z(2.34,.28)));
+     mark.setAttribute('opacity',String(.45*(1-b)));
+   }
+ }
+})
+</script>
+</section>
