@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s126" data-dur="7.25" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <rect x="160" y="180" width="1600" height="540" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <path d="M187 180H1733Q1752 180 1759 197H161Q168 180 187 180Z" fill="#9e1b1b"/>
+ <g fill="#fde9a6">
+  <rect id="mark-section" x="224" y="223" width="441" height="57" rx="8"/>
+  <rect id="mark-amount" x="224" y="323" width="729" height="57" rx="8"/>
+  <rect id="mark-individual" x="224" y="403" width="350" height="57" rx="8"/>
+  <rect id="mark-tax" x="642" y="483" width="390" height="57" rx="8"/>
+  <g id="mark-date"><rect x="580" y="403" width="240" height="57" rx="8"/><rect x="224" y="483" width="342" height="57" rx="8"/></g>
+ </g>
+ <g fill="#2b2622" font-family="Georgia, serif" font-size="48">
+  <text font-family="Georgia, serif" x="236" y="270" font-weight="700" textLength="417" lengthAdjust="spacingAndGlyphs">Section 80CCA(2)</text>
+  <text font-family="Georgia, serif" x="236" y="370" textLength="705" lengthAdjust="spacingAndGlyphs">specified NSS amount withdrawn</text>
+  <text font-family="Georgia, serif" y="450"><tspan x="236" textLength="326" lengthAdjust="spacingAndGlyphs">by an individual</tspan><tspan x="592" textLength="216" lengthAdjust="spacingAndGlyphs"> on or after</tspan></text>
+  <text font-family="Georgia, serif" y="530"><tspan x="236" textLength="318" lengthAdjust="spacingAndGlyphs">29 August 2024</tspan><tspan x="580"> — </tspan><tspan x="654" textLength="366" lengthAdjust="spacingAndGlyphs">not charged to tax</tspan></text>
+ </g>
+ <path d="M236 585H1684" stroke="#ead9a8" stroke-width="2"/>
+ <text id="order-source" x="236" y="640" fill="#6f6a63" font-family="Inter, sans-serif" font-size="34" font-weight="620">SB Order 06/2025</text>
+ <text id="nss-gist" x="166" y="791" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">सार (gist): तय NSS रकम, 29 Aug 2024 को या बाद निकाली → tax नहीं</text>
+ <g id="nss-dates">
+  <rect x="160" y="840" width="1600" height="130" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <g id="nss-relief-date">
+   <rect x="194" y="861" width="430" height="88" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <text x="409" y="923" text-anchor="middle" font-family="Inter,sans-serif" font-size="49" font-weight="800" fill="#9e1b1b">29 Aug 2024</text>
+  </g>
+  <text id="nss-not-equal" x="784" y="928" text-anchor="middle" font-family="Inter,sans-serif" font-size="68" font-weight="800" fill="#4b4f58">≠</text>
+  <g id="nss-interest-stop">
+   <rect x="944" y="861" width="782" height="88" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1335" y="921" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#2b2622">NSS ब्याज बंद होने की तारीख</text>
+  </g>
+ </g>
+</svg>
+
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.72,'reveal','#mark-tax',{from:'left',dur:.34}],
+  [1.20,'fade','#nss-gist',{dur:.28}],
+  [2.28,'reveal','#nss-dates',{from:'left',dur:.38}],
+  [2.28,'pop','#nss-relief-date',{from:.94,spring:'snap'}],
+  [4.10,'pop','#nss-interest-stop',{from:.94,spring:'snap'}],
+  [6.18,'pop','#nss-not-equal',{from:.92,spring:'snap'}]
+ ]
+}
+</script>
+</section>
