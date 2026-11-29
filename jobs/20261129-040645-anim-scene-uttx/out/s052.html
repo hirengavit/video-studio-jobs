@@ -5,7 +5,7 @@
 <g id="month-0"><rect x="160" y="360" width="240" height="190" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="280" y="476" text-anchor="middle" font-size="56" font-family="Inter" font-weight="700" fill="#2b2622">Oct</text></g>
 <g id="month-1"><rect x="430" y="360" width="240" height="190" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="550" y="476" text-anchor="middle" font-size="56" font-family="Inter" font-weight="700" fill="#2b2622">Nov</text></g>
 <g id="month-2"><rect x="700" y="360" width="240" height="190" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="820" y="444" text-anchor="middle" font-size="56" font-family="Inter" font-weight="700" fill="#2b2622">Dec</text><text x="820" y="506" text-anchor="middle" font-size="56" font-family="Inter" font-weight="700" fill="#2b2622">2026</text></g>
-<g id="nsc-chip"><rect x="160" y="610" width="780" height="120" rx="22" fill="#f3ead6"/><text x="330" y="686" font-size="44" font-family="Noto Sans Devanagari" fill="#2b2622">इस तिमाही में खुले</text><text id="nsc" x="654" y="686" font-size="48" font-family="Inter" font-weight="700" fill="#9e1b1b">NSC</text></g>
+<g id="nsc-chip"><rect x="160" y="610" width="780" height="120" rx="22" fill="#f3ead6"/><text x="310" y="686" font-size="44" font-family="Noto Sans Devanagari" fill="#2b2622">इस तिमाही में खुले</text><text id="nsc" x="675" y="686" font-size="48" font-family="Inter" font-weight="700" fill="#9e1b1b">NSC</text></g>
 <g id="rate-badge">
 <rect id="badge-tab" x="1000" y="330" width="760" height="50" rx="24" fill="#f3ead6"/>
 <rect id="rate-card" x="1000" y="330" width="760" height="470" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
@@ -27,6 +27,13 @@
 [7.71,'pop','#rate',{from:0.9,spring:'fast'}],
 [8.71,'fade','#source',{dur:0.3}],
 [9.09,'fade','#annual',{dur:0.3}]
-] }
+],
+// Keep the settled 0.9× rate visible during its parent badge's short entrance.
+// The engine's pop still supplies the scale after 7.71; the parent owns opacity.
+update(t, section, $) {
+  const rate = $('#rate')[0];
+  if (rate && rate.parentNode.classList.contains('vs-w')) rate.parentNode.style.opacity = '1';
+}
+}
 </script>
 </section>
