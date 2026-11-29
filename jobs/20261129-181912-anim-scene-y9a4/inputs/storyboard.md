@@ -1,0 +1,140 @@
+# Storyboard — SB Orders (POSB), Postal Exams
+
+Hindi narration, calm-annotated-slides look. No character, no rigs, ever. Canvas #fbf7ee; the app draws the
+fixed frame (section label top left, series pill top right); scenes keep the area **y 130–1000, x 80–1840**
+for content. Every scene: `data-section` = its section label below.
+
+## Shared
+
+**Series tag: POSB** (top-right pill, every scene).
+
+**Section labels** (English, uppercase, change only with the section):
+| Scenes | Section label |
+|---|---|
+| s001–s008 | INTRODUCTION |
+| s009–s029 | PART 1 · READING AN ORDER |
+| s030–s049 | PART 2 · FEES |
+| s050–s052 | RECAP · PARTS 1–2 |
+| s053–s073 | PART 3 · KYC AND PAN |
+| s074–s100 | PART 4 · PAPERLESS KYC |
+| s101–s104 | RECAP · PARTS 3–4 |
+| s105–s126 | PART 5 · TDS |
+| s127–s154 | PART 6 · MSSC |
+| s155–s168 | PART 7 · PM CARES |
+| s169–s172 | RECAP · PARTS 5–7 |
+| s173–s203 | PART 8 · IRREGULAR ACCOUNTS |
+| s204–s219 | PART 9 · E-BANKING AND ATM |
+| s220–s235 | PART 10 · FREEZING |
+| s236–s239 | RECAP · PARTS 8–10 |
+| s240–s272 | PART 11 · CORRECTIONS |
+| s273–s290 | PART 12 · DECEASED CLAIMS |
+| s291–s293 | RECAP · PARTS 11–12 |
+| s294–s320 | PART 13 · ACCOUNTING AT CPRC |
+| s321–s335 | PART 14 · FORMS AND TERMS |
+| s336–s340 | RECAP · PARTS 13–14 |
+| s341–s371 | PART 15 · REGISTER |
+| s372–s383 | KEY POINTS |
+| s384 | CLOSE |
+
+**Recurring layouts (drawn in each scene, same every time):**
+- **Order card** = `sb-order-card` piece: white document card, number big in Inter Bold ("SB ORDER 05/2025"),
+  round red postmark at right with the issue date, one Hindi keyword line beneath. Every order named for the first
+  time in a scene gets it, so number + year show together. Standard place: centred at (960, 560), card 1400×560.
+  When an order appears beside other content it moves to a left column (x 120–820) at scale 0.55.
+- **Document card** (exact text): white #ffffff, #ead9a8 border, Georgia 44–52 px, source line beneath in grey
+  Inter 34 px, Hindi "सार (gist)" line under it; highlight band (#fde9a6) sweeps behind the phrase being said.
+  Full width x 160–1760.
+- **Table card**: white card, red header row (Inter bold white, Hindi pale yellow beneath), rows build one per
+  spoken beat, ~1 s of voice per row; the row being spoken gets the soft-yellow band, earlier rows stay ink.
+  At most 5 rows per screen; longer tables split across scenes (block 1, block 2…).
+- **Key term**: perforated-edge red stamp card, English term Inter Bold 96–120 px white, Hindi translation
+  ~0.5 s later, 56 px pale yellow, beneath.
+- **Recap**: envelope card (`recap-card` component), 3–5 keywords, English term + Hindi beneath, each ticks green
+  as said.
+- **Trap line**: `exam-trap` banner; hold one extra second after every "trap" line and after ₹86,171.
+- Wrong/rejected: slate #4b4f58 strike + slate cross; allowed/correct: green #2e7d4f tick. Red is never "wrong".
+
+**Pieces (library: reuse = true):** `passbook`, `pda-passbook`, `atm-card`, `cheque-leaf`, `mssc-quarter-strip`,
+`calendar-quarters`, `person-icons`, `system-screen-icon`, `complaint-form-sheet`, `registered-list-sheet`,
+`form-register`; components as named per scene. Scene lists for every piece are in shared.json.
+
+**New pieces (made once):**
+- `sb-order-card` — white card 1400×560, #ead9a8 border 4 px, radius 18; red top edge strip 18 px; blank number
+  line (y 120–260), blank keyword line (y 330–420); right side an empty round postmark ring (#9e1b1b, r 120,
+  double ring, centre x 1180 y 230) with blank centre for the date; blank small label row bottom-left. No text.
+  Anchors: base, top, postmark. Used in every part wherever an order is named.
+- `round-postmark` — red double ring r 110 with two wavy cancel lines to its right, blank centre; for a date,
+  verdict or "effective from". Anchors: base, centre. Many scenes.
+- `finacle-screen` — flat ink monitor 900×560 with sand bezel, cream screen area 820×420 with a blank top menu
+  bar (for a menu code like HCAACTD, CASBAO) and three blank field rows; no lettering. Anchors: base, screen.
+  Parts 4, 6, 8, 10, 11, 13.
+- `fingerprint-scanner` — small flat ink biometric device 360×240 (sand body, slate glass pad with a green
+  ready light). Anchors: base, top. Part 4.
+- `consent-form-sheet` — white A4 form 420×560, red header band blank, six field lines, signature box and
+  thumb box at bottom; no lettering. Anchors: base, top, grip. Parts 3, 4, 14.
+- `rupee-stack` — flat ink stack of three rupee notes (sand/green-grey) with a ₹ coin; no number. Anchors:
+  base, top. Parts 2, 5, 6, 9.
+- `approval-arrow-chain` is NOT a piece: chains are drawn per scene from `cause-chain`/`step-list`.
+
+**Real photos** (cut-outs: white border, soft shadow, 1–2° tilt, small caption): library
+`post-office-counter-scale` (s384); new ones in materials.json: `posb-passbook-india` (s030, s367),
+`biometric-fingerprint-scanner` (s086), `chennai-gpo-building` (s161). Every such scene also works drawn
+(passbook piece, fingerprint-scanner, ink building icon).
+
+## Continuity
+
+No character; one place throughout: the cream lecture page with the fixed frame. Scenes inside one teaching
+point cut (`data-in="cut"`) and often continue the same card (`Continues: sNNN`), adding the next row or highlight.
+A new Part opens with a `wipe` from right; a recap opens with a `fade`; everything else is `cut`. A table or list
+that spans several scenes keeps the same card position and row heights in each, so the cut is invisible.
+Reading direction left → right; time and chains flow left → right, then down.
+`state.json` is empty: nothing physical changes across scenes.
+
+## s293
+Continues: s292
+Section label: RECAP · PARTS 11–12
+In: cut · wide · forms, dispute rule, settlement times.
+Layout: #env2 rows 2–4.
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | — | — | row 2 "Forms" / "फ़ॉर्म" |
+| 1.02 | — | — | pill "11 · 13 · 14 · 15" builds on words (1.02, 1.70, 2.78, 3.84); tick 3.84 |
+| 4.20 | — | — | row 3 "Dispute" / "विवाद" |
+| 6.72 | — | — | pill "court का succession certificate"; tick 7.32 |
+| 8.12 | — | — | row 4 "Settlement" / "निपटान" |
+| 11.14 | — | — | pill "nomination: 1 working day" |
+| 13.36 | — | — | pill adds "बाकी: 7"; tick |
+| 14.24 | — | — | hold |
+## s294
+Continues: no
+Section label: PART 13 · ACCOUNTING AT CPRC
+In: wipe (from right) · wide · "first, three words": three term cards, two fill now.
+Layout: title "पहले तीन शब्द" Hindi 60 red at (960, 200). Three term cards y 260–960: #c1 x 110–640, #c2 x 695–1225, #c3 x 1280–1810, each a dashed cream outline at first, red number badge 1/2/3 (r 34) at card top-left +60. Inside: icon zone y 330–560, English term Inter Bold 84 at y 660, Hindi meaning 46 at y 770.
+Pieces: `passbook` (scale 0.7) in #c1; `rupee-stack` (scale 0.8) in #c2.
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | still | — | title typed; three dashed cards + badges shown |
+| 0.34 | | — | pulse badges (stagger 0.15) on "तीन" |
+| 1.42 | | — | #c1 color to #ffffff; passbook pop; "Account SOL" pop |
+| 3.62 | | — | "वो office जहाँ खाता है" words |
+| 6.18 | | — | highlight "खाता" |
+| 7.52 | | — | #c2 color white; rupee-stack pop; "Transaction SOL" pop |
+| 10.64 | | — | "वो office जहाँ लेनदेन हुआ" words |
+| 12.80 | | — | highlight "लेनदेन" |
+
+## s295
+Continues: s294
+Section label: PART 13 · ACCOUNTING AT CPRC
+In: cut · wide · DTR fills card 3; then SB Order 12/2025's order card.
+Layout: shot #terms = s294. #c3: `registered-list-sheet` (scale 0.55) with "DTR" white in its band; "DTR" Inter Bold 84 y 660; "Daily Transaction Report" Inter Bold 44 y 735; Hindi "दैनिक लेनदेन रिपोर्ट" 44 y 810.
+Shot #order (the standard order layout, reused below): `sb-order-card` translate(260 280) (x 260–1660, y 280–840); number Inter Bold 96 at (320, 500); postmark date at (1440, 510), two lines Inter Bold 44 red; keyword line Hindi 52 at (330, 650); label row 44 at (330, 790).
+shots: [[0,'#terms'],[5.68,'#order']]
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | still | — | #c3 color white; sheet pop; "DTR" pop |
+| 1.82 | | — | "Daily Transaction Report" type (cps 26) |
+| 3.70 | | — | Hindi fade |
+| 5.68 | | — | #order shown (blank card); "SB ORDER 12/2025" type (cps 18) |
+| 7.12 | | — | postmark "15 SEP / 2025" stamp |
+| 8.84 | | — | pulse number |
+
