@@ -1,0 +1,73 @@
+<section class="vs-scene" id="s089" data-in="cut" data-section="PART 4 · PAPERLESS KYC" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="paper">
+ <g id="paper-stamp">
+  <rect x="120" y="220" width="520" height="380" rx="28" fill="#9e1b1b"/>
+  <rect x="143" y="243" width="474" height="334" rx="19" fill="none" stroke="#db9389" stroke-width="3" stroke-dasharray="8 9"/>
+  <text x="380" y="382" text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="840" fill="#fff">Paper</text>
+  <text x="380" y="454" text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="840" fill="#fff">process</text>
+  <text id="paper-stamp-hi" x="380" y="532" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#fde9a6">काग़ज़ी प्रक्रिया</text>
+ </g>
+ <g id="paper-sheet"><use href="piece:consent-form-sheet" transform="translate(254 620) scale(.6)"/></g>
+ <g id="paper-rules">
+  <rect x="720" y="220" width="1080" height="348" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect id="paper-focus" x="742" y="396" width="1036" height="119" rx="18" fill="#fde9a6" fill-opacity=".7"/>
+  <path d="M756 385H1764" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="paper-row-1" x="776" y="306" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">बड़ी निकासी</text>
+  <text id="paper-row-2" x="776" y="466" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">किसी दूसरे व्यक्ति की जमा</text>
+ </g>
+ <g id="customer-choice">
+  <g id="paper-choice-band">
+   <rect x="720" y="640" width="1080" height="320" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="720" y="674" width="10" height="252" rx="5" fill="#f2b705"/>
+  </g>
+  <text id="paper-choice-lead" x="776" y="742" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#2b2622">e-KYC customer</text>
+  <text id="paper-choice-rest" x="776" y="814" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#2b2622">paper वाला लेनदेन चुने</text>
+  <path id="paper-choice-tick" d="M781 886l15 16 31-37" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="paper-no-refusal" x="853" y="910" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="810" fill="#275a3c">post office मना नहीं कर सकता</text>
+ </g>
+</g>
+<g id="post">
+ <g id="post-screen">
+  <use href="piece:finacle-screen" transform="translate(160 240)"/>
+  <text id="finacle-menu" x="248" y="349" font-family="Inter,sans-serif" font-size="46" font-weight="830" fill="#2b2622">Finacle</text>
+  <rect id="post-entry-plate" x="239" y="405" width="531" height="50" rx="7" fill="#fff"/>
+  <text id="post-entry" x="249" y="441" font-family="Inter,sans-serif" font-size="39" font-weight="800" fill="#2b2622">Aadhaar entry</text>
+  <g id="postmark-direct">
+   <use href="piece:round-postmark" transform="translate(704 422) scale(.64)"/>
+   <text x="804" y="539" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="830" fill="#9e1b1b">सीधे</text>
+   <text x="804" y="580" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="830" fill="#9e1b1b">post</text>
+  </g>
+ </g>
+ <g id="post-explanation">
+  <path d="M1140 471H1760M1140 724H1760" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="post-cue-a" x="1140" y="353" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="825" fill="#2b2622">Aadhaar वाली entries</text>
+  <text id="post-cue-b" x="1140" y="424" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="825" fill="#9e1b1b">सीधे post</text>
+  <text id="checker-verification" x="1140" y="565" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="800" fill="#2b2622">अलग checker verification</text>
+  <path id="checker-cross" d="M1149 624l39 37m0-37-39 37" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  <text id="checker-no" x="1214" y="662" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="825" fill="#4b4f58">नहीं</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ dur:8.86,
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#paper'],[2.68,'#post']],
+ on:[
+  [0,'words','#paper-no-refusal',{gap:.30,dist:6}],
+  [1.98,'draw','#paper-choice-tick',{dur:.23}],
+  [2.68,'pop','#post-screen',{from:.96}],
+  [3.58,'fade','#post-entry-plate',{dur:.15}],
+  [3.58,'type','#post-entry',{cps:24}],
+  [4.08,'stamp','#postmark-direct',{from:1.12,rot:-3}],
+  [4.08,'words','#post-cue-a',{gap:.24,dist:7}],
+  [4.63,'words','#post-cue-b',{gap:.28,dist:7}],
+  [7.44,'words','#checker-verification',{gap:.19,dist:6}],
+  [8.56,'draw','#checker-cross',{dur:.19}],
+  [8.56,'fade','#checker-no',{dur:.12}],
+ ],
+})
+</script>
+</section>
