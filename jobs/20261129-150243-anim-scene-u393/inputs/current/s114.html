@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s114" data-section="PART 6 · PM CARES · ELIGIBILITY" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="example">
+    <text x="960" y="279" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="54" font-weight="750" fill="#9e1b1b">एक example</text>
+    <path d="M843 313h234" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round"/>
+    <g id="stop1">
+      <circle cx="380" cy="560" r="150" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+      <text id="stop1-age" x="380" y="549" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="70" font-weight="800" fill="#2b2622">17 साल</text>
+      <text id="stop1-context" x="380" y="621" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="48" font-weight="650" fill="#6f6a63">death पर</text>
+    </g>
+    <g id="stop2">
+      <circle cx="960" cy="560" r="150" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+      <g id="stop2-labels">
+        <text x="960" y="549" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="70" font-weight="800" fill="#2b2622">18 साल</text>
+        <text x="960" y="613" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="39" font-weight="650" fill="#6f6a63">खाता खुलते समय</text>
+      </g>
+    </g>
+    <g id="stop3">
+      <circle cx="1540" cy="560" r="150" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+      <g id="eligible">
+        <circle cx="1480" cy="525" r="23" fill="#e3f1e8"/>
+        <path d="M1468 525l8 8 15-17" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1558" y="550" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="61" font-weight="800" fill="#2e7d4f">पात्र</text>
+      </g>
+      <text id="final-account" x="1540" y="616" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="49" font-weight="700" fill="#2b2622">single खाता</text>
+    </g>
+    <path id="arrow-one" d="M552 560H788L759 538L788 560L759 582" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="arrow-two" d="M1132 560H1368L1339 538L1368 560L1339 582" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [0.00,"draw","#arrow-one",{dur:.58}],
+    [1.28,"pop","#stop2-labels",{from:.90,spring:"soft"}],
+    [2.68,"draw","#arrow-two",{dur:.46}],
+    [2.68,"pop","#eligible",{from:.90,spring:"soft"}],
+    [4.36,"pulse","#stop1",{amount:.10}],
+    [8.54,"pop","#final-account",{from:.90,spring:"soft"}]
+  ]
+})
+</script>
+</section>
