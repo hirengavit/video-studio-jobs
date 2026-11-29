@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s014" data-in="cut" data-section="PART 1 · MSSC · THE ACCOUNT" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="mssc-passbook">
+  <path d="M400 900H880" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+  <use href="piece:passbook" transform="translate(460 420) scale(1.5)"/>
+  <text x="658" y="606" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">MSSC</text>
+ </g>
+ <g id="status-1">
+  <rect x="1000" y="220" width="800" height="140" rx="24" fill="#4b4f58"/>
+  <circle cx="1076" cy="290" r="34" fill="none" stroke="#f3ead6" stroke-width="4"/>
+  <path d="M1063 277l26 26m0 -26l-26 26" fill="none" stroke="#f3ead6" stroke-width="5" stroke-linecap="round"/>
+  <text x="1150" y="307" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="760" fill="#fff">नए खाते</text>
+  
+ </g>
+ <g id="status-2">
+  <rect x="1000" y="400" width="800" height="140" rx="24" fill="#4b4f58"/>
+  <circle cx="1076" cy="470" r="34" fill="none" stroke="#f3ead6" stroke-width="4"/>
+  <path d="M1063 457l26 26m0 -26l-26 26" fill="none" stroke="#f3ead6" stroke-width="5" stroke-linecap="round"/>
+  <text x="1150" y="487" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="760" fill="#fff">नई deposits</text>
+  <text id="closed" x="1496" y="487" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="780" fill="#f2b705">बंद</text>
+ </g>
+ <g id="last-date">
+  <use href="piece:round-postmark" transform="translate(1165 490) scale(1.25)"/>
+  <text x="1360" y="694" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" letter-spacing="1" fill="#9e1b1b">LAST DATE</text>
+  <text x="1360" y="755" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">31 March</text>
+  <text x="1360" y="814" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">2025</text>
+ </g>
+ <text id="source" x="1360" y="990" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="620" fill="#6f6a63">SB Order 03/2025, 28 March 2025</text>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [1.69,'slide','#status-1',{from:'right',dist:55,spring:'soft'}],
+  [2.89,'slide','#status-2',{from:'right',dist:55,spring:'soft'}],
+  [3.33,'pop','#closed',{spring:'soft'}],
+  [4.67,'stamp','#last-date',{from:1.4,rot:-5,spring:'soft'}],
+  [6.99,'type','#source',{cps:30}]
+ ]
+}
+</script>
+</section>
