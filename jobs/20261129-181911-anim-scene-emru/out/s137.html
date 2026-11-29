@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s137" data-duration="11.60" data-in="cut" data-section="PART 6 · MSSC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="SB Order 02/2025 dated 17 March 2025 enabled the MSSC 40% withdrawal in Finacle from 7 March 2025">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="mssc-order">
+   <use href="piece:sb-order-card" transform="translate(365 170) scale(.85)"/>
+   <text id="mssc-order-number" x="428" y="366" font-family="Inter,sans-serif" font-size="69" font-weight="840" fill="#2b2622">SB ORDER 02/2025</text>
+   <g id="mssc-date-issued">
+    <circle cx="1368" cy="365.5" r="102" fill="none" stroke="#9e1b1b" stroke-width="4.25"/>
+    <circle cx="1368" cy="365.5" r="90.95" fill="none" stroke="#9e1b1b" stroke-width="2.55"/>
+    <text x="1368" y="356" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#9e1b1b">17 Mar</text>
+    <text x="1368" y="410" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#9e1b1b">2025</text>
+   </g>
+   <text id="mssc-order-keyword" x="428" y="498" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="57" font-weight="800" fill="#9e1b1b">MSSC 40% निकासी</text>
+  </g>
+  <g id="mssc-finacle-strip">
+   <rect x="120" y="720" width="1680" height="250" rx="24" fill="#f3ead6"/>
+   <g id="mssc-finacle-monitor">
+    <use href="piece:finacle-screen" transform="translate(200 746) scale(.35)"/>
+   </g>
+   <text id="mssc-finacle-label" x="600" y="861" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Finacle में सुविधा</text>
+   <g id="mssc-effective">
+    <use href="piece:round-postmark" transform="translate(1486.4 725) scale(.60)"/>
+    <text x="1580" y="842" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="830" fill="#9e1b1b">7 Mar</text>
+    <text x="1580" y="883" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="830" fill="#9e1b1b">2025 से</text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [0,"reveal","#mssc-order",{from:"left",dur:.65}],
+   [1.56,"type","#mssc-order-number",{cps:18}],
+   [3.20,"stamp","#mssc-date-issued",{from:1.37,rot:-5,spring:"snap"}],
+   [5.00,"fade","#mssc-order-keyword",{dur:.28}],
+   [7.42,"fade","#mssc-finacle-strip",{dur:.22}],
+   [7.42,"pop","#mssc-finacle-monitor",{spring:"snap",from:.68}],
+   [7.42,"words","#mssc-finacle-label",{gap:.16,dist:12,spring:"soft"}],
+   [8.80,"stamp","#mssc-effective",{from:1.37,rot:-5,spring:"snap"}]
+  ],
+  update(t,section,$){
+   const order=$("#mssc-order")[0];
+   for(const name of ["postmark","label-row"]) for(const el of $("#"+name)) if(order && order.contains(el)) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
