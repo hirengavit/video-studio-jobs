@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s074" data-in="cut" data-section="PART 4 · KVP DOUBLING" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="example" fill="#2b2622">
+    <text x="160" y="242" fill="#9e1b1b" font-size="56" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">उदाहरण</text>
+    <g id="quarter">
+      <rect x="420" y="190" width="540" height="70" rx="35" fill="#f3ead6"/>
+      <text x="690" y="238" text-anchor="middle" font-size="40" font-weight="600" font-family="Noto Sans Devanagari, Inter, sans-serif">Oct–Dec 2026 तिमाही</text>
+    </g>
+    <use id="certificate" href="piece:security-certificate" transform="translate(160 330) scale(.75)"/>
+    <text x="355" y="405" text-anchor="middle" font-size="32" font-weight="750" font-family="Inter, sans-serif">KVP</text>
+    <text id="deposit" x="355" y="700" text-anchor="middle" font-size="80" font-weight="750" font-family="Inter, Noto Sans Devanagari, sans-serif">₹25,000</text>
+    <text id="deposit-label" x="355" y="760" text-anchor="middle" font-size="44" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif">जमा</text>
+    <path id="arrow" d="M620 470 H1240 L1218 455 L1240 470 L1218 485" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="period" x="930" y="430" text-anchor="middle" font-size="52" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">115 महीने</text>
+    <text id="proceeds" x="1540" y="500" text-anchor="middle" font-size="110" font-weight="750" font-family="Inter, Noto Sans Devanagari, sans-serif">₹50,000</text>
+    <g id="maturity" text-anchor="middle">
+      <text x="1540" y="578" font-size="48" font-weight="700" font-family="Inter, sans-serif">Maturity</text>
+      <text x="1540" y="630" font-size="36" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif">परिपक्वता</text>
+    </g>
+  </g>
+  <g id="principal-interest">
+    <rect x="1110" y="700" width="350" height="100" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="1460" y="700" width="350" height="100" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="interest-band" x="1470" y="710" width="330" height="80" rx="8" fill="#fde9a6"/>
+    <text x="1285" y="764" fill="#2b2622" text-anchor="middle" font-size="44" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">₹25,000 मूलधन</text>
+    <text x="1635" y="764" fill="#2b2622" text-anchor="middle" font-size="44" font-weight="750" font-family="Noto Sans Devanagari, Inter, sans-serif">₹25,000 ब्याज</text>
+  </g>
+  <text id="included" x="1490" y="850" text-anchor="middle" fill="#6f6a63" font-size="36" font-family="Noto Sans Devanagari, Inter, sans-serif">maturity रकम में शामिल</text>
+  <g id="payment-form">
+    <use href="piece:complaint-form-sheet" transform="translate(730 640) scale(.7)"/>
+    <text id="form-title" x="856" y="683" text-anchor="middle" fill="#fff" font-size="34" font-weight="750" font-family="Inter, sans-serif">Form-2</text>
+  </g>
+  <text id="payment-caption" x="1010" y="950" fill="#2b2622" font-size="40" font-weight="650" font-family="Noto Sans Devanagari, Inter, sans-serif">maturity पर payment</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.48,'grow','#principal-interest',{axis:'x',origin:'left',spring:'fast'}],
+    [1.88,'grow','#interest-band',{axis:'x',origin:'left',spring:'fast'}],
+    [4.30,'fade','#included',{dur:.38}],
+    [6.16,'slide','#payment-form',{from:'down',dist:44,spring:'fast'}],
+    [6.60,'fade','#payment-caption',{dur:.36}],
+    [9.86,'type','#form-title',{cps:22}]
+  ]
+}
+</script>
+</section>
