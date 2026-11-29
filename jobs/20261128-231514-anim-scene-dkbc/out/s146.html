@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s146" data-in="cut" data-section="PART 7 · PLEDGE" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="Transfer-back entries in the NSC and KVP records">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="226" text-anchor="middle" font-family="Inter" font-size="64" font-weight="800" fill="#2b2622">Transfer back</text>
+    <text id="officer" x="960" y="294" text-anchor="middle" font-size="44" font-weight="600" fill="#6f6a63">authorised officer दर्ज करता है</text>
+    <use href="piece:pda-passbook" transform="translate(667 330) scale(0.45)"/>
+    <path id="entry-ink" d="M1041 434q5-5 9-4t2 5q-2 4 4 1l9-5q5-2 4 3t8 1l8-4q5-2 4 3t8 0l11-4m-67 13q23-2 63-2" fill="none" stroke="#9e1b1b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="nsc-card">
+      <rect x="160" y="696" width="770" height="284" rx="24" fill="#ecdcb3"/>
+      <rect x="160" y="690" width="770" height="282" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M184 690H906Q930 690 930 714V733H160V714Q160 690 184 690Z" fill="#9e1b1b"/>
+      <text x="208" y="801" font-family="Inter" font-size="49" font-weight="800" fill="#9e1b1b">NSC</text>
+      <path d="M208 826H882" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <text id="nsc-entry" x="208" y="902" font-family="Georgia, serif" font-size="50" fill="#2b2622">transferred back to …</text>
+    </g>
+    <g id="kvp-card">
+      <rect x="990" y="696" width="770" height="284" rx="24" fill="#ecdcb3"/>
+      <rect x="990" y="690" width="770" height="282" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1014 690H1736Q1760 690 1760 714V733H990V714Q990 690 1014 690Z" fill="#9e1b1b"/>
+      <text x="1038" y="801" font-family="Inter" font-size="49" font-weight="800" fill="#9e1b1b">KVP</text>
+      <rect x="1614" y="751" width="98" height="58" rx="29" fill="#fbf0cc" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1663" y="794" text-anchor="middle" font-family="Inter" font-weight="800" font-size="42" fill="#9e1b1b">×2</text>
+      <path d="M1038 826H1712" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <text id="kvp-entry" x="1038" y="902" font-family="Georgia, serif" font-size="50" fill="#2b2622">Re-transferred to …</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.04, 'fade', '#officer', {dur: 0.42}],
+      [2.30, 'write', '#entry-ink', {dur: 0.78}],
+      [3.67, 'slide', '#nsc-card', {from: 'down', dist: 95, spring: 'fast'}],
+      [6.19, 'type', '#nsc-entry', {cps: 29}],
+      [7.67, 'slide', '#kvp-card', {from: 'down', dist: 95, spring: 'fast'}],
+      [9.41, 'type', '#kvp-entry', {cps: 28}],
+      [10.19, 'highlight', '#kvp-entry', {words: 'Re-', color: '#f2b705', opacity: 0.38, dur: 0.32, pad: 4}],
+    ],
+  }
+  </script>
+</section>
