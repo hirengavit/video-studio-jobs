@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s152" data-in="cut" data-section="PART 7 · PLEDGE" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="topic-strip" text-anchor="middle">
+    <rect x="300" y="180" width="400" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="active-band" x="300" y="180" width="400" height="120" rx="36" fill="#f3ead6"/>
+    <g id="pledge-pill">
+      <text x="500" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Pledge</text>
+      <text x="500" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">गिरवी</text>
+    </g>
+    <g id="forfeiture-pill">
+      <rect id="forfeiture-band" x="760" y="180" width="400" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="forfeiture-label">
+      <text x="960" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Forfeiture</text>
+      <text x="960" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">ज़ब्ती</text>
+    </g>
+    <g id="nomination-pill">
+      <rect id="nomination-band" x="1220" y="180" width="400" height="120" rx="36" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1420" y="232" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Nomination</text>
+      <text x="1420" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">नामांकन</text>
+    </g>
+  </g>
+<g id="c">
+  <text id="nomination-kicker" x="960" y="400" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Security में transfer होते ही</text>
+  <g id="old-nomination">
+    <use id="nomination-plate" href="piece:name-plate" transform="translate(622 480) scale(1.3)"/>
+    <g id="nomination-slate-strip" transform="translate(622 480) scale(1.3)">
+      <path d="M41.5 1.5 V168.5 H19.5 A18 18 0 0 1 1.5 150.5 V19.5 A18 18 0 0 1 19.5 1.5 Z" fill="#4b4f58" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="11.5" y="70" width="20" height="28" rx="2.5" fill="#ffffff"/>
+      <path d="M15.5 70 V98" fill="none" stroke="#4b4f58" stroke-width="2" stroke-linecap="round"/>
+      <rect x="19" y="77" width="9" height="6" rx="1" fill="#4b4f58"/>
+    </g>
+    <text id="old-nomination-label" x="986" y="609" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622" opacity=".65">पुराना nomination</text>
+    <path d="M770 598Q981 601 1201 598" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="cancel-pill">
+    <rect x="777" y="738" width="366" height="82" rx="41" fill="#4b4f58"/>
+    <text x="960" y="793" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">cancel</text>
+  </g>
+</g>
+
+<g id="new-nomination">
+  <use href="piece:name-plate" transform="translate(210 834) scale(1.2)"/>
+  <text x="520" y="951" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">नया nomination</text>
+  <circle cx="751" cy="935" r="37" fill="#e3f1e8"/>
+  <path id="new-tick" d="m731 936 13 13 27-30" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="fee-card">
+  <use href="piece:stamp-edge-card" transform="translate(1120 400) scale(.95)"/>
+  <text x="1424" y="509" text-anchor="middle" font-family="Inter" font-size="52" font-weight="700" fill="#fff">Pledge fee</text>
+  <text id="fee-hindi" x="1424" y="576" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="650" fill="#fde9a6">मूल शुल्क</text>
+  <text id="fee-amount" x="1424" y="721" text-anchor="middle" font-family="Inter" font-size="120" font-weight="750" fill="#fff">₹100</text>
+</g>
+<text id="tax" x="1424" y="860" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">+ लागू tax</text>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [.22,'move','#c',{by:[-440,0],spring:'fast'}],
+    [.58,'pop','#new-nomination',{from:.94,spring:'snap'}],
+    [.58,'draw','#new-tick',{dur:.36}],
+    [2.80,'pop','#fee-card',{from:.94,spring:'snap'}],
+    [3.64,'fade','#fee-hindi',{dur:.28}],
+    [4.62,'stamp','#fee-amount',{from:1.16,rot:-3}],
+    [6.64,'fade','#tax',{dur:.30}],
+  ],
+}
+</script>
+</section>
