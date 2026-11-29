@@ -27,13 +27,13 @@
    <text id="even-guideline" x="952" y="665" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">guideline इलाज बताए, तब भी</text>
    <g id="authority-panel">
     <rect x="928" y="760" width="844" height="180" rx="20" fill="#9e1b1b"/>
-    <text x="958" y="821" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#ffffff">नियमित करने का अधिकार:</text>
+    <text x="958" y="821" textLength="467" lengthAdjust="spacingAndGlyphs" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#ffffff">नियमित करने का अधिकार:</text>
     <g id="only-chip">
      <rect x="1552" y="781" width="192" height="57" rx="14" fill="#fde9a6"/>
-     <text x="1648" y="823" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="800" fill="#7d1414">सिर्फ</text>
+     <text x="1610" y="823" textLength="76" lengthAdjust="spacingAndGlyphs" font-family="Noto Sans Devanagari" font-size="40" font-weight="800" fill="#7d1414">सिर्फ</text>
     </g>
-    <text id="ministry" x="958" y="902" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#ffffff">Ministry of Finance</text>
-    <text id="ministry-hindi" x="1741" y="901" text-anchor="end" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#fde9a6">वित्त मंत्रालय</text>
+    <text id="ministry" x="958" y="902" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#ffffff"><tspan id="ministry-first">Ministry</tspan><tspan id="ministry-of"> of</tspan><tspan id="ministry-last"> Finance</tspan></text>
+    <text id="ministry-hindi" x="1555" y="901" textLength="188" lengthAdjust="spacingAndGlyphs" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#fde9a6">वित्त मंत्रालय</text>
    </g>
   </g>
  </g>
@@ -52,6 +52,10 @@
    }
    return [x,y,r-x,b-y];
   }
+  for(const [id,start] of [['ministry-first',7.04],['ministry-of',7.82],['ministry-last',8.06]]){
+   const word=$('#'+id)[0];
+   if(word) word.setAttribute('fill-opacity',Math.max(0,Math.min(1,(t-start)/.13)));
+  }
   const a=$('#against-rules')[0], m=$('#rules-held')[0], c=$('#cannot')[0], u=$('#cannot-held')[0];
   if(a&&m){
    const [x,y,w,h]=phrase(a,'खिलाफ');
@@ -66,7 +70,7 @@
   [.78,'words','#even-guideline',{gap:.23,dist:8}],
   [4.34,'slide','#authority-panel',{from:'down',dist:25}],
   [6.34,'fade','#only-chip',{dur:.25}],
-  [7.04,'words','#ministry',{gap:.30,dist:6}],
+  [7.04,'fade','#ministry',{dur:.08}],
   [7.54,'fade','#ministry-hindi',{dur:.27}],
   [8.40,'highlight','#ministry',{color:'#f2b705',opacity:.22,pad:5,dur:.28}],
  ]
