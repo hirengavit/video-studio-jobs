@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s107" data-section="PART 5 · TDS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="trap">
+    <g id="trapFlag">
+      <rect x="80" y="150" width="1760" height="190" rx="28" fill="#9e1b1b"/>
+      <path d="M172 290 220 202 268 290Z" fill="#f2b705" stroke="#f2b705" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M220 225v30m0 13v2" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round"/>
+      <text x="318" y="222" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="37" font-weight="750" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="trapLine" x="318" y="295" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="56" font-weight="800" fill="#fff">TDS की सीमा ≠ tax छूट की सीमा</text>
+    </g>
+    <g id="leftTrap">
+      <rect x="120" y="400" width="740" height="360" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="490" y="608" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="70" font-weight="800" fill="#2b2622">TDS की सीमा</text>
+    </g>
+    <text x="960" y="617" text-anchor="middle" font-family="Inter,sans-serif" font-size="108" font-weight="750" fill="#4b4f58">≠</text>
+    <g id="rightTrap">
+      <rect x="1060" y="400" width="740" height="360" rx="26" fill="#fff" stroke="#e8ad00" stroke-width="5"/>
+      <text x="1430" y="610" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="70" font-weight="800" fill="#2b2622">tax छूट की सीमा</text>
+    </g>
+    <g id="remember">
+      <rect x="120" y="810" width="1680" height="150" rx="26" fill="#f3ead6"/>
+      <text x="960" y="905" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="750" fill="#785110">TDS न कटे, तब भी ब्याज taxable हो सकता है</text>
+    </g>
+  </g>
+  <g id="orders">
+    <g id="leftOrder" transform="translate(120 300) scale(.55)">
+      <use href="piece:sb-order-card"/>
+      <g id="orderTitle" fill="#2b2622" font-family="Inter,sans-serif" font-weight="820">
+        <text id="orderPrefix" x="72" y="152" font-size="80">SB ORDER</text>
+        <text id="orderNumber" x="72" y="246" font-size="113">37/2021</text>
+      </g>
+      <g id="orderDate" fill="#9e1b1b" font-family="Inter,sans-serif" font-weight="800" text-anchor="middle">
+        <text x="1180" y="218" font-size="55">22 Nov</text>
+        <text x="1180" y="270" font-size="52">2021</text>
+      </g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  dur:10.22,
+  shots:[[0,'#trap'],[4,'#orders']],
+  on:[
+    [1.72,'pulse','#trapFlag',{amount:.014,dur:.36}],
+    [1.72,'words','#trapLine',{gap:.055,dist:8}],
+    [4.32,'pulse','#leftOrder',{dur:.4,amount:.015}],
+    [5.56,'type','#orderPrefix',{cps:18}],
+    [5.91,'type','#orderNumber',{cps:15}],
+    [7.66,'stamp','#orderDate',{dur:.32}]
+  ]
+})
+</script>
+</section>
