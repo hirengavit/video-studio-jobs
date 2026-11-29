@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s148" data-duration="13.66" data-in="cut" data-section="PART 6 · MSSC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="SB Order 2A/2025 of 12 June 2025 added ECS payment to another bank account">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="160" y="198" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="820" fill="#9e1b1b">भुगतान का तरीका</text>
+  <g id="mssc-order-card">
+   <use href="piece:sb-order-card" transform="translate(414 240) scale(.78)"/>
+   <text id="mssc-order-number" x="475" y="421" font-family="Inter,sans-serif" font-size="65" font-weight="830" fill="#2b2622">SB ORDER 2A/2025</text>
+   <text id="mssc-order-keyword" x="475" y="550" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#9e1b1b">MSSC निकासी: ECS भुगतान</text>
+   <g id="mssc-issue-date">
+    <circle cx="1334.4" cy="419.4" r="93.6" fill="none" stroke="#9e1b1b" stroke-width="3.9"/>
+    <circle cx="1334.4" cy="419.4" r="83.46" fill="none" stroke="#9e1b1b" stroke-width="2.34"/>
+    <text x="1334.4" y="413" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#9e1b1b">12 Jun</text>
+    <text x="1334.4" y="466" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#9e1b1b">2025</text>
+   </g>
+  </g>
+  <g id="mssc-payment-flow">
+   <rect x="120" y="720" width="1680" height="250" rx="23" fill="#f3ead6"/>
+   <text id="mssc-ecs" x="160" y="833" font-family="Inter,sans-serif" font-size="72" font-weight="850" fill="#2b2622">ECS</text>
+   <text id="mssc-ecs-hi" x="160" y="903" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="730" fill="#6f6a63">इलेक्ट्रॉनिक समाशोधन सेवा</text>
+   <path id="mssc-bank-arrow" d="M710 846h370m-30-25 30 25-30 25" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+   <g id="mssc-bank-destination">
+    <g fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+     <path d="M1149 816l80-49 80 49z" fill="#fde9a6"/>
+     <path d="M1168 898v-65m31 0v65m60 0v-65m31 0v65M1153 900h152m-159 18h166"/>
+    </g>
+    <text x="1350" y="841" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="820" fill="#2b2622">दूसरे bank</text>
+    <text x="1350" y="910" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="820" fill="#2b2622">खाते में</text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [0,"reveal","#mssc-order-card",{from:"left",dur:.60}],
+   [3.74,"type","#mssc-order-number",{cps:17}],
+   [6.22,"stamp","#mssc-issue-date",{from:1.38,rot:-6,spring:"snap"}],
+   [8.02,"fade","#mssc-order-keyword",{dur:.29}],
+   [9.24,"fade","#mssc-payment-flow",{dur:.30}],
+   [9.24,"pop","#mssc-ecs",{spring:"snap",from:.62}],
+   [9.70,"fade","#mssc-ecs-hi",{dur:.26}],
+   [10.36,"draw","#mssc-bank-arrow",{dur:.46}],
+   [11.38,"pop","#mssc-bank-destination",{spring:"snap",from:.80}]
+  ],
+  update(t,section,$){
+   for(const name of ["postmark","label-row"]) for(const el of $("#"+name)) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
