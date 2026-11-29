@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s128" data-in="cut" data-section="PART 6 · KVP PREMATURE CLOSURE" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="160" y="190" width="1600" height="140" rx="22" fill="#9e1b1b"/>
+      <text x="226" y="283" fill="#fff" font-family="Noto Sans Devanagari" font-size="61" font-weight="700">परीक्षा का जाल</text>
+      <g id="row-a">
+        <rect x="160" y="380" width="1600" height="240" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="already-includes" x="226" y="477" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="700">Table की रकम में ब्याज पहले से जुड़ा</text>
+        <text id="wrong-sum" opacity=".82" x="226" y="570" fill="#4b4f58" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="51" font-weight="650">₹11,710 + ब्याज</text>
+        <path id="wrong-sum-strike" d="M218 560Q397 566 573 560" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      </g>
+      <g id="row-b">
+        <rect x="160" y="680" width="1600" height="260" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="opening-table" x="226" y="792" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="700">पुराना खाता → उसकी opening अवधि की table</text>
+        <g id="opening-tick">
+          <circle cx="1640" cy="767" r="34" fill="#e6f3eb"/>
+          <path d="m1627 767 9 9 18-20" stroke="#2e7d4f" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <text id="today-trap" x="226" y="878" fill="#4b4f58" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="51" font-weight="650">आज payment माँगा → आज की table</text>
+        <g id="today-cross">
+          <circle cx="1640" cy="862" r="34" fill="#eeedf0"/>
+          <path d="m1628 850 24 24m0-24-24 24" stroke="#4b4f58" stroke-width="7" fill="none" stroke-linecap="round"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+<script type="text/scene">
+{on:[
+ [0.74,'fade','#today-trap',{dur:0.30}],
+ [3.12,'strike','#today-trap',{words:'आज की table',color:'#4b4f58',width:5,dur:0.30,dim:0.82}],
+ [3.12,'pop','#today-cross',{from:0.90,spring:'soft'}]
+]}
+</script>
+</section>
