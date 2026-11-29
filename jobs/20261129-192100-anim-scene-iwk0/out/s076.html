@@ -20,13 +20,13 @@
   </g>
   <g id="o1">
     <use href="piece:sb-order-card" transform="translate(260 280)"/>
-    <text id="o1-number" x="332" y="497" font-family="Inter,sans-serif" font-size="110" font-weight="830" fill="#2b2622">SB ORDER 01/2025</text>
+    <text id="o1-number" transform="translate(332 0) scale(.915 1) translate(-332 0)" x="332" y="497" font-family="Inter,sans-serif" font-size="110" font-weight="830" fill="#2b2622">SB ORDER 01/2025</text>
     <g id="o1-date" font-family="Inter,sans-serif" text-anchor="middle" font-weight="790" fill="#9e1b1b">
       <text x="1440" y="499" font-size="46">01 JAN</text>
       <text x="1440" y="551" font-size="46">2025</text>
     </g>
-    <text id="o1-pan-india" x="334" y="689" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="730" fill="#2b2622">पूरे India में ·</text>
-    <text id="o1-start" x="684" y="689" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="730" fill="#2b2622">6 January 2025 से</text>
+    <rect id="o1-start-mark" x="677" y="646" width="488" height="68" rx="4" fill="#f2b705" fill-opacity=".43"/>
+    <text id="o1-keyword" y="689" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="730" fill="#2b2622"><tspan id="o1-k1" x="334">पूरे</tspan><tspan id="o1-k2"> India</tspan><tspan id="o1-k3"> में ·</tspan><tspan id="o1-k4" x="684">6</tspan><tspan id="o1-k5"> January</tspan><tspan id="o1-k6"> 2025</tspan><tspan id="o1-k7"> से</tspan></text>
   </g>
 </svg>
 
@@ -35,15 +35,18 @@
  camera:[[0,{zoom:1}]],
  shots:[[0,'#roll'],[1.63,'#o1']],
  update(t,section,$){
-  for(const n of $('#label-row')) n.setAttribute('display','none');
+  for(const id of ['label-row','keyword-line']) for(const n of $('#'+id)) n.setAttribute('display','none');
+  for(const [i, start] of [6.24,6.75,7.03,7.70,8.03,8.53,9.41].entries()){
+   const word=$('#o1-k'+(i+1))[0];
+   if(word) word.setAttribute('fill-opacity',Math.max(0,Math.min(1,(t-start)/.13)));
+  }
  },
  on:[
   [1.63,'fade','#o1',{dur:.23}],
   [1.63,'type','#o1-number',{cps:17}],
   [3.27,'stamp','#o1-date',{from:1.2,rot:-4}],
-  [6.24,'words','#o1-pan-india',{gap:.19,dist:8}],
-  [7.70,'words','#o1-start',{gap:.26,dist:8}],
-  [8.53,'highlight','#o1-start',{color:'#f2b705',opacity:.43,pad:6,dur:.30}]
+  [6.24,'fade','#o1-keyword',{dur:.08}],
+  [8.53,'reveal','#o1-start-mark',{from:'left',dur:.30}]
  ]
 })
 </script>
