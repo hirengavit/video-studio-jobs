@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s169" data-in="fade" data-section="RECAP · PARTS 5–7" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <use id="recap-envelope" href="piece:recap-envelope" transform="translate(210 170)"/>
+ <text x="960" y="230" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">RECAP · दोहराव</text>
+ <text x="960" y="295" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Parts 5–7</text>
+ <text id="recap-three" x="960" y="382" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="800" fill="#ffffff">3</text>
+ <path id="recap-rules" d="M330 527h1260M330 717h1260M330 907h1260" stroke="#ead9a8" stroke-width="2" fill="none"/>
+ <g id="row-one">
+  <text id="tds" x="330" y="423" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">TDS threshold</text>
+  <text id="tds-hi" x="330" y="475" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">TDS की सीमा</text>
+ </g>
+ <g id="tds-fact">
+  <rect x="950" y="425" width="685" height="86" rx="24" fill="#fde9a6"/>
+  <text x="978" y="483" font-family="Inter,sans-serif" font-size="43" font-weight="760" fill="#2b2622">60+ ₹1,00,000</text>
+  <text id="tds-others" x="1304" y="483" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="740" fill="#2b2622">· बाकी ₹50,000</text>
+ </g>
+ <g id="tds-tick" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1670" cy="468" r="24" stroke-width="3"/>
+  <path d="m1659 468 8 9 15-18" stroke-width="6"/>
+ </g>
+ <g id="row-two">
+  <text id="interest" x="330" y="613" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Interest</text>
+  <text id="interest-hi" x="330" y="665" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">ब्याज</text>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [1.50,'pop','#recap-three',{from:.72,spring:'snap'}],
+  [5.50,'words','#tds',{gap:.12,dist:9,from:'down',spring:'snap'}],
+  [6.00,'fade','#tds-hi',{dur:.24}],
+  [6.90,'slide','#tds-fact',{from:'right',dist:80,spring:'fast'}],
+  [11.04,'fade','#tds-others',{dur:.23}],
+  [11.72,'draw','#tds-tick',{dur:.33}],
+  [11.98,'words','#interest',{gap:.12,dist:9,from:'down',spring:'snap'}],
+  [11.98,'fade','#interest-hi',{dur:.28}]
+ ],
+ update(t,section,$){
+  for(const el of $('#flap')) el.setAttribute('transform','scale(1 .74)');
+  for(const el of $('#seal')) el.setAttribute('transform','translate(0 -70)');
+  for(const n of ['row-1','row-2','row-3','row-4']) for(const el of $('#'+n)) el.setAttribute('visibility','hidden');
+ }
+})
+</script>
+</section>
