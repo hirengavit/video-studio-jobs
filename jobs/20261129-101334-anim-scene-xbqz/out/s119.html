@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s119" data-section="PART 7 · PM CARES · MONEY" data-series="POSB" data-in="cut">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="track">
+    <text id="age-heading" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">रकम उम्र पर</text>
+    <use id="age-piece" href="piece:pmcares-age-track" transform="translate(140 490)"/>
+    <g id="pending-age-track">
+      <path d="M1166 591H1194V621H1166z M1646 591H1674V621H1646z" fill="#fff"/>
+      <rect x="218" y="628" width="1484" height="44" fill="#fff"/>
+      <rect x="220" y="630" width="1480" height="40" rx="7" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <path d="M240 620v60 M1180 615v69 M1660 615v69" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+    <defs><clipPath id="corpus-track-mask"><rect x="221.5" y="631.5" width="1477" height="37" rx="5"/></clipPath></defs>
+    <g clip-path="url(#corpus-track-mask)">
+      <rect id="track-to-18" x="220" y="630" width="960" height="40" fill="#9e1b1b"/>
+    </g>
+    <path id="age-ticks-over-fill" d="M240 620v60 M1180 615v69" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <g id="age-18-pin">
+      <circle cx="1180" cy="606" r="10" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    </g>
+    <text id="age-18-target" x="1180" y="573" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">18 साल · ₹10,00,000</text>
+    <g id="corpus-mini-card">
+      <rect x="1180" y="180" width="600" height="200" rx="17" fill="#9e1b1b"/>
+      <rect x="1180" y="180" width="600" height="200" rx="17" fill="none" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 22" stroke-linecap="round"/>
+      <rect x="1200" y="198" width="560" height="164" rx="12" fill="none" stroke="#b8403a" stroke-width="2"/>
+      <text x="1480" y="263" text-anchor="middle" font-family="Inter,sans-serif" font-size="60" font-weight="800" fill="#fff">Corpus</text>
+      <text x="1480" y="326" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#fde9a6">जमा पूँजी</text>
+    </g>
+    <text id="corpus-definition" x="960" y="860" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">आगे के फ़ायदे के लिए रखी पूँजी</text>
+    <text id="open-age" x="240" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">उम्र</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  on:[
+    [0.23,"grow","#track-to-18",{axis:"x",origin:"left",spring:"soft"}],
+    [2.15,"stamp","#age-18-pin",{from:1.35,rot:0}],
+    [2.15,"fade","#age-18-target",{dur:0.32}],
+    [3.81,"pop","#corpus-mini-card",{spring:"soft",from:0.94}],
+    [5.01,"words","#corpus-definition",{gap:0.24,dist:10}]
+  ]
+}
+</script>
+</section>
