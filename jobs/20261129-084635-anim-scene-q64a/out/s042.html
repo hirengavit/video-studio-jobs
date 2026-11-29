@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s042" data-section="PART 3 · MSSC · INTEREST AND TAX" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="maturity-heading" x="960" y="260" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750">Maturity: deposit की तारीख से 2 साल</text>
+  <g id="strip" transform="translate(140 490)">
+    <use href="piece:mssc-quarter-strip"/>
+    <rect class="maturity-box-tint" x="52" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="252" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="452" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="652" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="852" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="1052" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="1252" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <rect class="maturity-box-tint" x="1452" y="82" width="176" height="126" rx="6" fill="#fde9a6"/>
+    <g id="deposit-pin">
+      <path d="M140 218V236" fill="none" stroke="#9e1b1b" stroke-width="3" stroke-linecap="round"/>
+      <circle cx="140" cy="218" r="9" fill="#9e1b1b" stroke="#ffffff" stroke-width="2"/>
+    </g>
+    <text id="deposit-label" x="184" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#2b2622">deposit की तारीख</text>
+    <text id="two-years" x="820" y="-32" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750" fill="#9e1b1b">2 साल</text>
+    <g id="mature-pin">
+      <circle cx="1600" cy="218" r="11" fill="#9e1b1b" stroke="#ffffff" stroke-width="2"/>
+      <text x="1574" y="285" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">mature</text>
+    </g>
+    <path id="year-bracket" d="M50 76V63H850V76" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="scheme-year" x="450" y="46" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">scheme का साल = 12 महीने</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0.16,"words","#maturity-heading",{gap:0.14,dist:12,spring:"soft"}],
+    [3.54,"fade",".maturity-box-tint",{dur:0.26,stagger:0.06}],
+    [3.54,"fade","#two-years",{dur:0.35}],
+    [5.12,"stamp","#mature-pin",{from:1.04,rot:0,spring:"soft"}],
+    [6.96,"draw","#year-bracket",{dur:0.48}],
+    [6.96,"fade","#scheme-year",{dur:0.35}],
+    [10.26,"highlight","#scheme-year",{words:"12 महीने",color:"#f2b705",opacity:0.45,dur:0.42}]
+  ]
+}
+</script>
+</section>
