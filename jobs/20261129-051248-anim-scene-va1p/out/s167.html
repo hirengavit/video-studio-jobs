@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s167" data-in="cut" data-section="PART 8 · TRANSFER, NOMINATION, DEATH" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="one"><g transform="translate(140 300) scale(.92)"><use href="piece:name-plate"/><text x="71" y="87" dominant-baseline="middle" font-family="Inter,sans-serif" font-size="47" font-weight="700" fill="#2b2622">Joint holder 1</text><g id="slate-strip"><path d="M40 1.5 H19 Q1.5 1.5 1.5 19 V151 Q1.5 168.5 19 168.5 H40Z" fill="#4b4f58"/><path d="M40 1.5 H19 Q1.5 1.5 1.5 19 V151 Q1.5 168.5 19 168.5 H40" fill="none" stroke="#2b2622" stroke-width="3"/><rect x="10" y="73" width="20" height="24" rx="2.5" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M14 80h12m-12 6h12m-12 6h8" stroke="#fff" stroke-width="1.8" stroke-linecap="round"/></g></g></g>
+<g id="two"><g transform="translate(720 300) scale(.92)"><use href="piece:name-plate"/><text x="71" y="87" dominant-baseline="middle" font-family="Inter,sans-serif" font-size="47" font-weight="700" fill="#2b2622">Joint holder 2</text></g></g>
+<g id="nominee"><g transform="translate(1302 300) scale(.92)"><use href="piece:name-plate"/><text x="71" y="87" dominant-baseline="middle" font-family="Inter,sans-serif" font-size="47" font-weight="700" fill="#2b2622">Nominee</text></g></g>
+<g id="alive">
+  <rect x="850" y="500" width="218" height="80" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="959" y="544" dominant-baseline="middle" text-anchor="middle" font-size="40" font-weight="700" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">ज़िंदा</text>
+</g>
+<g id="priority">
+  <rect x="762" y="500" width="394" height="80" rx="40" fill="#e6efe2" stroke="#2e7d4f" stroke-width="2"/>
+  <path d="M802 541l9 9l17 -20" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="988" y="544" dominant-baseline="middle" text-anchor="middle" font-size="40" font-weight="700" fill="#2e7d4f" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहले उसका हक़</text>
+</g>
+<g id="lily"><use href="piece:icon-memorial-lily" transform="translate(166 481) scale(.4)"/></g>
+<g id="arrow" stroke="#4b4f58" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+  <path d="M1536 250H973" stroke-dasharray="13 12"/>
+  <path d="M984 235L962 250l22 15"/>
+</g>
+<path id="slash" d="M986 270l45 -40" stroke="#4b4f58" stroke-width="4" stroke-linecap="round" fill="none"/>
+<g id="reject" transform="translate(960 250) scale(.6)">
+  <circle cx="0" cy="0" r="30" fill="#4b4f58"/>
+  <path d="M-9 -9l18 18m0 -18l-18 18" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round"/>
+</g>
+<text id="verdict" x="508" y="720" dominant-baseline="middle" font-size="48" font-weight="700" fill="#4b4f58" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">Nominee ज़िंदा joint holder की जगह नहीं लेता</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.94, 'pop', '#alive'],
+    [2.82, 'swap', '#alive', {to:'#priority', dur:0.3, dist:13}],
+    [3.92, 'pop', '#nominee'],
+    [5.42, 'fade', '#slate-strip', {dur:0.2}],
+    [5.42, 'fade', '#lily', {dur:0.24}],
+    [6.28, 'reveal', '#arrow', {from:'right', dur:0.58}],
+    [7.00, 'words', '#verdict', {gap:0.06, dist:10, spring:'fast'}],
+    [8.80, 'draw', '#slash', {dur:0.2}],
+    [8.80, 'pop', '#reject'],
+  ],
+}
+</script>
+</section>
