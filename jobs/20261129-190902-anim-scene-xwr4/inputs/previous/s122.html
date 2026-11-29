@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s122" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <text x="120" y="207" font-family="Inter,sans-serif" font-size="66" font-weight="800" fill="#2b2622">Agent commission</text>
+ <text id="agent-hi" x="120" y="272" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="650" fill="#6f6a63">एजेंट कमीशन</text>
+ <g id="rate-column">
+  <rect x="120" y="330" width="800" height="640" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <path d="M144 330h752q24 0 24 24v50H120v-50q0-24 24-24Z" fill="#9e1b1b"/>
+  <text x="520" y="384" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" fill="#ffffff">दर</text>
+ </g>
+ <g id="threshold-column">
+  <rect x="1000" y="330" width="800" height="640" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <path d="M1024 330h752q24 0 24 24v50h-800v-50q0-24 24-24Z" fill="#9e1b1b"/>
+  <text x="1400" y="384" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" fill="#ffffff">सीमा</text>
+ </g>
+ <g id="rate-order" transform="translate(170 420) scale(.5)">
+  <use id="rate-paper" href="piece:sb-order-card"/>
+  <text id="rate-order-number" x="72" y="229" font-family="Inter,sans-serif" font-size="88" font-weight="800" fill="#2b2622">SB ORDER 09/2024</text>
+  <g id="rate-order-date" text-anchor="middle" fill="#9e1b1b">
+   <text x="1180" y="222" font-family="Inter,sans-serif" font-size="58" font-weight="800">1 OCT</text>
+   <text x="1180" y="290" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="54" font-weight="800">2024 से</text>
+  </g>
+ </g>
+ <text id="rate-label" x="240" y="864" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="85" font-weight="800" fill="#2b2622">TDS दर</text>
+ <text id="rate-value" x="640" y="864" font-family="Inter,sans-serif" font-size="104" font-weight="850" fill="#2b2622">2%</text>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [.70,'fade','#agent-hi',{dur:.22}],
+  [2.00,'pop','#rate-column',{from:.97}],
+  [2.82,'pop','#threshold-column',{from:.97}],
+  [5.48,'fade','#rate-paper',{dur:.30}],
+  [6.90,'type','#rate-order-number',{cps:25}],
+  [7.96,'stamp','#rate-order-date',{from:1.52,rot:-6}],
+  [9.68,'fade','#rate-label',{dur:.23}],
+  [10.96,'fade','#rate-value',{dur:.16}],
+  [10.96,'count','#rate-value',{to:2,from:0,suffix:'%',dur:.35}],
+ ]
+})
+</script>
+</section>
