@@ -38,10 +38,12 @@
       find('#chip-bg-'+n)[0].setAttribute('width',w);
       for(let j=1;j<=2;j++) find('#chip-copy-'+n+'-'+j)[0].setAttribute('x',x[i]+w/2);
     }
-    find('#caption-big')[0].setAttribute('opacity',1-e);
-    find('#caption-big')[0].setAttribute('transform','translate('+(-665*e)+' '+(-465*e)+')');
-    find('#schemes-label')[0].setAttribute('opacity',e);
-    find('#schemes-label')[0].setAttribute('transform','translate('+(590*(1-e))+' '+(460*(1-e))+')');
+    find('#caption-big')[0].style.display=t<8.42?'':'none';
+    find('#caption-big')[0].setAttribute('opacity',1-S.clamp((t-8.25)/0.17));
+    find('#caption-big')[0].setAttribute('transform','translate('+(-665*e)+' '+(y+110*s+83-728)+')');
+    find('#schemes-label')[0].style.display=t<8.42?'none':'';
+    find('#schemes-label')[0].setAttribute('opacity',S.clamp((t-8.42)/0.16));
+    find('#schemes-label')[0].setAttribute('transform','translate('+(-20*(1-e))+' '+(0)+')');
   }
 }
 </script>
