@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s038" data-in="cut" data-section="PART 3 · MSSC · INTEREST AND TAX" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="divide">
+    <rect id="divide-card" x="300" y="240" width="1320" height="620" rx="24" fill="#fff" stroke="#e9dcc0" stroke-width="3"/>
+    <text id="quarter-question" x="960" y="351" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">एक quarter की दर?</text>
+    <g id="base-formula">
+    <text id="divide-rate" x="911" y="520" text-anchor="end" font-family="Georgia, serif" font-size="130" fill="#2b2622">7.5</text>
+    <text id="divide-four" x="949" y="520" font-family="Georgia, serif" font-size="130" fill="#2b2622">÷ 4</text>
+    </g>
+    <text id="quarter-result" x="958" y="520" font-family="Georgia, serif" font-size="126" fill="#8a5d00">= 1.875%</text>
+    <text id="wrong-rate" x="960" y="703" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">हर quarter 7.5%</text>
+  </g>
+  <g id="example">
+    <rect x="140" y="180" width="1640" height="820" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="example-title" x="190" y="279" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#9e1b1b">₹10,000 का example</text>
+    <path d="M190 314H1730 M190 484H1730 M190 654H1730 M190 824H1730" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+    <text id="example-calc" x="220" y="424" font-family="Georgia, serif" font-size="54" font-weight="700" fill="#2b2622">₹10,000 × 1.875% =</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  shots:[[0,'#divide'],[7.89,'#example']],
+  on:[
+    [.08,'move','#base-formula',{by:[-220,0],spring:'soft'}],
+    [1.22,'reveal','#quarter-result',{from:'left',dur:.47}],
+    [4.44,'fade','#wrong-rate',{dur:.34}],
+    [6.20,'strike','#wrong-rate',{color:'#4b4f58',width:7,dur:.38,dim:.65}],
+    [10.53,'fade','#example-calc',{dur:.38}],
+  ]
+})
+</script>
+</section>
