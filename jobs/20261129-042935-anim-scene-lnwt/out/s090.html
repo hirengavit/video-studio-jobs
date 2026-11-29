@@ -24,7 +24,7 @@
 </g>
 <text id="compounding" x="300" y="623" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">सालाना compounding</text>
 <text id="reinvest" x="640" y="623" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">· पहले 4 साल reinvest माना</text>
-<g id="tick-2">
+<g id="tick-2" transform="translate(20 0)">
 <circle cx="1610" cy="591" r="26" fill="#e3f1e8"/>
 <path d="m1597 591 9 9 17-19" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
@@ -50,6 +50,7 @@
 {
  on: [
  [0,'fade','#compounding',{dur:0.43}],
+ [4.92,'move','#rate-quarter',{by:[34,0],spring:'fast'}],
  [5.40,'fade','#reinvest',{dur:0.43}],
  [6.92,'pop','#tick-2',{from:0.65,spring:'soft'}],
  [8.96,'pop','#form-2',{from:0.85,spring:'soft'}],
