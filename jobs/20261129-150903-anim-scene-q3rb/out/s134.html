@@ -38,17 +38,15 @@
   <circle id="halo-18" cx="1180" cy="606" r="15" fill="none" stroke="#f2b705" stroke-width="5" opacity="0"/>
   <circle id="halo-23" cx="1660" cy="606" r="15" fill="none" stroke="#f2b705" stroke-width="5" opacity="0"/>
   <g id="built-at">
-    <rect x="1062" y="704" width="236" height="67" rx="16" fill="#f3ead6"/>
-    <text x="1113" y="754" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#9e1b1b">18</text>
-    <text x="1211" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">बनता</text>
+    <rect x="1039" y="704" width="282" height="67" rx="16" fill="#f3ead6"/>
+    <text x="1180" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b"><tspan font-family="Inter, sans-serif" font-weight="780">18</tspan><tspan id="milestone-built" dx="16">बनता</tspan></text>
   </g>
   <g id="paid-at">
-    <rect x="1542" y="704" width="236" height="67" rx="16" fill="#fde9a6"/>
-    <text x="1591" y="754" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#643e00">23</text>
-    <text x="1692" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#643e00">मिलता</text>
+    <rect x="1500" y="704" width="280" height="67" rx="16" fill="#fde9a6"/>
+    <text x="1640" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#643e00"><tspan font-family="Inter, sans-serif" font-weight="780">23</tspan><tspan id="milestone-paid" dx="16">मिलता</tspan></text>
   </g>
   <path id="milestone-underlines" d="M1152 763H1270 M1626 763H1753" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" fill="none"/>
-  <text id="different-milestones" x="1420" y="874" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" textLength="252" lengthAdjust="spacing" font-weight="750" fill="#9e1b1b">दो अलग पड़ाव</text>
+  <text id="different-milestones" x="1420" y="874" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#9e1b1b">दो अलग पड़ाव</text>
 </svg>
 <script type="text/scene">
 {
@@ -63,7 +61,16 @@
  ],
  update(t,section,$) {
    const p=Math.min(1,Math.max(0,(t-7)/.30));
-   $('#settled-closure')[0].setAttribute('opacity',1-.70*p*p*(3-2*p));
+   const easing=p*p*(3-2*p);
+   const [closure]=$('#settled-closure');
+   closure.setAttribute('opacity',1-.70*easing);
+   closure.setAttribute('transform',`translate(${44*easing} 0)`);
+   $('#built-at')[0].setAttribute('visibility',t<3.28?'hidden':'visible');
+   $('#paid-at')[0].setAttribute('visibility',t<5.10?'hidden':'visible');
+   // Center the underlines beneath each verb at the actual rendered width.
+   const spans=['milestone-built','milestone-paid'].map(id=>$('#'+id)[0].getBBox());
+   const paths=spans.map(b=>`M${b.x} 764H${b.x+b.width}`).join(' ');
+   $('#milestone-underlines')[0].setAttribute('d',paths);
    for (const [n, start] of [[18,2.38],[23,5.10]]) {
      const u=Math.min(1,Math.max(0,(t-start)/.50));
      const k=Math.sin(Math.PI*u);
