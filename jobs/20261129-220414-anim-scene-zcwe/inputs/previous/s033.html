@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s033" data-duration="9.56" data-in="cut" data-section="PART 2 · FEES" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Basic Savings Account requirements">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="posa-board">
+   <g id="posa-account-pager">
+    <rect x="220" y="170" width="240" height="67" rx="33.5" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text id="pager-new" x="340" y="216" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#9e1b1b">2 / 2</text>
+   </g>
+   <g id="posa-passbook">
+    <use href="piece:passbook" transform="translate(172 288) scale(1.4)"/>
+    <text x="357" y="455" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#9e1b1b">POSB</text>
+    <text x="340" y="811" text-anchor="middle" font-family="Inter,sans-serif" font-size="49" font-weight="760" fill="#2b2622">Passbook</text>
+   </g>
+   <g id="posa-details">
+    <rect x="640" y="150" width="1160" height="840" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M665 150h1110q25 0 25 25v105H640V175q0-25 25-25z" fill="#9e1b1b"/>
+    <text id="title-new" x="688" y="209" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#fff">Basic Savings Account</text>
+    <text id="basic-title-hi" x="688" y="262" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="730" fill="#fde9a6">मूल बचत खाता</text>
+    <g id="basic-rows">
+     <path d="M666 410H1774M666 530H1774M666 750H1774M666 870H1774" fill="none" stroke="#ead9a8" stroke-width="3"/>
+     <g id="basic-opening">
+      <text x="688" y="370" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">शुरुआती जमा</text>
+      <rect id="opening-value-carry" x="1404" y="324" width="216" height="68" rx="4" fill="#f2b705" fill-opacity=".44"/>
+      <text id="basic-opening-value" x="1510" y="370" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="790" fill="#2b2622">ज़रूरी नहीं</text>
+     </g>
+     <g id="basic-minimum">
+      <text x="688" y="490" font-family="Inter,sans-serif" font-size="49" font-weight="820" fill="#2b2622">Minimum Balance</text>
+      <rect id="minimum-value-carry" x="1468" y="444" width="88" height="68" rx="4" fill="#f2b705" fill-opacity=".44"/>
+      <text id="basic-minimum-value" x="1510" y="490" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="790" fill="#2b2622">नहीं</text>
+     </g>
+     <text id="basic-eligible-label" x="688" y="594" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">किसके लिए</text>
+     <text id="basic-eligible-adult" x="688" y="662" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622" textLength="1055" lengthAdjust="spacingAndGlyphs"><tspan id="eligible-a">Government welfare scheme</tspan><tspan id="eligible-b"> का registered</tspan><tspan id="eligible-c"> वयस्क</tspan><tspan id="eligible-d"> लाभार्थी</tspan></text>
+     <text id="basic-eligible-minor" x="688" y="722" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">या guardian के ज़रिए registered minor</text>
+     <g id="basic-one-per">
+      <rect id="basic-one-band" x="657" y="760" width="1126" height="100" rx="17" fill="#fde9a6" fill-opacity=".57"/>
+      <text id="basic-beneficiary" x="688" y="829" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">हर लाभार्थी का<tspan id="basic-account-term" font-weight="760" fill-opacity="0"> खाता</tspan></text>
+      <text id="basic-only-one" x="1510" y="836" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="850" fill="#9e1b1b">सिर्फ 1</text>
+     </g>
+    </g>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  dur:9.56,
+  camera:[[0,{zoom:1}]],
+  on:[
+   [.24,'words','#basic-eligible-minor',{gap:.51,dist:7,spring:'fast'}],
+   [5.52,'fade','#basic-beneficiary',{dur:.24}],
+   [5.52,'fade','#basic-one-band',{dur:.25}],
+   [8.58,'pop','#basic-only-one',{from:.92}],
+   [8.94,'pulse','#basic-only-one',{amount:.08}],
+  ],
+  update(t,section,$){
+   const a=Math.max(0,Math.min(1,(t-7.36)/.23));
+   for(const e of $("#basic-account-term")) e.setAttribute("fill-opacity",String(a));
+  }
+ })
+ </script>
+</section>
