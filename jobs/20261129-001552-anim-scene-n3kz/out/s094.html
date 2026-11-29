@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s094" data-in="cut" data-section="PART 5 · NSC PREMATURE CLOSURE" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="b">
+  <use href="piece:stamp-edge-card" transform="translate(116 190) scale(0.6)"/>
+  <text x="308" y="285" text-anchor="middle" font-family="Inter" font-size="72" font-weight="800" fill="#ffffff">NSC</text>
+  <text x="308" y="338" text-anchor="middle" font-family="Inter" font-size="44" font-weight="700" fill="#ffffff">5 years</text>
+  <text x="308" y="389" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="39" font-weight="600" fill="#ffffff">जमा से 5 साल</text>
+  <g id="row1"><rect id="row1-paper" x="540" y="190" width="1280" height="250" rx="20" fill="#fde9a6" stroke="#ead9a8" stroke-width="4"/><circle cx="590" cy="315" r="34" fill="#9e1b1b"/><text x="590" y="331" text-anchor="middle" font-family="Inter" font-size="44" font-weight="750" fill="#ffffff">1</text><text class="ground-en" id="ground1-en" x="820" y="295" font-family="Inter" font-size="60" font-weight="700" fill="#2b2622">Death</text>
+    <use id="death-icon" href="piece:icon-memorial-lily" transform="translate(630 235) scale(0.8)"/>
+    <text id="death-hi" x="820" y="355" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600" fill="#6f6a63">मृत्यु</text>
+    <text id="death-single" x="1200" y="272" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">Single खाता: holder की death</text>
+    <rect x="1383" y="312" width="177" height="54" rx="4" fill="#f2b705" opacity=".48"/>
+    <text id="death-joint" x="1200" y="337" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">Joint खाता: एक या सभी</text>
+    <text id="death-joint-end" x="1200" y="387" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">holders की death</text>
+  </g>
+  <g id="row2"><rect id="row2-paper" x="540" y="460" width="1280" height="250" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><circle cx="590" cy="585" r="34" fill="#9e1b1b"/><text x="590" y="601" text-anchor="middle" font-family="Inter" font-size="44" font-weight="750" fill="#ffffff">2</text><text class="ground-en" id="ground2-en" x="820" y="565" font-family="Inter" font-size="60" font-weight="700" fill="#2b2622">Forfeiture</text>
+    <use id="pledge-icon" href="piece:icon-pledge-shield" transform="translate(630 505) scale(0.8)"/>
+    <text id="forfeiture-hi" x="820" y="625" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600" fill="#6f6a63">ज़ब्ती</text>
+    <text id="officer" x="1200" y="548" font-family="Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">Pledgee: Gazetted Officer</text>
+    <text id="scheme-pledge" x="1200" y="614" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">pledge, scheme के हिसाब से</text>
+  </g>
+  <g id="row3"><rect id="row3-paper" x="540" y="730" width="1280" height="250" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><circle cx="590" cy="855" r="34" fill="#9e1b1b"/><text x="590" y="871" text-anchor="middle" font-family="Inter" font-size="44" font-weight="750" fill="#ffffff">3</text><text class="ground-en" id="ground3-en" x="820" y="835" font-family="Inter" font-size="60" font-weight="700" fill="#2b2622">Court order</text>
+    <use id="court-icon" href="piece:icon-court-gavel" transform="translate(630 775) scale(0.8)"/>
+    <text id="court-hi" x="820" y="895" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600" fill="#6f6a63">न्यायालय का आदेश</text>
+  </g>
+  <g id="term" fill="#2b2622" font-weight="700"><text x="116" y="540" font-family="Inter" font-size="68">Premature</text><text x="116" y="620" font-family="Inter" font-size="72">closure</text></g>
+  <g id="term-hi" fill="#6f6a63" font-weight="600"><text x="116" y="700" font-family="Noto Sans Devanagari" font-size="44">समय से पहले</text><text x="116" y="755" font-family="Noto Sans Devanagari" font-size="44">खाता बंद करना</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.00,'color','#row1-paper',{to:'#ffffff',dur:.32}],
+    [0.00,'color','#row2-paper',{to:'#fde9a6',dur:.32}],
+    [1.02,'draw','#pledge-icon',{dur:.60}],
+    [1.52,'fade','#forfeiture-hi',{dur:.30}],
+    [2.06,'words','#officer',{gap:.45,dist:10}],
+    [3.20,'highlight','#officer',{words:'Gazetted Officer',color:'#f2b705',opacity:.48,dur:.38,pad:6}],
+    [5.52,'words','#scheme-pledge',{gap:.27,dist:10}],
+    [8.28,'pulse','#pledge-icon',{amount:.13}],
+    [10.06,'color','#row2-paper',{to:'#ffffff',dur:.32}],
+    [10.06,'color','#row3-paper',{to:'#fde9a6',dur:.32}],
+    [10.74,'draw','#court-icon',{dur:.58}],
+    [11.24,'fade','#court-hi',{dur:.30}]
+  ]
+}
+</script>
+</section>
