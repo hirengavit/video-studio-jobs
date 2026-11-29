@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s117" data-section="PART 6 · KVP PREMATURE CLOSURE" data-series="POSB" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="amount">
+      <text id="amount-question" x="960" y="230" text-anchor="middle" fill="#2b2622" font-size="64" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">रकम क्या?</text>
+      <rect x="160" y="330" width="540" height="390" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="820" y="330" width="940" height="390" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="amount-coin"><use href="piece:icon-rupee-coin" transform="translate(350 359) scale(0.8)"/></g>
+      <text id="principal-en" x="430" y="599" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="76" font-weight="700">Principal</text>
+      <text id="principal-hi" x="430" y="665" text-anchor="middle" fill="#6f6a63" font-size="48" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">मूलधन</text>
+      <text id="amount-plus" x="760" y="555" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="90" font-weight="600">+</text>
+      <text id="posa-en" x="1290" y="432" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="59" font-weight="700">Post Office Savings Account</text>
+      <text id="posa-hi" x="1290" y="496" text-anchor="middle" fill="#6f6a63" font-size="48" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">डाकघर बचत खाता</text>
+      <g id="amount-interest">
+        <line x1="880" y1="539" x2="1700" y2="539" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="1017" y="554" width="250" height="93" rx="4" fill="#f2b705" opacity="0.37"/>
+        <text id="interest-en" x="1290" y="618" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="74" font-weight="700">simple interest</text>
+        <text id="interest-hi" x="1290" y="683" text-anchor="middle" fill="#6f6a63" font-size="46" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">साधारण ब्याज</text>
+      </g>
+      <g id="amount-note">
+        <rect x="160" y="780" width="1600" height="170" rx="18" fill="#f3ead6"/>
+        <text x="960" y="880" text-anchor="middle" fill="#2b2622" font-size="55" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">दर: जो समय-समय पर लागू रही</text>
+      </g>
+      <g id="whole-months">
+        <rect x="1035" y="745" width="510" height="70" rx="35" fill="#fde9a6" stroke="#ead9a8" stroke-width="2"/>
+        <text x="1290" y="795" text-anchor="middle" fill="#563a0a" font-size="48" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">सिर्फ पूरे महीने</text>
+      </g>
+    </g>
+    <g id="compare">
+      <rect x="160" y="200" width="760" height="650" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1000" y="200" width="760" height="650" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M178 200h724a18 18 0 0 1 18 18v122H160V218a18 18 0 0 1 18-18z" fill="#9e1b1b"/>
+      <path d="M1018 200h724a18 18 0 0 1 18 18v122h-760V218a18 18 0 0 1 18-18z" fill="#9e1b1b"/>
+      <text id="nsc-heading" x="540" y="290" text-anchor="middle" fill="#fff" font-size="64" font-weight="700" font-family="Inter,sans-serif">NSC</text>
+      <g id="kvp-heading">
+        <text x="1380" y="290" text-anchor="middle" fill="#fff" font-size="64" font-weight="700" font-family="Inter,sans-serif">KVP</text>
+        <rect x="1600" y="237" width="100" height="60" rx="30" fill="#f3ead6"/>
+        <text x="1650" y="280" text-anchor="middle" fill="#9e1b1b" font-size="40" font-weight="700" font-family="Inter,sans-serif">×2</text>
+      </g>
+      <text id="nsc-time" x="540" y="380" text-anchor="middle" fill="#6f6a63" font-size="56" font-weight="650" font-family="'Noto Sans Devanagari', Inter, sans-serif">1 साल से पहले</text>
+      <text id="nsc-payment" x="540" y="520" text-anchor="middle" fill="#2b2622" font-size="72" font-weight="700" font-family="Inter, 'Noto Sans Devanagari', sans-serif">सिर्फ principal</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#amount'], [3.48, '#compare']],
+    on: [
+      [0.66, 'move', '#amount-note', {by:[0,70], spring:'fast'}],
+      [1.14, 'pop', '#whole-months', {from: 0.92, spring: 'soft'}],
+      [4.08, 'pulse', '#nsc-heading', {amount: 0.12}],
+      [5.34, 'pulse', '#kvp-heading', {amount: 0.10}],
+      [8.02, 'words', '#nsc-time', {gap: 0.39, dist: 10, spring: 'soft'}],
+      [9.84, 'fade', '#nsc-payment', {dur: 0.38}]
+    ]
+  }
+  </script>
+</section>
