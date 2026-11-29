@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s037" data-in="cut" data-section="PART 2 · WHO CAN OPEN" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><clipPath id="s036-child-clip"><rect x="220" y="321" width="221" height="371"/></clipPath><clipPath id="s036-adult-clip"><rect x="730" y="305" width="290" height="387"/></clipPath><clipPath id="s037-guardian-clip"><rect x="920" y="676" width="110" height="151"/></clipPath></defs>
+<g id="revised">
+  <path d="M210 682H495" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <g id="child" clip-path="url(#s036-child-clip)"><use href="piece:person-icons" transform="translate(5 382) scale(1.03)"/></g>
+  <text x="350" y="752" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Guardian का खोला खाता</text>
+  <path id="age-line" d="M501 590H704" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+  <path id="age-head" d="M686 573L705 590L686 607" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="age" x="602" y="545" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">adult हो गया</text>
+  <path id="adult-ground" d="M735 682H1020" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <g id="adult" clip-path="url(#s036-adult-clip)"><use href="piece:person-icons" transform="translate(755 358) scale(1.11)"/></g>
+  <path id="form-arrow" d="M1033 590H1209 M1191 573L1209 590L1191 607" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g id="revised-form">
+    <use href="piece:complaint-form-sheet" transform="translate(1258 290) scale(1.1)"/>
+    <text id="form-en" x="1456" y="353" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#ffffff">Revised application</text>
+    <rect x="1280" y="389" width="352" height="65" fill="#ffffff"/>
+    <text id="form-hi" x="1456" y="437" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">संशोधित आवेदन</text>
+  </g>
+  <g id="documents-chip">
+    <rect x="1000" y="850" width="760" height="104" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="1468" y="875" width="254" height="63" rx="3" fill="#f2b705" opacity=".4"/>
+    <text id="documents-label" x="1380" y="917" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">+ खाता खोलने के ज़रूरी documents</text>
+  </g>
+  <g id="guardian" clip-path="url(#s037-guardian-clip)">
+    <use href="piece:person-icons" transform="translate(689 680) scale(.5)"/>
+  </g>
+  <path id="ink-signature" d="M1321 761 Q1338 736 1350 740 T1359 762 Q1372 745 1381 752 Q1384 763 1399 752 Q1411 740 1419 751 Q1427 756 1447 745 M1341 772 Q1393 770 1459 766" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="attest">
+    <rect x="1066" y="718" width="174" height="94" rx="18" fill="#2e7d4f"/>
+    <text x="1153" y="757" text-anchor="middle" fill="#fff" font-size="37" font-weight="750" font-family="Inter, sans-serif">Attest</text>
+    <text id="attest-hi" x="1153" y="792" text-anchor="middle" fill="#fff" font-size="33" font-weight="650" font-family="Noto Sans Devanagari">सत्यापित</text>
+  </g>
+</g>
+<g id="change">
+  <g id="death-card">
+    <rect x="240" y="320" width="660" height="440" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <use href="piece:icon-memorial-lily" transform="translate(435 354) scale(1.35)"/>
+    <text x="570" y="685" text-anchor="middle" fill="#2b2622" font-size="53" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Guardian की death</text>
+  </g>
+  <g id="court-card">
+    <rect x="1020" y="320" width="660" height="440" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <use href="piece:icon-court-gavel" transform="translate(1215 354) scale(1.35)"/>
+    <text x="1350" y="685" text-anchor="middle" fill="#2b2622" font-size="53" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Court ने guardian बदला</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0,'#revised'], [7.28,'#change']],
+ on: [
+  [1.54,'reveal','#guardian',{from:'up',dur:.43}],
+  [4.84,'write','#ink-signature',{dur:.56}],
+  [5.24,'stamp','#attest',{from:1.16,rot:-3,spring:'fast'}],
+  [5.74,'fade','#attest-hi',{dur:.30}],
+  [7.28,'fade','#death-card',{dur:.34}],
+  [9.14,'fade','#court-card',{dur:.34}]
+ ]
+}
+</script>
+</section>
