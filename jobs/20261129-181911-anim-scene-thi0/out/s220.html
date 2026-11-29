@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s220" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 10 · FREEZING" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="order">
+      <use href="piece:sb-order-card" transform="translate(260 280)"/>
+      <rect x="325" y="696" width="880" height="112" fill="#fff"/>
+      <text id="order-number" x="332" y="502" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="94" font-weight="800">SB ORDER 10/2025</text>
+      <g id="issue-date" fill="#9e1b1b" text-anchor="middle" font-family="Inter, sans-serif" font-weight="750">
+        <text x="1440" y="513" font-size="66">15</text>
+        <text x="1440" y="560" font-size="36">JUL 2025</text>
+      </g>
+      <text id="mature" x="332" y="640" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="650">mature हो चुके,</text>
+      <text id="unclosed" x="332" y="727" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="650">पर बंद न हुए खाते</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [8.60, {zoom: 1}], [10.30, {zoom: 1.03}, "inOut"]],
+    on: [
+      [1.50, 'type', '#order-number', {cps: 26}],
+      [3.02, 'stamp', '#issue-date', {from: 1.26, rot: -5, spring: 'snap'}],
+      [6.00, 'fade', '#mature', {dur: 0.23}],
+      [7.64, 'fade', '#unclosed', {dur: 0.25}],
+      [7.64, 'underline', '#unclosed', {words: 'बंद न हुए', color: '#8a5d00', width: 5, dur: 0.62, gap: 6}]
+    ]
+  }
+  </script>
+</section>
