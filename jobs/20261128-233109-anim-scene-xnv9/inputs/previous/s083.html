@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s083" data-in="fade" data-in-dur="0.4" data-section="PART 4 · KVP DOUBLING" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="lock-in">
+      <use id="lock-icon" href="piece:icon-padlock" transform="translate(160 210) scale(0.5333333333)"/>
+      <text id="lock-title" x="360" y="290" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">Lock-in</text>
+      <text id="lock-hi" x="360" y="360" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="500" fill="#6f6a63">लॉक-इन अवधि</text>
+      <path id="time-line" d="M200 640H1720" fill="none" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="time-arrow" d="M1699 628l21 12-21 12" fill="none" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="start-tick" d="M200 625V655" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+      <text id="start-label" x="200" y="713" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">खाता खुला</text>
+      <path id="month-tick" d="M596 619V661" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+      <text id="duration-label" x="596" y="590" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622" text-anchor="middle">2 साल 6 महीने</text>
+      <text id="month-label" x="596" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622" text-anchor="middle">= 30 महीने</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.18, 'type', '#lock-title', {cps: 22}],
+      [0.70, 'fade', '#lock-hi', {dur: 0.45}],
+      [1.04, 'draw', '#time-line', {dur: 1.4}],
+      [2.44, 'fade', '#time-arrow', {dur: 0.16}],
+      [2.92, 'fade', '#start-tick, #start-label', {dur: 0.32}],
+      [3.88, 'grow', '#month-tick', {axis: 'y', origin: 'bottom'}],
+      [3.88, 'fade', '#duration-label', {dur: 0.4}],
+      [7.72, 'pop', '#month-label', {from: 0.78}],
+    ],
+  }
+  </script>
+</section>
