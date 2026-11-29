@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s125" data-in="cut" data-section="PART 6 · KVP PREMATURE CLOSURE" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="160" y="190" width="1600" height="800" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M180 196 H1740" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+    <text x="220" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">उदाहरण</text>
+    <text id="deposit" x="220" y="360" font-family="Georgia, 'Noto Sans Devanagari', serif" font-size="56" font-weight="700" fill="#2b2622">₹10,000 जमा</text>
+    <text id="terms" x="580" y="360" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">इसी table की शर्तें</text>
+    <path d="M220 389 H1700 M220 489 H1090" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <text id="closure" x="220" y="460" font-family="Georgia, 'Noto Sans Devanagari', serif" font-size="56" fill="#2b2622">खाता 2 साल 8 महीने बाद बंद</text>
+    <g id="row-chip">
+      <rect x="1160" y="420" width="540" height="80" rx="12" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <rect id="row-band" x="1171" y="431" width="518" height="58" rx="7" fill="#fde9a6"/>
+      <text x="1200" y="473" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">2y6m–&lt;3y</text>
+      <line x1="1458" x2="1458" y1="437" y2="483" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1662" y="473" text-anchor="end" font-family="Georgia, serif" font-size="44" font-weight="700" fill="#2b2622">₹1,171</text>
+    </g>
+    <text id="equation" x="220" y="560" font-family="Georgia, serif" font-size="56" fill="#2b2622">₹10,000 = ₹1,000 ×</text>
+    <rect id="units-band" x="705" y="503" width="255" height="70" rx="9" fill="#fde9a6"/>
+    <text id="units" x="728" y="560" font-family="Georgia, serif" font-size="56" font-weight="700" fill="#8a5d00">10 units</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.00,'type','#deposit',{cps:23}],
+      [1.72,'fade','#terms',{dur:0.34}],
+      [3.78,'type','#closure',{cps:18}],
+      [5.50,'slide','#row-chip',{from:'right',dist:96}],
+      [5.68,'grow','#row-band',{axis:'x',origin:'left'}],
+      [7.30,'type','#equation',{cps:12}],
+      [9.60,'grow','#units-band',{axis:'x',origin:'left'}],
+      [9.60,'count','#units',{from:0,to:10,dur:0.32,suffix:' units',decimals:0}]
+    ]
+  }
+  </script>
+</section>
