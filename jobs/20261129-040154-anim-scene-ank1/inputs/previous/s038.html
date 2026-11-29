@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s038" data-in="cut" data-section="PART 2 · WHO CAN OPEN" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><clipPath id="guardian-badge-clip"><rect x="658" y="848" width="67" height="91"/></clipPath></defs>
+<g id="change">
+  <g id="death-card">
+    <rect x="240" y="320" width="660" height="440" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <use href="piece:icon-memorial-lily" transform="translate(435 354) scale(1.35)"/>
+    <text x="570" y="685" text-anchor="middle" fill="#2b2622" font-size="53" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Guardian की death</text>
+  </g>
+  <g id="court-card">
+    <rect x="1020" y="320" width="660" height="440" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <use href="piece:icon-court-gavel" transform="translate(1215 354) scale(1.35)"/>
+    <text x="1350" y="685" text-anchor="middle" fill="#2b2622" font-size="53" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Court ने guardian बदला</text>
+  </g>
+
+  <path id="death-arrow" d="M570 778 Q602 823 742 834 M722 816 L742 834 L717 843" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="court-arrow" d="M1350 778 Q1318 823 1178 834 M1198 816 L1178 834 L1203 843" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="new-guardian">
+    <rect x="570" y="840" width="780" height="120" rx="60" fill="#2e7d4f"/>
+    <circle cx="691" cy="900" r="45" fill="#fbf7ee"/>
+    <g clip-path="url(#guardian-badge-clip)"><use href="piece:person-icons" transform="translate(526 848) scale(.29)"/></g>
+    <text x="754" y="918" fill="#fbf7ee" font-size="44" font-weight="750" font-family="Noto Sans Devanagari, Inter, sans-serif">नया guardian खाता चलाता है</text>
+  </g>
+</g>
+<g id="type">
+  <text id="type-heading" x="160" y="230" fill="#9e1b1b" font-size="52" font-weight="750" font-family="Noto Sans Devanagari, Inter, sans-serif">खाते का type बदलना</text>
+  <g id="single-account">
+    <use href="piece:passbook" transform="translate(360 300) scale(1.2)"/>
+    <text x="504" y="742" text-anchor="middle" fill="#2b2622" font-size="57" font-weight="750" font-family="Inter, sans-serif">Single</text>
+    <text x="504" y="800" text-anchor="middle" fill="#6f6a63" font-size="42" font-weight="600" font-family="Noto Sans Devanagari">एकल</text>
+  </g>
+  <path id="forward-arrow" d="M710 480 H1210 M1180 460 L1210 480 L1180 500" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="joint-account">
+    <use href="piece:passbook" transform="translate(1260 300) scale(1.2)"/>
+    <text x="1404" y="742" text-anchor="middle" fill="#2b2622" font-size="57" font-weight="750" font-family="Inter, sans-serif">Joint</text>
+    <text x="1404" y="800" text-anchor="middle" fill="#6f6a63" font-size="42" font-weight="600" font-family="Noto Sans Devanagari">संयुक्त</text>
+  </g>
+  <g id="forward-block" stroke="#4b4f58" stroke-width="7" stroke-linecap="round">
+    <circle cx="960" cy="480" r="43" fill="#fbf7ee"/>
+    <path d="M943 463 L977 497 M977 463 L943 497"/>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots:[[0,'#change'],[3.34,'#type']],
+  on:[
+    [0.56,'draw','#death-arrow, #court-arrow',{dur:.48}],
+    [0.56,'pop','#new-guardian',{from:.86,spring:'fast'}],
+    [3.34,'type','#type-heading',{cps:20}],
+    [6.56,'pop','#single-account',{from:.88,spring:'fast'}],
+    [7.70,'draw','#forward-arrow',{dur:.36}],
+    [7.70,'pop','#joint-account',{from:.88,spring:'fast'}],
+    [8.00,'pop','#forward-block',{from:.8,spring:'fast'}]
+  ]
+}
+</script>
+</section>
