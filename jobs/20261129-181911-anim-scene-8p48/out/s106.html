@@ -14,8 +14,8 @@
 </g>
 <text id="not-equal" x="960" y="414" text-anchor="middle" font-family="Georgia,serif" font-size="120" font-weight="760" fill="#4b4f58">≠</text>
 <g id="tax-note">
-<rect x="120" y="640" width="1680" height="300" rx="22" fill="#f3ead6"/>
-<rect x="145" y="665" width="9" height="250" rx="4.5" fill="#f2b705"/>
+<rect id="note-shell" x="120" y="640" width="1680" height="300" rx="22" fill="#f3ead6"/>
+<rect id="note-accent" x="145" y="665" width="9" height="250" rx="4.5" fill="#f2b705"/>
 <text id="no-cut" x="960" y="740" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="690" fill="#2b2622">TDS न कटे,</text>
 <text id="still-taxable" x="960" y="850" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="780" fill="#2b2622">तब भी ब्याज taxable हो सकता है</text>
 </g>
@@ -31,7 +31,12 @@
     [3.86,"words","#no-cut",{gap:.31,dist:0}],
     [5.44,"words","#still-taxable",{gap:.38,dist:0}],
     [6.70,"underline","#still-taxable",{words:"taxable",color:"#8a5d00",width:6,dur:.26,gap:5}]
-  ]
+  ],
+  update(t, section, $) {
+    const p=Math.min(1,Math.max(0,(t-5.31)/.23));
+    $("#note-shell").forEach(el=>el.setAttribute("height",150+150*p));
+    $("#note-accent").forEach(el=>el.setAttribute("height",100+150*p));
+  }
 })
 </script>
 </section>
