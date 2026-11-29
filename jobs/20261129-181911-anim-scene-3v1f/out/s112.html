@@ -1,9 +1,6 @@
 <section class="vs-scene" id="s112" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
 <svg viewBox="0 0 1920 1080" font-family="Inter">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
-<defs>
- <marker id="s112-arrowhead" markerWidth="13" markerHeight="13" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse" viewBox="0 0 13 13"><path d="M0 0 L13 6 L0 12 Z" fill="#9e1b1b"/></marker>
-</defs>
 <g id="older-2021">
  <use href="piece:sb-order-card" transform="translate(120 210) scale(.42)"/>
  <text x="156" y="304" font-weight="820" font-size="43" fill="#9e1b1b">SB ORDER 37/2021</text>
@@ -30,12 +27,13 @@
    <rect x="1010" y="600" width="640" height="140" rx="25"/>
   </g>
   <text x="1330" y="515" fill="#2b2622">₹1,00,000 · 60+</text>
-  <text x="1330" y="694" fill="#2b2622">₹50,000 · बाकी</text>
+  <text x="1330" y="694" fill="#2b2622" font-family="'Noto Sans Devanagari',Inter,sans-serif">₹50,000 · बाकी</text>
  </g>
  <text id="read-with" x="1330" y="863" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="730" fill="#2b2622">इन्हीं सीमाओं के साथ पढ़ें</text>
 </g>
-<path id="arrow-2021" d="M726 327 C779 327 784 449 849 449" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none" marker-end="url(#s112-arrowhead)"/>
-<path id="arrow-2023" d="M726 637 C779 637 787 646 849 646" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none" marker-end="url(#s112-arrowhead)"/>
+<path id="arrow-2021" d="M726 327 C779 327 784 449 849 449" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path id="arrow-2023" d="M726 637 C779 637 787 646 849 646" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path id="arrow-tip-a" d="M840 439 L858 450 L839 459 Z" fill="#9e1b1b"/><path id="arrow-tip-b" d="M840 636 L858 647 L839 656 Z" fill="#9e1b1b"/>
 </svg>
 <script type="text/scene">
 {
@@ -45,6 +43,8 @@
   [4.32,'fade','#current-order',{dur:.31}],
   [5.00,'draw','#arrow-2021',{dur:.39}],
   [5.20,'draw','#arrow-2023',{dur:.39}],
+  [5.34,'fade','#arrow-tip-a',{dur:.12}],
+  [5.54,'fade','#arrow-tip-b',{dur:.12}],
   [6.68,'fade','#read-with',{dur:.28}],
   [7.52,'fade','#limit-emphasis',{dur:.31}],
  ],
