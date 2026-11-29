@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s140" data-section="PART 6 · MSSC" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="steps">
+<text id="steps-title" x="120" y="200" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="810" fill="#9e1b1b">Counter और Supervisor के कदम</text>
+<g id="step-one">
+<rect x="120" y="280" width="1680" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<rect id="step-one-band" x="124" y="284" width="1672" height="192" rx="19" fill="#fde9a6" opacity=".42"/>
+<rect x="164" y="340" width="80" height="80" rx="18" fill="#9e1b1b"/>
+<text x="204" y="395" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">1</text>
+<text x="284" y="375" font-family="Inter,sans-serif" font-size="52" font-weight="830" fill="#2b2622">Counter PA</text>
+<text id="counter-hi" x="284" y="429" font-family="Noto Sans Devanagari,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">काउंटर डाक सहायक</text>
+<g id="application">
+<rect x="900" y="336" width="270" height="88" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text x="1035" y="395" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="760" fill="#2b2622">आवेदन</text>
+</g>
+<g id="account-age">
+<rect x="1200" y="336" width="270" height="88" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text x="1335" y="395" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="760" fill="#2b2622">खाते की उम्र</text>
+</g>
+<g id="earlier-withdrawal">
+<rect x="1500" y="336" width="270" height="88" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text x="1635" y="395" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="760" textLength="233" lengthAdjust="spacingAndGlyphs" fill="#2b2622">पहले की निकासी</text>
+</g>
+</g>
+<g id="step-two">
+<rect x="120" y="510" width="1680" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<rect id="step-two-band" x="124" y="514" width="1672" height="192" rx="19" fill="#fde9a6" opacity=".42"/>
+<rect x="164" y="570" width="80" height="80" rx="18" fill="#9e1b1b"/>
+<text x="204" y="625" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">2</text>
+<text id="menu" x="284" y="605" font-family="Inter,sans-serif" font-size="64" font-weight="850" fill="#2b2622">HCAACTD</text>
+<text id="menu-hi" x="284" y="660" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="41" font-weight="670" fill="#6f6a63">Finacle मेनू</text>
+<path id="account-arrow" d="M730 611h124m-19-15 19 15-19 15" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="mssc-account">
+ <rect x="890" y="567" width="310" height="88" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="1045" y="626" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">MSSC खाता</text>
+</g>
+<path id="withdrawal-arrow" d="M1230 611h132m-19-15 19 15-19 15" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="withdrawal-option">
+ <rect x="1400" y="567" width="370" height="88" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="1585" y="626" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">निकासी option</text>
+</g>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ dur:8.64,
+ on:[
+  [0,'fade','#step-two',{dur:.27}],
+  [.74,'type','#menu',{cps:15}],
+  [1.30,'fade','#menu-hi',{dur:.26}],
+  [4.42,'draw','#account-arrow',{dur:.26}],
+  [4.42,'pop','#mssc-account',{from:.95}],
+  [6.98,'draw','#withdrawal-arrow',{dur:.26}],
+  [6.98,'pop','#withdrawal-option',{from:.95}]
+ ],
+ update(t,section,$){
+   const old=$('#step-one-band')[0];
+   if(old) old.setAttribute('opacity',String(.42*(1-Math.max(0,Math.min(1,t/.27)))));
+ }
+})
+</script>
+</section>
