@@ -41,10 +41,10 @@
     <text id="open-account-label" x="817" y="376" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2e7d4f">खुले खाते</text>
   </g>
 
-    <path id="mssc-maturity-arrow" d="M829 453L835 846l9-16m-9 16-10-16" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="mssc-maturity-arrow" d="M829 453L835 864l9-16L835 864l-10-16" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
     <g id="mssc-maturity-flag">
-      <path d="M550 846H850L838 875 850 904H550Z" fill="#9e1b1b"/>
-      <text x="700" y="889" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" fill="#fff" font-size="44" font-weight="750">maturity तक</text>
+      <path d="M550 864H850L838 891 850 918H550Z" fill="#9e1b1b"/>
+      <text x="700" y="905" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" fill="#fff" font-size="44" font-weight="750">maturity तक</text>
     </g>
   </g>
   <g id="pmc">
@@ -71,6 +71,7 @@
   shots:[[0,"#mssc"],[2.84,"#pmc"]],
   on:[
     [0,"draw","#mssc-maturity-arrow",{dur:0.78}],
+    [0.32,"move","#mssc-year, #mssc-people, #mssc-savings",{by:[0,19],spring:"soft"}],
     [0.86,"pop","#mssc-maturity-flag",{spring:"soft",from:0.94}],
     [4.60,"stamp","#pmc-year",{from:1.15,rot:-2}],
     [7.84,"words","#pmc-children",{gap:0.11,dist:8}],
