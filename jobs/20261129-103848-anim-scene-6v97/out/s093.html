@@ -64,7 +64,13 @@
    $('#agency-paise')[0]?.setAttribute('font-size',49+7*pulse);
    const p=Math.min(1,Math.max(0,(t-1.25)/.63));
    const yScale=1-.17*p*p*(3-2*p);
-   $('#charges')[0]?.setAttribute('transform','translate(0 200) scale(1 '+yScale+') translate(0 -200)');
+   const table=$('#charges')[0];
+   if (!table) return;
+   table.setAttribute('transform','translate(0 200) scale(1 '+yScale+') translate(0 -200)');
+   for (const label of table.querySelectorAll('text')) {
+     const y=Number(label.getAttribute('y'));
+     label.setAttribute('transform','translate(0 '+y+') scale(1 '+(1/yScale)+') translate(0 '+(-y)+')');
+   }
  }
 }
 </script>
