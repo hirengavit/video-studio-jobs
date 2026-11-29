@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s129" data-in="cut" data-section="PART 6 · MSSC" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <g id="order-mssc" transform="translate(120 220) scale(.55)">
+  <use href="piece:sb-order-card"/>
+  <text x="72" y="214" font-family="Inter,sans-serif" font-size="89" font-weight="800" fill="#2b2622">SB ORDER 03/2025</text>
+  <text x="1180" y="225" text-anchor="middle" font-family="Inter,sans-serif" font-size="50" font-weight="800" fill="#9e1b1b">28 MAR</text>
+  <text x="1180" y="283" text-anchor="middle" font-family="Inter,sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">2025</text>
+  <text x="72" y="377" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="75" font-weight="750" fill="#2b2622">MSSC: नई जमा बंद</text>
+ </g>
+ <use id="cutoff-ring" href="piece:round-postmark" transform="translate(1028.32 174) scale(.78)"/>
+ <g id="cutoff-caption">
+  <text x="1150" y="325" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="800" fill="#9e1b1b">31 MAR</text>
+  <text x="1150" y="369" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="800" fill="#9e1b1b">2025</text>
+ </g>
+ <g id="deposit-closed">
+  <rect x="980" y="460" width="820" height="140" rx="22" fill="#f1f1f2" stroke="#4b4f58" stroke-width="4"/>
+  <text x="1020" y="548" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="800" fill="#4b4f58">इसके बाद नई जमा नहीं</text>
+ </g>
+ <g id="closed-cross" stroke="#4b4f58" fill="none" stroke-linecap="round">
+  <circle cx="1730" cy="530" r="32" stroke-width="4"/>
+  <path d="m1717 517 26 26m0-26-26 26" stroke-width="6"/>
+ </g>
+ <g id="deposit-valid">
+  <rect x="980" y="630" width="820" height="200" rx="22" fill="#e7f1e9" stroke="#2e7d4f" stroke-width="4"/>
+  <text x="1020" y="712" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">हर valid deposit: अपनी</text>
+  <text x="1020" y="777" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="46" font-weight="750" fill="#2b2622">maturity और निकासी के नियम</text>
+ </g>
+ <g id="valid-tick" stroke="#2e7d4f" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1730" cy="730" r="32" stroke-width="4"/>
+  <path d="m1715 730 10 10 20-22" stroke-width="7"/>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [1.78,'fade','#cutoff-ring',{dur:.18}],
+  [1.78,'stamp','#cutoff-caption',{from:1.5,rot:-5}],
+  [4.64,'fade','#deposit-closed',{dur:.23}],
+  [6.26,'draw','#closed-cross',{dur:.28}],
+  [6.94,'pop','#deposit-valid',{from:.96}],
+  [11.46,'draw','#valid-tick',{dur:.30}],
+ ]
+})
+</script>
+</section>
