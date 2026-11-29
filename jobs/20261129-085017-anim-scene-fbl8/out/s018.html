@@ -39,8 +39,10 @@
 ({
   on: [
     [0,"out","#example-note",{dur:0.27,scale:1}],
-    [0,"swap","#deposit-date",{to:"#deposit-specific",dur:0.40,dist:15}],
-    [2.58,"swap","#maturity",{to:"#maturity-specific",dur:0.38,dist:13}],
+    [0,"out","#deposit-date",{dur:0.14,scale:1}],
+    [0.15,"slide","#deposit-specific",{from:"down",dist:12,spring:"soft"}],
+    [2.58,"out","#maturity",{dur:0.14,scale:1}],
+    [2.73,"slide","#maturity-specific",{from:"down",dist:12,spring:"soft"}],
     [2.58,"stamp","#maturity-stamp",{from:1.16,rot:-5}],
     [7.02,"pop","#closed-window",{from:0.88,spring:"soft"}],
     [9.48,"fade","#maturity-highlight",{dur:0.36}]
