@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s160" data-duration="9.74" data-in="cut" data-section="PART 7 · PM CARES" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="accounts-table">
+  <rect id="title-plate" x="120" y="170" width="1200" height="80" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect id="table-frame" x="120" y="170" width="1200" height="730" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="720" y="226" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">दो खाते — अलग रखने हैं</text>
+  <defs><clipPath id="table-focus-clip"><rect x="124" y="174" width="1192" height="722" rx="16"/></clipPath></defs>
+  <g clip-path="url(#table-focus-clip)"><rect id="row-focus" x="124" y="342" width="1192" height="277" fill="#fde9a6"/></g>
+  <g id="table-header">
+   <rect x="122" y="250" width="1196" height="90" fill="#9e1b1b"/>
+   <text x="340" y="308" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="40" font-weight="750" fill="#fde9a6">खाता</text>
+   <text x="750" y="308" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="40" font-weight="750" fill="#fde9a6">कहाँ</text>
+   <text x="1130" y="308" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="40" font-weight="750" fill="#fde9a6">धारक</text>
+  </g>
+  <path id="table-grid" d="M560 340V898M940 340V898M122 620H1318" stroke="#ead9a8" stroke-width="3" fill="none"/>
+  <text id="basic" x="162" y="449" font-family="Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">Basic Savings</text>
+  <text id="account" x="162" y="501" font-family="Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">Account</text>
+  <text id="basic-hi" x="162" y="560" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">बुनियादी बचत खाता</text>
+  <text id="district" x="600" y="453" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">तय जिला</text>
+  <text id="post-office" x="600" y="515" font-family="Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">post office</text>
+  <text id="minor-single" x="967" y="399" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="780" fill="#2b2622">minor के नाम single</text>
+  <g id="district-magistrate">
+   <text x="967" y="467" font-family="Inter,sans-serif" font-size="34" font-weight="800" fill="#2b2622">District Magistrate</text>
+   <text x="967" y="509" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="690" fill="#6f6a63">ज़िला मजिस्ट्रेट</text>
+  </g>
+  <text id="guardian-note" x="967" y="565" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="32" font-weight="680" fill="#6f6a63">(guardian बनकर चलाता)</text>
+  <text id="pm-scheme" x="162" y="716" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#2b2622">PM CARES scheme</text>
+  <text id="pm-account" x="162" y="765" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#2b2622">account</text>
+  <text id="pm-hi" x="162" y="827" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">PM CARES योजना खाता</text>
+ </g>
+ <g id="passbook-card">
+  <use href="piece:passbook" transform="translate(1446 428) scale(1.2)"/>
+  <text x="1604.4" y="575" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="35" font-weight="750" fill="#2b2622">पासबुक</text>
+ </g>
+ <g id="guardian-icon">
+  <g id="guardian-position" transform="translate(1590 291) scale(.78) translate(-563 -150)"><use href="piece:person-icons"/></g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.04,'type','#minor-single',{cps:27}],
+  [3.02,'fade','#district-magistrate',{dur:.30}],
+  [4.28,'fade','#guardian-note',{dur:.24}],
+  [4.30,'pop','#guardian-icon',{from:.86,spring:'fast'}],
+  [6.32,'move','#row-focus',{by:[0,280],spring:'fast'}],
+  [6.32,'out','#passbook-card',{scale:.92,dur:.23}],
+  [7.60,'words','#pm-scheme',{gap:.25,dist:7,spring:'fast'}],
+  [8.10,'fade','#pm-hi',{dur:.24}],
+  [8.48,'fade','#pm-account',{dur:.22}],
+ ],
+ update(t,section,$){
+  for(const name of ['adult','child','group']) for(const el of $('#'+name)) el.setAttribute('display','none');
+  const q=Math.max(0,Math.min(1,(t-6.46)/.54));
+  const e=q*q*(3-2*q);
+  for(const el of $('#guardian-position')) el.setAttribute('transform','translate(1590 '+(291+329*e)+') scale('+(.78+.62*e)+') translate(-563 -150)');
+ }
+})
+</script>
+</section>
