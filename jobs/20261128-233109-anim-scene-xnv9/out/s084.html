@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s084" data-in="cut" data-section="PART 4 · KVP DOUBLING" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="lock-in">
+      <use id="lock-icon" href="piece:icon-padlock" transform="translate(160 210) scale(0.5333333333)"/>
+      <text id="lock-title" x="360" y="290" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">Lock-in</text>
+      <text id="lock-hi" x="360" y="360" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="500" fill="#6f6a63">लॉक-इन अवधि</text>
+      <rect id="early-band" x="200" y="620" width="396" height="40" rx="8" fill="#e1ddd4"/>
+      <path id="time-line" d="M200 640H1720" fill="none" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="time-arrow" d="M1699 628l21 12-21 12" fill="none" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path id="start-tick" d="M200 625V655" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+      <text id="start-label" x="200" y="713" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">खाता खुला</text>
+      <path id="month-tick" d="M596 619V661" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+      <text id="duration-label" x="596" y="590" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622" text-anchor="middle">2 साल 6 महीने</text>
+      <text id="month-label" x="596" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622" text-anchor="middle">= 30 महीने</text>
+    </g>
+    <text id="early-label" x="200" y="790" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">30 महीने से पहले: सिर्फ 3 हालात</text>
+    <g id="death-ground">
+      <use href="piece:icon-memorial-lily" transform="translate(360 830) scale(0.6)"/>
+      <text x="488" y="903" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">holder की death</text>
+    </g>
+    <g id="pledgee-ground">
+      <use href="piece:icon-pledge-shield" transform="translate(838 830) scale(0.6)"/>
+      <text x="963" y="882" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">Gazetted Officer pledgee</text>
+      <text x="963" y="934" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">का forfeiture</text>
+    </g>
+    <g id="court-ground">
+      <use href="piece:icon-court-gavel" transform="translate(1430 830) scale(0.6)"/>
+      <text x="1558" y="903" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">court का order</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.58, 'underline', '#lock-title', {color:'#9e1b1b', width:5, dur:0.44, gap:8}],
+      [3.62, 'grow', '#early-band', {axis:'x', origin:'left', spring:'fast'}],
+      [3.62, 'color', '#lock-title, #duration-label', {to:'#6f6a63', dur:0.42}],
+      [4.96, 'words', '#early-label', {gap:0.12, dist:15, from:'down', spring:'fast'}],
+      [6.92, 'fade', '#death-ground', {dur:0.34}],
+      [8.38, 'fade', '#pledgee-ground', {dur:0.34}],
+      [11.86, 'fade', '#court-ground', {dur:0.34}],
+    ],
+  }
+  </script>
+</section>
