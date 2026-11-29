@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s254" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="principal-pill" text-anchor="middle">
+      <rect x="300" y="160" width="500" height="106" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="550" y="211" font-family="Inter, sans-serif" font-size="46" font-weight="750" fill="#2b2622">Principal</text>
+      <text x="550" y="249" font-family="Noto Sans Devanagari, sans-serif" font-size="32" font-weight="650" fill="#6f6a63">मूलधन</text>
+    </g>
+    <g id="interest-pill">
+      <rect x="1120" y="160" width="500" height="106" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1370" y="228" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="750" fill="#2b2622">ब्याज → HIARM</text>
+    </g>
+    <path id="split-mark" d="M866 245H1054" fill="none" stroke="#8a5d00" stroke-width="4" stroke-linecap="round"/>
+    <text id="split-label" x="960" y="224" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" font-weight="750" fill="#8a5d00">अलग-अलग post</text>
+    <g id="menus-table">
+      <rect x="120" y="300" width="1680" height="498" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M140 300H1780Q1800 300 1800 320V378H120V320Q120 300 140 300Z" fill="#9e1b1b"/>
+      <g id="headers" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="750" fill="#fde9a6">
+        <text x="160" y="354" font-family="Noto Sans Devanagari, Inter, sans-serif">योजना</text>
+        <text x="560" y="354" font-family="Noto Sans Devanagari, Inter, sans-serif">principal का menu</text>
+        <text x="1280" y="354">office account</text>
+      </g>
+      <rect id="row-focus" x="136" y="389" width="368" height="118" rx="13" fill="#fde9a6"/>
+      <path d="M520 378V798M1240 378V798M120 518H1800M120 658H1800" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <g id="scheme-rows" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#2b2622">
+        <text id="posa" x="160" y="467">POSA</text>
+      </g>
+      <g id="menu-rows" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#2b2622">
+        <text id="cxfer" x="560" y="467">CXFER</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+    ({
+      on: [
+        [0.89, 'pop', '#interest-pill', {from:0.88}],
+        [2.36, 'draw', '#split-mark', {dur:0.24}],
+        [2.36, 'fade', '#split-label', {dur:0.18}],
+        [3.76, 'fade', '#menus-table', {dur:0.24}],
+        [5.44, 'fade', '#row-focus', {dur:0.2}],
+        [5.44, 'fade', '#posa', {dur:0.17}],
+        [7.08, 'type', '#cxfer', {cps:28}]
+      ],
+      update(t, section, $) {
+        const w = Math.max(0, Math.min(1, (t - 7.08) / 0.28));
+        $('#row-focus')[0].setAttribute('width', 368 + 1280 * (w * w * (3 - 2 * w)));
+      }
+    })
+  </script>
+</section>
