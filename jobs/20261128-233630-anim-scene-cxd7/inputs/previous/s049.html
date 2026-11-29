@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s049" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 3 · NSC INTEREST AND MATURITY" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="maturity">
+      <g id="term-card">
+        <use href="piece:stamp-edge-card" transform="translate(160 190)"/>
+        <text x="480" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#ffffff">NSC</text>
+        <text id="five-years" x="480" y="423" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="740" fill="#ffffff">5 years</text>
+        <text id="five-hindi" x="480" y="518" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="650" fill="#fde9a6">जमा से 5 साल</text>
+      </g>
+      <g id="term-pair">
+        <text id="maturity-en" x="900" y="367" font-family="Inter, sans-serif" font-size="80" font-weight="750" fill="#9e1b1b">Maturity</text>
+        <text id="maturity-hi" x="900" y="465" font-family="Noto Sans Devanagari, sans-serif" font-size="60" font-weight="600" fill="#6f6a63">परिपक्वता</text>
+      </g>
+      <g id="timeline">
+        <path id="track" d="M200 800H1720" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+        <g id="deposit-start">
+          <path d="M200 782V818" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+          <text x="200" y="749" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">24 Oct 2026</text>
+          <text x="200" y="889" font-family="Noto Sans Devanagari, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">जमा</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {on:[
+    [2.98,'pop','#five-years',{from:0.9,spring:'soft'}],
+    [3.70,'fade','#five-hindi',{dur:0.38}],
+    [4.66,'slide','#maturity-en',{from:'down',dist:24,spring:'soft'}],
+    [5.16,'fade','#maturity-hi',{dur:0.35}],
+    [6.10,'draw','#track',{dur:1.0}],
+    [7.26,'pop','#deposit-start',{from:0.91,spring:'soft'}]
+  ]}
+  </script>
+</section>
