@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s183" data-in="cut" data-section="KEY POINTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="kp-heading"><text x="380" y="240" font-size="52" font-family="Noto Sans Devanagari" font-weight="750" fill="#9e1b1b">याद रखने वाली बातें</text>
+<g id="nsc-pill"><rect x="1180" y="186" width="150" height="64" rx="32" fill="#9e1b1b"/><text x="1255" y="229" font-size="34" font-family="Inter" font-weight="750" fill="#fbf7ee" text-anchor="middle">NSC</text></g>
+<g id="kvp-pill"><rect x="1350" y="186" width="190" height="64" rx="32" fill="#9e1b1b"/><text x="1415" y="229" font-size="34" font-family="Inter" font-weight="750" fill="#fbf7ee" text-anchor="middle">KVP</text><rect x="1468" y="201" width="50" height="34" rx="17" fill="#fbf7ee"/><text x="1493" y="225" font-size="23" font-family="Inter" font-weight="800" fill="#9e1b1b" text-anchor="middle">×2</text></g></g>
+<g id="kpC">
+<g id="c-tl" transform="translate(380 280)"><use id="c-tl-sheet" href="piece:stamp-edge-card" transform="scale(0.85)"/><text x="40" y="67" font-size="34" font-family="Inter" font-weight="650" fill="#f3ead6">NSC</text>
+<text x="39" y="180" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="80" font-weight="700" fill="#ffffff">5 साल</text>
+<text id="date-note" x="42" y="251" font-family="Noto Sans Devanagari" font-size="40" font-weight="610" fill="#ffffff">जमा की तारीख से</text>
+<g id="c-tl-tick"><circle cx="479" cy="65" r="30" fill="#2e7d4f" stroke="#ffffff" stroke-width="4"/><path d="M464 65l10 10 19-21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g id="c-tr" transform="translate(996 280)"><use id="c-tr-sheet" href="piece:stamp-edge-card" transform="scale(0.85)"/><text x="40" y="67" font-size="34" font-family="Inter" font-weight="650" fill="#f3ead6">NSC</text>
+<text id="rate-count" x="39" y="180" font-family="Inter" font-size="80" font-weight="700" fill="#ffffff">7.7%</text>
+<g id="rates-note" fill="#f3ead6" font-family="Inter" font-size="30" font-weight="650">
+<text x="42" y="235">Rates for Oct–Dec</text>
+<text x="42" y="275">2026 quarter</text>
+</g>
+<g id="c-tr-tick"><circle cx="479" cy="65" r="30" fill="#2e7d4f" stroke="#ffffff" stroke-width="4"/><path d="M464 65l10 10 19-21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<g id="c-bl" transform="translate(380 660)">
+  <use id="c-bl-sheet" href="piece:stamp-edge-card" transform="scale(.85)"/>
+  <text x="40" y="67" font-size="34" font-family="Inter" font-weight="650" fill="#f3ead6">NSC</text>
+  <text id="compound-line" x="42" y="165" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="48" font-weight="700" fill="#fbf7ee">ब्याज हर साल compound</text>
+  <text id="paid-line" x="42" y="235" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="40" font-weight="600" fill="#fbf7ee">मिलता है maturity पर</text>
+  <g id="c-bl-tick"><circle cx="479" cy="65" r="30" fill="#2e7d4f" stroke="#ffffff" stroke-width="4"/><path d="M464 65l10 10 19-21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="c-br" transform="translate(996 660)">
+  <use id="c-br-sheet" href="piece:stamp-edge-card" transform="scale(.85)"/>
+  <text x="40" y="67" font-size="34" font-family="Inter" font-weight="650" fill="#f3ead6">NSC · KVP</text>
+  <text x="42" y="125" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fbf7ee">Maturity</text>
+  <text x="42" y="177" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="40" font-weight="600" fill="#f3ead6">परिपक्वता</text>
+  <text id="both-line" x="42" y="230" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="40" font-weight="600" fill="#fbf7ee">दोनों में</text>
+  <text id="form-two" x="42" y="310" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#fbf7ee">Form-2</text>
+  <g id="c-br-tick"><circle cx="479" cy="65" r="30" fill="#2e7d4f" stroke="#ffffff" stroke-width="4"/><path d="M464 65l10 10 19-21" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0,'pop','#c-bl',{spring:'snap',from:.94}],
+    [1.18,'fade','#compound-line',{dur:.26}],
+    [2.90,'fade','#paid-line',{dur:.32}],
+    [3.79,'fade','#c-bl-tick',{dur:.22}],
+    [4.83,'pop','#c-br',{spring:'snap',from:.94}],
+    [5.62,'fade','#both-line',{dur:.28}],
+    [7.20,'stamp','#form-two',{spring:'soft',from:1.13,rot:-3}],
+    [7.50,'fade','#c-br-tick',{dur:.22}]
+  ]
+}
+</script>
+</section>
