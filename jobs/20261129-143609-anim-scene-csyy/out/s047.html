@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s047" data-section="PART 3 · MSSC · INTEREST AND TAX" data-series="POSB" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term">
+      <use href="piece:perforated-stamp-card" transform="translate(420 200) scale(1.2)"/>
+      <text x="960" y="470" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="700" fill="#fff">Eligible balance</text>
+      <text x="960" y="565" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#fde9a6">पात्र शेष राशि</text>
+      <g id="formula">
+        <rect id="formula-highlight" x="590" y="799" width="740" height="87" rx="16" fill="#fde9a6"/>
+        <text id="balance" x="645" y="860" font-family="Georgia, serif" font-size="52" font-weight="700" fill="#2b2622">balance</text>
+        <text id="interest" x="858" y="860" font-family="Georgia, sans-serif" font-size="52" font-weight="700" fill="#2b2622">+ <tspan font-family="Noto Sans Devanagari, sans-serif">जुड़ा ब्याज</tspan></text>
+        <text id="recovery" x="1152" y="860" font-family="Georgia, sans-serif" font-size="52" font-weight="700" fill="#2b2622">− <tspan font-family="Noto Sans Devanagari, sans-serif">वसूली</tspan></text>
+      </g>
+      <g id="balance-chip" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">
+        <rect id="chip-plate" x="354" y="937" width="1212" height="76" rx="20" fill="#f3ead6"/>
+        <text id="withdrawal-context" x="414" y="990">partial withdrawal के बाद:</text>
+        <text id="remaining-balance" x="982" y="990">बची रकम</text>
+        <text id="owed-interest" x="1181" y="990">+ उस पर देय ब्याज</text>
+      </g>
+    </g>
+    <g id="round">
+      <rect x="160" y="180" width="1600" height="820" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="264" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">Rounding · पूर्णांकन</text>
+      <path d="M220 290H1700" stroke="#ead9a8" stroke-width="3"/>
+      <g id="rule-one">
+        <rect x="220" y="310" width="1480" height="130" rx="16" fill="#fbf7ee"/>
+        <text x="280" y="394" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">50 पैसे या ज़्यादा</text>
+        <path d="M990 375h134m-17-16 17 16-17 16" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <rect id="examples-panel" x="220" y="660" width="1480" height="300" rx="18" fill="#f3ead6"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    shots:[[0,"#term"],[7.79,"#round"]],
+    on:[
+      [0,"fade","#chip-plate",{dur:0.16}],
+      [0,"fade","#withdrawal-context",{dur:0.30}],
+      [3.30,"fade","#remaining-balance",{dur:0.30}],
+      [5.50,"fade","#owed-interest",{dur:0.34}],
+      [10.23,"fade","#rule-one",{dur:0.34}]
+    ]
+  })
+  </script>
+</section>
