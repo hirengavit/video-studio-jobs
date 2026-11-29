@@ -47,7 +47,7 @@
       <text id="basic-minimum-value" x="1510" y="490" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="790" fill="#2b2622">नहीं</text>
      </g>
      <text id="basic-eligible-label" x="688" y="594" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">किसके लिए</text>
-     <text id="basic-eligible-adult" x="688" y="662" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">Government welfare scheme का registered वयस्क लाभार्थी</text>
+     <text id="basic-eligible-adult" x="688" y="662" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622" textLength="1055" lengthAdjust="spacingAndGlyphs"><tspan id="eligible-a">Government welfare scheme</tspan><tspan id="eligible-b"> का registered</tspan><tspan id="eligible-c"> वयस्क</tspan><tspan id="eligible-d"> लाभार्थी</tspan></text>
     </g>
    </g>
   </g>
@@ -62,14 +62,16 @@
    [6.14,'fade','#basic-minimum',{dur:.28}],
    [6.55,'highlight','#basic-minimum-value',{color:'#f2b705',opacity:.44,dur:.34}],
    [7.96,'fade','#basic-eligible-label',{dur:.26}],
-   [8.44,'words','#basic-eligible-adult',{gap:.40,dist:7}]
+
   ],
   update(t,section,$){
    const progress=(a,d)=>Math.max(0,Math.min(1,(t-a)/d));
    const p=progress(0,.30), h=progress(.50,.22), n=progress(.30,.20);
    for(const [i,v] of [['posa-old-rows',1-p],['pager-old',1-progress(0,.15)],['pager-new',progress(.15,.15)],['title-old',1-progress(0,.15)],['title-new',progress(.15,.15)],['posa-details-hi',1-progress(.50,.11)],['basic-title-hi',progress(.61,.11)],['basic-rows',n]]) {
-     for(const e of $('#'+i)) e.setAttribute('opacity',String(v));
+     for(const e of $('#'+i)) { e.setAttribute('opacity',String(v)); if(i==='posa-old-rows') e.style.display=p===1?'none':''; }
    }
+   for(const [i,at] of [['eligible-a',8.44],['eligible-b',9.88],['eligible-c',10.56],['eligible-d',11.24]])
+     for(const e of $('#'+i)) e.setAttribute('fill-opacity',String(progress(at,.18)));
   }
  })
  </script>
