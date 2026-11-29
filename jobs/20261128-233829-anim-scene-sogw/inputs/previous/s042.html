@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s042" data-in="cut" data-section="PART 2 · WHO CAN OPEN" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><pattern id="slate-hatch" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)"><path d="M0 0V22" stroke="#4b4f58" stroke-opacity=".16" stroke-width="2"/></pattern></defs>
+  <g id="mat">
+    <g id="closed-zone">
+      <path d="M1060 360H1720V585Q1720 605 1700 605H1080Q1060 605 1060 585Z" fill="#eeece6"/>
+      <path d="M1060 360H1720V585Q1720 605 1700 605H1080Q1060 605 1060 585Z" fill="url(#slate-hatch)"/>
+      <path d="M1060 360H1720" stroke="#4b4f58" stroke-width="5"/>
+    </g>
+    <path d="M200 360H400" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <path id="to-maturity" d="M400 360H1060" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="400" cy="360" r="13" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="4"/>
+    <text x="400" y="319" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">NRI बना</text>
+    <circle id="mat-dot" cx="1060" cy="360" r="16" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="5"/>
+    <text id="mat-en" x="1060" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="700" fill="#2b2622">Maturity</text>
+    <text id="mat-hi" x="1060" y="310" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">परिपक्वता</text>
+    <g id="stop-account" fill="#4b4f58">
+      <rect x="1115" y="383" width="548" height="68" rx="13" fill="#fbf7ee"/>
+      <circle cx="1152" cy="415" r="20" fill="none" stroke="#4b4f58" stroke-width="3"/>
+      <path d="m1145 408 14 14m0-14-14 14" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      <text x="1195" y="430" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">खाता नहीं चलता</text>
+    </g>
+    <g id="stop-interest" fill="#4b4f58">
+      <rect x="1115" y="463" width="548" height="68" rx="13" fill="#fbf7ee"/>
+      <circle cx="1152" cy="495" r="20" fill="none" stroke="#4b4f58" stroke-width="3"/>
+      <path d="m1145 488 14 14m0-14-14 14" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      <text x="1195" y="510" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">कोई ब्याज नहीं</text>
+    </g>
+    <g id="citizen-card">
+      <rect x="200" y="680" width="1520" height="300" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M255 816H1665" stroke="#ead9a8" stroke-width="3"/>
+      <text id="citizen-question" x="266" y="784" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Indian citizen ही न रहे?</text>
+      <text id="different" x="1654" y="784" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">तो बात अलग</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.50,'grow','#to-maturity',{axis:'x',origin:'left',spring:'fast'}],
+    [0.50,'fade','#mat-en',{dur:0.32}],
+    [0.80,'fade','#mat-dot',{dur:0.25}],
+    [0.99,'fade','#mat-hi',{dur:0.32}],
+    [1.70,'reveal','#closed-zone',{from:'left',dur:0.44}],
+    [1.78,'fade','#stop-account',{dur:0.32}],
+    [5.12,'fade','#stop-interest',{dur:0.34}],
+    [6.35,'slide','#citizen-card',{from:'down',dist:80,spring:'fast'}],
+    [6.45,'words','#citizen-question',{gap:0.075,dist:14,from:'down',spring:'fast'}],
+    [8.97,'fade','#different',{dur:0.28}],
+  ],
+}
+</script>
+</section>
