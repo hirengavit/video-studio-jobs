@@ -7,13 +7,13 @@
     <text x="338" y="471" fill="#2b2622" text-anchor="middle" font-family="Inter, sans-serif" font-weight="750" font-size="52">MSSC</text>
   </g>
   <g id="r4-list">
-    <rect x="580" y="180" width="1220" height="820" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect id="r4-shell" x="580" y="180" width="1220" height="324" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
     <path d="M600 182H1780Q1798 182 1798 200V306H582V200Q582 182 600 182Z" fill="#9e1b1b"/>
     <text x="635" y="260" fill="#fff" font-family="Inter, sans-serif" font-weight="750" font-size="66">MSSC</text>
     <text x="872" y="258" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="650" font-size="48">समय से पहले खाता बंद करना</text>
-    <rect x="620" y="335" width="1140" height="152" rx="14" fill="#f3ead6"/>
-    <rect x="620" y="510" width="1140" height="152" rx="14" fill="#f3ead6"/>
-    <rect x="620" y="685" width="1140" height="265" rx="14" fill="#f3ead6"/>
+    <rect id="r4-plate-1" x="620" y="335" width="1140" height="152" rx="14" fill="#f3ead6"/>
+    <rect id="r4-plate-2" x="620" y="510" width="1140" height="152" rx="14" fill="#f3ead6"/>
+    <rect id="r4-plate-3" x="620" y="685" width="1140" height="265" rx="14" fill="#f3ead6"/>
     <g fill="#2b2622" font-weight="650">
       <text id="r4-row-1" x="725" y="431" font-size="51" font-family="'Noto Sans Devanagari', Inter, sans-serif"><tspan font-family="Inter, sans-serif">Death </tspan>और<tspan font-family="Inter, sans-serif"> compassionate closure: 7.5%</tspan></text>
       <text id="r4-row-2" x="725" y="606" font-size="50" font-family="'Noto Sans Devanagari', Inter, sans-serif"><tspan font-family="Inter, sans-serif">compassionate: </tspan>लिखे कारणों वाला <tspan font-family="Inter, sans-serif">order</tspan></text>
@@ -36,13 +36,24 @@
   on:[
     [0, "fade", "#r4-row-1", {dur:0.30}],
     [3.50, "draw", "#r4-tick-1", {dur:0.27}],
+    [4.42, "fade", "#r4-plate-2", {dur:0.30}],
     [4.42, "fade", "#r4-row-2", {dur:0.30}],
     [7.28, "draw", "#r4-tick-2", {dur:0.27}],
+    [8.36, "fade", "#r4-plate-3", {dur:0.30}],
     [8.36, "fade", "#r4-row-3", {dur:0.30}],
     [14.50, "fade", "#r4-rate-band", {dur:0.25}],
     [14.50, "color", "#r4-rate", {dur:0.25,to:"#8a5d00"}],
     [16.20, "draw", "#r4-tick-3", {dur:0.27}],
   ],
+  update(t, section, $) {
+    const rise = start => {
+      const a = Math.max(0, Math.min(1, (t-start)/0.20));
+      return 1 - (1-a)*(1-a);
+    };
+    for (const el of $("#r4-shell")) {
+      el.setAttribute("height", 324 + 175*rise(4.42) + 321*rise(8.36));
+    }
+  },
 }
 </script>
 </section>
