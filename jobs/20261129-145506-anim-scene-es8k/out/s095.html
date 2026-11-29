@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s095" data-in="cut" data-section="PART 5 · MSSC · PREMATURE CLOSURE" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="relax">
+    <g id="relax-stamp"><g id="stamp-scale">
+      <use href="piece:perforated-stamp-card" transform="translate(330 218) scale(1.4)"/>
+      <text id="relax-title" x="960" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="700" fill="#fff">Power to relax</text>
+      <text id="relax-hindi" x="960" y="620" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fde9a6">ढील देने की शक्ति</text>
+    </g></g>
+    <text id="relax-condition" x="960" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="650" fill="#2b2622">नियम से बहुत परेशानी हो, तो</text>
+    <g id="central-government">
+      <use href="piece:icon-govt-building" transform="translate(285 592) scale(0.9)"/>
+      <rect x="172" y="835" width="496" height="85" rx="13" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="420" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">Central Government</text>
+    </g>
+    <g id="written-order">
+      <rect x="760" y="780" width="480" height="140" rx="21" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="788" y="813" width="8" height="74" rx="4" fill="#f2b705"/>
+      <text x="1020" y="865" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">लिखे कारणों वाला <tspan font-family="Inter,sans-serif">order</tspan></text>
+    </g>
+    <g id="within-act">
+      <rect x="1300" y="780" width="480" height="140" rx="21" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1328" y="813" width="8" height="74" rx="4" fill="#f2b705"/>
+      <text x="1540" y="865" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622"><tspan font-family="Inter,sans-serif">Act</tspan> के दायरे में</text>
+    </g>
+    <text id="para-source" x="1270" y="990" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">para 11</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [1.80,"fade","#relax-condition",{dur:0.28}],
+    [3.60,"pop","#central-government",{from:0.88}],
+    [6.72,"pop","#written-order",{from:0.90}],
+    [9.12,"pop","#within-act",{from:0.90}],
+    [9.44,"fade","#para-source",{dur:0.28}]
+  ],
+  update(t,section,$) {
+    // Ease the full 160 px lift over 0.8 s while staying clear of the fixed header.
+    // At rest the piece is 1.0×; tune the title sizes so their rendered sizes stay ≥56/40.
+    const p = Math.max(0, Math.min(1, t / 0.8));
+    const k = p * p * (3 - 2 * p);
+    const scale = 1 - (1 - 1 / 1.4) * k;
+    $("#stamp-scale")[0].setAttribute("transform", "translate(960 " + (560 - 160 * k) + ") scale(" + scale + ") translate(-960 -560)");
+    $("#relax-title")[0].setAttribute("font-size", 76 + 4 * k);
+    $("#relax-hindi")[0].setAttribute("font-size", 52 + 5 * k);
+  }
+}
+</script>
+</section>
