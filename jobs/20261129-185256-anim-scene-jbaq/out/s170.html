@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s170" data-in="cut" data-section="RECAP · PARTS 5–7" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <use id="recap-envelope" href="piece:recap-envelope" transform="translate(210 170)"/>
+ <text x="960" y="230" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">RECAP · दोहराव</text>
+ <text x="960" y="295" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Parts 5–7</text>
+ <text id="recap-three" x="960" y="382" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="800" fill="#ffffff">3</text>
+ <path id="recap-rules" d="M330 527h1260M330 717h1260M330 907h1260" stroke="#ead9a8" stroke-width="2" fill="none"/>
+ <g id="row-one">
+  <text id="tds" x="330" y="423" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">TDS threshold</text>
+  <text id="tds-hi" x="330" y="475" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">TDS की सीमा</text>
+ </g>
+ <g id="tds-fact">
+  <rect x="950" y="425" width="685" height="86" rx="24" fill="#fde9a6"/>
+  <text x="978" y="483" font-family="Inter,sans-serif" font-size="43" font-weight="760" fill="#2b2622">60+ ₹1,00,000</text>
+  <text id="tds-others" x="1304" y="483" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="740" fill="#2b2622">· बाकी ₹50,000</text>
+ </g>
+ <g id="tds-tick" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1670" cy="468" r="24" stroke-width="3"/>
+  <path d="m1659 468 8 9 15-18" stroke-width="6"/>
+ </g>
+ <g id="row-two">
+  <text id="interest" x="330" y="613" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Interest</text>
+  <text id="interest-hi" x="330" y="665" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">ब्याज</text>
+ </g>
+ <g id="taxable-fact">
+  <rect x="950" y="615" width="685" height="86" rx="24" fill="#fde9a6"/>
+  <text x="978" y="672" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="750" fill="#2b2622">TDS कटे या न कटे — taxable</text>
+ </g>
+ <g id="taxable-tick" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1670" cy="658" r="24" stroke-width="3"/>
+  <path d="m1659 658 8 9 15-18" stroke-width="6"/>
+ </g>
+ <g id="row-three">
+  <text id="commission" x="330" y="803" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Agent commission</text>
+  <text id="commission-hi" x="330" y="855" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="650" fill="#6f6a63">एजेंट कमीशन</text>
+ </g>
+ <g id="commission-fact">
+  <rect x="950" y="768" width="685" height="76" rx="24" fill="#fde9a6"/>
+  <text x="978" y="821" font-family="Inter,sans-serif" font-size="54" font-weight="790" fill="#2b2622">2%</text>
+  <text id="commission-limit" x="1114" y="819" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">· सीमा ₹20,000</text>
+ </g>
+ <text id="separate-orders" x="978" y="890" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="670" fill="#6f6a63">दो अलग orders</text>
+ <g id="commission-tick" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="1670" cy="806" r="24" stroke-width="3"/>
+  <path d="m1659 806 8 9 15-18" stroke-width="6"/>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [.60,'slide','#taxable-fact',{from:'right',dist:70,spring:'fast'}],
+  [1.90,'draw','#taxable-tick',{dur:.31}],
+  [2.32,'words','#commission',{gap:.17,dist:8}],
+  [2.82,'fade','#commission-hi',{dur:.24}],
+  [3.14,'slide','#commission-fact',{from:'right',dist:70,spring:'fast'}],
+  [6.50,'fade','#commission-limit',{dur:.25}],
+  [7.36,'fade','#separate-orders',{dur:.23}],
+  [8.64,'draw','#commission-tick',{dur:.29}],
+ ],
+ update(t,section,$){
+  for(const el of $('#flap')) el.setAttribute('transform','scale(1 .74)');
+  for(const el of $('#seal')) el.setAttribute('transform','translate(0 -70)');
+  for(const n of ['row-1','row-2','row-3','row-4']) for(const el of $('#'+n)) el.setAttribute('visibility','hidden');
+ }
+})
+</script>
+</section>
