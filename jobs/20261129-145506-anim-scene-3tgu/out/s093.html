@@ -54,7 +54,7 @@
 {
  on:[
   [2.06,'fade','#holder-fee-note',{dur:.28}],
-  [4.94,'strike','#holder-fee-words',{color:'#4b4f58',width:6,dur:.29,dim:.84}],
+  [4.94,'strike','#holder-fee-words',{color:'#4b4f58',width:4,dur:.29,dim:.90}],
   [6.98,'out','#agency-focus-3',{dur:.28,scale:false}],
   [6.98,'fade','#agency-focus-1, #agency-focus-2',{dur:.28}],
   [8.72,'fade','#deposit-window-note',{dur:.30}]
@@ -82,7 +82,9 @@
      row.querySelectorAll('text').forEach(label=>label.setAttribute('transform',`translate(0 ${shift})`));
    });
    $('#charges-dividers')[0].setAttribute('d',`M640 430V${938-40*f}M122 ${y[1]}H1798M122 ${y[2]}H1798`);
-   $('#charges-source')[0].setAttribute('y',980-60*f);
+   const [source]=$('#charges-source');
+   source.setAttribute('x',960+738*f);
+   source.setAttribute('y',980-104*f);
  }
 }
 </script>
