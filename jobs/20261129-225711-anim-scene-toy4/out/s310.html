@@ -52,7 +52,11 @@
    [7.12,'words','#shift-title',{gap:.40,dist:6}],
    [8.92,'highlight','#shift-title',{words:'जगह',color:'#f2b705',opacity:.43,pad:4}],
    [9.66,'words','#shift-no-new-tax',{gap:.53,dist:6}]
-  ]
+  ],
+  update(t,section,$){
+   const u=Math.max(0,Math.min(1,(t-.14)/.34)),p=u*u*(3-2*u),z=1-.12*p;
+   for(const el of $("#reverse-label")) el.setAttribute("transform","translate("+(950*(1-z))+" 0) scale("+z+" 1)");
+  }
  })
  </script>
 </section>
