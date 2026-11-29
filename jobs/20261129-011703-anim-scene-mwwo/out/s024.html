@@ -31,12 +31,7 @@
           <rect x="1020" y="600" width="740" height="90" rx="45" fill="#2e7d4f"/>
           <circle cx="1074" cy="645" r="23" fill="#21623c"/>
           <path d="m1062 645 8 8 16-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <text id="answer-nsc" x="1131" y="660" fill="#fff" font-family="Inter, sans-serif" font-size="40" font-weight="740">NSC,</text>
-          <text id="answer-kvp" x="1240" y="660" fill="#fff" font-family="Inter, sans-serif" font-size="40" font-weight="740">KVP:</text>
-          <text id="answer-no" x="1358" y="660" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">कोई</text>
-          <text id="answer-upper" x="1432" y="660" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">ऊपरी</text>
-          <text id="answer-limit" x="1531" y="660" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">सीमा</text>
-          <text id="answer-final" x="1640" y="660" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">नहीं</text>
+          <text id="answer-copy" x="1132" y="660" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">NSC, KVP: कोई ऊपरी सीमा नहीं</text>
         </g>
       </g>
       <g id="option-strip">
@@ -64,13 +59,8 @@
   {
     on:[
       [0,'pop','#answer-pill',{spring:'soft'}],
-      [.20,'fade','#answer-nsc',{dur:.22}],
-      [.50,'fade','#answer-kvp',{dur:.22}],
-      [.80,'fade','#answer-no',{dur:.22}],
-      [1.10,'fade','#answer-upper',{dur:.22}],
-      [1.40,'fade','#answer-limit',{dur:.22}],
-      [1.70,'fade','#answer-final',{dur:.22}],
-      [2.78,'underline','#answer-upper',{color:'#fff',width:4,dur:.33}]
+      [.20,'words','#answer-copy',{gap:.30,dist:5,from:'down',spring:'soft'}],
+      [2.78,'underline','#answer-copy',{words:'ऊपरी',color:'#fff',width:4,dur:.33}]
     ]
   }
   </script>
