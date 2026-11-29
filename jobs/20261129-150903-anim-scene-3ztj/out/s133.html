@@ -22,13 +22,13 @@
 <g id="note-unclaimed">
 <rect x="200" y="840" width="744" height="120" rx="19" fill="#fff" stroke="#d5d2cc" stroke-width="3"/>
 <text id="note-unclaimed-text" opacity=".78" x="542" y="913" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-size="40" font-weight="675" fill="#4b4f58">न निकाला ब्याज: उस पर अलग ब्याज</text>
-<path d="M253 901H831" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+<path d="M254 900Q542 904 830 899" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
 <path id="note-unclaimed-cross" d="M889 888L913 912 M913 888L889 912" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
 </g>
 <g id="note-after-23">
 <rect x="976" y="840" width="744" height="120" rx="19" fill="#fff" stroke="#d5d2cc" stroke-width="3"/>
 <text id="note-after-23-text" opacity=".78" x="1318" y="913" text-anchor="middle" font-family="Inter, Noto Sans Devanagari" font-size="40" font-weight="675" fill="#4b4f58">23 के बाद scheme ब्याज</text>
-<path d="M1101 901H1535" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+<path d="M1103 900Q1318 904 1533 899" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
 <path id="note-after-23-cross" d="M1665 888L1689 912 M1689 888L1665 912" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
 </g>
   <text id="eligible-balance" x="1632" y="620" text-anchor="end" font-family="Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">eligible balance</text>
@@ -53,7 +53,16 @@
   [5.72,"fade","#main-benefit-label",{dur:0.28}],
   [6.86,"pulse","#pin-23",{amount:0.25}],
   [8.72,"pop","#maturity-value",{spring:"soft",from:0.88}]
- ]
+ ],
+ update(t, section, $) {
+   const pin = $('#pin-23')[0];
+   if (!pin) return;
+   const dt = t-6.86;
+   const scaleAt = d => dt>0 && dt<d ? 1+.25*Math.sin(Math.PI*dt/d) : 1;
+   const correction = scaleAt(.50)/scaleAt(.60);
+   pin.setAttribute('r',9*correction);
+   pin.setAttribute('stroke-width',3*correction);
+ }
 }
 </script>
 </section>
