@@ -30,7 +30,7 @@
 </g>
 <text id="ho" x="1210" y="697" font-size="56" font-weight="790">HO</text>
 <path id="route" d="M1340 560H1474M1450 543L1474 560 1450 577" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-<g id="traveller"><use href="piece:passbook" transform="translate(1312 415) scale(.29)"/></g>
+<g id="traveller"><g id="journey"><use href="piece:passbook" transform="translate(1312 415) scale(.29)"/></g></g>
 <text id="original" x="1610" y="697" font-size="48" font-weight="790">original office</text>
 <text id="original-hi" x="1610" y="753" font-size="44" fill="#6f6a63" font-weight="580">मूल office</text>
 <g id="back">
@@ -60,9 +60,9 @@
   ],
   update(t, section, $) {
     const phase=(a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
-    $("#alternate-day").setAttribute("opacity",phase(3.28,3.53));
+    $("#alternate-day").forEach(el=>el.setAttribute("opacity",phase(3.28,3.53)));
     const p=phase(7.37,8.18);
-    $("#traveller").querySelector("use").setAttribute("transform","translate("+(1312+122*p)+" 415) scale(.29)");
+    $("#journey").forEach(el=>el.setAttribute("transform","translate("+(122*p)+" 0)"));
   }
 })
 </script>
