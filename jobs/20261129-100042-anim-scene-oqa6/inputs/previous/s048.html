@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s048" data-section="PART 3 · MSSC · INTEREST AND TAX" data-series="POSB" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="round">
+      <rect x="160" y="180" width="1600" height="820" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="264" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">Rounding · पूर्णांकन</text>
+      <path d="M220 290H1700" stroke="#ead9a8" stroke-width="3"/>
+      <g id="rule-one">
+        <rect x="220" y="310" width="1480" height="130" rx="16" fill="#fbf7ee"/>
+        <text x="280" y="394" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">50 पैसे या ज़्यादा</text>
+        <path d="M990 375h134m-17-16 17 16-17 16" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="round-one-rupee" x="1198" y="394" font-family="Inter,sans-serif" font-size="60" font-weight="800" fill="#2e7d4f">₹1</text>
+      </g>
+      <g id="rule-two">
+        <rect x="220" y="470" width="1480" height="130" rx="16" fill="#fbf7ee"/>
+        <text x="280" y="554" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">50 पैसे से कम</text>
+        <path d="M990 535h134m-17-16 17 16-17 16" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="rule-two-result" x="1198" y="554" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#6f6a63">छोड़ दें</text>
+      </g>
+      <rect id="examples-panel" x="220" y="660" width="1480" height="300" rx="18" fill="#f3ead6"/>
+      <g id="example-one">
+        <text id="example-one-input" x="380" y="763" font-family="Georgia,serif" font-size="60" fill="#2b2622">₹11,602.50</text>
+        <path id="example-one-arrow" d="M985 742h140m-19-16 19 16-19 16" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="example-one-output" x="1198" y="763" font-family="Georgia,serif" font-size="60" font-weight="700" fill="#2b2622">₹11,603</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    on:[
+      [0.60,"pop","#round-one-rupee",{spring:"soft",from:0.92}],
+      [2.48,"fade","#rule-two",{dur:0.35}],
+      [4.36,"fade","#rule-two-result",{dur:0.32}],
+      [6.58,"fade","#example-one-input",{dur:0.30}],
+      [6.67,"highlight","#example-one-input",{words:".50",color:"#f2b705",opacity:0.45,dur:0.40,pad:3}],
+      [9.02,"draw","#example-one-arrow",{dur:0.45}],
+      [11.44,"pop","#example-one-output",{spring:"soft",from:0.93}]
+    ]
+  })
+  </script>
+</section>
