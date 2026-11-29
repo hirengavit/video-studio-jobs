@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s070" data-in="cut" data-section="PART 4 · MSSC · PARTIAL WITHDRAWAL" data-series="POSB">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <style>
+    .trap-monitor rect[x="50"][width="300"] { x:-30px; width:460px }
+    .trap-monitor rect[x="68"][width="264"] { x:-12px; width:424px }
+  </style>
+  <g id="screen">
+    <g id="trap-pill">
+      <rect x="731" y="158" width="168" height="66" rx="33" fill="#9e1b1b"/>
+      <text x="815" y="204" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#ffffff">TRAP</text>
+    </g>
+    <text x="922" y="205" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Finacle में</text>
+    <g class="trap-monitor"><use href="piece:system-screen-icon" transform="translate(440 80) scale(2.6)"/></g>
+    <path d="M644 511H1476" stroke="#ead9a8" stroke-width="2"/>
+    <text x="649" y="449" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Principal</text>
+    <text x="649" y="595" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Final payment</text>
+    <rect x="1020" y="392" width="456" height="86" rx="12" fill="#ffffff" stroke="#b4a78b" stroke-width="3"/>
+    <rect x="1020" y="538" width="456" height="86" rx="12" fill="#ffffff" stroke="#b4a78b" stroke-width="3"/>
+    <g id="field-tint" fill="#e5e6e7" stroke="#4b4f58" stroke-width="3">
+      <rect x="1020" y="392" width="456" height="86" rx="12"/>
+      <rect x="1020" y="538" width="456" height="86" rx="12"/>
+    </g>
+    <text id="principal-value" x="1044" y="450" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">₹86,171</text>
+    <text id="payment-value" x="1044" y="596" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">₹86,171 + ब्याज</text>
+    <text id="trap-explainer" x="960" y="1010" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">आपस में मिल जाते हैं</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  on: [
+    [0.00, "stamp", "#trap-pill"],
+    [2.22, "type", "#principal-value", {cps:14}],
+    [7.42, "fade", "#payment-value", {dur:0.32}],
+    [9.58, "fade", "#field-tint", {dur:0.30}],
+    [9.58, "fade", "#trap-explainer", {dur:0.32}],
+    [11.10, "strike", "#principal-value", {color:"#4b4f58",width:6,dur:0.30,dim:0.65}]
+  ]
+})
+</script>
+</section>
