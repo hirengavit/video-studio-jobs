@@ -59,14 +59,15 @@
     <text x="1520" y="808" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="770" fill="#2b2622">कौन सा लेनदेन?</text>
    </g>
   </g>
+  <defs><clipPath id="round-only-s021"><rect x="0" y="0" width="288" height="400"/></clipPath></defs>
   <g id="date-compare">
     <g id="effective-ring">
-      <use href="piece:round-postmark" transform="translate(1438.846 239.231) scale(1.153846)"/>
+      <g transform="translate(1438.846 239.231) scale(1.153846)"><g clip-path="url(#round-only-s021)"><use href="piece:round-postmark"/></g></g>
       <text x="1620" y="494" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="78" font-weight="850" fill="#9e1b1b">लागू</text>
     </g>
     <text id="effective-label" x="1620" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">प्रभावी तिथि</text>
     <g id="issue-ring">
-      <use href="piece:round-postmark" transform="translate(898.846 239.231) scale(1.153846)"/>
+      <g transform="translate(898.846 239.231) scale(1.153846)"><g clip-path="url(#round-only-s021)"><use href="piece:round-postmark"/></g></g>
       <text x="1080" y="494" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="78" font-weight="850" fill="#9e1b1b">जारी</text>
     </g>
     <text id="issue-label" x="1080" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">जारी होने की तारीख</text>
@@ -95,7 +96,7 @@
     [1.01,'slide','#step3',{from:'left',dist:25}],
     [1.01,'out','#paragraph-detail',{dur:.16,scale:false}],
     [1.01,'out','#step2Highlight',{dur:.22,scale:false}],
-    [1.01,'stamp','#effective-ring',{from:1.12,rot:-4}],
+    [1.17,'stamp','#effective-ring',{from:1.12,rot:-4}],
     [1.51,'fade','#effective-hindi',{dur:.26}],
     [1.51,'fade','#effective-label',{dur:.26}],
     [2.81,'stamp','#issue-ring',{from:1.12,rot:-4}],
@@ -103,19 +104,12 @@
     [4.53,'pop','#not-equal',{from:.91}],
     [4.97,'fade','#different-date',{dur:.25}],
     [6.16,'out','#rows-1-to-3',{dur:.18,scale:false}],
-    [6.16,'pop','#completed',{from:.95}],
-    [6.33,'slide','#step4',{from:'left',dist:25}],
+    [6.34,'pop','#completed',{from:.95}],
+    [6.34,'slide','#step4',{from:'left',dist:25}],
     [8.36,'out','#date-compare',{dur:.17,scale:false}],
-    [8.36,'draw','#doc-a',{dur:.43}],
-    [8.46,'draw','#doc-b',{dur:.43}],
+    [8.53,'draw','#doc-a',{dur:.43}],
+    [8.59,'draw','#doc-b',{dur:.43}],
   ],
-  update(t,section,$){
-    for(const id of ['effective-ring','issue-ring']){
-      const g=section.querySelector('#'+id);
-      if(g) for(const lines of g.querySelectorAll('[id$="cancel-lines"]')) lines.style.display='none';
-    }
-  }
 })
 </script>
 </section>
-
