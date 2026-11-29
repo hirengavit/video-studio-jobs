@@ -33,8 +33,7 @@
      <text id="basic-eligible-minor" x="688" y="722" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">या guardian के ज़रिए registered minor</text>
      <g id="basic-one-per">
       <rect id="basic-one-band" x="657" y="760" width="1126" height="100" rx="17" fill="#fde9a6" fill-opacity=".57"/>
-      <text id="basic-beneficiary" x="688" y="829" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">हर लाभार्थी का</text>
-      <text id="basic-account-term" x="1040" y="829" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#2b2622">खाता</text>
+      <text id="basic-beneficiary" x="688" y="829" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">हर लाभार्थी का<tspan id="basic-account-term" font-weight="760" fill-opacity="0"> खाता</tspan></text>
       <text id="basic-only-one" x="1510" y="836" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="850" fill="#9e1b1b">सिर्फ 1</text>
      </g>
     </g>
@@ -49,10 +48,13 @@
    [.24,'words','#basic-eligible-minor',{gap:.51,dist:7,spring:'fast'}],
    [5.52,'fade','#basic-beneficiary',{dur:.24}],
    [5.52,'fade','#basic-one-band',{dur:.25}],
-   [7.36,'fade','#basic-account-term',{dur:.23}],
    [8.58,'pop','#basic-only-one',{from:.92}],
    [8.94,'pulse','#basic-only-one',{amount:.08}],
-  ]
+  ],
+  update(t,section,$){
+   const a=Math.max(0,Math.min(1,(t-7.36)/.23));
+   for(const e of $("#basic-account-term")) e.setAttribute("fill-opacity",String(a));
+  }
  })
  </script>
 </section>
