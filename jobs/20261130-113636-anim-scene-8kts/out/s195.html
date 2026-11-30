@@ -2,7 +2,7 @@
 <svg viewBox="0 0 1920 1080" font-family="Inter,sans-serif">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <g id="steps">
- <text x="100" y="200" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="850" fill="#9e1b1b">Proposal की जाँच · 6 कदम</text>
+ <text id="steps-title" x="100" y="200" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="850" fill="#9e1b1b">Proposal की जाँच · 6 कदम</text>
  <g id="row1" class="step-row">
   <rect id="row1-bg" x="100" y="250" width="820" height="85" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
   <circle cx="145" cy="292" r="26" fill="#9e1b1b"/>
@@ -39,7 +39,7 @@
   <rect id="row6-bg" x="1000" y="440" width="820" height="85" rx="20" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
   <circle cx="1045" cy="482" r="26" fill="#9e1b1b"/>
   <text x="1045" y="495" text-anchor="middle" font-size="34" font-weight="850" fill="#fff">6</text>
-  <text x="1089" y="496" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="720" fill="#2b2622">Receipt, LI-7(a) number, proposal आगे भेजें</text>
+  <text id="row6-label" x="1089" y="496" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="720" fill="#2b2622">Receipt, LI-7(a) number, proposal आगे भेजें</text>
  </g>
  <path id="tick-row2" d="M854 385l12 12 25-27" fill="none" stroke="#2d704b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
  <path id="tick-row3" d="M854 480l12 12 25-27" fill="none" stroke="#2d704b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
@@ -62,6 +62,7 @@
   <text id="in-form" x="160" y="833" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="740" fill="#2b2622">Proposal form में</text>
   <text id="li7-note" x="1115" y="841" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="680" fill="#6f6a63">(जहाँ लागू हो)</text>
   <path id="li7-field" d="M574 792H1062Q1082 792 1082 812V850Q1082 870 1062 870H574Q554 870 554 850V812Q554 792 574 792Z" fill="#fff" stroke="#9e1b1b" stroke-width="4" stroke-linejoin="round"/>
+  <rect id="li7-marker" x="578" y="804" width="138" height="53" rx="4" fill="#f2b705" opacity=".40"/>
   <text id="li7-label" x="582" y="845" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#2b2622">LI-7(a) receipt number</text>
   <g id="chip-proposal"><rect x="160" y="900" width="370" height="70" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="345" y="948" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="780" fill="#2b2622">पूरा proposal</text></g>
   <path id="send-arrow" d="M559 935H697m-21-19 21 19-21 19" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
@@ -77,13 +78,18 @@
   [.78,'fade','#li7-note',{dur:.24}],
   [1.48,'draw','#li7-field',{dur:.46}],
   [1.48,'type','#li7-label',{cps:25}],
-  [4.78,'highlight','#li7-label',{words:'LI-7(a)',color:'#f2b705',opacity:.40,pad:4,dur:.37}],
+  [4.78,'reveal','#li7-marker',{dir:'right',dur:.37}],
   [6.50,'pop','#chip-proposal',{spring:'snap'}],
   [7.20,'draw','#send-arrow',{dur:.38}],
   [7.20,'fade','#chip-check',{dur:.30}],
   [10.10,'draw','#tick-row6',{dur:.36}],
   [10.10,'pulse','#steps-title',{amount:.05}],
- ]
+ ],
+ update(t,section,$){
+  const phase=Math.max(0,Math.min(1,(t-9.70)/.39));
+  const sx=1-.12*phase*phase*(3-2*phase);
+  for(const n of $('#row6-label')) n.setAttribute('transform','translate(1089 0) scale('+sx+' 1) translate(-1089 0)');
+ }
 }
 </script>
 </section>
