@@ -35,6 +35,7 @@
   <g id="another-account-row">
    <rect x="728" y="740" width="1044" height="200" rx="17" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
    <text id="another-account" x="763" y="858" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="830" fill="#2b2622">दूसरा खाता:</text>
+   <rect id="account-gap-marker" x="1260" y="802" width="172" height="75" rx="4" fill="#f2b705" fill-opacity=".44"/>
    <text id="account-gap" x="1100" y="858" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622">पहले से 3 महीने का अंतर</text>
   </g>
  </g>
@@ -49,7 +50,7 @@
   [5.88,'fade','#another-account-row',{dur:.24}],
   [5.88,'words','#another-account',{gap:.54,dist:6}],
   [8.06,'words','#account-gap',{gap:.37,dist:6}],
-  [8.88,'highlight','#account-gap',{words:'3 महीने',color:'#f2b705',opacity:.44,pad:6,dur:.37}]
+  [8.88,'reveal','#account-gap-marker',{from:'left',dur:.37}]
  ],
  update(t,section,$){
   const f=(s)=>Math.max(0,Math.min(1,(t-s)/.24));
