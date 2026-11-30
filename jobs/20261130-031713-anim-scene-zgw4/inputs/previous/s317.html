@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s317" data-duration="12.80" data-in="cut" data-section="PART 13 · ACCOUNTING AT CPRC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="DDO return sources and no manual posting in APT or CSI-SAP">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="ddo">
+   <text id="ddo-title" x="960" y="210" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="60" font-weight="830" fill="#9e1b1b">DDO का return</text>
+   <g id="ddo-row-a">
+    <rect id="ddo-row-a-frame" x="120" y="260" width="1680" height="260" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="ddo-dtr">
+     <rect x="160" y="330" width="460" height="90" rx="18" fill="#f3ead6"/>
+     <text x="390" y="395" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">DTR</text>
+    </g>
+    <g id="ddo-cash-book">
+     <rect x="660" y="330" width="500" height="90" rx="18" fill="#f3ead6"/>
+     <text x="910" y="395" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Cash Book</text>
+    </g>
+    <g id="ddo-cash-account">
+     <rect x="1200" y="330" width="560" height="90" rx="18" fill="#f3ead6"/>
+     <text x="1480" y="395" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Cash Account</text>
+    </g>
+    <text id="ddo-return-gist" x="160" y="480" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">में दिखी रकम के हिसाब से</text>
+    <path id="ddo-source-tick" d="M1695 475 L1712 490 L1742 459" fill="none" stroke="#356454" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+   <g id="ddo-row-b">
+    <rect id="ddo-row-b-frame" x="120" y="560" width="1680" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="ddo-finacle" transform="translate(160 571) scale(.32)">
+     <use href="piece:finacle-screen"/>
+     <text x="100" y="114" font-family="Inter,sans-serif" font-size="61" font-weight="820" fill="#2b2622">TDS report</text>
+    </g>
+    <text id="ddo-finacle-copy" x="520" y="679" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="770" fill="#2b2622">सिर्फ Finacle की TDS report से</text>
+    <path id="ddo-finacle-cross" d="M1695 642 L1733 680 M1733 642 L1695 680" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   </g>
+   <g id="ddo-row-c">
+    <rect id="ddo-row-c-frame" x="120" y="800" width="1680" height="190" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="ddo-apt" x="160" y="879" font-family="Inter,sans-serif" font-size="56" font-weight="830" fill="#2b2622">APT</text>
+    <text id="ddo-csi" x="294" y="879" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="830" fill="#2b2622">/ CSI-SAP में</text>
+    <text id="ddo-manual-copy" x="160" y="947" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="770" fill="#2b2622">POSB लेनदेन हाथ से post</text>
+    <path id="ddo-manual-cross" d="M1474 877 L1513 916 M1513 877 L1474 916" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    <text id="ddo-manual-no" x="1556" y="918" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="830" fill="#4b4f58">नहीं</text>
+   </g>
+  </g>
+  </svg>
+<script type="text/scene">
+({
+ dur:12.80,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'draw','#ddo-source-tick',{dur:.54}],
+  [2.06,'fade','#ddo-row-b-frame',{dur:.22}],
+  [2.18,'pop','#ddo-finacle',{from:.94,spring:'fast'}],
+  [2.13,'words','#ddo-finacle-copy',{gap:.42,dist:6}],
+  [4.88,'strike','#ddo-finacle-copy',{color:'#4b4f58',width:5,dim:.52}],
+  [4.88,'draw','#ddo-finacle-cross',{dur:.37}],
+  [5.70,'fade','#ddo-row-c-frame',{dur:.22}],
+  [6.04,'pop','#ddo-apt',{from:.94,spring:'fast'}],
+  [8.02,'pop','#ddo-csi',{from:.94,spring:'fast'}],
+  [8.78,'words','#ddo-manual-copy',{gap:.69,dist:6}],
+  [12.24,'draw','#ddo-manual-cross',{dur:.20}],
+  [12.24,'pop','#ddo-manual-no',{from:.90,spring:'fast'}]
+ ]
+})
+</script>
+</section>
