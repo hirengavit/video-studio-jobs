@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s129" data-in="cut" data-section="PART 8 · SUM ASSURED LIMITS" data-series="INSURANCE">
+ <svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="example">
+   <text x="100" y="197" fill="#9e1b1b" style="font:800 52px Inter,'Noto Sans Devanagari',sans-serif">Example · उदाहरण</text>
+   <use href="piece:policy-shield-icon" transform="translate(78 329) scale(.3)"/>
+   <rect id="track" x="200" y="340" width="1200" height="100" rx="17" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <path d="M200 325v12m240-12v12m240-12v12m240-12v12m240-12v12m240-12v12" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+   <text x="200" y="311" text-anchor="middle" fill="#6f6a63" style="font:650 36px Inter,sans-serif">₹0</text>
+   <rect id="bar-a" x="200" y="340" width="720" height="100" rx="11" fill="#9e1b1b"/>
+   <rect id="bar-b" x="920" y="340" width="600" height="100" rx="11" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+   <text id="existing" x="560" y="405" text-anchor="middle" fill="#fff" style="font:780 44px Inter,'Noto Sans Devanagari',sans-serif">₹30 लाख · पहले से</text>
+   <g id="proposal-label">
+    <text x="946" y="404" fill="#2b2622" style="font:760 38px Inter,'Noto Sans Devanagari',sans-serif">₹25 लाख ·</text>
+    <rect id="proposal-mark" x="1135" y="358" width="247" height="60" rx="5" fill="#f2b705" opacity=".44"/>
+    <text x="1143" y="404" fill="#2b2622" style="font:760 38px Inter,'Noto Sans Devanagari',sans-serif">नया proposal</text>
+   </g>
+   <path id="limit" d="M1400 270v310" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round"/>
+   <text id="limit-label" x="1400" y="249" text-anchor="middle" fill="#9e1b1b" style="font:780 40px 'Noto Sans Devanagari',Inter,sans-serif">कुल सीमा ₹50 लाख</text>
+   <text id="sum55" x="1555" y="405" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="54" font-weight="820" fill="#2b2622">= ₹55 लाख</text>
+   <path id="over-cross" d="M1793 447l23 23m0-23-23 23" stroke="#4b4f58" stroke-width="6" fill="none" stroke-linecap="round"/>
+   <text id="conditions-note" x="200" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">बाकी शर्तें अलग रखें</text>
+   <path id="remaining-bracket" d="M920 470v18q0 9 9 9h462q9 0 9-9v-18" stroke="#2e7d4f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+   <text id="remaining20" x="1160" y="549" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="52" font-weight="815" fill="#2e7d4f">बचा ₹20 लाख</text>
+  </g>
+ </svg>
+ 
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+   [.70,'pop','#sum55',{from:.94,spring:'fast'}],
+   [2.56,'pulse','#limit',{amount:.06}],
+   [2.56,'highlight','#limit-label',{words:'₹50 लाख',color:'#f2b705',opacity:.44,dur:.42,pad:5}],
+   [4.62,'strike','#sum55',{color:'#4b4f58',width:6,dur:.36,dim:.7}],
+   [4.62,'draw','#over-cross',{dur:.34}],
+   [5.52,'fade','#conditions-note',{dur:.34}],
+   [10.84,'draw','#remaining-bracket',{dur:.4}],
+   [11.36,'pop','#remaining20',{from:.94,spring:'fast'}]
+ ]
+}
+</script>
+</section>
