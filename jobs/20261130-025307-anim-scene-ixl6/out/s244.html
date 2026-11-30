@@ -4,9 +4,9 @@
  <g id="problems">
   <g id="restriction-strip">
    <rect x="120" y="170" width="1680" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
-   <rect x="150" y="202" width="240" height="96" rx="18" fill="#f3ead6"/>
-   <text x="270" y="240" text-anchor="middle" font-size="36" font-weight="700" fill="#2b2622">staff</text>
-   <text x="270" y="279" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="34" font-weight="650" fill="#6f6a63">कर्मचारी</text>
+   <rect x="150" y="200" width="180" height="100" rx="18" fill="#f3ead6"/>
+   <text x="240" y="240" text-anchor="middle" font-size="34" font-weight="700" fill="#2b2622">staff</text>
+   <text x="240" y="280" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="32" font-weight="650" fill="#6f6a63">कर्मचारी</text>
    <text id="unauthorised" opacity=".54" x="455" y="270" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622">बिना अधिकार balance बदलना</text>
    <path d="M449 260 Q620 259 795 261 T1182 258" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
    <path id="rejection-cross" d="M1326 231l42 42m0-42l-42 42" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
@@ -15,22 +15,23 @@
   <text id="problems-title" x="120" y="410" font-family="Noto Sans Devanagari" font-size="62" font-weight="750" fill="#9e1b1b">दो अलग समस्याएँ</text>
   <g id="problem-one">
    <rect x="120" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
-   <rect x="148" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
-   <text x="182" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">1</text>
-   <text id="migration" x="248" y="543" font-size="52" font-weight="750" fill="#2b2622">Migration</text>
-   <text id="migration-hi" x="248" y="596" font-family="Noto Sans Devanagari" font-size="40" font-weight="600" fill="#6f6a63">प्रवासन</text>
-   <g id="whole-passbook"><use href="piece:passbook" transform="translate(206 629) scale(.8)"/></g>
-   <rect id="whole-highlight" x="426" y="789" width="240" height="62" rx="12" fill="#fde9a6"/>
-   <g id="missed-account" font-family="Noto Sans Devanagari" font-size="48" font-weight="750" fill="#2b2622">
-    <text x="448" y="765" font-family="Noto Sans Devanagari">से छूटा</text>
-    <text x="448" y="836" font-family="Noto Sans Devanagari">पूरा खाता</text>
+   <rect x="148" y="474" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="182" y="523" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">1</text>
+   <text id="migration" x="488" y="543" font-size="52" font-weight="750" fill="#2b2622">Migration</text>
+   <text id="migration-hi" x="488" y="587" font-family="Noto Sans Devanagari" font-size="34" font-weight="600" fill="#6f6a63">प्रवासन</text>
+   <g id="whole-passbook"><use href="piece:passbook" transform="translate(164 541) scale(1.3)"/></g>
+   <rect id="whole-highlight" x="475" y="704" width="306" height="75" rx="12" fill="#fde9a6"/>
+   <g id="missed-account" font-family="Noto Sans Devanagari" font-size="56" font-weight="750" fill="#2b2622">
+    <text x="488" y="681" font-family="Noto Sans Devanagari" font-size="56">से छूटा</text>
+    <text x="488" y="760" font-family="Noto Sans Devanagari" font-size="56">पूरा खाता</text>
    </g>
   </g>
   <g id="problem-two">
    <rect x="1020" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
-   <rect x="1048" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
-   <text x="1082" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">2</text>
-   <text id="missed-transactions" x="1150" y="544" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="790" fill="#2b2622">छूटे लेनदेन</text>
+   <rect x="1048" y="474" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="1082" y="523" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">2</text>
+   <text id="missed-transactions-prefix" x="1148" y="524" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="750" fill="#2b2622">छूटे</text>
+   <text id="missed-transactions" x="1230" y="524" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="750" fill="#2b2622">लेनदेन</text>
    <g id="gap-passbook">
     <defs><clipPath id="pda-closeup-window"><rect x="1100" y="570" width="620" height="353" rx="14"/></clipPath></defs>
     <g clip-path="url(#pda-closeup-window)">
@@ -55,7 +56,7 @@
 ({
  shots:[[0,"#problems"],[2.30,"#order"]],
  on:[
-  [0,"words","#missed-transactions",{gap:.23,dist:8}],
+  [.16,"fade","#missed-transactions",{dur:.24}],
   [0,"draw","#gap-passbook",{dur:.44}],
   [.60,"pulse","#left-gap",{amount:.045}],
   [.60,"pulse","#right-gap",{amount:.045}],
