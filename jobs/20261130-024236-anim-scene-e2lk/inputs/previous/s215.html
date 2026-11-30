@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s215" data-duration="4.44" data-in="cut" data-section="PART 9 · E-BANKING AND ATM" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="table">
+   <rect x="120" y="170" width="1680" height="630" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M145 170H1775Q1800 170 1800 195V290H120V195Q120 170 145 170Z" fill="#9e1b1b"/>
+   <path d="M760 191v81m340-81v81m350-81v81" stroke="#fff" stroke-opacity=".32" stroke-width="2"/>
+   <rect id="row1-focus" x="123" y="291" width="1674" height="158" fill="#fde9a6" fill-opacity=".70"/>
+   <path d="M124 450H1796M124 600H1796M124 750H1796M760 290V750M1100 290V750M1450 290V750" fill="none" stroke="#ead9a8" stroke-width="3"/>
+   <text x="450" y="246" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="850" fill="#fff">ATM</text>
+   <text x="930" y="221" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#fff">Free</text>
+   <text x="1275" y="221" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#fff">Financial</text>
+   <text x="1620" y="221" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#fff">Non-financial</text>
+   <g id="headHindi" fill="#fde9a6">
+    <text x="930" y="269" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="34" font-weight="730">मुफ़्त लेनदेन</text>
+    <text x="1275" y="269" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="34" font-weight="730">वित्तीय</text>
+    <text x="1620" y="269" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="34" font-weight="730">गैर-वित्तीय</text>
+   </g>
+   <text id="note" x="160" y="786" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="36" font-weight="680" fill="#675844">1 November 2025 से · free सीमा के बाद · GST अलग</text>
+   <text id="row1-bank" x="160" y="366" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="790" fill="#2b2622">दूसरे bank का ATM</text>
+   <text id="row1-metro" x="162" y="422" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="38" font-weight="680" fill="#675844">metro शहर</text>
+
+   <path id="gst-underline" d="M817 799 Q899 801.7 980 798" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+   <text id="metro-free" x="930" y="394" text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="840" fill="#2b2622">3</text>
+   <text id="row2-bank" x="160" y="516" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="790" fill="#2b2622">दूसरे bank का ATM</text>
+   <text id="row2-non-metro" x="162" y="572" font-family="Inter,sans-serif" font-size="38" font-weight="680" fill="#675844">non-metro</text>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'pop','#metro-free',{from:.96}],
+  [2.06,'fade','#row2-bank',{dur:.23}],
+  [3.64,'fade','#row2-non-metro',{dur:.23}],
+ ],
+ update(t,section,$){
+  const p=Math.max(0,Math.min(1,(t-2.06)/.32)), e=p*p*(3-2*p);
+  $("#row1-focus").forEach(el=>{el.setAttribute("y",291+160*e);el.setAttribute("height",158-10*e);});
+ }
+})
+</script>
+</section>
