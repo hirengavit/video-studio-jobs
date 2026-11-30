@@ -43,7 +43,7 @@
    // Native grow starts at zero. Reuse its soft spring to extend this held quarter-height card instead.
    const dt = t - 6.60;
    const y = dt <= 0 ? .25 : dt >= .50 ? 1 : .25 + .75 * S.clamp(S.spring(dt,"soft") / S.spring(.50,"soft"));
-   find("#professionals-card").setAttribute("transform", `matrix(1 0 0 ${y} 0 ${290 * (1 - y)})`);
+   find("#professionals-card")[0].setAttribute("transform", `matrix(1 0 0 ${y} 0 ${290 * (1 - y)})`);
  }
 }
 </script>
