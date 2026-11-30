@@ -72,15 +72,16 @@
  update(t,section,$){
    const rise=(at,dur)=>{const z=Math.max(0,Math.min(1,(t-at)/dur));return z*z*(3-2*z)};
    const u=rise(.04,.28);
-   const shift=(sel,y)=>$(sel)?.setAttribute('transform','translate(0 '+(y*u)+')');
+   const shift=(sel,y)=>$(sel)?.[0]?.setAttribute('transform','translate(0 '+(y*u)+')');
    for(const sel of ['#case-badge-1','#case1-label','#case1-before-highlight','#case1-before','#case1-nss','#case1-posa','#case1-points-expanded']) shift(sel,2);
    for(const sel of ['#case-badge-2','#case2-label','#case2-nss','#case2-posa']) shift(sel,14);
    for(const sel of ['#case-badge-3','#case3-label','#case3-first','#case3-no-interest','#case3-principal','#case3-tick']) shift(sel,26);
-   $('#case1-focus')?.setAttribute('y',433+16*u);
-   $('#case1-focus')?.setAttribute('height',164-26*u);
+   $('#case1-focus')?.[0]?.setAttribute('y',433+16*u);
+   $('#case1-focus')?.[0]?.setAttribute('height',164-26*u);
    const a=430+16*u,b=600-10*u,c=770+40*u,d=940+16*u;
-   $('#table-row-guides')?.setAttribute('d','M121 '+a+'H1799M121 '+b+'H1799M121 '+c+'H1799M121 '+d+'H1799M760 '+(370+76*u)+'V'+d+'M1180 '+(370+76*u)+'V'+d);
-   $('#case2-posa')?.setAttribute('x',1490-212*rise(3.94,.44));
+   $('#table-row-guides')?.[0]?.setAttribute('d','M121 '+a+'H1799M121 '+b+'H1799M121 '+c+'H1799M121 '+d+'H1799M760 '+(370+76*u)+'V'+d+'M1180 '+(370+76*u)+'V'+d);
+   $('#case2-posa')?.[0]?.setAttribute('x',1490-212*rise(3.94,.44));
+   $('#case2-posa')?.[0]?.setAttribute('font-size',52-11*rise(3.94,.44));
  }
 })
 </script>
