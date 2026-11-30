@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s014" data-in="cut" data-section="PART 1 · INSURANCE TERMS" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="shotB">
+  <text id="title" x="140" y="215" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="825" fill="#9e1b1b">दो बातें पक्की कीजिए</text>
+  <g id="pt1">
+   <rect x="120" y="260" width="1680" height="360" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <g id="badge1"><circle cx="176" cy="308" r="31" fill="#9e1b1b"/><text x="176" y="321" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" font-weight="850" fill="#fff">1</text></g>
+   <g id="sa">
+    <text x="200" y="423" font-family="Inter,sans-serif" font-size="64" font-weight="820" fill="#2b2622">Sum assured</text>
+    <text x="200" y="490" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="730" fill="#9e1b1b">बीमा राशि</text>
+   </g>
+   <text id="eq" x="733" y="452" text-anchor="middle" font-family="Inter,sans-serif" font-size="96" font-weight="800" fill="#4b4f58">=</text>
+   <path id="not-equal-stroke" d="M702 462L764 390" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   <text id="prem" x="820" y="423" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="760" fill="#2b2622">चुकाए गए premiums का जोड़</text>
+   <g id="coins"><use href="piece:rupee-coin-stack" transform="translate(1501 346) scale(.5)"/></g>
+   <text id="claim" x="200" y="568" fill="#9e1b1b" style="font:800 56px Inter,sans-serif">Claim</text>
+   <text id="claim-rule" x="390" y="568" fill="#2b2622" style="font:650 44px Inter,'Noto Sans Devanagari',sans-serif">policy की शर्तों के हिसाब से</text>
+   <g id="plusb">
+    <text x="1080" y="568" fill="#2b2622" style="font:650 44px 'Noto Sans Devanagari',Inter,sans-serif">+ जमा हुआ</text>
+    <rect id="bonus-mark" x="1307" y="519" width="150" height="60" rx="5" fill="#f2b705" opacity=".42"/>
+    <text x="1315" y="568" fill="#2b2622" style="font:800 44px Inter,sans-serif">bonus</text>
+    <text x="1470" y="568" fill="#2b2622" style="font:600 44px 'Noto Sans Devanagari',Inter,sans-serif">(जहाँ लागू हो)</text>
+   </g>
+  </g>
+  <g id="pt2">
+   <rect x="120" y="660" width="1680" height="320" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <g id="badge2"><circle cx="176" cy="708" r="31" fill="#9e1b1b"/><text x="176" y="721" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" font-weight="850" fill="#fff">2</text></g>
+   <text id="bonus2" x="200" y="810" fill="#2b2622" style="font:800 60px Inter,sans-serif">Bonus</text>
+   <text id="neq" x="440" y="817" fill="#9e1b1b" style="font:800 96px Inter,sans-serif">≠</text>
+   <text id="sa2" x="560" y="810" fill="#2b2622" style="font:800 60px Inter,sans-serif">Sum assured</text>
+   <g id="diff">
+    <rect x="1010" y="750" width="268" height="81" rx="40" fill="#fde9a6"/>
+    <text x="1144" y="804" text-anchor="middle" fill="#795300" style="font:750 44px 'Noto Sans Devanagari',Inter,sans-serif">अलग चीज़</text>
+   </g>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.03,'fade','#claim',{dur:.28}],
+  [.53,'words','#claim-rule',{gap:.35,dist:10}],
+  [5.21,'fade','#plusb',{dur:.28}],
+  [6.44,'reveal','#bonus-mark',{from:'left',dur:.42}],
+  [8.19,'pulse','#badge2',{amount:.08}],
+  [9.03,'fade','#bonus2',{dur:.25}],
+  [9.78,'fade','#sa2',{dur:.25}],
+  [11.21,'stamp','#neq',{from:1.15,rot:-3}],
+  [11.21,'pop','#diff',{from:.92}],
+ ]
+}
+</script>
+</section>
