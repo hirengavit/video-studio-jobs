@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s058" data-duration="10.66" data-section="PART 3 · KYC AND PAN" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="doc">
+ <g id="doc-card">
+  <rect x="160" y="200" width="1600" height="500" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="160" y="200" width="18" height="500" rx="8" fill="#9e1b1b"/>
+  <g id="doc-quotation">
+   <rect id="combined-band" x="577" y="307" width="446" height="69" rx="10" fill="#fde9a6"/>
+   <rect id="limit-band" x="430" y="399" width="239" height="69" rx="10" fill="#fde9a6"/>
+   <rect id="exceeds-band" x="244" y="399" width="185" height="69" rx="10" fill="#fde9a6"/>
+   <text id="doc-top" x="248" y="360" font-family="Georgia,serif" font-size="56" fill="#2b2622">High risk — combined balance</text>
+   <text id="doc-bottom" x="248" y="450" font-family="Georgia,serif" font-size="56" fill="#2b2622">exceeds ₹10 lakh</text>
+  </g>
+  <text id="doc-source" x="248" y="580" font-family="Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">Corrigendum dated 29 May 2023 to SB Order 12/2023</text>
+ <g id="correction-date"><use href="piece:round-postmark" transform="translate(1506.4 210) scale(.6)"/><text x="1600" y="323" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="830" fill="#9e1b1b">29 MAY</text><text x="1600" y="358" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="790" fill="#9e1b1b">2023</text></g><path id="doc-source-guide" d="M248 600H1380" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="doc-gist" x="248" y="650" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="685" fill="#6f6a63">सार (gist): कुल balance ₹10 lakh से ज़्यादा</text>
+ </g>
+ <text id="exceeds-big" x="960" y="875" text-anchor="middle" font-family="Inter,sans-serif" font-size="110" font-weight="820" fill="#8a5d00">exceeds</text>
+</g>
+<g id="correction-stamp"><rect x="1060" y="740" width="700" height="220" rx="27" fill="#9e1b1b"/><rect x="1075" y="755" width="670" height="190" rx="18" fill="none" stroke="#fde9a6" stroke-width="7" stroke-dasharray="0 18" stroke-linecap="round"/><text x="1410" y="843" text-anchor="middle" font-family="Inter,sans-serif" font-size="77" font-weight="830" fill="#fff">Corrigendum</text><text id="correction-hi" x="1410" y="918" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="770" fill="#fde9a6">शुद्धिपत्र</text></g>
+<text id="takeaway" x="560" y="930" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">एक शब्द बदला → सही जवाब बदला</text>
+</svg>
+<script type="text/scene">({camera:[[0,{zoom:1.06,x:0,y:0}],[.8,{zoom:1,x:0,y:0},"smooth"]],on:[[3.10,"move","#exceeds-big",{"by":[-400,0],"dur":0.6,"spring":"smooth"}],[0.92,"type","#doc-source",{"cps":23}],[0.92,"stamp","#correction-date",{"from":1.08,"rot":-2}],[3.34,"stamp","#correction-stamp",{"from":1.04,"rot":0}],[3.84,"fade","#correction-hi",{"dur":0.23}],[6.8,"move","#exceeds-big",{"by":[0,-60],"spring":"smooth"}],[6.8,"words","#takeaway",{"gap":0.2,"dist":8}],[9.1,"underline","#takeaway",{"words":"सही जवाब","color":"#9e1b1b","width":5,"gap":-1,"dur":0.3}]],update(t,section,$){
+  const gist=$('#doc-gist')[0];
+  if(gist){
+   const progress=Math.min(1,Math.max(0,(t-.92)/.25));
+   gist.setAttribute('y',String(650+progress*10));
+   gist.setAttribute('fill',progress===0?'#6f6a63':'#2b2622');
+  }
+  for(const [id,txt,phrase] of [['combined-band','doc-top','combined balance'],['limit-band','doc-bottom','₹10 lakh'],['exceeds-band','doc-bottom','exceeds']]){
+   const r=$('#'+id)[0], el=$('#'+txt)[0]; if(!r||!el)continue;
+   const i=el.textContent.indexOf(phrase);
+   const x=el.getStartPositionOfChar(i).x, end=el.getEndPositionOfChar(i+phrase.length-1).x;
+   if(end>x){r.setAttribute('x',x-5);r.setAttribute('width',end-x+10);}
+  }
+}})</script></section>
