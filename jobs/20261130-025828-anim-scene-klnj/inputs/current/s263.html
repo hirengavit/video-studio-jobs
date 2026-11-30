@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s263" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="198" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750">काम पूरा होने के बाद</text>
+    <g id="step-1">
+      <rect x="120" y="230" width="1680" height="135" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+      <rect x="154" y="263.5" width="68" height="68" rx="12" fill="#9e1b1b"/>
+      <text x="188" y="311" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="38" font-weight="750">1</text>
+      <text x="263" y="286" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="750">CEPT</text>
+      <text id="relaxation" x="263" y="336" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="550">वो खास ढील बंद</text>
+      <g id="recalculate-chip">
+        <rect x="1168" y="260" width="572" height="75" rx="13" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <text id="recalculate" x="1454" y="310" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="650">फिर दोबारा गणना</text>
+      </g>
+    </g>
+    <g id="step-2">
+      <rect x="120" y="380" width="1680" height="135" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+      <rect x="154" y="413.5" width="68" height="68" rx="12" fill="#9e1b1b"/>
+      <text x="188" y="461" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="38" font-weight="750">2</text>
+      <text x="263" y="436" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="750">CBS-CPC</text>
+      <text id="date-31-march" x="263" y="486" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="550">पिछले साल की 31 March की तारीख से</text>
+      <text id="hacint" x="1460" y="470" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="800">HACINT</text>
+    </g>
+    <g id="focus-holder"><rect id="focus" x="120" y="246" width="10" height="103" rx="5" fill="#f2b705"/></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.02, 'fade', '#step-1', {dur: 0.16}],
+      [2.02, 'fade', '#focus-holder', {dur: 0.16}],
+      [2.52, 'fade', '#relaxation', {dur: 0.25}],
+      [5.50, 'fade', '#recalculate-chip', {dur: 0.16}],
+      [5.50, 'words', '#recalculate', {gap: 0.28, dist: 10, from: 'down', spring: 'snap'}],
+      [7.52, 'fade', '#step-2', {dur: 0.16}],
+      [7.52, 'move', '#focus', {by: [0, 150], spring: 'fast'}],
+      [8.42, 'words', '#date-31-march', {gap: 0.33, dist: 9, from: 'down', spring: 'snap'}],
+      [12.00, 'type', '#hacint', {cps: 24}],
+      [12.25, 'highlight', '#hacint', {color: '#fde9a6', opacity: 0.9, dur: 0.4, pad: 12}]
+    ]
+  }
+  </script>
+</section>
