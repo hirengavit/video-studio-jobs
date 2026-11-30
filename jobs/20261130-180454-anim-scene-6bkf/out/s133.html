@@ -53,28 +53,19 @@
  dur:10.19,camera:[[0,{zoom:1}]],shots:[[0,'#trap'],[4.60,'#divyang']],
  update(t,section,$) {
   if(t>=4.60) return;
-  const setStrike=(selector,lineSelector)=>{
+  const setStrike=(selector,lineSelector,offset=0)=>{
    const lb=$(selector)[0], line=$(lineSelector)[0];
    if(!lb || !line) return;
-   const b=lb.getBBox(), y=b.y+b.height*.55, wobble=b.height*.06;
+   const b=lb.getBBox(), y=b.y+b.height*.55+offset, wobble=b.height*.06;
    if(b.width>0) line.setAttribute('d','M'+(b.x-6)+' '+y+' Q'+(b.x+b.width/2)+' '+(y+wobble)+' '+(b.x+b.width+6)+' '+(y-wobble*.5));
   };
   setStrike('#trap-claim','#held-claim-strike');
-  setStrike('#sum-55','#held-sum-strike');
-  const total=$('#remember-total')[0], rpli=$('#remember-rpli')[0], gold=$('#held-remember-gold')[0];
+  setStrike('#sum-55','#held-sum-strike',-6.4);
+  const total=$('#remember-total')[0], rpli=$('#remember-rpli')[0];
   if(!total || !rpli) return;
   const box=total.getBBox();
   if(box.width>0) rpli.setAttribute('x',String(box.x+box.width+24));
-  const phrase='₹50 लाख', start=total.textContent.indexOf(phrase);
-  let l=Infinity,u=Infinity,r=-Infinity,b=-Infinity;
-  for(let i=start;i>=0 && i<start+phrase.length;i++){
-   const q=total.getExtentOfChar(i);
-   l=Math.min(l,q.x);u=Math.min(u,q.y);r=Math.max(r,q.x+q.width);b=Math.max(b,q.y+q.height);
-  }
-  if(gold && Number.isFinite(l) && r>l){
-   gold.setAttribute('x',String(l-5));gold.setAttribute('y',String(u-2.5));
-   gold.setAttribute('width',String(r-l+10));gold.setAttribute('height',String(b-u+5));
-  }
+
  },
  on:[
  [.30,'fade','#remember-rpli',{dur:.34}],
