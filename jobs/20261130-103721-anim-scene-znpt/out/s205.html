@@ -73,14 +73,14 @@
  camera:[[0,{zoom:1}]],
  update(t, section, $) {
   for (const n of $('#veteran-icon #child, #veteran-icon #guardian, #veteran-icon #group')) n.setAttribute('display','none');
+  const phase=(a,b)=>Math.min(1,Math.max(0,(t-a)/.30))-Math.min(1,Math.max(0,(t-b)/.30));
+  const tint=(q)=>'rgb('+[253,233,166].map(v=>Math.round(255+(v-255)*q)).join(',')+')';
+  for(const n of $('#g1-bg')) n.setAttribute('fill',tint(phase(3.76,7.10)));
+  for(const n of $('#g2-bg')) n.setAttribute('fill',tint(phase(7.10,9.22)));
  },
  on:[
  [.80,'pulse','#title-nine',{amount:.045}],
  [2.46,'underline','#title-nine',{words:'9 तरह',color:'#f2b705',width:5,gap:4,dur:.36}],
- [3.76,'color','#g1-bg',{to:'#fde9a6',dur:.30}],
- [7.10,'color','#g1-bg',{to:'#fff',dur:.30}],
- [7.10,'color','#g2-bg',{to:'#fde9a6',dur:.30}],
- [9.22,'color','#g2-bg',{to:'#fff',dur:.30}],
  [9.22,'color','#g3-bg',{to:'#fde9a6',dur:.30}],
  [12.20,'highlight','#g3-head',{words:'गाँव का स्तर',color:'#f2b705',opacity:.43,pad:5,dur:.32}]
  ]
