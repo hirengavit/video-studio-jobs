@@ -33,15 +33,19 @@
 <script type="text/scene">
 {
  camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const a=Math.max(0,Math.min(1,(t-2.42)/.32));
+  const b=Math.max(0,Math.min(1,(t-6.34)/.40));
+  const q=a*(1-b);
+  for(const el of $('#r2'))el.setAttribute('fill','rgb('+[253,233,166].map(c=>Math.round(255+(c-255)*q)).join(',')+')');
+ },
  on:[
  [1.82,"pulse","#v1-pct",{amount:.085}],
  [1.82,"pulse","#b1",{amount:.055}],
  [2.42,"color","#r1",{to:"#fff",dur:.40}],
  [2.42,"out","#before-underline",{dur:.30}],
- [2.42,"color","#r2",{to:"#fde9a6",dur:.32}],
  [5.62,"pulse","#v2-pct",{amount:.085}],
  [5.62,"pulse","#b2",{amount:.055}],
- [6.34,"color","#r2",{to:"#fff",dur:.40}],
  [6.34,"color","#r3",{to:"#fde9a6",dur:.32}]
  ]
 }
