@@ -10,7 +10,7 @@
     <text id="cutoff-hi" x="960" y="530" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="760" fill="#fde9a6">कट-ऑफ़ तिथि</text>
    </g>
    <text id="cutoff-rule" x="960" y="697" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="50" font-weight="750" fill="#2b2622">exam वाले साल से पहले वाले साल की</text>
-   <rect id="cutoff-rule-mark" x="722" y="720" width="473" height="72" rx="4" fill="#f2b705" opacity=".41"/>
+   <rect id="cutoff-rule-mark" x="722" y="705" width="476" height="93" rx="4" fill="#f2b705" opacity=".41"/>
    <text id="cutoff-rule-date" x="960" y="777" text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="850" fill="#9e1b1b">31 December</text>
    <g id="cutoff-example">
     <g id="cutoff-exam-chip">
@@ -58,7 +58,6 @@
  on:[
   [.62,'type','#cutoff-year',{cps:18}],
   [1.12,'pulse','#cutoff-date-chip',{amount:.04}],
-  [3.37,'pop','#map-count-stamp',{from:.94}],
   [3.60,'count','#map-count',{from:0,to:15,dur:.24}],
   [5.35,'pop','#map-tab-1',{from:.95}],
   [5.47,'pop','#map-tab-2',{from:.95}],
@@ -71,8 +70,12 @@
  update(t, section, $) {
   const u=Math.max(0,Math.min(1,(t-5)/.4));
   const e=u*u*(3-2*u);
+  const pop=Math.max(0,Math.min(1,(t-3.37)/.19));
+  const scale=(2.4-1.4*e)*(.92+.08*(1-(1-pop)*(1-pop)*(1-pop)));
+  for (const count of $('#map-count')) count.setAttribute('y', 219+13*e);
   for (const stamp of $('#map-count-trip')) {
-   stamp.setAttribute('transform','translate('+(960-770*e)+' '+(520-300*e)+') scale('+(2.4-1.4*e)+') translate(-190 -220)');
+   stamp.style.opacity=String(pop);
+   stamp.setAttribute('transform','translate('+(960-770*e)+' '+(520-300*e)+') scale('+scale+') translate(-190 -220)');
   }
  },
 })
