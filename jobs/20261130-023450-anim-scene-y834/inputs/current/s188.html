@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s188" data-in="cut" data-section="PART 8 · IRREGULAR ACCOUNTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="120" y="266" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="96" font-weight="820">PPF</text>
+<text x="121" y="327" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#6f6a63" font-size="44" font-weight="600">लोक भविष्य निधि</text>
+<g id="tab1"><rect x="120" y="400" width="480" height="130" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><rect id="active" x="124" y="404" width="472" height="122" rx="14" fill="#fde9a6"/><rect x="142" y="435" width="61" height="61" rx="12" fill="#9e1b1b"/><text x="172.5" y="478" fill="#fff" font-family="Inter, sans-serif" font-size="35" text-anchor="middle" font-weight="770">1</text><text x="220" y="479" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="32" font-weight="680">guardian के बिना minor</text></g>
+<g id="tab2"><rect x="120" y="560" width="480" height="130" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><rect x="142" y="595" width="61" height="61" rx="12" fill="#9e1b1b"/><text x="172.5" y="638" fill="#fff" font-family="Inter, sans-serif" font-size="35" text-anchor="middle" font-weight="770">2</text><text x="220" y="639" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="32" font-weight="680">एक से ज़्यादा खाते</text></g>
+<g id="tab3"><rect x="120" y="720" width="480" height="130" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><rect x="142" y="755" width="61" height="61" rx="12" fill="#9e1b1b"/><text x="172.5" y="798" fill="#fff" font-family="Inter, sans-serif" font-size="35" text-anchor="middle" font-weight="770">3</text><text x="220" y="799" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="32" font-weight="680">NRI extension</text></g>
+<g id="case1"><rect x="660" y="200" width="1140" height="740" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+<text id="case-title" x="720" y="335" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="48" font-weight="730">guardian के बिना खुला minor का खाता</text>
+<path id="track" d="M720 520H1740" stroke="#2b2622" stroke-width="5" fill="none" stroke-linecap="round"/>
+<g id="majority">
+  <path d="M1200 492V552" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1200" cy="520" r="9" fill="#f2b705" stroke="#2b2622" stroke-width="3"/>
+  <text x="1200" y="460" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" fill="#2b2622" font-weight="810">18</text>
+</g>
+<rect id="posa-segment" x="720" y="578" width="470" height="118" rx="16" fill="#f3ead6"/>
+<rect id="ppf-segment" x="1210" y="578" width="530" height="118" rx="16" fill="#fff" stroke="#2e7d4f" stroke-width="4"/>
+<text id="posa-caption" x="955" y="653" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" fill="#2b2622" font-size="40" font-weight="700">18 साल तक: POSA ब्याज</text>
+<text id="ppf-caption" x="1475" y="653" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" fill="#2b2622" font-size="42" font-weight="700">फिर: PPF दर</text>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.10,"fade","#tab1",{dur:0.24}],
+  [1.40,"fade","#tab2",{dur:0.24}],
+  [1.70,"fade","#tab3",{dur:0.24}],
+  [4.50,"fade","#active",{dur:0.28}],
+  [5.44,"fade","#case1",{dur:0.34}],
+  [5.44,"words","#case-title",{gap:0.33,dist:10,from:"down",spring:"snap"}],
+  [8.40,"draw","#track",{dur:0.46}],
+  [8.40,"pop","#majority",{from:0.8,spring:"snap"}],
+  [9.80,"grow","#posa-segment",{axis:"x",origin:"left",spring:"fast"}],
+  [9.80,"fade","#posa-caption",{dur:0.30}],
+  [11.60,"grow","#ppf-segment",{axis:"x",origin:"left",spring:"fast"}],
+  [11.60,"fade","#ppf-caption",{dur:0.30}]
+ ]
+}
+</script>
+</section>
