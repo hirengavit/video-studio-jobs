@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s131" lang="hi" data-dur="15.90" data-in="wipe" data-in-dur="0.5" data-section="PART 8 · SUM ASSURED LIMITS" data-series="INSURANCE">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="trap">
+  <rect x="100" y="170" width="1720" height="160" rx="24" fill="#9e1b1b"/>
+  <g id="trap-triangle">
+   <path d="M166 189l32 55h-64z" fill="#fde9a6" stroke-linejoin="round" stroke="#fde9a6" stroke-width="4"/>
+   <path d="M166 207v16m0 7v2" fill="none" stroke="#67231a" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="220" y="235" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="830" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+  <text id="trap-claim" x="140" y="304" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="810" fill="#fff">₹50 लाख PLI + ऊपर से ₹10 लाख RPLI?</text>
+  <g id="not-entitled">
+   <rect x="100" y="370" width="1720" height="100" rx="23" fill="#efede8"/>
+   <text x="140" y="438" font-family="'Noto Sans Devanagari',sans-serif" font-size="48" font-weight="800" fill="#4b4f58">ऐसा कोई हक़ नहीं</text>
+  </g>
+  <path id="trap-cross" d="M1681 401l40 40m0-40-40 40" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  <g id="amount-scale">
+   <path d="M200 710H1400M200 697V724M440 697V724M680 697V724M920 697V724M1160 697V724M1400 697V724" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+   <text x="200" y="759" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="750" fill="#6f6a63">₹0</text>
+   <text x="1400" y="558" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="810" fill="#9e1b1b">कुल सीमा ₹50 लाख</text>
+  </g>
+  <rect id="pli-bar" x="200" y="600" width="1080" height="100" fill="#9e1b1b"/>
+  <g id="pli-bar-label">
+   <use href="piece:policy-shield-icon" transform="translate(214 600) scale(.25)"/>
+   <text x="335" y="669" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="820" fill="#fff">PLI · ₹45 लाख</text>
+  </g>
+  <rect id="rpli-bar" x="1280" y="600" width="240" height="100" fill="#f3ead6"/>
+  <g id="rpli-bar-label">
+   <use href="piece:rpli-paddy-sheaf" transform="translate(1276 580) scale(.25)"/>
+   <text x="1392" y="636" text-anchor="middle" font-family="Inter,sans-serif" font-size="30" font-weight="830" fill="#2b2622">RPLI</text>
+   <text x="1400" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="830" fill="#2b2622">₹10 लाख</text>
+  </g>
+  <path id="limit-line" d="M1400 568V727" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="10 9" fill="none"/>
+ </g>
+</svg>
+<script type="text/scene">({
+ dur:15.90,camera:[[0,{zoom:1}]],on:[
+ [1.78,'pulse','#trap-triangle',{amount:.10}],
+ [3.04,'words','#trap-claim',{gap:.33,dist:7}],
+ [8.32,'strike','#trap-claim',{color:'#4b4f58',width:8,dur:.38}],
+ [8.32,'pop','#not-entitled',{from:.95}],
+ [9.86,'draw','#trap-cross',{dur:.27}],
+ [10.86,'fade','#amount-scale',{dur:.28}],
+ [10.86,'fade','#limit-line',{dur:.28}],
+ [11.38,'grow','#pli-bar',{axis:'x',origin:'left'}],
+ [12.14,'fade','#pli-bar-label',{dur:.24}],
+ [14.56,'grow','#rpli-bar',{axis:'x',origin:'left'}],
+ [14.96,'fade','#rpli-bar-label',{dur:.24}]
+ ]
+})</script>
+</section>
