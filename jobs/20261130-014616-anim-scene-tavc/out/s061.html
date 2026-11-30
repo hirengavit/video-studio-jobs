@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s061" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="cols">
+  <g id="bodies">
+   <rect x="120" y="180" width="820" height="780" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="980" y="180" width="820" height="780" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  </g>
+  <g id="aadhaar-head">
+   <path d="M146 180h768q26 0 26 26v144H120V206q0-26 26-26Z" fill="#9e1b1b"/>
+   <text x="173" y="260" font-family="Inter, sans-serif" font-size="72" font-weight="775" fill="#fff">Aadhaar</text>
+   <text x="175" y="322" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="660" fill="#fde9a6">आधार</text>
+  </g>
+  <g id="pan-head">
+   <path d="M1006 180h768q26 0 26 26v144H980V206q0-26 26-26Z" fill="#9e1b1b"/>
+   <text x="1033" y="260" font-family="Inter, sans-serif" font-size="72" font-weight="775" fill="#fff">PAN</text>
+   <text x="1035" y="322" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="660" fill="#fde9a6">स्थायी खाता संख्या</text>
+  </g>
+  <text id="number-missing" x="174" y="450" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="610" fill="#2b2622">Aadhaar number न मिला हो</text>
+  <path id="step-arrow" class="ink-line" d="M300 455V505m-9-10 9 10 9-10" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect id="enrolment-band" x="166" y="540" width="275" height="66" rx="12" fill="#fde9a6"/>
+  <text id="show-enrolment" x="174" y="590" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="670" fill="#2b2622">enrolment का proof</text>
+  <path id="timeline-divider" d="M174 649H883" fill="none" stroke="#ead9a8" stroke-width="2"/>
+  <text id="six-months" x="174" y="740" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="610" fill="#2b2622">खाता खुलने से 6 महीने में Aadhaar</text>
+  <g transform="translate(683.28 726) scale(.62)">
+   <g id="aadhaar-postmark">
+    <use href="piece:round-postmark"/>
+    <text x="156" y="217" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="740" fill="#9e1b1b">6 महीने</text>
+   </g>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ on: [
+  [0,'fade','#bodies',{dur:0.31}],
+  [0,'fade','#aadhaar-head',{dur:0.32}],
+  [1.30,'fade','#pan-head',{dur:0.27}],
+  [3.14,'words','#number-missing',{gap:0.43,dist:5,spring:'fast'}],
+  [5.72,'draw','#step-arrow',{dur:0.30}],
+  [5.72,'reveal','#enrolment-band',{from:'left',dur:0.38}],
+  [5.72,'words','#show-enrolment',{gap:0.42,dist:5,spring:'fast'}],
+  [7.70,'fade','#timeline-divider',{dur:0.20}],
+  [7.70,'words','#six-months',{gap:0.33,dist:5,spring:'fast'}],
+  [8.72,'stamp','#aadhaar-postmark',{from:1.16,rot:-7,spring:'fast'}],
+ ]
+}
+</script>
+</section>
