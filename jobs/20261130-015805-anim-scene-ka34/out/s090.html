@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s090" data-in="cut" data-section="PART 4 · PAPERLESS KYC" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="post">
+ <g id="post-screen">
+  <use href="piece:finacle-screen" transform="translate(160 240)"/>
+  <text id="finacle-menu" x="248" y="349" font-family="Inter,sans-serif" font-size="46" font-weight="830" fill="#2b2622">Finacle</text>
+  <rect id="post-entry-plate" x="239" y="405" width="531" height="50" rx="7" fill="#fff"/>
+  <text id="post-entry" x="249" y="441" font-family="Inter,sans-serif" font-size="39" font-weight="800" fill="#2b2622">Aadhaar entry</text>
+  <g id="postmark-direct">
+   <circle cx="804" cy="550" r="76" fill="#fff"/>
+   <use href="piece:round-postmark" transform="translate(704 422) scale(.64)"/>
+   <text x="804" y="539" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="830" fill="#9e1b1b">सीधे</text>
+   <text x="804" y="580" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="830" fill="#9e1b1b">post</text>
+  </g>
+ </g>
+ <g id="post-explanation">
+  <path d="M1140 471H1760M1140 724H1760" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="post-cue-a" x="1140" y="353" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="825" fill="#2b2622">Aadhaar वाली entries</text>
+  <text id="post-cue-b" x="1140" y="424" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="825" fill="#9e1b1b">सीधे post</text>
+  <text id="checker-verification" x="1140" y="565" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="800" fill="#2b2622">अलग checker verification</text>
+  <path id="checker-cross" d="M1149 624l39 37m0-37-39 37" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  <text id="checker-no" x="1214" y="662" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="825" fill="#4b4f58">नहीं</text>
+  <g id="supervisor-rule">
+   <text id="supervisor-inquiry" x="1140" y="800" textLength="612" lengthAdjust="spacingAndGlyphs" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">Supervisor की inquiry + तय जाँचें</text>
+   <text id="supervisor-checks" x="1206" y="870" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="800" fill="#2e7d4f">फिर भी लागू</text>
+   <path id="supervisor-tick" d="m1146 854 15 15 29-34" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+ </g>
+</g>
+<g id="trap">
+ <g id="trap-banner">
+  <rect x="120" y="200" width="1680" height="200" rx="28" fill="#9e1b1b"/>
+  <path d="M192 331 242 249Q250 236 258 249L308 331Q315 342 301 342H199Q185 342 192 331Z" fill="#f2b705"/>
+  <path d="M250 273v28m0 13v2" fill="none" stroke="#7d1414" stroke-width="10" stroke-linecap="round"/>
+  <text id="trap-title" x="365" y="321" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="830" fill="#fde9a6">परीक्षा का जाल</text>
+ </g>
+ <g id="trap-option-card">
+  <rect x="120" y="460" width="1680" height="300" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text id="trap-option-label" x="190" y="548" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#6f6a63">विकल्प:</text>
+  <text id="trap-option" x="190" y="647" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">direct posting से supervisor की जाँच खत्म</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ dur:9.70,
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#post'],[6.05,'#trap']],
+ on:[
+  [.38,'fade','#supervisor-inquiry',{dur:.28}],
+  [3.64,'words','#supervisor-checks',{gap:.50,dist:7,spring:'fast'}],
+  [5.00,'draw','#supervisor-tick',{dur:.31}],
+  [6.05,'reveal','#trap-banner',{from:'left',dur:.37}],
+  [6.05,'fade','#trap-option-card',{dur:.23}],
+  [7.80,'words','#trap-option',{gap:.24,dist:7,spring:'fast'}],
+  [9.50,'highlight','#trap-option',{words:'जाँच खत्म',color:'#f2b705',opacity:.42,pad:5,dur:.11}],
+ ],
+})
+</script>
+</section>
