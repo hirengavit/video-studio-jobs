@@ -24,8 +24,8 @@
   <text id="nss92-rate" x="1275" y="526" text-anchor="middle" font-size="64" font-weight="820" fill="#2b2622">7.5%</text>
   <text id="annual" x="1275" y="582" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#2b2622">सालाना</text>
   <g id="rate-caption" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">
-   <text x="1275" y="348">1 Oct 2024 से</text>
-   <text id="rate-caption-tail" x="1275" y="400">पहले की अवधि</text>
+   <text x="1275" y="348" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44">1 Oct 2024 से</text>
+   <text id="rate-caption-tail" x="1275" y="400" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44">पहले की अवधि</text>
   </g>
   <text id="after-date" x="1625" y="538" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="680" fill="#4b4f58">उसके बाद</text>
  </g>
@@ -47,16 +47,16 @@
   [9.12,'highlight','#rate-caption-tail',{words:'पहले',color:'#f2b705',opacity:.45,pad:6,dur:.24}],
  ],
  update(t,section,$){
-  const q=Math.max(0,Math.min(1,t/.76)), e=q*q*(3-2*q);
-  const alpha=Math.max(0,Math.min(1,(t-.45)/.20));
+  const q=Math.max(0,Math.min(1,(t-.18)/.58)), e=q*q*(3-2*q);
+  const alpha=Math.max(0,Math.min(1,(t-.20)/.18));
   for(const el of $('#order-card'))el.setAttribute('transform','translate('+(260-140*e)+' '+(300-140*e)+') scale('+(1-.3*e)+')');
   for(const el of $('#card'))el.setAttribute('width',String(1396-372*e));
   for(const el of $('#top-strip'))el.setAttribute('d','M20 4H'+(1380-372*e)+'Q'+(1396-372*e)+' 4 '+(1396-372*e)+' 20V22H4V20Q4 4 20 4Z');
-  for(const [id,y] of [['number-line',269],['keyword-line',429]])
+  for(const [id,y] of [['number-line',269+54*e],['keyword-line',429]])
    for(const el of $('#'+id))el.setAttribute('d','M72 '+y+'H'+(939-333*e));
   for(const id of ['postmark','issue-date'])for(const el of $('#'+id))el.setAttribute('transform','translate('+(-372*e)+' 0)');
-  for(const el of $('#order-number'))el.setAttribute('opacity',String(1-Math.max(0,Math.min(1,(t-.22)/.22))));
-  for(const el of $('#order-compact-number'))el.setAttribute('opacity',String(alpha));
+  for(const el of $('#order-number')){el.setAttribute('opacity',String(1-Math.max(0,Math.min(1,t/.18))));el.setAttribute('display',t>=.18?'none':'inline');}
+  for(const el of $('#order-compact-number')){el.setAttribute('opacity',String(alpha));el.setAttribute('display',t>.20?'inline':'none');}
   for(const el of $('#label-row'))el.setAttribute('opacity',String(1-e));
  },
 })
