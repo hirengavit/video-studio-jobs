@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s320" data-duration="3.22" data-in="cut" data-section="PART 13 · ACCOUNTING AT CPRC" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="f16">
+<text id="form-title" x="960" y="200" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="780" fill="#9e1b1b">CPRC के भरे returns में</text>
+<g id="st1">
+<rect x="120" y="300" width="480" height="580" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="form-screen"><use href="piece:system-screen-icon" transform="translate(200 300) scale(.8)"/></g>
+<g id="form-chip"><rect x="207" y="587" width="306" height="88" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="form-lbl" x="360" y="648" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="780" fill="#2b2622">Form 16A</text></g>
+<text id="form-cprc" x="360" y="766" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="780" fill="#2b2622">CPRC</text><text id="form-makes" x="360" y="830" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#67615a">बनाता है</text>
+</g>
+<path id="form-arrow-1" d="M610 590H706 M681 571L706 590L681 609" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="form-envelope" transform="translate(626 552) scale(.17)"><use href="piece:envelope-plain"/></g>
+<g id="st2">
+<rect x="720" y="300" width="480" height="580" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="form-post-office"><use href="piece:post-office-icon" transform="translate(832 345) scale(.8)"/></g>
+<text id="form-hpo" x="960" y="702" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="780" fill="#2b2622">HPO</text><text id="form-hpo-hi" x="960" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="780" fill="#67615a">प्रधान डाकघर</text><text id="form-email" x="960" y="830" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#2b2622">email पाता है</text>
+</g>
+
+<path id="form-arrow-2" d="M1211 590H1307 M1282 571L1307 590L1282 609" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="st3">
+ <rect x="1320" y="300" width="480" height="580" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <g id="form-deductee-icon"><use href="piece:person-icons" transform="translate(1459.2 357) scale(.9)"/></g>
+ <text id="form-deductee" x="1560" y="702" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#2b2622">deductee</text>
+ <text id="form-deductee-hi" x="1560" y="765" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="40" font-weight="760" fill="#67615a">जिसका TDS कटा</text>
+ <path id="form-delivered-tick" d="M1538 815 L1555 832 L1584 801" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ dur:3.22,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'draw','#form-arrow-2',{dur:.60}],
+  [.43,'fade','#st3',{dur:.24}],
+  [.43,'pop','#form-deductee-icon',{from:.95}],
+  [1.01,'pop','#form-deductee',{from:.95}],
+  [1.51,'fade','#form-deductee-hi',{dur:.24}],
+  [2.55,'draw','#form-delivered-tick',{dur:.35}]
+ ],
+ update(t,section,$){
+  for(const id of ['child','guardian','group']) {
+   for(const e of $('#form-deductee-icon #'+id)) e.setAttribute('display','none');
+  }
+ }
+})
+</script>
+</section>
