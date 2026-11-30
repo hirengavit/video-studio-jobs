@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s199" data-in="cut" data-section="PART 12 · PROPOSAL &amp; PREMIUM" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080" font-family="Inter,sans-serif">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="gst">
+    <text id="heading" x="120" y="210" fill="#9e1b1b" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="850">Premium पर GST</text>
+    <path d="M435 238Q489 241 544 238" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+    <g id="calendar">
+      <use href="piece:calendar-page-icon" transform="translate(36.5 156) scale(1.15)"/>
+      <g transform="translate(266.5 0) scale(.84 1)">
+        <text id="cal-date" x="0" y="426" text-anchor="middle" font-size="44" font-weight="850" fill="#2b2622">22 Sep 2025</text>
+      </g>
+      <text id="cal-from" x="266.5" y="483" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="720" fill="#6f6a63">से</text>
+    </g>
+    <g id="indiv">
+      <rect x="470" y="262" width="640" height="260" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <path d="M505 285 V494" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+      <text x="538" y="350" font-size="44" font-weight="850" fill="#2b2622">individual life insurance</text>
+      <text x="538" y="410" font-size="44" font-weight="720" fill="#2b2622">premiums</text>
+      <text x="539" y="468" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="650" fill="#6f6a63">व्यक्तिगत जीवन बीमा</text>
+    </g>
+    <g id="gst-stamp">
+      <use href="piece:stamp-fact-card" transform="translate(1200 252) scale(.9)"/>
+      <g transform="translate(1470 0) scale(.88 1)">
+        <text x="0" y="416" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="850" fill="#fff">GST शून्य · 22 Sep 2025</text>
+      </g>
+    </g>
+    <text id="exempt-label" x="140" y="645" font-family="Noto Sans Devanagari" font-size="40" font-weight="790" fill="#2b2622">ये छूट:</text>
+    <g id="chip-pli">
+      <rect x="420" y="570" width="480" height="120" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:policy-shield-icon" transform="translate(438 577) scale(.25)"/>
+      <text x="590" y="649" font-family="Inter" font-size="48" font-weight="850" fill="#2b2622">PLI</text>
+      <path id="tick-pli" d="M806 631l13 13 26-28" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="chip-rpli">
+      <rect x="1000" y="570" width="560" height="120" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:policy-shield-icon" transform="translate(1018 577) scale(.25)"/>
+      <use href="piece:rpli-paddy-sheaf" transform="translate(1080 565) scale(.35)"/>
+      <text x="1250" y="649" font-family="Inter" font-size="48" font-weight="850" fill="#2b2622">RPLI</text>
+      <path id="tick-rpli" d="M1470 631l13 13 26-28" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="source" x="120" y="975" font-size="44" font-weight="560" fill="#6f6a63">Source: PIB, 23 April 2026 · exemption from 22 September 2025</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.24,"fade","#exempt-label",{dur:.26}],
+  [1.58,"pop","#chip-pli",{from:.86}],
+  [1.58,"draw","#tick-pli",{dur:.34}],
+  [3.38,"pop","#chip-rpli",{from:.86}],
+  [3.38,"draw","#tick-rpli",{dur:.34}],
+  [7.96,"pulse","#gst-stamp",{amount:.065}]
+ ]
+}
+</script>
+</section>
