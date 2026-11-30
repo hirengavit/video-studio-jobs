@@ -85,6 +85,14 @@
 <script type="text/scene">
 {
  camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const p=Math.max(0,Math.min(1,(t-.54)/.21));
+  for(const id of ['#r4','#r5a','#r5b','#r6'])
+   for(const row of $(id)) for(const el of row.querySelectorAll('text')){
+    el.setAttribute('opacity',String(1-p));
+    el.style.display=p===1?'none':'';
+   }
+ },
  on:[
   [.54,"slide","#m",{from:"down",dist:42,spring:"soft"}],
   [.76,"fade","#m1",{dur:.27}],
