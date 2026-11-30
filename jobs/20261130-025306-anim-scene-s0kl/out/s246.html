@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s246" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="order">
+      <use href="piece:sb-order-card" transform="translate(260 280)"/>
+      <text id="order-number" x="332" y="502" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="88" font-weight="800">SB ORDER 15/2025</text>
+      <g id="issue-date" fill="#9e1b1b" text-anchor="middle" font-family="Inter, sans-serif" font-weight="750">
+        <text x="1440" y="513" font-size="66">20</text>
+        <text x="1440" y="565" font-size="36">NOV 2025</text>
+      </g>
+      <text id="keyword" x="332" y="638" fill="#2b2622" font-family="Inter, sans-serif" font-size="62" font-weight="750">pre-migration</text>
+      <text id="hindi" x="332" y="697" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="550">migration से पहले के</text>
+      <text id="missed" x="352" y="789" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800">छूटे लेनदेन</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [10.70, {zoom: 1}], [11.88, {zoom: 1.03}, "inOut"]],
+    on: [
+      [1.44, 'type', '#order-number', {cps: 23}],
+      [3.18, 'stamp', '#issue-date', {from: 1.32, rot: -5, spring: 'snap'}],
+      [6.16, 'words', '#keyword', {dist: 12, from: 'down', spring: 'snap'}],
+      [6.66, 'fade', '#hindi', {dur: 0.27}],
+      [9.82, 'words', '#missed', {gap: 0.34, dist: 10, from: 'down', spring: 'snap'}],
+      [10.70, 'highlight', '#missed', {color: '#fde9a6', opacity: 0.9, dur: 0.34, pad: 8}]
+    ],
+    update(t,section,$){
+      for(const el of $("#label-row")) el.setAttribute("opacity","0");
+    }
+  }
+  </script>
+</section>
