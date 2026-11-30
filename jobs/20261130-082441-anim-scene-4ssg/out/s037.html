@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s037" data-in="fade" data-in-dur="0.4" data-section="PART 3 · REGULATION 179" data-series="INSURANCE" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-label="Exam trap: the Director General needs the Central Government's prior approval in policy matters">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="exam-banner">
+  <rect x="120" y="170" width="1680" height="140" rx="26" fill="#9e1b1b"/>
+  <path d="M217 196L268 282H166Z" fill="#fde9a6" stroke="#7d1414" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M217 225V249" fill="none" stroke="#7d1414" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="217" cy="265" r="4.5" fill="#7d1414"/>
+  <text x="300" y="261" font-family="Inter,sans-serif" font-size="60" font-weight="850" fill="#fff">EXAM TRAP</text>
+  <circle cx="697" cy="242" r="5" fill="#fde9a6"/>
+  <text x="728" y="261" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="760" fill="#fde9a6">परीक्षा का जाल</text>
+ </g>
+ <g id="wrong-card">
+  <rect x="120" y="360" width="1680" height="240" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="180" y="429" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">Option · विकल्प</text>
+  <text id="wrong-option" x="180" y="530" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="770" fill="#2b2622">Director General policy matters अकेले तय करते हैं</text>
+  <g id="rejected-disc">
+   <circle cx="1700" cy="480" r="50" fill="#4b4f58"/>
+   <path d="M1680 460L1720 500M1720 460L1680 500" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g id="right-card">
+  <rect x="120" y="660" width="1680" height="300" rx="26" fill="#fff" stroke="#2e7d4f" stroke-width="4"/>
+  <circle cx="210" cy="760" r="46" fill="#2e7d4f"/>
+  <path id="accepted-tick" d="M188 761L204 778L232 744" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="290" y="760" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">Director General तय करते हैं,</text>
+  <text x="290" y="860" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">Central Government की पूर्व मंज़ूरी से</text>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:9.13,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.30,'words','#wrong-option',{gap:.12,dist:8,spring:'fast'}],
+  [3.22,'highlight','#wrong-option',{words:'अकेले',color:'#f2b705',opacity:.43,pad:7,dur:.25}],
+  [5.48,'strike','#wrong-option',{color:'#4b4f58',width:6,dur:.37}],
+  [5.48,'pop','#rejected-disc',{from:.89,spring:'fast'}],
+  [5.90,'slide','#right-card',{from:'down',dist:42,spring:'fast'}],
+  [5.90,'draw','#accepted-tick',{dur:.38}]
+ ]
+})
+</script>
+</section>
