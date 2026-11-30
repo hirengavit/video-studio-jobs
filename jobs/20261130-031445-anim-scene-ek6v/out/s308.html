@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s308" data-duration="14.36" data-in="cut" data-section="PART 13 · ACCOUNTING AT CPRC" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Central POSB TDS accounting and the four Income-tax sections">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="order" font-family="Inter,sans-serif">
+   <use href="piece:sb-order-card" transform="translate(260 280)"/>
+   <text id="order-number" x="320" y="500" font-size="96" font-weight="840" fill="#2b2622">SB ORDER 16/2025</text>
+   <g id="order-date" text-anchor="middle" font-size="44" font-weight="820" fill="#9e1b1b">
+    <text x="1440" y="506">2 DEC</text>
+    <text x="1440" y="558">2025</text>
+   </g>
+   <text id="order-keyword-one" x="320" y="626" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">POSB का सारा TDS</text>
+   <text id="order-keyword-two" x="320" y="702" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">→ centrally CPRC में</text>
+   <g id="order-effective">
+    <rect x="313" y="737" width="597" height="71" rx="19" fill="#fde9a6"/>
+    <text x="341" y="786" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="810" fill="#80530a">लागू: 1 December 2025 से</text>
+   </g>
+  </g>
+  <g id="doc">
+   <rect x="160" y="300" width="1600" height="340" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M160 320q0-20 20-20h9v340h-9q-20 0-20-20Z" fill="#9e1b1b"/>
+   <text id="doc-line-1" x="215" y="390" font-family="Georgia,Times New Roman,Liberation Serif,serif" font-size="46" font-weight="500" fill="#2b2622">TDS under Sections 194A, 194H, 194EE and 194N</text>
+   <text id="doc-line-2" x="215" y="450" font-family="Georgia,Times New Roman,Liberation Serif,serif" font-size="46" font-weight="500" fill="#2b2622">accounted at CPRC from 1 December 2025</text>
+   <path d="M215 475H1701" stroke="#ead9a8" stroke-width="3"/>
+   <text id="doc-source" x="215" y="520" font-family="Inter,sans-serif" font-size="34" font-weight="700" fill="#6f6a63">SB Order 16/2025</text>
+   <g id="doc-gist">
+    <rect x="207" y="542" width="1506" height="75" rx="16" fill="#f3ead6"/>
+    <text x="233" y="590" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="40" font-weight="750" fill="#2b2622">सार (gist): 1 December 2025 से, इन चार sections का POSB TDS CPRC में दर्ज</text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  dur:14.36,
+  camera:[[0,{zoom:1}]],
+  shots:[[0,'#order'],[10.42,'#doc']],
+  on:[
+   [.72,'words','#order-keyword-one',{gap:.76,dist:7,spring:'fast'}],
+   [4.18,'words','#order-keyword-two',{gap:.35,dist:7,spring:'fast'}],
+   [4.92,'highlight','#order-keyword-two',{words:'CPRC',color:'#f2b705',opacity:.43,pad:6,dur:.34}],
+   [8.12,'stamp','#order-effective',{from:1.07,rot:0,spring:'fast'}],
+   [10.42,'reveal','#doc-line-1',{from:'left',dur:.8}],
+   [11.82,'reveal','#doc-line-2',{from:'left',dur:.65}],
+   [12.70,'fade','#doc-source',{dur:.25}],
+   [13.20,'fade','#doc-gist',{dur:.26}]
+  ],
+  update(t,section,$) {
+   // The built-in placeholder stays hidden; the authored effective-date pill and its text stamp together.
+   for (const el of $("#label-row")) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
