@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s122" data-duration="12.68" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <text x="120" y="207" font-family="Inter,sans-serif" font-size="66" font-weight="800" fill="#2b2622">Agent commission</text>
+ <text id="agent-hi" x="120" y="272" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="650" fill="#6f6a63">एजेंट कमीशन</text>
+ <rect id="rate-column-body" x="120" y="386" width="800" height="584" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+ <g id="rate-column">
+  <path d="M144 330h752q24 0 24 24v50H120v-50q0-24 24-24Z" fill="#9e1b1b"/>
+  <text x="520" y="384" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" fill="#ffffff">दर</text>
+ </g>
+ <g id="threshold-column">
+  <path d="M1024 330h752q24 0 24 24v50h-800v-50q0-24 24-24Z" fill="#9e1b1b"/>
+  <text x="1400" y="384" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" fill="#ffffff">सीमा</text>
+ </g>
+ <g id="rate-order" transform="translate(170 420) scale(.5)">
+  <use id="rate-paper" href="piece:sb-order-card"/>
+  <text id="rate-order-number" x="72" y="229" font-family="Inter,sans-serif" font-size="88" font-weight="800" textLength="875" lengthAdjust="spacingAndGlyphs" fill="#2b2622">SB ORDER 09/2024</text>
+  <g id="rate-order-date" text-anchor="middle" fill="#9e1b1b">
+   <circle cx="1180" cy="230" r="180" fill="none" stroke="#9e1b1b" stroke-width="6"/>
+   <circle cx="1180" cy="230" r="164" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+   <text x="1180" y="215" font-family="Inter,sans-serif" font-size="76" font-weight="800">1 OCT</text>
+   <text x="1180" y="301" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="76" font-weight="800">2024 से</text>
+  </g>
+  <text id="rate-order-keyword" x="72" y="487" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="76" font-weight="750" fill="#6f6a63">एजेंट कमीशन पर TDS दर</text>
+ </g>
+ <text id="rate-label" x="240" y="864" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="85" font-weight="800" fill="#2b2622">TDS दर</text>
+ <text id="rate-value" x="640" y="864" font-family="Inter,sans-serif" font-size="104" font-weight="850" fill="#2b2622">2%</text>
+</svg>
+<script type="text/scene">
+({
+ on:[
+  [.70,'fade','#agent-hi',{dur:.22}],
+  [2.00,'pop','#rate-column',{from:.97}],
+  [2.82,'pop','#threshold-column',{from:.97}],
+  [5.48,'reveal','#rate-column-body',{from:'top',dur:.40}],
+  [5.48,'fade','#rate-paper',{dur:.34}],
+  [6.90,'type','#rate-order-number',{cps:25}],
+  [7.96,'stamp','#rate-order-date',{from:1.06,rot:0}],
+  [8.38,'type','#rate-order-keyword',{cps:26}],
+  [9.68,'fade','#rate-label',{dur:.23}],
+  [10.96,'fade','#rate-value',{dur:.16}],
+  [10.96,'count','#rate-value',{to:2,from:0,suffix:'%',dur:.35}],
+ ],
+ update(t,section,$){for(const id of ['postmark','keyword-line','label-row']) for(const n of $('#'+id)) n.setAttribute('display','none');}
+})
+</script>
+</section>
