@@ -8,7 +8,8 @@
   <g id="bonus-chip">
    <rect x="980" y="160" width="620" height="112" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
    <text id="bonus-label" x="1290" y="208" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">Bonus शामिल नहीं</text>
-   <text x="1290" y="254" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="650" fill="#6f6a63">सिर्फ मूल बीमा राशि</text>
+   <path id="bonus-underline" d="M1264 219Q1365 222 1463 219" fill="none" stroke="#8a5d00" stroke-width="4" stroke-linecap="round"/>
+   <text x="1290" y="257" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="650" fill="#6f6a63">सिर्फ मूल बीमा राशि</text>
   </g>
   <rect x="100" y="300" width="1720" height="360" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
   <path d="M122 300H1798Q1820 300 1820 322V393H100V322Q100 300 122 300Z" fill="#9e1b1b"/>
@@ -20,9 +21,9 @@
    <text x="1538" y="339">MAXIMUM</text>
   </g>
   <g font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="32" font-weight="670" text-anchor="middle" fill="#fde9a6">
-   <text x="398" y="379">पॉलिसी</text>
-   <text x="975" y="379">न्यूनतम</text>
-   <text x="1538" y="379">अधिकतम</text>
+   <text x="398" y="379" font-family="'Noto Sans Devanagari',Inter,sans-serif">पॉलिसी</text>
+   <text x="975" y="379" font-family="'Noto Sans Devanagari',Inter,sans-serif">न्यूनतम</text>
+   <text x="1538" y="379" font-family="'Noto Sans Devanagari',Inter,sans-serif">अधिकतम</text>
   </g>
   <g id="pli-adult-row">
    <rect id="pli-label-band" x="123" y="413" width="516" height="86" rx="15" fill="#fde9a6"/>
@@ -30,7 +31,7 @@
   </g>
   <g id="rpli-adult-row">
    <text x="156" y="608" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622"><tspan font-family="Inter,sans-serif">RPLI adult</tspan> · वयस्क</text>
-   <use id="paddy-sheaf" href="piece:rpli-paddy-sheaf" transform="translate(474 518) scale(.35)"/>
+   <use id="paddy-sheaf" href="piece:rpli-paddy-sheaf" transform="translate(551 518) scale(.35)"/>
   </g>
   <text x="100" y="724" font-family="Inter,sans-serif" font-size="44" font-weight="580" fill="#6f6a63">Post Office Life Insurance Rules, 2011 (as administrative instructions)</text>
  </g>
@@ -42,7 +43,7 @@
  on:[
   [.98,'highlight','#limits-hindi',{color:'#f2b705',opacity:.40,pad:6,dur:.32}],
   [5.56,'pop','#bonus-chip',{from:.95,spring:'fast'}],
-  [6.74,'underline','#bonus-label',{words:'शामिल नहीं',color:'#8a5d00',width:4,gap:3,dur:.35}],
+  [6.74,'draw','#bonus-underline',{dur:.35}],
   [8.12,'pulse','#minimum-header',{amount:.07}],
   [8.92,'reveal','#pli-label-band',{from:'left',dur:.32}]
  ]
