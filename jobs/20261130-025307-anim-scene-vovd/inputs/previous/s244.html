@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s244" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="problems">
+  <g id="restriction-strip">
+   <rect x="120" y="170" width="1680" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="150" y="202" width="240" height="96" rx="18" fill="#f3ead6"/>
+   <text x="270" y="240" text-anchor="middle" font-size="36" font-weight="700" fill="#2b2622">staff</text>
+   <text x="270" y="279" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="34" font-weight="650" fill="#6f6a63">कर्मचारी</text>
+   <text id="unauthorised" opacity=".54" x="455" y="270" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622">बिना अधिकार balance बदलना</text>
+   <path d="M449 260 Q620 259 795 261 T1182 258" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+   <path id="rejection-cross" d="M1326 231l42 42m0-42l-42 42" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   <text id="no-exception" x="1738" y="270" text-anchor="end" font-family="Noto Sans Devanagari" font-size="53" font-weight="750" fill="#8a5d00">छूट नहीं</text>
+  </g>
+  <text id="problems-title" x="120" y="410" font-family="Noto Sans Devanagari" font-size="62" font-weight="750" fill="#9e1b1b">दो अलग समस्याएँ</text>
+  <g id="problem-one">
+   <rect x="120" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="148" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="182" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">1</text>
+   <text id="migration" x="248" y="543" font-size="52" font-weight="750" fill="#2b2622">Migration</text>
+   <text id="migration-hi" x="248" y="596" font-family="Noto Sans Devanagari" font-size="40" font-weight="600" fill="#6f6a63">प्रवासन</text>
+   <g id="whole-passbook"><use href="piece:passbook" transform="translate(206 629) scale(.8)"/></g>
+   <rect id="whole-highlight" x="426" y="789" width="240" height="62" rx="12" fill="#fde9a6"/>
+   <g id="missed-account" font-family="Noto Sans Devanagari" font-size="48" font-weight="750" fill="#2b2622">
+    <text x="448" y="765" font-family="Noto Sans Devanagari">से छूटा</text>
+    <text x="448" y="836" font-family="Noto Sans Devanagari">पूरा खाता</text>
+   </g>
+  </g>
+  <g id="problem-two">
+   <rect x="1020" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="1048" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="1082" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">2</text>
+   <text id="missed-transactions" x="1150" y="544" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="790" fill="#2b2622">छूटे लेनदेन</text>
+   <g id="gap-passbook">
+    <use href="piece:pda-passbook" transform="translate(1085 579) scale(.5)"/>
+    <g id="left-gap"><rect x="1124" y="721" width="278" height="25" rx="5" fill="#fde9a6"/></g>
+    <g id="right-gap"><rect x="1424" y="774" width="268" height="25" rx="5" fill="#fde9a6"/></g>
+   </g>
+  </g>
+ </g>
+ <g id="order">
+   <use href="piece:sb-order-card" transform="translate(260 280)"/>
+   <text id="order-number" x="332" y="499" font-family="Inter,sans-serif" font-size="82" font-weight="820" fill="#9e1b1b">SB ORDER 18A/2023</text>
+   <text id="order-year" x="1440" y="538" text-anchor="middle" font-family="Inter,sans-serif" font-size="62" font-weight="800" fill="#9e1b1b">2023</text>
+   <text id="order-procedure" x="332" y="658" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="800" fill="#2b2622">non-migrated खाते की procedure</text>
+   <rect x="330" y="706" width="878" height="8" fill="#fff"/>
+   <text id="closed-schemes" x="332" y="746" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="740" fill="#2b2622">बंद हो चुकी schemes पर भी</text>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ shots:[[0,"#problems"],[2.30,"#order"]],
+ on:[
+  [0,"words","#missed-transactions",{gap:.54,dist:12}],
+  [0,"draw","#gap-passbook",{dur:.44}],
+  [1.28,"pulse","#left-gap",{amount:.045}],
+  [1.28,"pulse","#right-gap",{amount:.045}],
+  [2.30,"type","#order-number",{cps:16}],
+  [3.22,"stamp","#order-year",{from:1.15,rot:-4}],
+  [7.16,"words","#order-procedure",{gap:.35,dist:12}],
+  [9.48,"words","#closed-schemes",{gap:.35,dist:12}],
+  [11.30,"highlight","#closed-schemes",{words:"भी",color:"#f2b705",opacity:.42,pad:6,dur:.35}]
+ ]
+})
+</script>
+</section>
