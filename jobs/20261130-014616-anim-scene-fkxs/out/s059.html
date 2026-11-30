@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s059" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="pep">
+ <g id="risk-stamp">
+  <rect x="120" y="220" width="500" height="740" rx="28" fill="#9e1b1b"/>
+  <rect x="141" y="241" width="458" height="698" rx="16" fill="none" stroke="#c8544a" stroke-width="3" stroke-dasharray="8 9"/>
+  <text x="370" y="470" text-anchor="middle" font-size="96" font-weight="820" fill="#fff">High risk</text>
+  <path d="M174 515 H566" stroke="#f2b705" stroke-width="4" stroke-linecap="round"/>
+  <text id="risk-hi" x="370" y="591" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="730" fill="#fde9a6">उच्च जोखिम</text>
+ </g>
+ <g id="evidence-card">
+  <rect x="700" y="220" width="1100" height="260" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="fund-icon"><use href="piece:rupee-stack" transform="translate(702 216) scale(.65)"/></g>
+  <text id="proof-prefix" x="960" y="300" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622">पैसे के source का</text>
+  <text id="proof-focus" x="960" y="363" font-size="58" font-weight="820" fill="#2b2622">documentary proof</text>
+  <text id="proof-sub" x="960" y="435" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="650" fill="#67615a">ग्राहक से लिया जाता है</text>
+ </g>
+ <g id="pep-card">
+  <rect x="700" y="540" width="1100" height="420" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="700" y="564" width="10" height="372" rx="5" fill="#9e1b1b"/>
+  <text id="pep-en1" x="740" y="680" font-size="56" font-weight="800" fill="#2b2622">Foreign Politically</text>
+  <text id="pep-en2" x="740" y="745" font-size="56" font-weight="800" fill="#2b2622">Exposed Persons</text>
+  <text id="pep-hi" x="740" y="830" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="735" fill="#2b2622">विदेशी राजनीतिक रूप से प्रभावशाली व्यक्ति</text>
+  <text id="pep-place" x="740" y="600" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#67615a">विदेश में रहने वाले</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'pulse','#risk-stamp',{amount:.035}],
+  [.50,'fade','#risk-hi',{dur:.25}],
+  [1.72,'fade','#evidence-card',{dur:.24}],
+  [1.72,'pop','#fund-icon',{from:.94}],
+  [2.74,'words','#proof-prefix',{gap:.12,dist:6}],
+  [3.38,'fade','#proof-focus',{dur:.22}],
+  [3.38,'highlight','#proof-focus',{color:'#f2b705',opacity:.5,dur:.26,pad:7}],
+  [4.86,'fade','#proof-sub',{dur:.24}],
+  [5.58,'fade','#pep-card',{dur:.22}],
+  [5.58,'fade','#pep-place',{dur:.24}],
+  [6.89,'words','#pep-en1',{gap:.51,dist:6}],
+  [7.40,'fade','#pep-hi',{dur:.26}],
+  [8.17,'words','#pep-en2',{gap:.51,dist:6}],
+ ],
+}
+</script>
+</section>
