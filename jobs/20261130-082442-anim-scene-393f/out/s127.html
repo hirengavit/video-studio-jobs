@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s127" data-section="PART 8 · SUM ASSURED LIMITS" data-series="INSURANCE" data-in="fade" data-in-dur="0.4">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="160" y="180" width="1600" height="800" rx="26" fill="#fff" stroke="#9e1b1b" stroke-width="5"/>
+  <text id="total-label" x="250" y="285" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="64" font-weight="825" fill="#2b2622">PLI + RPLI कुल ₹50 लाख</text>
+  <g id="pli-mark">
+    <use href="piece:policy-shield-icon" transform="translate(330 373) scale(.55)"/>
+    <text x="447" y="661" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">PLI</text>
+  </g>
+  <g id="nested">
+    <rect id="nested-fill" x="1040" y="330" width="660" height="390" rx="24" fill="#f3ead6"/>
+    <rect id="nested-pen" x="1040" y="330" width="660" height="390" rx="24" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+    <rect id="nested-dashed" x="1040" y="330" width="660" height="390" rx="24" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-dasharray="13 10"/>
+    <g id="nested-label">
+      <use href="piece:rpli-paddy-sheaf" transform="translate(1250 353) scale(.60)"/>
+      <text x="1370" y="625" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="60" font-weight="825" fill="#2b2622">RPLI ₹10 लाख</text>
+    </g>
+  </g>
+  <g id="medical">
+    <rect x="260" y="775" width="510" height="164" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="305" y="847" font-family="Inter, sans-serif" font-size="52" font-weight="790" fill="#2b2622">Medical</text>
+    <text x="305" y="898" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">चिकित्सीय</text>
+    <path class="included-tick" d="M674 854 L686 866 710 838" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="nonmedical">
+    <rect x="820" y="775" width="810" height="164" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="865" y="847" font-family="Inter, sans-serif" font-size="52" font-weight="790" fill="#2b2622">Non-medical</text>
+    <text x="865" y="898" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">गैर-चिकित्सीय</text>
+    <path class="included-tick" d="M1534 854 L1546 866 1570 838" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0,{zoom:1}]],
+  on: [
+    [.66,'fade','#nested-fill',{dur:.42}],
+    [.66,'draw','#nested-pen',{dur:.39}],
+    [1.06,'out','#nested-pen',{dur:.13,scale:1}],
+    [1.06,'fade','#nested-dashed',{dur:.13}],
+    [1.08,'fade','#nested-label',{dur:.32}],
+    [3.63,'highlight','#total-label',{words:'₹50 लाख',color:'#f2b705',opacity:.43,dur:.44,pad:8}],
+    [6.46,'pulse','#nested',{amount:.033}],
+    [8.62,'pop','#medical',{from:.94,spring:'fast'}],
+    [10.54,'pop','#nonmedical',{from:.94,spring:'fast'}],
+    [11.20,'draw','.included-tick',{stagger:.2,dur:.35}],
+  ],
+}
+</script>
+</section>
