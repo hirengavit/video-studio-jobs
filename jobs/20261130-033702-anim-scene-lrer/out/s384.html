@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s384" data-section="CLOSE" data-series="POSB" data-in="fade" data-in-dur="0.6">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <clipPath id="counter-photo-crop"><rect x="137" y="216" width="824" height="612" rx="3"/></clipPath>
+  <clipPath id="counter-anonymity"><rect x="287" y="374" width="41" height="49" rx="5"/><rect x="867" y="373" width="93" height="77" rx="5"/></clipPath>
+  <filter id="counter-anonymity-blur"><feGaussianBlur stdDeviation="7"/></filter>
+</defs>
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="counter-picture">
+  <g transform="rotate(-1.5 548 515)">
+    <rect x="120" y="199" width="858" height="646" rx="12" fill="#ffffff" filter="url(#vs-shadow)"/>
+    <g clip-path="url(#counter-photo-crop)">
+      <image href="photo:post-office-counter-scale" x="137" y="196" width="922" height="691.5"/>
+      <g clip-path="url(#counter-anonymity)">
+        <image href="photo:post-office-counter-scale" x="137" y="196" width="922" height="691.5" filter="url(#counter-anonymity-blur)"/>
+      </g>
+    </g>
+  </g>
+  <rect id="counter-band" x="277" y="865" width="546" height="74" rx="37" fill="#fde9a6"/>
+  <text id="counter-caption" x="550" y="912" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="42" font-weight="710" fill="#2b2622">डाकघर का counter</text>
+</g>
+<g id="order"><use href="piece:sb-order-card" transform="translate(1060 220) scale(.528)"/>
+  <text id="order-title" x="1096" y="329" font-family="Inter,sans-serif" font-size="64" font-weight="820" fill="#2b2622">SB Order</text>
+  <text id="order-posb" x="1683.04" y="354" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" font-weight="800" fill="#9e1b1b">POSB</text>
+  <text id="order-keyword" x="1096" y="417" font-family="Noto Sans Devanagari,sans-serif" font-size="54" font-weight="710" fill="#2b2622">सही order</text>
+</g>
+<g id="depositor"><use href="piece:passbook" transform="translate(1100 552) scale(.80)"/>
+  <text id="depositor-caption" x="1320" y="712" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="50" font-weight="720" fill="#2b2622">depositor का काम</text>
+</g>
+<g id="first-time">
+  <rect x="1096" y="860" width="664" height="90" rx="45" fill="#e3f1e5" stroke="#2e7d4f" stroke-width="4"/>
+  <text x="1390" y="924" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="780" fill="#2e7d4f">पहली बार में</text>
+  <path id="first-time-tick" d="M1629 904l17 16 31-36" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<script type="text/scene">
+({
+  camera:[[0,{zoom:1}],[9.79,{zoom:1.04},"inOut"]],
+  on:[
+    [.22,"pop","#order",{from:.98}],
+    [.22,"type","#order-title",{cps:21}],
+    [1.52,"fade","#counter-band",{dur:.34}],
+    [3.06,"pop","#depositor",{from:.97}],
+    [3.06,"fade","#depositor-caption",{dur:.25}],
+    [4.76,"fade","#order-keyword",{dur:.30}],
+    [8.50,"pop","#first-time",{from:.97}],
+    [9.20,"draw","#first-time-tick",{dur:.34}]
+  ],
+  update(t,section,$){
+    for(const n of $("#order #label-row")) n.setAttribute("opacity","0");
+  }
+})
+</script>
+</section>
