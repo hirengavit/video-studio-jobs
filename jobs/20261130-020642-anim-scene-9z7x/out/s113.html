@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s113" data-section="PART 5 · TDS" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><clipPath id="one-payee-crop"><rect x="175" y="292" width="250" height="473"/></clipPath></defs>
+<g id="aggregation">
+<g id="sum-card">
+<rect x="1300" y="330" width="500" height="390" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="1550" y="453" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="64" font-weight="820" fill="#9e1b1b">कुल ब्याज</text>
+<path d="M1360 492H1740" stroke="#ead9a8" stroke-width="3"/>
+<circle cx="1550" cy="594" r="71" fill="#f3ead6"/>
+<path d="M1502 594h96m-48-48v96" stroke="#9e1b1b" stroke-width="11" stroke-linecap="round"/>
+</g>
+<g id="one-payee">
+<g clip-path="url(#one-payee-crop)"><use href="piece:person-icons" transform="translate(120.8 296) scale(1.6)"/></g>
+<path d="M174 762H426" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+<text x="300" y="830" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Payee</text>
+<text x="300" y="890" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">भुगतान पाने वाला</text>
+</g>
+<g id="scss-account">
+<rect x="600" y="200" width="460" height="230" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="654" y="343" font-family="Inter,sans-serif" font-size="62" font-weight="820" fill="#2b2622">SCSS</text>
+<use href="piece:rupee-stack" transform="translate(865 228) scale(.4)"/>
+</g>
+<g id="mssc-account">
+<rect x="600" y="560" width="460" height="230" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<text x="654" y="703" font-family="Inter,sans-serif" font-size="62" font-weight="820" fill="#2b2622">MSSC</text>
+<use href="piece:rupee-stack" transform="translate(865 588) scale(.4)"/>
+</g>
+<g id="tag-rejection">
+<g id="scss-tag">
+<rect x="711" y="450" width="238" height="64" rx="16" fill="#f3ead6"/>
+<text id="scss-separate" x="830" y="496" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="730" fill="#2b2622">अलग सीमा</text>
+</g>
+<g id="mssc-tag">
+<rect x="711" y="810" width="238" height="64" rx="16" fill="#f3ead6"/>
+<text id="mssc-separate" x="830" y="856" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="730" fill="#2b2622">अलग सीमा</text>
+</g>
+</g>
+<path id="join-top" d="M1080 315C1177 315 1181 427 1272 435l-25-18m25 18-28 13" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="join-bottom" d="M1080 675C1182 675 1187 588 1272 579l-26-16m26 16-22 19" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="credit" x="1178" y="513" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="40" font-weight="670" fill="#6f6a63"><tspan x="1178">मिला या</tspan><tspan x="1178" dy="42">credit हुआ</tspan></text>
+</g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [1.28,"pop","#one-payee",{from:.98}],
+    [2.86,"pop","#scss-account",{from:.96}],
+    [4.70,"pop","#mssc-account",{from:.96}],
+    [6.10,"draw","#join-top",{dur:.42}],
+    [6.19,"draw","#join-bottom",{dur:.43}],
+    [6.10,"fade","#credit",{dur:.25}],
+    [8.22,"pulse","#sum-card",{amount:.032}],
+    [9.66,"fade","#scss-tag",{dur:.24}],
+    [9.66,"fade","#mssc-tag",{dur:.24}],
+    [11.70,"strike","#scss-separate",{color:"#4b4f58",width:4,dur:.23,dim:1}],
+    [11.70,"strike","#mssc-separate",{color:"#4b4f58",width:4,dur:.23,dim:1}]
+  ],
+  update(t,section,$){
+    const p=Math.max(0,Math.min(1,(t-11.70)/.23));
+    for(const el of $("#tag-rejection")) el.setAttribute("opacity",1-.4*p);
+  }
+})
+</script>
+</section>
