@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s136" data-in="cut" data-section="PART 6 · MSSC" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <defs><clipPath id="s136-guardian-crop"><rect x="455" y="16" width="217" height="280"/></clipPath></defs>
+ <g transform="translate(552 416) scale(.8)"><g id="consent"><use href="piece:consent-form-sheet"/></g></g>
+ <g clip-path="url(#s136-guardian-crop)" transform="translate(-706 240) scale(2)"><use href="piece:person-icons"/></g>
+ <rect x="900" y="200" width="900" height="740" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <path d="M957 278H961" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+ <text x="981" y="293" fill="#6f6a63" font-size="44" font-weight="570" font-family="'Noto Sans Devanagari', Inter, sans-serif">बालिका के खाते में</text>
+ <text id="guardian-title" x="958" y="388" fill="#9e1b1b" font-size="60" font-weight="750" font-family="Inter, sans-serif">Guardian</text>
+ <text id="guardian-hi" x="960" y="450" fill="#6f6a63" font-size="44" font-weight="560" font-family="'Noto Sans Devanagari', Inter, sans-serif">अभिभावक</text>
+ <text id="writes" x="960" y="528" fill="#2b2622" font-size="52" font-weight="650" font-family="'Noto Sans Devanagari', Inter, sans-serif">लिखकर देता है</text>
+ <g id="row1">
+  <rect x="952" y="559" width="796" height="141" rx="16" fill="#f3ead6"/>
+  <text id="use-first" x="1054" y="611" fill="#2b2622" font-size="47" font-weight="630" font-family="'Noto Sans Devanagari', Inter, sans-serif">पैसा बालिका के उपयोग</text>
+  <text id="use-second" x="1054" y="673" fill="#2b2622" font-size="47" font-weight="630" font-family="'Noto Sans Devanagari', Inter, sans-serif">और भलाई के लिए</text>
+ </g>
+ <g id="row2">
+  <rect x="952" y="731" width="796" height="98" rx="16" fill="#f3ead6"/>
+  <text id="is-alive" x="1054" y="798" fill="#2b2622" font-size="47" font-weight="630" font-family="'Noto Sans Devanagari', Inter, sans-serif">बालिका जीवित है</text>
+ </g>
+ <path id="tick1" d="M983 624l12 12 23-26" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+ <path id="tick2" d="M983 781l12 12 23-26" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+   [1.56, 'pop', '#guardian-title', {spring:'fast', from:0.94}],
+   [1.84, 'pop', '#consent', {spring:'fast', from:0.94}],
+   [1.84, 'words', '#writes', {gap:0.55, dist:6, spring:'fast'}],
+   [2.0, 'fade', '#guardian-hi', {dur:0.23}],
+   [3.78, 'fade', '#row1', {dur:0.22}],
+   [3.78, 'words', '#use-first', {gap:0.5, dist:4, spring:'fast'}],
+   [5.96, 'words', '#use-second', {gap:0.31, dist:4, spring:'fast'}],
+   [7.14, 'draw', '#tick1', {dur:0.23}],
+   [8.16, 'fade', '#row2', {dur:0.18}],
+   [8.16, 'words', '#is-alive', {gap:0.31, dist:4, spring:'fast'}],
+   [8.94, 'draw', '#tick2', {dur:0.23}],
+ ]
+}
+</script>
+</section>
