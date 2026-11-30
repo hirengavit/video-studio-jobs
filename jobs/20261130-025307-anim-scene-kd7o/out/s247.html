@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s247" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="order">
+      <use href="piece:sb-order-card" transform="translate(260 280)"/>
+      <text id="order-number" x="332" y="502" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="88" font-weight="800">SB ORDER 15/2025</text>
+      <g id="issue-date" fill="#9e1b1b" text-anchor="middle" font-family="Inter, sans-serif" font-weight="750">
+        <text x="1440" y="513" font-size="66">20</text>
+        <text x="1440" y="565" font-size="36">NOV 2025</text>
+      </g>
+      <text id="keyword" x="332" y="638" fill="#2b2622" font-family="Inter, sans-serif" font-size="62" font-weight="750">pre-migration</text>
+      <text id="hindi" x="332" y="697" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="550">migration से पहले के</text>
+      <rect x="344" y="728" width="233" height="76" rx="4" fill="#fde9a6" opacity=".9"/>
+      <text id="missed" x="352" y="789" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800">छूटे लेनदेन</text>
+    </g>
+    <text id="customer" x="960" y="250" font-family="Noto Sans Devanagari,sans-serif" font-size="59" font-weight="810" fill="#2b2622">customer चाहता है</text>
+    <g id="chip-posa">
+      <rect x="960" y="320" width="260" height="190" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1090" y="386" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">POSA</text>
+      <text x="1090" y="437" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="32" font-weight="660" fill="#2b2622"><tspan x="1090">डाकघर बचत</tspan><tspan x="1090" y="480">खाता</tspan></text>
+    </g>
+    <g id="chip-ppf">
+      <rect x="1250" y="320" width="260" height="190" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1380" y="386" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">PPF</text>
+      <text x="1380" y="437" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="32" font-weight="660" fill="#2b2622"><tspan x="1380">लोक भविष्य</tspan><tspan x="1380" y="480">निधि</tspan></text>
+    </g>
+    <g id="chip-ssa">
+      <rect x="1540" y="320" width="260" height="190" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1670" y="386" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">SSA</text>
+      <text x="1670" y="437" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="32" font-weight="660" fill="#2b2622"><tspan x="1670">सुकन्या समृद्धि</tspan><tspan x="1670" y="480">खाता</tspan></text>
+    </g>
+    <text id="keep-open" x="960" y="590" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="810" fill="#2e7d4f">खाता चालू रहे</text>
+    <path id="keep-tick" d="M0 0l14 14 27-29" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="exception">
+      <rect x="120" y="720" width="1680" height="180" rx="30" fill="#f1f0ed" stroke="#b5b6b8" stroke-width="4"/>
+      <text id="not-all" x="176" y="831" font-family="Noto Sans Devanagari,sans-serif" font-size="56" font-weight="760" fill="#4b4f58">हर scheme · हर closure case</text>
+      <path id="exception-cross" d="M1670 780l60 60m0-60-60 60" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    camera:[[0,{zoom:1.03}],[.60,{zoom:1},"inOut"]],
+    on:[
+      [.32,"words","#customer",{gap:.24,dist:11}],
+      [1.72,"pop","#chip-posa",{from:.97}],
+      [2.60,"pop","#chip-ppf",{from:.97}],
+      [4.20,"pop","#chip-ssa",{from:.97}],
+      [5.34,"words","#keep-open",{gap:.21,dist:10}],
+      [5.93,"draw","#keep-tick",{dur:.38}],
+      [7.80,"fade","#exception",{dur:.28}],
+      [7.80,"words","#not-all",{gap:.25,dist:10}],
+      [10.42,"strike","#not-all",{color:"#4b4f58",width:7,dur:.38,dim:.75}],
+      [10.42,"draw","#exception-cross",{dur:.38}]
+    ],
+    update(t,section,$){
+      for(const el of $("#label-row")) el.setAttribute("opacity","0");
+      const label=$("#keep-open")[0], tick=$("#keep-tick")[0];
+      if(label&&tick){const b=label.getBBox();tick.setAttribute("transform","translate("+(b.x+b.width+28)+" 575)");}
+      const x=Math.max(0,Math.min(1,(t-.32)/.86));
+      const q=x*x*(3-2*x);
+      $("#order").forEach(el=>el.setAttribute("transform",`translate(${-134*q} ${120*q}) scale(${1-.35*q})`));
+    }
+  })
+  </script>
+</section>
