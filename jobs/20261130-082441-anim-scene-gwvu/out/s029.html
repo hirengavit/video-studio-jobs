@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s029" data-in="fade" data-in-dur="0.6" data-section="PART 3 · REGULATION 179" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="trio" fill="#2b2622">
+<use id="pli-shield" href="piece:policy-shield-icon" transform="translate(150 154) scale(.45)"/>
+<text id="pli-copy" x="310" y="270" font-family="Inter" font-size="56" font-weight="800">PLI</text>
+<use id="rpli-shield" href="piece:policy-shield-icon" transform="translate(491 154) scale(.45)"/>
+<use id="paddy" href="piece:rpli-paddy-sheaf" transform="translate(568 156) scale(.50)"/>
+<text id="rpli-copy" x="755" y="270" font-family="Inter" font-size="56" font-weight="800">RPLI</text>
+<text id="legal-title" x="1780" y="270" text-anchor="end" font-family="Noto Sans Devanagari" font-size="56" font-weight="800" fill="#9e1b1b">तीन कानूनी दस्तावेज़</text>
+<g id="placeholders" stroke="#2b2622" stroke-opacity=".56" stroke-width="3" stroke-dasharray="11 9" fill="none">
+<rect id="slot-1" x="290" y="390" width="240" height="300" rx="16"/>
+<rect id="slot-2" x="840" y="390" width="240" height="300" rx="16"/>
+<rect id="slot-3" x="1390" y="390" width="240" height="300" rx="16"/>
+</g>
+<g id="act-doc"><use href="piece:icon-act-document" transform="translate(293 390.6) scale(.9)"/></g>
+<g id="rules-doc"><use href="piece:icon-act-document" transform="translate(843 390.6) scale(.9)"/></g>
+<g fill="#fff" stroke="none" text-anchor="middle">
+<g id="num-1"><circle cx="410" cy="390" r="34" fill="#9e1b1b"/><text x="410" y="406" font-family="Inter" font-size="44" font-weight="800">1</text></g>
+<g id="num-2"><circle cx="960" cy="390" r="34" fill="#9e1b1b"/><text x="960" y="406" font-family="Inter" font-size="44" font-weight="800">2</text></g>
+<g id="num-3"><circle cx="1510" cy="390" r="34" fill="#9e1b1b"/><text x="1510" y="406" font-family="Inter" font-size="44" font-weight="800">3</text></g>
+</g>
+<text id="act-name" x="410" y="780" text-anchor="middle" font-family="Inter" font-size="46" font-weight="800">Post Office Act, 2023</text>
+<text id="act-hindi" x="410" y="840" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="36" font-weight="650" fill="#6f6a63">डाकघर अधिनियम, 2023</text>
+<text id="rules-name" x="960" y="780" text-anchor="middle" font-family="Inter" font-size="46" font-weight="800">Post Office Rules, 2024</text>
+<text id="rules-hindi" x="960" y="840" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="36" font-weight="650" fill="#6f6a63">डाकघर नियम, 2024</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.38,"pop","#pli-copy"],
+  [2,"pop","#rpli-copy"],
+  [3.32,"words","#legal-title",{gap:.11,dist:12}],
+  [3.32,"draw","#slot-1",{dur:.42}],
+  [3.32,"pop","#num-1"],
+  [3.47,"draw","#slot-2",{dur:.42}],
+  [3.47,"pop","#num-2"],
+  [3.62,"draw","#slot-3",{dur:.42}],
+  [3.62,"pop","#num-3"],
+  [7.46,"reveal","#act-doc",{from:"up",dur:.42}],
+  [7.46,"type","#act-name",{cps:19}],
+  [8.90,"fade","#act-hindi",{dur:.29}],
+  [10.88,"reveal","#rules-doc",{from:"up",dur:.42}],
+  [10.88,"type","#rules-name",{cps:19}],
+  [12.24,"fade","#rules-hindi",{dur:.29}]
+ ]
+}
+</script>
+</section>
