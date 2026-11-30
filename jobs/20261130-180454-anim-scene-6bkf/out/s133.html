@@ -9,7 +9,7 @@
   </g>
   <text x="220" y="235" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="830" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
   <text id="trap-claim" opacity=".70" x="140" y="300" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="810" fill="#ffffff">₹50 लाख PLI + ऊपर से ₹10 लाख RPLI?</text>
-  <path id="held-claim-strike" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+  <path id="held-claim-strike" d="M134 298 Q589 302.2 1042 296" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
   <g id="not-entitled">
    <rect x="100" y="370" width="1720" height="100" rx="23" fill="#efede8"/>
    <text x="140" y="438" font-family="'Noto Sans Devanagari',sans-serif" font-size="48" font-weight="800" fill="#4b4f58">ऐसा कोई हक़ नहीं</text>
@@ -59,7 +59,6 @@
    const b=lb.getBBox(), y=b.y+b.height*.55+offset, wobble=b.height*.06;
    if(b.width>0) line.setAttribute('d','M'+(b.x-6)+' '+y+' Q'+(b.x+b.width/2)+' '+(y+wobble)+' '+(b.x+b.width+6)+' '+(y-wobble*.5));
   };
-  setStrike('#trap-claim','#held-claim-strike');
   setStrike('#sum-55','#held-sum-strike',-6.4);
   const total=$('#remember-total')[0], rpli=$('#remember-rpli')[0];
   if(!total || !rpli) return;
