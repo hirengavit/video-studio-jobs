@@ -55,7 +55,13 @@
   [5.96,'fade','#rate-highlight',{dur:.23}],
   [7.98,'fade','#limit-highlight',{dur:.23}],
  ],
- update(t,section,$){for(const id of ['postmark','keyword-line','label-row']) for(const n of $('#'+id)) n.setAttribute('display','none');}
+ update(t,section,$){
+  for(const id of ['postmark','keyword-line','label-row']) for(const n of $('#'+id)) n.setAttribute('display','none');
+  for(const n of $('#threshold-number')) {
+   if (n.textContent.length < 16) n.removeAttribute('textLength');
+   else n.setAttribute('textLength','875');
+  }
+ }
 })
 </script>
 </section>
