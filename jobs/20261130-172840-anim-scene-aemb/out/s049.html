@@ -68,12 +68,12 @@
    return p>0 && p<1 ? Math.sin(Math.PI*p)**2 : 0;
   };
   for(const [n,x,y,start] of [[3,166,649,0],[4,166,784,1.20],[5,1026,324,3.30],[6,1026,464,3.55],[7,1026,744,3.80]]){
-   const k=bump(start,.35), el=$('#badge-'+n), ring=$('#badge-ring-'+n);
+   const k=bump(start,.35), el=$('#badge-'+n)[0], ring=$('#badge-ring-'+n)[0];
    if(k) el.setAttribute('transform','translate('+x+' '+y+') scale('+(1+.30*k)+') translate('+(-x)+' '+(-y)+')');
    else el.removeAttribute('transform');
    ring.setAttribute('opacity',String(k));
   }
-  const k=bump(6.90,.35), word=$('#gds-word');
+  const k=bump(6.90,.35), word=$('#gds-word')[0];
   if(k){
    word.setAttribute('font-size',String(36*(1+.12*k)));
    word.setAttribute('dx',String(-4*k));
