@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s052" data-in="cut" data-section="PART 4 · PLI ELIGIBILITY" data-series="INSURANCE" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" aria-label="Employment eligibility and joint venture">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="jv">
+   <text id="jv-title" x="120" y="220" font-family="Inter,sans-serif" font-size="60" font-weight="820" fill="#2b2622">Joint venture</text>
+   <text id="jv-hi" x="120" y="268" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">संयुक्त उद्यम</text>
+   <use href="piece:policy-shield-icon" transform="translate(1680 154) scale(.34)"/>
+   <circle id="pie" cx="440" cy="500" r="170" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+   <text id="eligible" x="840" y="360" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">कर्मचारी पात्र, जब —</text>
+   <path id="wedge" d="M440 500L440 330A170 170 0 0 1 539.923 362.467Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+   <text id="wedge-count" x="440" y="576" text-anchor="middle" font-family="Inter,sans-serif" font-size="62" font-weight="850" fill="#9e1b1b">≥ 10%</text>
+   <text id="jv-threshold" x="840" y="440" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">सरकारी हिस्सेदारी कम से कम <tspan fill="#9e1b1b" font-family="Inter,sans-serif">10%</tspan></text>
+   <text id="whose-share" x="840" y="520" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="680" fill="#6f6a63">हिस्सेदारी किसकी:</text>
+   <g id="row-central">
+    <rect x="840" y="550" width="960" height="80" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+    <text x="875" y="604" font-family="Inter,sans-serif" font-size="40" font-weight="810" fill="#2b2622">Central Government</text>
+    <text x="1760" y="603" text-anchor="end" font-family="'Noto Sans Devanagari',sans-serif" font-size="32" font-weight="650" fill="#6f6a63">केंद्र सरकार</text>
+   </g>
+   <g id="row-state">
+    <rect x="840" y="640" width="960" height="80" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+    <text x="875" y="694" font-family="Inter,sans-serif" font-size="40" font-weight="810" fill="#2b2622">State Government</text>
+    <text x="1760" y="693" text-anchor="end" font-family="'Noto Sans Devanagari',sans-serif" font-size="32" font-weight="650" fill="#6f6a63">राज्य सरकार</text>
+   </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [2.75,'reveal','#wedge',{from:'left',dur:.42}],
+ [2.75,'count','#wedge-count',{to:10,from:0,prefix:'≥ ',suffix:'%',dur:.64}],
+ [3.69,'words','#jv-threshold',{gap:.10,dist:8}],
+ [5.31,'fade','#whose-share',{dur:.30}],
+ [6.02,'slide','#row-central',{from:'right',dist:48,spring:'fast'}],
+ [7.37,'slide','#row-state',{from:'right',dist:48,spring:'fast'}]
+ ]
+}
+</script>
+</section>
