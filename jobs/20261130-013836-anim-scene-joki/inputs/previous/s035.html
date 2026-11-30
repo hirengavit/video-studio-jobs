@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s035" data-duration="9.70" data-in="cut" data-section="PART 2 · FEES" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Basic Savings Account requirements">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="amc">
+   <g id="amc-stamp">
+    <rect x="120" y="150" width="1680" height="250" rx="29" fill="#9e1b1b"/>
+    <rect x="143" y="170" width="1634" height="210" rx="21" fill="none" stroke="#db9389" stroke-width="3" stroke-dasharray="8 9"/>
+    <text id="amc-en" x="960" y="276" text-anchor="middle" font-family="Inter,sans-serif" font-size="92" font-weight="840" fill="#fff">Account Maintenance Charge</text>
+    <text id="amc-hi" x="960" y="350" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="760" fill="#fde9a6">खाता रखरखाव शुल्क</text>
+   </g>
+   <g id="amc-condition">
+    <rect x="120" y="440" width="780" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="amc-question" x="184" y="541" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#6f6a63">कब कटता है?</text>
+    <path d="M184 574H834" stroke="#ead9a8" stroke-width="3"/>
+    <text id="amc-ordinary" x="184" y="679" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">साधारण खाते में</text>
+    <text id="amc-balance" x="184" y="775" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">minimum balance न रहे</text>
+    <path d="M655 803.5 Q704 808 754 802.5" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+   </g>
+
+   <g id="amc-deduction">
+    <rect x="960" y="440" width="840" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="amc-charge-value" x="1030" y="606" font-family="Inter,sans-serif" font-size="160" font-weight="850" fill="#9e1b1b">₹50</text>
+    <g id="amc-cash"><use href="piece:rupee-stack" transform="translate(1560 455) scale(.5)"/></g>
+    <text id="amc-cut" x="1360" y="579" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="760" fill="#2b2622">कटते हैं</text>
+    <g id="amc-gst">
+     <rect x="1020" y="660" width="720" height="120" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+     <text x="1380" y="714" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622"><tspan font-weight="850">GST</tspan> समेत</text>
+     <text id="amc-gst-hi" x="1380" y="762" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="36" font-weight="710" fill="#675844">(वस्तु एवं सेवा कर)</text>
+    </g>
+    <text id="amc-fy" x="1030" y="852" font-family="Inter,sans-serif" font-size="48" font-weight="830" fill="#2b2622">Financial Year</text>
+    <text id="amc-fy-hi" x="1400" y="852" font-family="Noto Sans Devanagari,sans-serif" font-size="36" font-weight="730" fill="#675844">वित्तीय वर्ष</text>
+    <text id="amc-last-day" x="1030" y="928" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="770" fill="#2b2622">का आख़िरी working day</text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  dur:9.70,
+  camera:[[0,{zoom:1}]],
+  on:[
+   [.56,'slide','#amc-deduction',{from:'right',dist:32,spring:'fast'}],
+   [.56,'pop','#amc-charge-value',{from:.92}],
+   [.56,'draw','#amc-cash',{dur:.44}],
+   [1.12,'fade','#amc-cut',{dur:.24}],
+   [3.64,'pop','#amc-gst',{from:.96}],
+   [4.14,'fade','#amc-gst-hi',{dur:.25}],
+   [6.32,'fade','#amc-fy',{dur:.25}],
+   [6.82,'fade','#amc-fy-hi',{dur:.25}],
+   [7.52,'fade','#amc-last-day',{dur:.28}],
+   [8.52,'highlight','#amc-last-day',{words:'आख़िरी working day',color:'#f2b705',opacity:.44,pad:5,dur:.34}]
+  ]
+ })
+ </script>
+</section>
