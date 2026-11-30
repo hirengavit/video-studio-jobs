@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s012" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 1 · INSURANCE TERMS" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs>
+    <g id="term-shell">
+      <rect x="120" width="600" height="370" rx="27" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+      <rect x="137" y="17" width="566" height="336" rx="17" fill="none" stroke="#fde9a6" stroke-opacity=".90" stroke-width="5" stroke-linecap="round" stroke-dasharray="1 12"/>
+      <rect x="150" y="30" width="540" height="310" rx="13" fill="none" stroke="#fde9a6" stroke-opacity=".48" stroke-width="1.7"/>
+    </g>
+    <g id="meaning-shell">
+      <rect x="770" width="1030" height="370" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+    </g>
+  </defs>
+<g id="row1">
+<use href="#term-shell" transform="translate(0 180)"/>
+<use href="#meaning-shell" transform="translate(0 180)"/>
+<circle cx="184" cy="244" r="25" fill="#fde9a6"/>
+<text x="184" y="256" text-anchor="middle" font-family="Inter" font-size="35" font-weight="850" fill="#9e1b1b">3</text>
+<text id="t3" x="420" y="361" text-anchor="middle" font-family="Inter" font-size="80" font-weight="850" fill="#fff">Premium</text>
+<text id="t3-hi" x="420" y="435" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="750" fill="#fde9a6">प्रीमियम</text>
+<use href="piece:policy-shield-icon" transform="translate(1590 212) scale(.30)"/>
+<text id="m3" x="830" y="342" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622"><tspan font-family="Inter">policy</tspan> चालू रखने के लिए</text>
+<text id="m3-b" x="830" y="410" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">दिया जाने वाला भुगतान</text>
+<g id="coins"><use href="piece:rupee-coin-stack" transform="translate(1500 280) scale(.60)"/></g>
+</g>
+<g id="row2">
+<use href="#term-shell" transform="translate(0 610)"/>
+<use href="#meaning-shell" transform="translate(0 610)"/>
+<circle cx="184" cy="674" r="25" fill="#fde9a6"/>
+<text x="184" y="686" text-anchor="middle" font-family="Inter" font-size="35" font-weight="850" fill="#9e1b1b">4</text>
+<text id="t4" x="420" y="791" text-anchor="middle" font-family="Inter" font-size="80" font-weight="850" fill="#fff">Sum assured</text>
+<text id="t4-hi" x="420" y="865" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="750" fill="#fde9a6">बीमा राशि</text>
+<text id="m4" x="830" y="770" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622"><tspan font-family="Inter">policy</tspan> में लिखी बीमा की</text>
+<text id="m4-b" x="830" y="838" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">मूल रकम</text>
+<g id="bond">
+<use href="piece:policy-shield-icon" transform="translate(1508 638) scale(.70)"/>
+<text x="1648" y="943" text-anchor="middle" font-family="Inter" font-size="40" font-weight="700" fill="#6f6a63">policy bond</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,"type","#t3",{cps:19}],
+  [.50,"fade","#t3-hi",{dur:.30}],
+  [.97,"words","#m3",{gap:.27,dist:12}],
+  [2.69,"words","#m3-b",{gap:.25,dist:12}],
+  [3.64,"pop","#coins"],
+  [4.48,"slide","#row2",{from:"right",dist:66,spring:"soft"}],
+  [4.48,"type","#t4",{cps:19}],
+  [6.25,"fade","#t4-hi",{dur:.30}],
+  [7.41,"words","#m4",{gap:.26,dist:12}],
+  [7.41,"pop","#bond"],
+  [9.41,"words","#m4-b",{gap:.24,dist:11}],
+  [9.41,"highlight","#m4-b",{color:"#f2b705",opacity:.42,pad:6,dur:.33}]
+ ]
+}
+</script>
+</section>
