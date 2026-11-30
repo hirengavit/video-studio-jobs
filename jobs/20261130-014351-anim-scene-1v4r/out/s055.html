@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s055" data-duration="11.16" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="SB Order 12/2023, 25 May 2023, issued Master Circular No. 2, which governs KYC and CBS Manual Appendix I">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="master-order">
+   <use href="piece:sb-order-card" transform="translate(260 280)"/>
+   <text id="master-order-number" x="340" y="440" font-family="Inter,sans-serif" font-size="96" font-weight="830" fill="#2b2622">SB ORDER 12/2023</text>
+   <g id="master-order-date">
+    <circle cx="1440" cy="510" r="120" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+    <circle cx="1440" cy="510" r="107" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+    <text x="1440" y="498" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#9e1b1b">25 MAY</text>
+    <text x="1440" y="561" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#9e1b1b">2023</text>
+   </g>
+   <text id="master-order-keyword" x="340" y="690" font-family="Inter,sans-serif" font-size="60" font-weight="810" fill="#2b2622">Master Circular No. 2</text>
+   <text id="master-order-gloss" x="340" y="777" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#6f6a63">मास्टर परिपत्र सं. 2 जारी</text>
+  </g>
+  <g id="kyc-instructions">
+   <rect x="913" y="240" width="887" height="180" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="1025" y="349" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="800" fill="#2b2622">KYC के निर्देश</text>
+  </g>
+  <path id="kyc-arrow" d="M1000 332 H892 M912 317 L892 332 L912 347" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g id="cbs-instructions">
+   <rect x="913" y="480" width="887" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <text id="cbs-term" x="1025" y="577" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">CBS Manual · Appendix I</text>
+   <text id="cbs-hi" x="1025" y="650" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="710" fill="#6f6a63">सीबीएस मैनुअल · परिशिष्ट I</text>
+  </g>
+  <path id="cbs-arrow" d="M998 589 H944 V480 H892 M912 465 L892 480 L912 495" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g id="risk-intro-pill">
+   <rect x="913" y="760" width="887" height="180" rx="49" fill="#9e1b1b"/>
+   <text x="1357" y="843" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="825" fill="#fff">Risk category</text>
+   <text id="risk-intro-hi" x="1357" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="740" fill="#fde9a6">जोखिम श्रेणी</text>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1.04}],[.60,{zoom:1},"inOut"]],
+  on:[
+   [.60,'fade','#kyc-instructions',{dur:.24}],
+   [1.88,'draw','#kyc-arrow',{dur:.37}],
+   [3.60,'fade','#cbs-instructions',{dur:.24}],
+   [3.60,'words','#cbs-term',{gap:.23,dist:7}],
+   [4.10,'fade','#cbs-hi',{dur:.24}],
+   [5.84,'draw','#cbs-arrow',{dur:.43}],
+   [8.42,'pop','#risk-intro-pill',{from:.96}],
+   [8.92,'fade','#risk-intro-hi',{dur:.24}],
+   [9.68,'pulse','#risk-intro-pill',{amount:.055}],
+  ],
+  update(t,section,$){
+   const u=Math.min(1,Math.max(0,t/.60)), p=u*u*(3-2*u);
+   for(const el of $("#master-order")) el.setAttribute("transform", "translate("+(-23*p)+" "+(86*p)+") scale("+(1-.45*p)+")");
+   for(const el of $("#master-order-gloss, #master-order-date text")) el.setAttribute("font-size", String(44+20*p));
+   for(const el of $("#master-order-date text")) {
+    if (p > 0) {
+     const width=el.textContent.trim()==="25 MAY" ? 130+58*p : 102+42*p;
+     el.setAttribute("textLength",String(width));
+     el.setAttribute("lengthAdjust","spacingAndGlyphs");
+    }
+   }
+   for(const name of ["postmark","label-row"]) for(const el of $("#"+name)) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
