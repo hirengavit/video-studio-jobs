@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s002" data-in="fade" data-in-dur="0.4" data-section="PLI &amp; RPLI · OVERVIEW" data-series="INSURANCE">
+ <svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="card-pli">
+   <use href="piece:stamp-fact-card" transform="translate(140 300) scale(1.25)"/>
+   <text x="515" y="420" text-anchor="middle" fill="#fff" style="font:800 72px Inter,sans-serif">PLI</text>
+   <use href="piece:policy-shield-icon" transform="translate(700 322) scale(.4)"/>
+   <text id="pli-date" x="515" y="560" text-anchor="middle" fill="#fff" style="font:800 88px Inter,sans-serif">1 Feb 1884</text>
+  </g>
+  <text id="pli-hi" x="515" y="780" text-anchor="middle" fill="#9e1b1b" style="font:750 44px 'Noto Sans Devanagari',Inter,sans-serif">डाक जीवन बीमा</text>
+  <g id="card-rpli">
+   <use href="piece:stamp-fact-card" transform="translate(1030 300) scale(1.25)"/>
+   <text x="1405" y="420" text-anchor="middle" fill="#fff" style="font:800 72px Inter,sans-serif">RPLI</text>
+   <use href="piece:policy-shield-icon" transform="translate(1520 322) scale(.4)"/>
+   <use href="piece:rpli-paddy-sheaf" transform="translate(1640 336) scale(.4)"/>
+   <text id="rpli-date" x="1405" y="560" text-anchor="middle" fill="#fff" style="font:800 88px Inter,sans-serif">24 Mar 1995</text>
+  </g>
+  <text id="rpli-hi" x="1405" y="780" text-anchor="middle" fill="#9e1b1b" style="font:750 44px 'Noto Sans Devanagari',Inter,sans-serif">ग्रामीण डाक जीवन बीमा</text>
+ </svg>
+ <script type="text/scene">
+ {
+   camera:[[0,{zoom:1}]],
+   on:[
+    [.84,'fade','#pli-hi',{dur:.28}],
+    [1.40,'stamp','#pli-date',{from:1.12,rot:-3}],
+    [3.86,'slide','#card-rpli',{from:'right',dist:76}],
+    [4.60,'fade','#rpli-hi',{dur:.28}],
+    [5.10,'stamp','#rpli-date',{from:1.12,rot:-3}],
+    [8.16,'pulse','#card-pli',{amount:.05}],
+    [8.46,'pulse','#card-rpli',{amount:.05}],
+   ]
+ }
+ </script>
+</section>
