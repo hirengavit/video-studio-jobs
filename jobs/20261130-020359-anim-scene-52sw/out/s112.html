@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s112" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="older-2021">
+ <g transform="translate(120 210) scale(.5)">
+  <use href="piece:sb-order-card"/>
+  <text x="40" y="155" font-family="Inter,sans-serif" font-size="102" font-weight="820" fill="#9e1b1b">SB ORDER</text>
+  <text x="40" y="300" font-family="Inter,sans-serif" font-size="122" font-weight="850" fill="#9e1b1b">37/2021</text>
+  <text x="40" y="462" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="710" font-size="86" fill="#2b2622">2021 की तालिका</text>
+  <g text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="830" fill="#9e1b1b">
+   <text x="1180" y="220" textLength="188" lengthAdjust="spacingAndGlyphs">22 Nov</text><text x="1180" y="292">2021</text>
+  </g>
+ </g>
+</g>
+<g id="older-2023">
+ <g transform="translate(120 540) scale(.5)">
+  <use href="piece:sb-order-card"/>
+  <text x="40" y="155" font-family="Inter,sans-serif" font-size="102" font-weight="820" fill="#9e1b1b">SB ORDER</text>
+  <text x="40" y="300" font-family="Inter,sans-serif" font-size="122" font-weight="850" fill="#9e1b1b">13/2023</text>
+  <text x="40" y="462" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="710" font-size="86" fill="#2b2622">2023 की तालिका</text>
+  <g id="date-2023" text-anchor="middle" font-family="Inter,sans-serif" font-size="72" font-weight="830" fill="#9e1b1b">
+   <text x="1180" y="220" textLength="188" lengthAdjust="spacingAndGlyphs">31 May</text><text x="1180" y="292">2023</text>
+  </g>
+ </g>
+</g>
+<g id="current-order">
+ <rect x="860" y="210" width="940" height="750" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <path d="M885 212 H1775 Q1797 212 1798 237 V242 H862 V237 Q862 212 885 212Z" fill="#9e1b1b"/>
+ <text x="1330" y="305" text-anchor="middle" font-size="58" font-weight="820" fill="#9e1b1b">SB Order 06/2025</text>
+ <path d="M950 350 H1710" stroke="#e7d5aa" stroke-width="4"/>
+ <g id="limit-chips" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="790" font-size="64" text-anchor="middle">
+  <rect x="1010" y="420" width="640" height="140" rx="25" fill="#f8f0db"/>
+  <rect x="1010" y="600" width="640" height="140" rx="25" fill="#f8f0db"/>
+  <g id="limit-emphasis" fill="#fde9a6" stroke="#dfb34a" stroke-width="3">
+   <rect x="1010" y="420" width="640" height="140" rx="25"/>
+   <rect x="1010" y="600" width="640" height="140" rx="25"/>
+  </g>
+  <text x="1330" y="515" fill="#2b2622">₹1,00,000 · 60+</text>
+  <text x="1330" y="694" fill="#2b2622" font-family="'Noto Sans Devanagari',Inter,sans-serif">₹50,000 · बाकी</text>
+ </g>
+ <text id="read-with" x="1330" y="863" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="730" fill="#2b2622">इन्हीं सीमाओं के साथ पढ़ें</text>
+</g>
+<path id="arrow-2021" d="M820 350 Q838 351 850 365" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path id="arrow-2023" d="M820 680 Q836 679 850 673" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" fill="none"/>
+<path id="arrow-tip-a" d="M840 365 L860 374 L850 355 Z" fill="#9e1b1b"/><path id="arrow-tip-b" d="M839 668 L860 669 L847 685 Z" fill="#9e1b1b"/>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [2.14,'pop','#older-2023',{from:.96}],
+  [2.30,'stamp','#date-2023',{from:1.06,rot:0}],
+  [4.32,'fade','#current-order',{dur:.31}],
+  [5.00,'draw','#arrow-2021',{dur:.39}],
+  [5.20,'draw','#arrow-2023',{dur:.39}],
+  [5.34,'fade','#arrow-tip-a',{dur:.12}],
+  [5.54,'fade','#arrow-tip-b',{dur:.12}],
+  [6.68,'fade','#read-with',{dur:.28}],
+  [7.52,'fade','#limit-emphasis',{dur:.31}],
+ ],
+}
+</script>
+</section>
