@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s031" data-duration="12.00" data-in="cut" data-section="PART 2 · FEES" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Post Office Savings Account deposits and withdrawal limits">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="posa-board">
+   <g id="posa-account-pager">
+    <rect x="220" y="170" width="240" height="67" rx="33.5" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="340" y="216" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#9e1b1b">1 / 2</text>
+   </g>
+   <g id="posa-passbook">
+    <use href="piece:passbook" transform="translate(172 288) scale(1.4)"/>
+    <text x="357" y="455" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#9e1b1b">POSB</text>
+    <text x="340" y="811" text-anchor="middle" font-family="Inter,sans-serif" font-size="49" font-weight="760" fill="#2b2622">Passbook</text>
+   </g>
+   <g id="posa-details">
+    <rect x="640" y="150" width="1160" height="840" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M665 150h1110q25 0 25 25v105H640V175q0-25 25-25z" fill="#9e1b1b"/>
+    <text x="688" y="209" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#fff">Post Office Savings Account</text>
+    <text id="posa-details-hi" x="688" y="262" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="730" fill="#fde9a6">डाकघर बचत खाता</text>
+    <rect id="posa-row-focus" x="650" y="435" width="1140" height="125" rx="17" fill="#fde9a6" fill-opacity=".57"/>
+    <path d="M666 430H1774M666 570H1774M666 710H1774M666 850H1774" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <text id="posa-opening-label" x="688" y="384" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="780" fill="#2b2622">खाता खोलने के लिए</text>
+    <text id="posa-opening-value" x="1510" y="383" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">₹500</text>
+    <text id="posa-minimum-en" x="688" y="488" font-family="Inter,sans-serif" font-size="49" font-weight="820" fill="#2b2622">Minimum Balance</text>
+    <text id="posa-minimum-hi" x="688" y="543" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="730" fill="#6f6a63">न्यूनतम शेष</text>
+    <text id="posa-minimum-value" x="1510" y="523" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">₹500</text>
+    <text id="posa-deposit-label" x="688" y="668" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="780" fill="#2b2622">बाद की हर जमा, कम से कम</text>
+    <text id="posa-deposit-value" x="1460" y="665" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">₹10</text>
+    <text id="posa-withdraw-label" x="688" y="808" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="780" fill="#2b2622">निकासी, कम से कम</text>
+    <text id="posa-withdraw-value" x="1460" y="805" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">₹50</text>
+    <text id="posa-after-label" x="688" y="895" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="780" fill="#2b2622">निकासी के बाद balance</text>
+    <text id="posa-after-value" x="1460" y="945" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">₹500</text>
+    <text id="posa-not-below" x="688" y="950" font-family="Noto Sans Devanagari,sans-serif" font-size="46" font-weight="740" fill="#2b2622">से नीचे नहीं</text>
+   </g>
+  </g>
+ </svg>
+ 
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [1.04,"move","#posa-opening-value,#posa-minimum-value",{by:[-50,0],spring:"soft"}],
+   [1.04,"move","#posa-row-focus",{by:[0,140],spring:"soft"}],
+   [1.04,"fade","#posa-deposit-label",{dur:.25}],
+   [2.64,"pop","#posa-deposit-value",{from:.78,spring:"snap"}],
+   [4.24,"move","#posa-row-focus",{by:[0,140],spring:"soft"}],
+   [4.24,"fade","#posa-withdraw-label",{dur:.25}],
+   [5.72,"pop","#posa-withdraw-value",{from:.78,spring:"snap"}],
+   [7.44,"move","#posa-row-focus",{by:[0,140],spring:"soft"}],
+   [7.44,"fade","#posa-after-label",{dur:.25}],
+   [9.06,"pop","#posa-after-value",{from:.78,spring:"snap"}],
+   [10.24,"fade","#posa-not-below",{dur:.25}],
+   [10.64,"underline","#posa-not-below",{words:"नहीं",color:"#4b4f58",width:4,gap:1,dur:.27}],
+  ]
+ })
+ </script>
+</section>
