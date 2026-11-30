@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="PART 2 · FEES" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="chain">
+  <rect x="120" y="160" width="580" height="140" rx="22" fill="#f3ead6"/>
+  <text x="410" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="750" fill="#2b2622">Maintenance Charge ₹50</text>
+  <g id="silent-accounts">
+   <rect x="760" y="160" width="1040" height="140" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <text x="815" y="218" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="680" fill="#9e1b1b"><tspan font-weight="790">Silent Accounts</tspan> पर भी लागू</text>
+   <text id="silent-hindi" x="817" y="272" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#6f6a63">निष्क्रिय खाते</text>
+  </g>
+  <g id="charge-step">
+   <rect x="120" y="330" width="360" height="440" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <use href="piece:rupee-stack" transform="translate(115 338) scale(.925)"/>
+   <text x="300" y="679" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740" fill="#2b2622">₹50 कटा</text>
+  </g>
+  <path id="chain-arrow1" d="M496 550H543m-13-13 13 13-13 13" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="balance-step">
+   <rect x="560" y="330" width="360" height="440" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="586.25" y="444" width="307.5" height="59" rx="26" fill="#f3ead6" stroke="#6f6a63" stroke-width="4"/>
+   <path d="M620 460V487" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+   <text id="balance-value" x="740" y="578" text-anchor="middle" font-family="Inter, sans-serif" font-size="82" font-weight="775" fill="#2b2622">₹0</text>
+   <text x="740" y="679" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740" fill="#2b2622">Balance शून्य</text>
+  </g>
+  <path id="chain-arrow2" d="M936 550H983m-13-13 13 13-13 13" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="closed-step">
+   <rect x="1000" y="330" width="360" height="440" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <use href="piece:passbook" transform="translate(1079.5 346) scale(.8375)"/>
+   <text x="1180" y="675" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740" fill="#2b2622">खाता</text>
+   <text x="1180" y="733" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740" fill="#2b2622">अपने-आप बंद</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ on: [
+  [.60,'slide','#silent-accounts',{from:'right',dist:30,spring:'fast'}],
+  [1.10,'fade','#silent-hindi',{dur:.24}],
+  [3.04,'slide','#charge-step',{from:'down',dist:40,spring:'fast'}],
+  [4.08,'draw','#chain-arrow1',{dur:.30}],
+  [4.54,'slide','#balance-step',{from:'down',dist:40,spring:'fast'}],
+  [4.54,'count','#balance-value',{from:50,to:0,dur:.8,prefix:'₹',locale:'en-IN'}],
+  [5.92,'draw','#chain-arrow2',{dur:.30}],
+  [6.86,'slide','#closed-step',{from:'down',dist:40,spring:'fast'}],
+  [7.82,'pulse','#closed-step',{amount:.042}],
+ ]
+}
+</script>
+</section>
