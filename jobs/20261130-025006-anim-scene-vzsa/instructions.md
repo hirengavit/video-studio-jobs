@@ -1,0 +1,45 @@
+# Fix animated scene s239
+
+Read `inputs/CRAFT.md` (rules every scene follows), `inputs/storyboard.md` (the parts for this scene: "Shared",
+"Continuity", its section "## s239" and its neighbours'; follow its section closely), `inputs/SCENES.md` (the narration and word times for
+s239), `inputs/SCENE-API.md` (how to write a scene file on the engine), `inputs/kit.json` (the channel
+kit) and `inputs/pieces.md` (library pieces:
+place them with `<use href="piece:<id>" transform="..."/>` and animate their parts by id; and sets: places with
+named spots and framings, pictured in `inputs/sets/<id>.jpg` with the spots marked). If the storyboard puts
+this scene in a set, build it on the set (see SCENE-API.md, "Sets"): the character and props on its spots, the
+camera on its framings.
+`inputs/screen-notes.md` is the script writer's notes for the visuals: what goes on screen that the voice
+doesn't read (full tables, lists, document cards, on-screen words). Where the narration says something is on screen
+("the table is on screen", "screen पर है"), show every row or item the notes give for it, complete, spelled as the notes give them and readable: never only the ones the voice names. Fit it on screen (smaller rows, two columns), never let it run off the frame.
+
+**The header is drawn by the app.** A fixed frame (section, series) sits above every scene: never draw a section label, a series tag or anything in the top band (y < 150). Instead put the words on your <section>: `data-section="…"` and `data-series="…"` (from the storyboard).
+
+**Continuity.** The scene before this one, as finally written, is `inputs/previous/s238.html`. Where the storyboard continues its layout, keep the same positions, sizes and colours, and start from the camera framing it ended on (a zoom that is held at its end continues here, or it returns before the cut). Reuse its element ids and pieces rather than redrawing them differently.
+
+## What to change
+
+The current file is `inputs/current/s239.html`. Change it as follows, and keep everything else that works. Fix crowding by moving or resizing things, never by deleting what the storyboard planned to show:
+
+The director asked for these fixes:
+
+The content and timing are right: "फिर ₹23" at 1.24 and "₹11" at 2.88 on their words, then "Freeze (mature खाते)" at 3.62, "maturity से 3 साल" at 5.78, "INOP" at 8.12, "1 July" at 8.98, "1 January" at 10.5 and "15 दिन" at 11.64, all matching the narration. The holds between them are fine. But the row 2 and row 3 pills are crushed: about 22–26 px text in pills about 40 px tall. On a phone, "maturity से 3 साल · INOP" and "1 July · 1 January · 15 दिन" won't read, and these are the recap's exam facts.
+
+1. Row 3 pills: make each 64 px tall, at x 1040–1640, at y 730–794 (pill A) and 806–870 (pill B). Set their text at font-size 36 ("maturity से 3 साल", "· INOP"; "1 July", "· 1 January", "· 15 दिन"). Place each popped part about 16 px after the end of the text before it, so "· INOP" doesn't drift apart from "maturity से 3 साल".
+2. Row 2: under s238's fixed 96 px "free सीमा" pill, make the second pill "फिर ₹23 · ₹11" 64 px tall at y 640–704, font-size 36.
+3. Set the Hindi sub-lines "Guardian के साथ खुला", "एटीएम" and "खाते पर रोक" to font-size 38, as in the fixed s236–s238, with rows at y 440, 630, 820.
+4. Use the same circled green #2e7d4f tick as card 1 for ticks 2 and 3 (at 3.30 and 12.32), centred on each row's pill group.
+
+The scene lasts 13.25 s: every time in it is between 0 and 13.25.
+
+**No character.** This channel has NO recurring character: never place the host rig (no data-rig, no rigs block) and plan no person on screen. Present ideas the way a great lecture deck would, but animated: exact-word document cards (highlighted phrase by phrase), points that build one at a time, timelines, side-by-side compare cards, one key term in focus, icons and small drawn objects, quick checks and recap cards, in the kit's colours and fonts, with the fixed places the channel's rules name. Every element lands on the word it belongs to, then holds long enough to read. Clarity first: big readable text and elements that use the frame (even margins, never a small card in a big empty canvas), nothing cramped or cut off at the frame edge.
+
+Write `out/s239.html`: one `<section class="vs-scene" id="s239" …>` with the SVG and a
+`<script type="text/scene">` block. Use the engine's
+physical actions (hold, pour, fall, place, level) instead of building them yourself.
+
+**Look at your own frames before you finish.** Run `node look.mjs`: it renders your scene with the real engine
+and writes `out/look.jpg`, six moments across the scene, plus `out/look.json` with the engine's warnings.
+Open the picture and check it like a viewer on a phone would: is every word readable, on its own background,
+inside its card, inside the frame? Does each thing arrive on its word and hold? Nothing missing, nothing
+doubled, nothing squashed? Fix what you see, run `node look.mjs` again, and only then run `node check.mjs`
+and fix what it reports.
