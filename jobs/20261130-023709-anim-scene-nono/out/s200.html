@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s200" data-duration="10.67" data-in="cut" data-section="PART 8 · IRREGULAR ACCOUNTS" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Sukanya Samriddhi: excess accounts are closed; the usual family limit is two girls">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="ssa-family-rules">
+   <text x="160" y="223" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">SSA</text>
+   <text x="160" y="294" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">सुकन्या समृद्धि खाता</text>
+   <rect x="160" y="360" width="1600" height="600" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M912 413V910" stroke="#ead9a8" stroke-width="3"/>
+   <g id="ssa-usual">
+    <text x="460" y="478" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">आम सीमा</text>
+   </g>
+   <text id="ssa-one-family" x="460" y="545" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="670" fill="#6f6a63">एक परिवार में</text>
+   <g id="ssa-child-one">
+    <circle cx="328" cy="675" r="100" fill="#fbf7ee"/>
+    <use href="piece:person-icons" transform="translate(-42.7 446) scale(1.1)"/>
+   </g>
+   <g id="ssa-child-two">
+    <circle cx="592" cy="675" r="100" fill="#fbf7ee"/>
+    <use href="piece:person-icons" transform="translate(221.3 446) scale(1.1)"/>
+   </g>
+   <g id="ssa-limit">
+    <text id="ssa-count" x="330" y="880" font-family="Inter,sans-serif" font-size="65" font-weight="840" fill="#2b2622">2</text>
+    <text id="ssa-girls" x="390" y="880" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="51" font-weight="800" fill="#2b2622">बालिकाएँ</text>
+   </g>
+   <g id="ssa-excess">
+    <rect x="960" y="440" width="740" height="200" rx="18" fill="#eeecee" stroke="#6f6a63" stroke-opacity=".55" stroke-width="3"/>
+    <g id="ssa-excess-copy">
+     <text x="1004" y="505" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#2b2622">परिवार की सीमा से</text>
+     <text x="1004" y="577" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#2b2622">ज़्यादा खुले SSA खाते</text>
+    </g>
+    <g id="ssa-close">
+     <text x="1475" y="556" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#4b4f58">→</text>
+     <text x="1548" y="556" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="820" fill="#4b4f58">बंद</text>
+     <path d="M1645 519l36 36m0-36-36 36" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [.05,"fade","#ssa-excess",{dur:.21}],
+   [4.01,"fade","#ssa-close",{dur:.28}],
+   [6.32,"fade","#ssa-usual",{dur:.25}],
+   [7.63,"fade","#ssa-one-family",{dur:.25}],
+   [7.63,"pop","#ssa-child-one",{spring:"snap"}],
+   [7.88,"pop","#ssa-child-two",{spring:"snap"}],
+   [9.05,"count","#ssa-count",{to:2,from:0,dur:.38}],
+   [9.05,"fade","#ssa-count",{dur:.17}],
+   [9.80,"fade","#ssa-girls",{dur:.24}],
+   [9.82,"highlight","#ssa-limit",{color:"#f2b705",opacity:.42,pad:10,dur:.27}]
+  ],
+  update(t,section,$){
+   for(const name of ["adult","guardian","group"]) for(const el of $("#"+name)) el.setAttribute("display","none");
+  }
+ })
+ </script>
+</section>
