@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s064" data-in="cut" data-section="PART 3 · KYC AND PAN" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="trig">
+  <g id="pan-mini">
+   <rect x="120" y="200" width="580" height="360" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M144 200H676Q700 200 700 224V371H120V224Q120 200 144 200Z" fill="#9e1b1b"/>
+   <text x="172" y="280" font-family="Inter,sans-serif" font-size="68" font-weight="850" fill="#fff">PAN</text>
+   <text x="172" y="340" font-family="Noto Sans Devanagari,sans-serif" font-size="44" font-weight="730" fill="#fde9a6">स्थायी खाता संख्या</text>
+   <text x="172" y="451" font-family="Inter,sans-serif" font-size="59" font-weight="850" fill="#2b2622">Form 97</text>
+   <text x="172" y="513" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="43" font-weight="720" fill="#675844">1 April 2026 से</text>
+  </g>
+  <g id="trigger-table">
+   <rect x="760" y="200" width="1040" height="600" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <path d="M784 200H1776Q1800 200 1800 224V335H760V224Q760 200 784 200Z" fill="#9e1b1b"/>
+   <text x="807" y="270" font-family="Inter,sans-serif" font-size="59" font-weight="850" fill="#fff">PAN triggers</text>
+   <text id="trig-hi" x="808" y="319" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="43" font-weight="730" fill="#fde9a6">PAN कब ज़रूरी</text>
+   <path d="M785 489H1775M785 649H1775" fill="none" stroke="#ead9a8" stroke-width="3"/>
+   <g id="trigger1">
+    <rect id="trigger1-band" x="782" y="351" width="996" height="126" rx="18" fill="#fde9a6" opacity="0"/>
+    <rect id="balance-mark" x="1178" y="388" width="212" height="63" rx="4" fill="#e8ae1c" opacity="0"/>
+    <text id="balance" x="816" y="431" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="47" font-weight="810" fill="#2b2622">Balance कभी भी ₹50,000 से ज़्यादा</text>
+   </g>
+
+   <g id="trigger2">
+    <rect id="trigger2-band" x="782" y="511" width="996" height="126" rx="18" fill="#fde9a6" opacity="0"/>
+    <rect id="credits-mark" y="550" height="62" width="0" rx="4" fill="#e8ae1c" opacity="0"/>
+    <text id="credits" x="816" y="591" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="44" font-weight="810" fill="#2b2622">एक financial year में credits ₹1 lakh से ज़्यादा</text>
+   </g>
+   <g id="trigger3">
+    <rect id="trigger3-band" x="782" y="671" width="996" height="116" rx="18" fill="#fde9a6" opacity=".66"/>
+    <rect id="withdrawal-mark" x="1387" y="708" width="184" height="62" rx="4" fill="#e8ae1c" opacity=".45"/>
+    <text id="withdrawals" x="816" y="749" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="42" font-weight="810" fill="#2b2622">एक महीने में निकासी + transfer ₹10,000 से ज़्यादा</text>
+   </g>
+  </g>
+
+  <g id="pan-deadline">
+   <rect x="760" y="830" width="1040" height="130" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text id="pan-deadline-copy" x="797" y="914" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" textLength="705" lengthAdjust="spacingAndGlyphs" font-weight="760" fill="#2b2622">सबसे पहली घटना से 2 महीने में PAN</text>
+  </g>
+  <g id="pan-deadline-seal">
+   <use href="piece:round-postmark" transform="translate(1668.52 829) scale(.33)"/>
+   <text x="1720" y="904" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="23" font-weight="830" fill="#9e1b1b">2 महीने</text>
+  </g>
+  <g id="exact-balance-chip">
+   <rect x="120" y="640" width="580" height="117" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <g id="exact-balance-fit" transform="translate(57.4 0) scale(.86 1)"><text id="exact-balance-copy" x="410" y="716" text-anchor="middle" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="52" font-weight="800" fill="#2b2622">Balance = ठीक ₹50,000</text></g>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:9.16,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.98,'reveal','#pan-deadline',{from:'left',dur:.44}],
+  [.98,'words','#pan-deadline-copy',{gap:.26,dist:6}],
+  [1.88,'stamp','#pan-deadline-seal',{from:1.11,rot:0}],
+  [4.98,'highlight','#balance',{words:'ज़्यादा',color:'#e8ae1c',opacity:.45,dur:.29}],
+  [5.23,'highlight','#credits',{words:'ज़्यादा',color:'#e8ae1c',opacity:.45,dur:.29}],
+  [5.48,'highlight','#withdrawals',{words:'ज़्यादा',color:'#e8ae1c',opacity:.45,dur:.29}],
+  [6.40,'pop','#exact-balance-chip',{from:.94}],
+  [7.80,'highlight','#exact-balance-copy',{words:'₹50,000',color:'#e8ae1c',opacity:.45,pad:5,dur:.32}]
+ ]
+})
+</script>
+</section>
