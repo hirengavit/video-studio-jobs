@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s077" data-duration="12.24" data-section="PART 4 · PAPERLESS KYC" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="roll">
+    <rect x="120" y="180" width="1680" height="780" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M146 180H1774Q1800 180 1800 206V300H120V206Q120 180 146 180Z" fill="#9e1b1b"/>
+    <g id="rollHead">
+      <path d="M560 199V281M860 199V281M1200 199V281" fill="none" stroke="#c97b70" stroke-width="2"/>
+      <text x="340" y="259" text-anchor="middle" fill="#fff" font-family="Inter,sans-serif" font-size="53" font-weight="800">Order</text>
+      <text x="710" y="259" text-anchor="middle" fill="#fff" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="800">जारी</text>
+      <text x="1030" y="259" text-anchor="middle" fill="#fff" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="800">लागू</text>
+      <text x="1500" y="259" text-anchor="middle" fill="#fff" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="800">किसके लिए</text>
+    </g>
+    <g id="rollRows">
+      <rect x="123" y="320" width="1674" height="200" fill="#fbf7ee"/>
+      <rect x="123" y="540" width="1674" height="200" fill="#fbf7ee"/>
+      <path d="M123 760H1797V933Q1797 957 1774 957H146Q123 957 123 933Z" fill="#fbf7ee"/>
+      <rect id="roll-active" x="128" y="325" width="1664" height="190" rx="14" fill="#fde9a6"/>
+      <path d="M560 320V957M860 320V957M1200 320V957" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="roll-row-1">
+     <g id="roll-row-1-metadata" text-anchor="middle" fill="#2b2622">
+      <text x="340" font-family="Inter,sans-serif" font-size="48" font-weight="820"><tspan x="340" y="409">SB Order</tspan><tspan x="340" y="467">01/2025</tspan></text>
+      <text x="710" y="437" font-family="Inter,sans-serif" font-size="46" font-weight="750">1 Jan 2025</text>
+      <text x="1030" y="407" font-family="Inter,sans-serif" font-size="46" font-weight="790">6 Jan 2025</text>
+      <text x="1030" y="466" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700">पूरे India</text>
+     </g>
+     <g id="roll-row-1-coverage" font-family="Inter,sans-serif" text-anchor="middle" fill="#2b2622" font-weight="740" font-size="44">
+      <text id="row1-ekyc" x="1500" y="376">e-KYC CIF</text>
+      <text id="row1-adult" x="1500" y="433.2">+ single adult POSA</text>
+      <text id="row1-offices" x="1500" y="490.4">departmental offices</text>
+     </g>
+    </g>
+  </g>
+  <g id="o2">
+   <use href="piece:sb-order-card" transform="translate(260 280)"/>
+   <text id="o2-number" transform="translate(332 0) scale(.915 1) translate(-332 0)" x="332" y="497" font-family="Inter,sans-serif" font-size="110" font-weight="830" fill="#2b2622">SB ORDER 07/2025</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#roll'],[8.50,'#o2']],
+ on:[
+  [0,'reveal','#roll-row-1-metadata',{from:'left',dur:.31}],
+  [.83,'words','#row1-ekyc',{gap:.34,dist:7,spring:'fast'}],
+  [3.71,'words','#row1-adult',{gap:.48,dist:6,spring:'fast'}],
+  [6.57,'words','#row1-offices',{gap:.56,dist:7,spring:'fast'}],
+  [6.57,'fade','#roll-active',{dur:.28}],
+  [8.50,'fade','#o2',{dur:.22}],
+  [10.17,'type','#o2-number',{cps:21}],
+ ],
+ update(t,section,$){
+  for(const id of ['label-row','keyword-line']) for(const n of $('#'+id)) n.setAttribute('display','none');
+ },
+})
+</script>
+</section>
