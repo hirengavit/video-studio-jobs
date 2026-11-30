@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s120" data-in="cut" data-section="PART 5 · TDS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="cif-title" fill="#2b2622">
+  <text x="160" y="197" font-size="60" font-weight="800">CIF codes</text>
+  <text x="160" y="252" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="700" fill="#65574d">CIF कोड</text>
+ </g>
+ <g id="cif-grid">
+  <rect x="160" y="300" width="1600" height="660" rx="24" fill="#fff"/>
+  <path d="M184 300 H1736 Q1760 300 1760 324 V430 H160 V324 Q160 300 184 300Z" fill="#9e1b1b"/>
+  <path d="M160 430 H610 V960 H184 Q160 960 160 936Z" fill="#f8f0db"/>
+  <rect x="160" y="300" width="1600" height="660" rx="24" fill="none" stroke="#ead9a8" stroke-width="4"/>
+  <path d="M610 430 V960 M1180 430 V960 M160 430 H1760 M160 710 H1760" stroke="#e7d5aa" stroke-width="4" fill="none"/>
+  <path d="M610 300 V428 M1180 300 V428" stroke="#be5550" stroke-width="3"/>
+  <rect id="cif-focus" x="1192" y="450" width="556" height="250" rx="14" fill="#fde9a6"/>
+  <text id="cif-under60" x="895" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="720" fill="#fff">60 से कम</text>
+  <g id="cif-senior" text-anchor="middle" font-weight="700">
+   <text x="1470" y="350" font-size="44" fill="#fff">Senior</text>
+   <text x="1470" y="400" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" fill="#fde9a6">वरिष्ठ नागरिक</text>
+  </g>
+  <text id="cif-withpan" x="385" y="595" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="730" fill="#2b2622">PAN के साथ</text>
+  <g text-anchor="middle" font-size="88" font-weight="800" fill="#2b2622">
+   <text id="cif-tdsnr" x="895" y="605">TDSNR</text>
+   <text id="cif-tdsns" x="1470" y="605">TDSNS</text>
+  </g>
+  <text id="cif-withoutpan" x="385" y="859" text-anchor="middle" font-family="Noto Sans Devanagari,sans-serif" font-size="53" font-weight="730" fill="#2b2622">बिना PAN</text>
+  <g text-anchor="middle" font-family="Inter,sans-serif" font-size="88" font-weight="800" fill="#2b2622">
+   <text id="cif-nopan" x="895" y="871">NOPAN</text>
+   <text id="cif-nopns" x="1470" y="871">NOPNS</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on:[
+   [.66,"fade","#cif-withoutpan",{dur:.25}],
+   [2.68,"type","#cif-nopan",{cps:16}],
+   [4.18,"type","#cif-nopns",{cps:16}]
+ ],
+ update(t,section,$){
+   const interp=(a,b)=>{const u=Math.max(0,Math.min(1,(t-a)/(b-a)));return u*u*(3-2*u);};
+   const a=interp(2.68,2.96),b=interp(4.18,4.46),c=interp(6.20,6.50);
+   const values={x:1192-570*a+570*b-1020*c,y:450+270*a,width:556-10*a+10*b+1024*c,height:250-22*a};
+   $("#cif-focus").forEach(e=>Object.entries(values).forEach(([k,v])=>e.setAttribute(k,v)));
+ }
+})
+</script>
+</section>
