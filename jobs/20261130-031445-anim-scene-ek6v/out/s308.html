@@ -46,6 +46,8 @@
   update(t,section,$) {
    // The built-in placeholder stays hidden; the authored effective-date pill and its text stamp together.
    for (const el of $("#label-row")) el.setAttribute("display","none");
+   const keywordCue = Math.max(0, Math.min(1, (t - .72) / .24));
+   for (const el of $("#keyword-line")) el.setAttribute("opacity", String(keywordCue));
   }
  })
  </script>
