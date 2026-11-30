@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s243" data-in="cut" data-section="PART 11 · CORRECTIONS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" font-family="Inter">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="problems">
+  <g id="restriction-strip">
+   <rect x="120" y="170" width="1680" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="150" y="202" width="240" height="96" rx="18" fill="#f3ead6"/>
+   <text x="270" y="240" text-anchor="middle" font-size="36" font-weight="700" fill="#2b2622">staff</text>
+   <text x="270" y="279" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="34" font-weight="650" fill="#6f6a63">कर्मचारी</text>
+   <text id="unauthorised" x="455" y="270" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622">बिना अधिकार balance बदलना</text>
+   <path id="rejection-cross" d="M1326 231l42 42m0-42l-42 42" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   <text id="no-exception" x="1738" y="270" text-anchor="end" font-family="Noto Sans Devanagari" font-size="53" font-weight="750" fill="#8a5d00">छूट नहीं</text>
+  </g>
+  <text id="problems-title" x="120" y="410" font-family="Noto Sans Devanagari" font-size="62" font-weight="750" fill="#9e1b1b">दो अलग समस्याएँ</text>
+  <g id="problem-one">
+   <rect x="120" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="148" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="182" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">1</text>
+   <text id="migration" x="248" y="543" font-size="52" font-weight="750" fill="#2b2622">Migration</text>
+   <text id="migration-hi" x="248" y="596" font-family="Noto Sans Devanagari" font-size="40" font-weight="600" fill="#6f6a63">प्रवासन</text>
+   <g id="whole-passbook"><use href="piece:passbook" transform="translate(206 629) scale(.8)"/></g>
+   <rect id="whole-highlight" x="426" y="789" width="240" height="62" rx="12" fill="#fde9a6"/>
+   <g id="missed-account" font-family="Noto Sans Devanagari" font-size="48" font-weight="750" fill="#2b2622">
+    <text x="448" y="765" font-family="Noto Sans Devanagari">से छूटा</text>
+    <text x="448" y="836" font-family="Noto Sans Devanagari">पूरा खाता</text>
+   </g>
+  </g>
+  <g id="problem-two">
+   <rect x="1020" y="460" width="780" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="1048" y="490" width="68" height="68" rx="16" fill="#9e1b1b"/>
+   <text x="1082" y="539" text-anchor="middle" font-size="44" font-weight="750" fill="#ffffff">2</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.24,'fade','#unauthorised',{dur:.22}],
+  [4,'strike','#unauthorised',{color:'#4b4f58',width:6,dur:.30,dim:.54}],
+  [4,'draw','#rejection-cross',{dur:.30}],
+  [4,'fade','#no-exception',{dur:.24}],
+  [5.30,'fade','#problems-title',{dur:.22}],
+  [5.30,'pop','#problem-one',{from:.98}],
+  [5.30,'pop','#problem-two',{from:.98}],
+  [6.72,'fade','#migration',{dur:.22}],
+  [7.22,'fade','#migration-hi',{dur:.22}],
+  [7.96,'draw','#whole-passbook',{dur:.42}],
+  [7.96,'fade','#missed-account',{dur:.23}],
+  [9.48,'fade','#whole-highlight',{dur:.25}],
+ ],
+}
+</script>
+</section>
