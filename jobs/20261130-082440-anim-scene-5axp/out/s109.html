@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s109" data-in="fade" data-in-dur="0.6" data-section="PART 7 · LOAN &amp; SURRENDER" data-series="INSURANCE">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="k" x="100" y="200" fill="#9e1b1b" style="font:700 40px 'Noto Sans Devanagari',Inter,sans-serif">पहले दो शब्द · 1 / 2</text>
+    <g id="st">
+      <rect x="100" y="240" width="660" height="720" rx="28" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+      <rect x="101" y="241" width="658" height="718" rx="27" fill="none" stroke="#fbf7ee" stroke-width="13" stroke-dasharray="0 25" stroke-linecap="round"/>
+      <text id="t" x="430" y="576" text-anchor="middle" fill="#fff" style="font:800 110px Inter,sans-serif">Loan</text>
+      <text id="term-hi" x="430" y="679" text-anchor="middle" fill="#fde9a6" style="font:650 52px 'Noto Sans Devanagari',Inter,sans-serif">ऋण</text>
+    </g>
+    <g id="mc">
+      <rect x="800" y="240" width="1020" height="720" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <use href="piece:policy-shield-icon" transform="translate(1628 261) scale(.4)"/>
+      <g id="l1">
+        <text id="policy" x="860" y="470" fill="#2b2622" style="font:520 44px Inter,'Noto Sans Devanagari',sans-serif">policy की</text>
+        <text id="sv" x="1064" y="470" fill="#2b2622" style="font:760 44px Inter,sans-serif">surrender value</text>
+        <text id="basis" x="1445" y="470" fill="#2b2622" style="font:520 44px 'Noto Sans Devanagari',Inter,sans-serif">पर मिलता है</text>
+      </g>
+      <path d="M860 582H1760" stroke="#ead9a8" stroke-width="3"/>
+      <text id="l2" x="860" y="700" fill="#2b2622" style="font:520 48px Inter,'Noto Sans Devanagari',sans-serif">Loan की रकम = <tspan font-weight="760">sum assured</tspan></text>
+      <g id="cross" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round">
+        <circle cx="1690" cy="681" r="34" stroke-width="4"/>
+        <path d="m1677 668 26 26m0-26-26 26"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}]],
+    on:[
+      [0,'fade','#k',{dur:.36}],
+      [1.54,'stamp','#t',{from:1.32,rot:-4}],
+      [2.0,'fade','#term-hi',{dur:.26}],
+      [2.42,'words','#policy',{gap:.54,dist:10}],
+      [3.40,'fade','#sv',{dur:.18}],
+      [3.40,'highlight','#sv',{color:'#f2b705',opacity:.42,dur:.52,pad:8}],
+      [4.20,'words','#basis',{gap:.47,dist:10}],
+      [6.06,'fade','#l2',{dur:.28}],
+      [10.30,'strike','#l2',{color:'#4b4f58',width:6,dim:.50,dur:.30}],
+      [10.30,'pop','#cross',{from:.75}],
+    ],
+  }
+  </script>
+</section>
