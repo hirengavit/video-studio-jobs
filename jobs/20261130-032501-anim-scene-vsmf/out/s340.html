@@ -32,9 +32,9 @@
    <path d="M402 917l10 10 22-24" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <g id="row6-pill">
-   <rect id="row6-pill-back" x="1080" y="850" width="540" height="80" rx="26" fill="#fde9a6"/>
-   <text id="row6-citizenship" x="1112" y="883" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="705" fill="#8a5d00"><tspan>नागरिकता,</tspan><tspan id="row6-domicile"> domicile,</tspan></text>
-   <text x="1112" y="924" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="705" fill="#8a5d00"><tspan id="row6-dob1">पक्की</tspan><tspan id="row6-dob2"> जन्म</tspan><tspan id="row6-dob3"> तिथि:</tspan><tspan id="row6-dob4" fill="#4b4f58" font-weight="850"> नहीं</tspan></text>
+   <rect id="row6-pill-back" x="1080" y="825" width="540" height="130" rx="26" fill="#fde9a6"/>
+   <text id="row6-citizenship" x="1112" y="875" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="705" fill="#8a5d00"><tspan>नागरिकता,</tspan><tspan id="row6-domicile"> domicile,</tspan></text>
+   <text x="1112" y="927" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="705" fill="#8a5d00"><tspan id="row6-dob1">पक्की</tspan><tspan id="row6-dob2"> जन्म</tspan><tspan id="row6-dob3"> तिथि:</tspan><tspan id="row6-dob4" fill="#4b4f58" font-weight="850"> नहीं</tspan></text>
   </g>
   <path id="row6-tick" d="M1663 890l11 12 24-27" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
  </g>
@@ -44,16 +44,6 @@
 {
  camera:[[0,{zoom:1}]],
  update(t,section,$){
-  const pill=$('#row6-pill-back')[0], heading=$('#row6-citizenship')[0];
-  const u=Math.min(1,t/.24), k=u*u*(3-2*u);
-  if(pill){
-   pill.setAttribute('height',80+50*k);
-   pill.setAttribute('y',850-25*k);
-  }
-  if(heading){
-   heading.setAttribute('y',883-11*k);
-   heading.setAttribute('font-size',38+2*k);
-  }
   for(const [id,start] of [['domicile',0],['dob1',1],['dob2',1.38],['dob3',1.82],['dob4',2.1]]){
    const n=$('#row6-'+id)[0];
    if(n) n.setAttribute('fill-opacity',Math.max(0,Math.min(1,(t-start)/.18)));
