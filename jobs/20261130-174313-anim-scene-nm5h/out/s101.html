@@ -63,16 +63,20 @@
 <rect id="ring5" x="107" y="683" width="1706" height="204" rx="12" fill="none" stroke="#f2b705" stroke-width="4"/>
 <g id="age-focus" opacity="0">
   <rect x="101" y="251" width="1718" height="320" fill="#fbf7ee"/>
-  <text x="960" y="319" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="780" fill="#9e1b1b">20 साल की अवधि</text>
+  <text x="960" y="304" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="780" fill="#9e1b1b">Sumangal · अवधि और प्रवेश आयु</text>
   <g font-family="Inter, sans-serif" text-anchor="middle" fill="#2b2622">
-    <rect x="225" y="351" width="690" height="181" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-    <rect x="1005" y="351" width="690" height="181" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-    <text x="570" y="412" font-size="43" font-weight="740">PLI · Sumangal</text>
-    <text x="1350" y="412" font-size="43" font-weight="740">RPLI · Gram Sumangal</text>
-    <rect id="focus-pli-mark" x="366" y="433" width="408" height="76" rx="12" fill="#f2b705" opacity=".38"/>
-    <rect id="focus-rpli-mark" x="1146" y="433" width="408" height="76" rx="12" fill="#f2b705" opacity=".38"/>
-    <text x="570" y="491" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">20 साल: 19–40</text>
-    <text x="1350" y="491" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">20 साल: 19–40</text>
+    <rect x="225" y="335" width="690" height="214" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="1005" y="335" width="690" height="214" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="570" y="386" font-size="43" font-weight="740">PLI · Sumangal</text>
+    <text x="1350" y="386" font-size="43" font-weight="740">RPLI · Gram Sumangal</text>
+    <rect id="focus-pli-15-mark" x="366" y="396" width="408" height="73" rx="12" fill="#f2b705" opacity=".38"/>
+    <rect id="focus-rpli-15-mark" x="1146" y="396" width="408" height="73" rx="12" fill="#f2b705" opacity=".38"/>
+    <rect id="focus-pli-mark" x="366" y="467" width="408" height="73" rx="12" fill="#f2b705" opacity=".38"/>
+    <rect id="focus-rpli-mark" x="1146" y="467" width="408" height="73" rx="12" fill="#f2b705" opacity=".38"/>
+    <text x="570" y="452" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">15 साल: 19–45</text>
+    <text x="1350" y="452" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">15 साल: 19–45</text>
+    <text x="570" y="523" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">20 साल: 19–40</text>
+    <text x="1350" y="523" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="780">20 साल: 19–40</text>
   </g>
 </g>
 </svg>
@@ -80,12 +84,10 @@
 {
  camera:[[0,{zoom:1}]],
  update(t, section, $) {
-  const rise = S.clamp((t - .30) / .35);
-  const fall = S.clamp((t - 3.60) / .70);
-  const k = Math.min(rise, 1-fall);
+  const k = 1-S.clamp((t - 3.60) / .70);
   const eased = k*k*(3-2*k);
   for (const el of $("#age-focus")) {
-   el.style.opacity = String(eased);
+   el.setAttribute("opacity", String(eased));
    el.setAttribute("transform", "translate(0 " + (12*(1-eased)) + ")");
   }
   for (const el of $("#r1, #r2, #r3")) el.style.opacity = String(1-eased);
