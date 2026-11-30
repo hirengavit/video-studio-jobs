@@ -9,8 +9,8 @@
         <text id="orderNumber" x="72" y="246" font-size="113">37/2021</text>
       </g>
       <g id="orderDate" fill="#9e1b1b" font-family="Inter,sans-serif" font-weight="800" text-anchor="middle">
-        <text id="leftDateDay" x="1180" y="223" font-size="64" textLength="198" lengthAdjust="spacingAndGlyphs">22 Nov</text>
-        <text id="leftDateYear" x="1180" y="286" font-size="64">2021</text>
+        <text x="1180" y="219" font-size="64">22 Nov</text>
+        <text x="1180" y="289" font-size="64">2021</text>
       </g>
     </g>
     <text id="leftOrderKeyword" x="120" y="712" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="780" fill="#2b2622">SCSS: TDS काटना / न काटना</text>
@@ -21,8 +21,8 @@
         <text id="rightOrderNumber" x="72" y="246" font-size="113">13/2023</text>
       </g>
       <g id="rightOrderDate" fill="#9e1b1b" font-family="Inter,sans-serif" font-weight="800" text-anchor="middle">
-        <text x="1180" y="223" font-size="64" textLength="198" lengthAdjust="spacingAndGlyphs">31 May</text>
-        <text x="1180" y="286" font-size="64">2023</text>
+        <text x="1180" y="219" font-size="64" textLength="198" lengthAdjust="spacingAndGlyphs">31 May</text>
+        <text x="1180" y="289" font-size="64">2023</text>
       </g>
     </g>
   </g>
@@ -38,16 +38,7 @@
   [7.86,'type','#rightOrderPrefix',{cps:18}],
   [8.21,'type','#rightOrderNumber',{cps:15}],
   [9.86,'stamp','#rightOrderDate',{rot:0}],
- ],
- update(t,section,$){
-  const a=Math.max(0,Math.min(1,t/.34)), p=a*a*(3-2*a);
-  for(const el of $('#leftDateDay')){
-   el.setAttribute('y',218+5*p);el.setAttribute('font-size',55+9*p);
-   if(p===0) el.removeAttribute('textLength');
-   else { el.removeAttribute('textLength'); const w=el.getComputedTextLength(); el.setAttribute('textLength',w+(198-w)*p); }
-  }
-  for(const el of $('#leftDateYear')) {el.setAttribute('y',270+16*p);el.setAttribute('font-size',52+12*p);}
- }
+ ]
 })
 </script>
 </section>
