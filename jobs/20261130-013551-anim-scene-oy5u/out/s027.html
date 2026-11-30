@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s027" data-duration="9.39" data-section="PART 1 · READING AN ORDER" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="dates">
+  <text id="dates-title" x="120" y="198" font-family="Noto Sans Devanagari,sans-serif" font-size="54" font-weight="830" fill="#9e1b1b">तारीखों के दो उदाहरण</text>
+  <g id="date-badge-a"><circle cx="160" cy="402" r="39" fill="#9e1b1b"/><text x="160" y="419" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="850" fill="#fff">1</text></g>
+  <g id="date-badge-b"><circle cx="160" cy="791" r="39" fill="#9e1b1b"/><text x="160" y="808" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="850" fill="#fff">2</text></g>
+  <g id="date-order-a" transform="translate(220 237) scale(.6)">
+   <use href="piece:sb-order-card"/>
+   <text x="72" y="178" font-family="Inter,sans-serif" font-size="94" font-weight="830" fill="#2b2622">SB ORDER</text>
+   <rect x="331.67" y="205" width="316.67" height="145" rx="6.67" fill="#f2b705" opacity=".45"/>
+   <text id="date-order-a-number" x="72" y="319" font-family="Inter,sans-serif" font-size="115" font-weight="850" fill="#2b2622">18A/2023</text>
+   <g id="date-postmark-a">
+    <text id="date-order-a-day" x="1180" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="66" font-weight="850" fill="#9e1b1b">8 APR</text>
+    <rect x="1090" y="221.67" width="180" height="83.33" rx="5" fill="#f2b705" opacity=".43"/>
+    <text id="date-order-a-year" x="1180" y="286" text-anchor="middle" font-family="Inter,sans-serif" font-size="66" font-weight="850" fill="#9e1b1b">2024</text>
+   </g>
+  </g>
+
+  <text id="date-a-label" x="1120" y="280" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">नाम का साल: 2023</text>
+  <text id="date-a-neq" x="1120" y="400" font-family="Inter,sans-serif" font-size="72" font-weight="850" fill="#9e1b1b">≠</text>
+  <text id="date-a-issue" x="1120" y="500" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">जारी: 8 April 2024</text>
+  <g id="date-order-b-fade">
+   <g id="date-order-b" transform="translate(220 623) scale(.6)">
+    <use href="piece:sb-order-card"/>
+    <text x="72" y="178" font-family="Inter,sans-serif" font-size="94" font-weight="830" fill="#2b2622">SB ORDER</text>
+    <text id="date-order-b-number" x="72" y="319" font-family="Inter,sans-serif" font-size="115" font-weight="850" fill="#2b2622">17/2025</text>
+    <g id="date-postmark-b">
+     <text id="date-order-b-day" x="1180" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="66" font-weight="850" fill="#9e1b1b">31 DEC</text>
+     <text id="date-order-b-year" x="1180" y="286" text-anchor="middle" font-family="Inter,sans-serif" font-size="66" font-weight="850" fill="#9e1b1b">2025</text>
+    </g>
+    <g id="date-b-keyword">
+     <text x="76" y="448" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="73.3" font-weight="760" fill="#2b2622">ब्याज दरें · जनवरी–मार्च 2026 की तिमाही</text>
+    </g>
+   </g>
+  </g>
+  <rect id="date-cutoff-carry" x="1687" y="639" width="168" height="61" rx="4" fill="#f2b705" fill-opacity=".43"/>
+  <text id="date-b-issue" x="1120" y="680" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="800" fill="#2b2622">जारी: 31 December 2025 = Cut-off</text>
+   <text id="date-b-effective" x="1120" y="790" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="830" fill="#2b2622">लागू: 1 January 2026 से</text>
+  <g id="date-b-syllabus">
+   <rect x="1120" y="841" width="420" height="85" rx="31" fill="#e1f0e4" stroke="#85bd98" stroke-width="3"/>
+   <text x="1160" y="899" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="830" fill="#2e7d4f">Syllabus में</text>
+   <path id="date-b-tick" d="m1435 879 15 15 30-35" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ dur:9.39,
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.48,'fade','#date-b-effective',{dur:.25}],
+  [1.44,'highlight','#date-b-effective',{words:'1 January 2026',color:'#f2b705',opacity:.43,pad:5,dur:.27}],
+  [3.96,'fade','#date-b-keyword',{dur:.26}],
+  [6.50,'pulse','#date-order-b-fade',{amount:.04}],
+  [7.94,'pop','#date-b-syllabus',{from:.96}],
+  [7.94,'draw','#date-b-tick',{dur:.28}],
+ ],
+ update(t,section,$){
+  for(const id of ['a','b'])
+   for(const part of ['#label-row','#keyword-line'])
+    for(const el of $('#date-order-'+id+' '+part)) el.style.opacity='0';
+ }
+})
+</script>
+</section>
