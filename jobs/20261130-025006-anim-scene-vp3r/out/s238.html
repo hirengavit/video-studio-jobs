@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s238" data-in="cut" data-duration="8.72" data-section="RECAP · PARTS 8–10" data-series="POSB" lang="hi">
+ <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" aria-label="Recap card two: minor PPF opened with a guardian and free ATM transaction limits">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="recap-two" font-family="Inter,sans-serif">
+   <use id="recap-shell" href="piece:recap-envelope" transform="translate(210 170)"/>
+   <path id="recap-rules" d="M330 567H1590M330 757H1590M330 947H1590" fill="none" stroke="#ead9a8" stroke-width="2"/>
+   <text x="960" y="230" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">RECAP · दोहराव</text>
+   <text x="960" y="295" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Parts 8–10 · भाग 8–10</text>
+   <text x="960" y="382" text-anchor="middle" font-size="38" font-weight="800" fill="#fff">2/2</text>
+   <g id="minor-ppf-row">
+    <text x="330" y="463" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Minor PPF</text>
+    <text x="330" y="515" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="680" fill="#6f6a63">Guardian के साथ खुला</text>
+   </g>
+   <g id="ppf-rate">
+    <rect x="1040" y="417" width="590" height="115" rx="26" fill="#fde9a6"/>
+    <text x="1335" y="490" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="800" fill="#2b2622">PPF की दर</text>
+   </g>
+   <g id="tick-1" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round"><circle cx="1660" cy="474" r="24" stroke-width="3"/><path d="m1649 474 8 9 15-18" stroke-width="6"/></g>
+   <g id="atm-row">
+    <text x="330" y="653" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">ATM</text>
+    <text x="330" y="705" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="680" fill="#6f6a63">एटीएम</text>
+   </g>
+   <g id="atm-free">
+    <rect x="1040" y="594" width="590" height="96" rx="26" fill="#fde9a6"/>
+    <text x="1335" y="631" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="780" fill="#2b2622"><tspan x="1335" y="631">free सीमा:</tspan><tspan x="1335" y="670">दोनों तरह के transactions</tspan></text>
+   </g>
+  </g>
+ </svg>
+ <script type="text/scene">
+ ({
+  camera:[[0,{zoom:1}]],
+  on:[
+   [4.20,"fade","#ppf-rate",{dur:.24}],
+   [5.42,"draw","#tick-1",{dur:.34}],
+   [5.94,"fade","#atm-row",{dur:.22}],
+   [6.26,"fade","#atm-free",{dur:.28}]
+  ],
+  update(t,section,$){
+   for(const n of ["row-1","row-2","row-3","row-4"]) for(const e of $("#"+n)) e.setAttribute("visibility","hidden");
+   for(const e of $("#flap")) e.setAttribute("transform","scale(1 .74)");
+   for(const e of $("#seal")) e.setAttribute("transform","translate(0 -70)");
+  }
+ })
+ </script>
+</section>
