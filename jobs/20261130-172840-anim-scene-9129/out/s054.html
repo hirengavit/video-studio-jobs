@@ -5,8 +5,8 @@
    <text x="120" y="220" fill="#9e1b1b" style="font:800 60px Inter,sans-serif">Cooperative societies</text>
    <text x="120" y="268" fill="#6f6a63" style="font:600 36px 'Noto Sans Devanagari',Inter,sans-serif">सहकारी समितियाँ</text>
    <use href="piece:policy-shield-icon" transform="translate(1620 165) scale(.4)"/>
-   <text id="eligible" x="120" y="400" fill="#2b2622" style="font:700 56px Inter,'Noto Sans Devanagari',sans-serif">पात्र members और कर्मचारी</text>
-   <text id="credit" x="120" y="480" fill="#2b2622" style="font:550 48px Inter,'Noto Sans Devanagari',sans-serif">· credit societies समेत</text>
+   <text id="eligible" x="120" y="400" textLength="655.45" lengthAdjust="spacingAndGlyphs" fill="#2b2622" style="font:700 56px Inter,'Noto Sans Devanagari',sans-serif">पात्र members और कर्मचारी</text>
+   <text id="credit" x="120" y="480" textLength="485.45" lengthAdjust="spacingAndGlyphs" fill="#2b2622" style="font:550 48px Inter,'Noto Sans Devanagari',sans-serif">· credit societies समेत</text>
    <g id="a">
     <rect x="120" y="420" width="700" height="400" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
     <rect x="150" y="440" width="155" height="53" rx="15" fill="#9e1b1b"/>
@@ -31,9 +31,11 @@
     const [eligibleY, eligibleSize] = S.kf(t, [[8,[400,56]],[8.25,[350,44]]]);
     const [creditX, creditY, creditSize] = S.kf(t, [[8,[120,480,48]],[8.25,[655,480,44]],[8.50,[655,350,44]]]);
     eligible.setAttribute('y', eligibleY.toFixed(2));
+    eligible.setAttribute('textLength', (515 * eligibleSize / 44).toFixed(2));
     eligible.style.fontSize = eligibleSize.toFixed(2) + 'px';
     credit.setAttribute('x', creditX.toFixed(2));
     credit.setAttribute('y', creditY.toFixed(2));
+    credit.setAttribute('textLength', (445 * creditSize / 44).toFixed(2));
     credit.style.fontSize = creditSize.toFixed(2) + 'px';
    },
    on:[
