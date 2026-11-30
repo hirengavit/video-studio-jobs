@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s381" data-dur="11.06" data-in="cut" data-section="KEY POINTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="kf">
+  <text id="key-points-title" x="120" y="196" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="810" fill="#9e1b1b">याद रखने वाली बातें</text>
+  <g id="point-16">
+   <rect x="120" y="225" width="1680" height="255" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="150" y="253" width="180" height="199" rx="20" fill="#9e1b1b"/>
+   <rect x="162" y="265" width="156" height="175" rx="12" fill="none" stroke="#ca564c" stroke-width="3" stroke-dasharray="7 7"/>
+   <text x="240" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="830" fill="#fff">16</text>
+   <text x="380" y="304" font-family="Inter, sans-serif" font-size="54" font-weight="820" fill="#2b2622">MSSC</text>
+   <text x="380" y="357" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="750" fill="#a24844">महिला सम्मान बचत प्रमाणपत्र</text>
+   <text id="mssc-withdrawal" x="380" y="430" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="600" fill="#2b2622">निकासी:</text>
+   <g id="point-16-once">
+    <rect x="550" y="379" width="211" height="72" rx="36" fill="#fde9a6"/>
+    <text x="655.5" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#8a5d00">एक बार</text>
+   </g>
+   <g id="point-16-limit">
+    <rect x="785" y="379" width="221" height="72" rx="36" fill="#fde9a6"/>
+    <text x="895.5" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#8a5d00">40% तक</text>
+   </g>
+   <g id="point-16-after">
+    <rect x="1030" y="379" width="250" height="72" rx="36" fill="#fde9a6"/>
+    <text x="1155" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#8a5d00">1 साल बाद</text>
+   </g>
+  </g>
+  <g id="point-17">
+   <rect x="120" y="500" width="1680" height="255" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <rect x="150" y="528" width="180" height="199" rx="20" fill="#9e1b1b"/>
+   <rect x="162" y="540" width="156" height="175" rx="12" fill="none" stroke="#ca564c" stroke-width="3" stroke-dasharray="7 7"/>
+   <text x="240" y="655" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="830" fill="#fff">17</text>
+   <text id="nss-term" x="380" y="579" xml:space="preserve" font-family="Inter, sans-serif" font-size="54" font-weight="820" fill="#2b2622"><tspan id="nss-87" opacity="0">NSS-87</tspan><tspan id="nss-and" opacity="0" font-family="'Noto Sans Devanagari',Inter,sans-serif"> और </tspan><tspan id="nss-92" opacity="0">NSS-92</tspan></text>
+   <text id="nss-balances" x="380" y="708" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="615" fill="#2b2622">सभी balances पर</text>
+   <rect id="nss-highlight" x="778" y="660" width="321" height="68" rx="10" fill="#fde9a6"/>
+   <text id="nss-detail" x="790" y="708" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="690" fill="#2b2622">कोई ब्याज नहीं</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ on: [
+  [0, 'pop', '#point-16', {from:.94,spring:'fast'}],
+  [0, 'fade', '#mssc-withdrawal', {dur:.22}],
+  [.60, 'pop', '#point-16-once', {from:.90,spring:'fast'}],
+  [1.46, 'pop', '#point-16-limit', {from:.90,spring:'fast'}],
+  [2.90, 'pop', '#point-16-after', {from:.90,spring:'fast'}],
+  [4.68, 'pop', '#point-17', {from:.94,spring:'fast'}],
+  [8.22, 'words', '#nss-balances', {gap:.21,dist:4,spring:'fast'}],
+  [9.34, 'reveal', '#nss-highlight', {from:'left',dur:.36}],
+  [9.34, 'words', '#nss-detail', {gap:.47,dist:4,spring:'fast'}],
+ ],
+ update(t,section,$){
+  for(const [id,at] of [['nss-87',5.14],['nss-and',6.14],['nss-92',7.14]])
+   for(const n of $('#'+id)) n.setAttribute('opacity',Math.min(1,Math.max(0,(t-at)/.22)));
+ }
+}
+</script>
+</section>
