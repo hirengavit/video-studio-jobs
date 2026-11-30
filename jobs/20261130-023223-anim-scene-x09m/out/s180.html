@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="PART 8 · IRREGULAR ACCOUNTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<g id="order">
+ <g id="order-card" transform="translate(260 300)">
+  <use href="piece:sb-order-card"/>
+  <text id="order-number" x="90" y="245" font-family="Inter,sans-serif" font-size="96" font-weight="800" fill="#2b2622">SB ORDER 07/2024</text>
+  <g id="order-compact-number" fill="#2b2622" font-family="Inter,sans-serif" font-weight="800"><text x="90" y="170" font-size="76">SB ORDER</text><text x="90" y="272" font-size="96">07/2024</text></g>
+  <text id="order-keyword" x="90" y="374" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="46" font-weight="700" fill="#6f6a63">NSS-87 · NSS-92 ब्याज में कानूनी बदलाव</text>
+  <g id="issue-date" text-anchor="middle" fill="#9e1b1b">
+   <text x="1180" y="221" font-family="Inter,sans-serif" font-size="48" font-weight="800">18 SEP</text>
+   <text x="1180" y="277" font-family="Inter,sans-serif" font-size="48" font-weight="800">2024</text>
+  </g>
+ </g>
+ <text id="short-keyword" x="120" y="640" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="50" font-weight="770" fill="#9e1b1b">कानूनी बदलाव</text>
+</g>
+<g id="rates" font-family="Inter,sans-serif">
+ <g id="nss92-strip">
+  <text id="nss92-label" x="880" y="538" font-size="52" font-weight="820" fill="#2b2622">NSS-92</text>
+  <rect id="nss92-before" x="1100" y="420" width="350" height="200" rx="12" fill="#f3ead6"/>
+  <g id="nss92-outline" stroke="#ead9a8" stroke-width="4" fill="none">
+   <rect x="1100" y="420" width="700" height="200" rx="12"/>
+   <path d="M1450 420V620"/>
+  </g>
+  <text id="nss92-rate" x="1275" y="526" text-anchor="middle" font-size="64" font-weight="820" fill="#2b2622">7.5%</text>
+  <text id="annual" x="1275" y="582" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#2b2622">सालाना</text>
+  <g id="rate-caption" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">
+   <text x="1275" y="348">1 Oct 2024 से</text>
+   <text id="rate-caption-tail" x="1275" y="400">पहले की अवधि</text>
+  </g>
+  <text id="after-date" x="1625" y="538" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="680" fill="#4b4f58">उसके बाद</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.76,'out','#order-keyword',{dur:.20,scale:false}],
+  [.88,'fade','#short-keyword',{dur:.29}],
+  [2.52,'fade','#nss92-label',{dur:.24}],
+  [2.52,'draw','#nss92-outline',{dur:.60}],
+  [3.10,'fade','#after-date',{dur:.23}],
+  [4.78,'grow','#nss92-before',{axis:'x',origin:'left'}],
+  [4.78,'count','#nss92-rate',{from:0,to:7.5,dur:.64,decimals:1,suffix:'%'}],
+  [6.20,'fade','#annual',{dur:.24}],
+  [7.10,'fade','#rate-caption',{dur:.26}],
+  [9.12,'highlight','#rate-caption-tail',{words:'पहले',color:'#f2b705',opacity:.45,pad:6,dur:.24}],
+ ],
+ update(t,section,$){
+  const q=Math.max(0,Math.min(1,t/.76)), e=q*q*(3-2*q);
+  const alpha=Math.max(0,Math.min(1,(t-.45)/.20));
+  for(const el of $('#order-card'))el.setAttribute('transform','translate('+(260-140*e)+' '+(300-140*e)+') scale('+(1-.3*e)+')');
+  for(const el of $('#card'))el.setAttribute('width',String(1396-372*e));
+  for(const el of $('#top-strip'))el.setAttribute('d','M20 4H'+(1380-372*e)+'Q'+(1396-372*e)+' 4 '+(1396-372*e)+' 20V22H4V20Q4 4 20 4Z');
+  for(const [id,y] of [['number-line',269],['keyword-line',429]])
+   for(const el of $('#'+id))el.setAttribute('d','M72 '+y+'H'+(939-333*e));
+  for(const id of ['postmark','issue-date'])for(const el of $('#'+id))el.setAttribute('transform','translate('+(-372*e)+' 0)');
+  for(const el of $('#order-number'))el.setAttribute('opacity',String(1-Math.max(0,Math.min(1,(t-.22)/.22))));
+  for(const el of $('#order-compact-number'))el.setAttribute('opacity',String(alpha));
+  for(const el of $('#label-row'))el.setAttribute('opacity',String(1-e));
+ },
+})
+</script>
+</section>
