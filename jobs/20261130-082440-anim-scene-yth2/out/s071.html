@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s071" data-in="fade" data-in-dur="0.4" data-section="PART 5 · RPLI ELIGIBILITY" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="route-stamp">
+    <rect x="140" y="220" width="560" height="740" rx="27" fill="#9e1b1b"/>
+    <rect x="140" y="220" width="560" height="740" rx="27" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 25" stroke-linecap="round"/>
+    <text x="420" y="302" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="760" fill="#fde9a6">रास्ता 1</text>
+    <rect x="187" y="344" width="466" height="390" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:village-house-icon" transform="translate(220,367.5) scale(1)"/>
+    <text x="420" y="821" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#fff">गाँव में स्थायी निवास</text>
+  </g>
+  <g id="eligibility-card">
+    <rect x="760" y="220" width="1020" height="740" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="832" y="293" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="780" fill="#9e1b1b">कौन?</text>
+    <use href="piece:policy-shield-icon" transform="translate(1482,224) scale(.40)"/>
+    <use href="piece:rpli-paddy-sheaf" transform="translate(1622,217) scale(.40)"/>
+    <path d="M830 452H1705 M830 637H1705" fill="none" stroke="#f3ead6" stroke-width="4"/>
+    <text id="r1" x="839" y="393" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#2b2622">गाँव में स्थायी रूप से रहते हैं</text>
+    <path id="tick1" d="M1638,369 L1658,390 L1702,344" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="r2" x="839" y="570" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#2b2622">आम तौर पर भारत के निवासी</text>
+    <path id="tick2" d="M1638,548 L1658,569 L1702,523" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="r3" x="839" y="751" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#4b4f58">विदेशी नागरिक और <tspan font-family="Inter, sans-serif">NRI</tspan></text>
+    <g id="r3-expansion">
+      <text x="839" y="825" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#4b4f58">Non-Resident Indians</text>
+      <text x="839" y="876" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="570" fill="#6f6a63">अनिवासी भारतीय</text>
+    </g>
+    <path id="cross" d="M1643,705 L1696,758 M1696,705 L1643,758" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0,{zoom:1}]],
+  on: [
+    [1.24,'words','#r1',{gap:.09,dist:13}],
+    [2.10,'draw','#tick1',{dur:.34}],
+    [4.64,'words','#r2',{gap:.08,dist:13}],
+    [5.24,'draw','#tick2',{dur:.34}],
+    [6.44,'fade','#r3',{dur:.32}],
+    [11.06,'fade','#r3-expansion',{dur:.35}],
+    [15.22,'strike','#r3',{color:'#4b4f58',width:5,dur:.28,dim:.86}],
+    [15.22,'draw','#cross',{dur:.36}]
+  ]
+}
+</script>
+</section>
