@@ -84,13 +84,14 @@
 {
  camera:[[0,{zoom:1}]],
  update(t, section, $) {
-  const k = 1-S.clamp((t - 3.60) / .70);
-  const eased = k*k*(3-2*k);
+  const ease = (x) => { const k=S.clamp(x); return k*k*(3-2*k); };
+  const view = 1-ease((t - 3.60) / .30);
+  const table = ease((t - 3.90) / .40);
   for (const el of $("#age-focus")) {
-   el.setAttribute("opacity", String(eased));
-   el.setAttribute("transform", "translate(0 " + (12*(1-eased)) + ")");
+   el.style.opacity = String(view);
+   el.setAttribute("transform", "translate(0 " + (12*(1-view)) + ")");
   }
-  for (const el of $("#r1, #r2, #r3")) el.style.opacity = String(1-eased);
+  for (const el of $("#r1, #r2, #r3")) el.style.opacity = String(table);
  },
  on:[
   [1.74,"reveal","#focus-pli-mark",{from:"left",dur:.32}],
