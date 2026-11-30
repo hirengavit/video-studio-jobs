@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s063" data-in="fade" data-in-dur="0.4" data-section="PART 4 · PLI ELIGIBILITY" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="eq" font-family="Noto Sans Devanagari" fill="#2b2622">
+<text x="960" y="225" text-anchor="middle" font-size="52" font-weight="800" fill="#9e1b1b">रास्ता 3 · अलग रास्ता</text>
+<g id="employer">
+<rect x="120" y="360" width="500" height="440" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<use href="piece:icon-firm" transform="translate(262 403) scale(.6)"/>
+<text x="370" y="680" text-anchor="middle" font-size="44" font-weight="750">नौकरी देने वाला</text>
+<text id="not-eligible" x="348" y="745" text-anchor="middle" font-size="40" font-weight="650" fill="#4b4f58">पात्र न हो</text>
+<path id="employer-cross" d="M457 715l26 26m0-26-26 26" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+</g>
+<text id="plus" x="680" y="605" text-anchor="middle" font-family="Inter" font-size="64" font-weight="800">+</text>
+<g id="degree">
+<rect x="740" y="360" width="500" height="440" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<path id="cap" d="M866 494L990 436L1114 494L990 552Z M918 519V550Q990 604 1062 550V519 M1100 502V563" fill="none" stroke="#2b2622" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="990" y="680" text-anchor="middle" font-size="44" font-weight="750">मान्यता वाली <tspan font-family="Inter">degree</tspan></text>
+<path id="degree-tick" d="M969 730l15 15 29-33" fill="none" stroke="#137849" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<text id="equals" x="1300" y="605" text-anchor="middle" font-family="Inter" font-size="64" font-weight="800">=</text>
+<g id="pli">
+<rect x="1360" y="360" width="440" height="440" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<use href="piece:policy-shield-icon" transform="translate(1460 399) scale(.6)"/>
+<text x="1580" y="674" text-anchor="middle" font-family="Inter" font-size="64" font-weight="800">PLI</text>
+<g id="possible"><rect x="1410" y="708" width="340" height="63" rx="23" fill="#e4f3e8"/>
+<text x="1580" y="754" text-anchor="middle" font-size="40" font-weight="750" fill="#137849">मिल सकता है</text></g>
+</g>
+</g>
+<g id="trap" font-family="Noto Sans Devanagari">
+<g id="trap-banner">
+<rect x="120" y="165" width="1680" height="165" rx="28" fill="#9e1b1b"/>
+<path d="M176 282l40-72 40 72z" fill="#f2b705" stroke="#f2b705" stroke-width="8" stroke-linejoin="round"/>
+<path d="M216 232v23" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/><circle cx="216" cy="270" r="4.5" fill="#9e1b1b"/>
+<text x="286" y="225" font-size="34" font-weight="750" fill="#fde9a6"><tspan font-family="Inter">EXAM TRAP</tspan> · परीक्षा का जाल</text>
+<text id="trap-line" x="286" y="297" font-size="48" font-weight="800" fill="#fff">दो तारीखें आपस में मिलाई जाती हैं</text>
+</g>
+<g id="remember">
+<rect x="120" y="905" width="1680" height="85" rx="24" fill="#f3ead6"/>
+<text x="960" y="961" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622">दोनों तारीखें अलग-अलग याद रखें</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  shots:[[0,"#eq"],[7.84,"#trap"]],
+  on:[
+    [0,"fade","#employer",{dur:.26}],
+    [2.16,"fade","#not-eligible",{dur:.24}],
+    [2.76,"pop","#employer-cross"],
+    [3.28,"pop","#plus"],
+    [3.74,"fade","#degree",{dur:.28}],
+    [3.74,"draw","#cap",{dur:.52}],
+    [4.68,"draw","#degree-tick",{dur:.24}],
+    [4.92,"pop","#equals"],
+    [5.46,"pop","#pli"],
+    [6.38,"pop","#possible"],
+    [8.74,"fade","#trap-line",{dur:.30}],
+    [10.04,"fade","#remember",{dur:.30}]
+  ]
+}
+</script>
+</section>
