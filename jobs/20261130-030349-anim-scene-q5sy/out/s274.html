@@ -15,7 +15,7 @@
     <text id="termHindi" x="594" y="341" font-family="Noto Sans Devanagari,sans-serif" font-weight="740" font-size="46" fill="#675844">अधिकृत एजेंट</text>
     <text id="limit" x="72" y="410" font-family="Noto Sans Devanagari,Inter,sans-serif" font-weight="770" font-size="51" fill="#2b2622">की cash संभालने की सीमा</text>
     <g id="limit-amount">
-     <rect x="56" y="438" width="1220" height="105" rx="21" fill="#f3ead6"/>
+     <rect id="amount-back" x="56" y="438" width="1220" height="105" rx="21" fill="#f3ead6"/>
      <text id="amount-copy" x="83" y="519" font-family="Inter,sans-serif" font-weight="850" font-size="83" fill="#2b2622">₹20,000</text>
     </g>
     <text id="on-behalf" x="520" y="511" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="750" fill="#6f6a63">depositor की ओर से</text>
@@ -32,7 +32,7 @@
    <rect x="960" y="600" width="840" height="180" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
    <path d="M962 621v138" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
    <text x="1010" y="677" font-family="Inter,sans-serif" font-size="66" font-weight="830" fill="#2b2622">MPKBY</text>
-   <text id="mpkby-expanded" x="1010" y="746" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#6f6a63">महिला प्रधान क्षेत्रीय बचत योजना</text>
+   <text id="mpkby-expanded" x="1010" y="746" textLength="562" lengthAdjust="spacing" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#6f6a63">महिला प्रधान क्षेत्रीय बचत योजना</text>
    <path id="mpkby-check" d="m1641 690 22 22 45-51" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
   <text id="both-agents" x="960" y="865" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="810" fill="#2b2622">दोनों agents पर लागू</text>
@@ -58,7 +58,9 @@
   const faded=ease(2.70,.30), bigger=ease(3.00,.36);
   for(const sel of ['#term','#termHindi','#limit','#on-behalf']) $(sel)?.[0]?.setAttribute('opacity',1-faded);
   const amount=$('#amount-copy')?.[0];
-  if(amount){amount.setAttribute('font-size',83+25*bigger);amount.setAttribute('y',519+9*bigger);}
+  if(amount){amount.setAttribute('font-size',83+25*bigger);amount.setAttribute('y',519);}
+  const back=$('#amount-back')?.[0];
+  if(back){back.setAttribute('y',438-10*bigger);back.setAttribute('height',105+11*bigger);}
   $('#year')?.[0]?.setAttribute('font-size',77+5*e);
   for(const node of $('#order'))node.setAttribute('transform','translate('+(260-140*e)+' '+(300+20*e)+') scale('+(1-.45*e)+')');
  },
