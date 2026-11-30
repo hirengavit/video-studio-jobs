@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s222" data-section="PART 10 · FREEZING" data-series="POSB" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="freezing">
+<g id="scheme-mis"><rect x="120" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="220" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">MIS</text></g>
+<g id="scheme-scss"><rect x="360" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="460" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">SCSS</text></g>
+<g id="scheme-td"><rect x="600" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="700" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">TD</text></g>
+<g id="scheme-kvp"><rect x="840" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="940" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">KVP</text></g>
+<g id="scheme-nsc"><rect x="1080" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1180" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">NSC</text></g>
+<g id="scheme-rd"><rect x="1320" y="160" width="200" height="110" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1420" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#2b2622">RD</text></g>
+<g id="scheme-ppf"><rect x="1560" y="160" width="200" height="110" rx="19" fill="#fde9a6" stroke="#8a5d00" stroke-width="4"/><text x="1660" y="234" font-family="Inter,sans-serif" font-size="52" text-anchor="middle" font-weight="800" fill="#67231a">PPF</text></g>
+<text id="ppf-hi" x="1660" y="311" font-family="Noto Sans Devanagari,sans-serif" text-anchor="middle" font-size="38" font-weight="640" fill="#6f6a63">लोक भविष्य निधि</text>
+<g id="no-extension">
+<rect x="1325" y="329" width="435" height="62" rx="24" fill="#fde9a6"/>
+<text x="1542.5" y="376" font-family="Noto Sans Devanagari,Inter,sans-serif" text-anchor="middle" font-size="44" font-weight="800" fill="#8a5d00">बिना extension के</text>
+</g>
+<g id="timeline-lowered" transform="translate(0 80)">
+<text id="condition" x="200" y="470" font-family="Noto Sans Devanagari,sans-serif" font-size="52" font-weight="820" fill="#9e1b1b">शर्त:</text>
+<path id="track" d="M200 600H1720" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+<rect id="elapsed" x="300" y="589" width="0" height="22" rx="11" fill="#9e1b1b"/>
+<g id="maturity">
+<path d="M300 600V645" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+<circle cx="300" cy="600" r="20" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+<text x="300" y="707" font-family="Inter,sans-serif" font-size="52" font-weight="800" text-anchor="middle" fill="#2b2622">maturity</text>
+</g>
+<text id="three-years" x="800" y="546" font-family="Noto Sans Devanagari,sans-serif" text-anchor="middle" font-size="72" font-weight="820" fill="#9e1b1b">3 साल</text>
+<g id="not-closed">
+<path d="M1300 600V645" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+<circle cx="1300" cy="600" r="20" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+<text x="1300" y="707" font-family="Noto Sans Devanagari,sans-serif" font-size="48" font-weight="800" text-anchor="middle" fill="#2b2622">अब भी बंद नहीं</text>
+</g>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [.62,"pop","#scheme-ppf",{from:.96}],
+    [1.12,"fade","#ppf-hi",{dur:.18}],
+    [2.48,"fade","#no-extension",{dur:.23}],
+    [5.10,"fade","#condition",{dur:.24}],
+    [6.28,"pop","#maturity",{from:.94}],
+    [7.10,"fade","#three-years",{dur:.27}],
+    [8.24,"pop","#not-closed",{from:.94}]
+  ],
+  update(t, section, $) {
+    const p = Math.min(1, Math.max(0, (t-7.10)/1.0));
+    $("#elapsed").forEach(el => el.setAttribute("width", 1000*p));
+  }
+})
+</script>
+</section>
