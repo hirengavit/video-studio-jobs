@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s001" data-in="cut" data-section="OVERVIEW" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="925" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="800" fill="#9e1b1b">PMSBY and PMJJBY</text>
+    <text x="925" y="420" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="56" font-weight="600" fill="#2b2622">जन सुरक्षा बीमा</text>
+    <g transform="translate(1600 330) rotate(-10)" fill="none" stroke="#9e1b1b">
+      <circle r="90" stroke-width="5"/><circle r="78" stroke-width="2"/>
+      <path d="M-64 -36 H64 M-64 35 H64" stroke-width="2"/>
+      <text x="0" y="8" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="800" fill="#9e1b1b" stroke="none">9 MAY 2015</text>
+    </g>
+    <g id="pmsby" transform="translate(250 520) scale(0.85)">
+      <use href="piece:scheme-stamp-card"/>
+      <text x="360" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#fff">PMSBY</text>
+      <g id="full-en" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#fff" text-anchor="middle">
+        <text x="360" y="392">Pradhan Mantri Suraksha</text>
+        <text x="360" y="444">Bima Yojana</text>
+      </g>
+      <text id="full-hi" x="360" y="487" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="38" font-weight="600" fill="#fde9a6">प्रधानमंत्री सुरक्षा बीमा योजना</text>
+      <rect id="band" x="30" y="501" width="660" height="14" fill="#f2b705"/>
+    </g>
+    <g id="pmjjby" transform="translate(1060 520) scale(0.85)">
+      <use href="piece:scheme-stamp-card"/>
+      <text x="360" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#fff">PMJJBY</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.14, 'pulse', '#pmsby', {amount: 0.05}],
+      [2.76, 'pulse', '#pmjjby', {amount: 0.05}],
+      [4.62, 'grow', '#band', {axis: 'x', origin: 'left'}],
+      [6.48, 'fade', '#full-en', {dur: 0.4}],
+      [8.06, 'fade', '#full-hi', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
