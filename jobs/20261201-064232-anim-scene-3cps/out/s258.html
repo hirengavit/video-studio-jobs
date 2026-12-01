@@ -20,9 +20,6 @@
       <rect id="amounts-pill" x="682" y="386" width="592" height="77" rx="20" fill="#fde9a6"/>
       <g font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#8a5d00">
         <text id="den10" x="708" y="442">₹10</text>
-        <g id="crossing-lines" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round">
-          <path d="M222 144L316 88"/><path d="M245 155L339 99"/>
-        </g>
         <text id="den20" x="819" y="442">· ₹20</text>
         <text id="den50" x="955" y="442">· ₹50</text>
         <text id="den100" x="1095" y="442">· ₹100</text>
@@ -72,6 +69,10 @@
         </g>
       </g>
     </g>
+    <g id="crossing-lines" fill="none" stroke="#2b2622" stroke-width="3.36" stroke-linecap="round">
+      <path id="slash-1" d="M1529.32 560.64L1581.96 529.28"/>
+      <path id="slash-2" d="M1542.20 566.80L1594.84 535.44"/>
+    </g>
   </svg>
   <script type="text/scene">
   {
@@ -83,7 +84,8 @@
       [7.28,'fade','#row3-badge',{dur:.18}],
       [7.28,'draw','#row3-tick',{dur:.26}],
       [8.86,'fade','#row4-term',{dur:.26}],
-      [8.86,'draw','#crossing-lines path',{dur:.34,stagger:.15}],
+      [8.86,'draw','#slash-1',{dur:.34}],
+      [9.01,'draw','#slash-2',{dur:.34}],
       [10.60,'pop','#row4-fact',{from:.95,spring:'soft'}],
       [11.44,'fade','#row4-badge',{dur:.18}],
       [11.44,'draw','#row4-tick',{dur:.26}],
