@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s065" data-in="cut" data-section="PART 3 · CURRENCY AND REPAYMENT" data-series="POSTAL PRODUCTS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs><clipPath id="paid-ipo-body"><rect x="309" y="300" width="552" height="360"/></clipPath></defs>
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="ipo" aria-label="Uncrossed ten rupee Indian Postal Order, counterfoil removed">
+    <g clip-path="url(#paid-ipo-body)"><use href="piece:ipo-card" transform="translate(140 300)"/></g>
+    <path d="M310 306V654" fill="none" stroke="#2b2622" stroke-width="3" stroke-dasharray="2 6"/>
+    <text x="584" y="356" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="30" font-weight="800">INDIAN POSTAL ORDER</text>
+    <text x="730" y="424" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="800">₹10</text>
+    <circle id="paid-ring" cx="777" cy="577" r="39" fill="#fff" stroke="#2e7d4f" stroke-width="7"/>
+    <path id="paid-tick" d="M758 576L771 589L797 561" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text id="payee-label" x="584" y="246" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800">Payee को payment</text>
+  <text id="paid-label" x="584" y="740" text-anchor="middle" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="800">हो गया</text>
+  <text id="aside" x="1008" y="246" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700">और एक बात</text>
+  <g id="fact">
+    <path d="M994 300H1746Q1780 300 1780 334V826Q1780 860 1746 860H994Q960 860 960 826V334Q960 300 994 300Z" fill="#fff" stroke="#b09b73" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+    <path d="M1006 352H1734V808H1006Z" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <text x="1370" y="473" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="63" font-weight="800">Post Office</text>
+    <text x="1370" y="527" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650">डाकघर</text>
+    <text x="1370" y="635" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650">उस IPO पर आगे किसी claim के लिए</text>
+    <text id="not-liable" x="1370" y="741" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="850">ज़िम्मेदार नहीं</text>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  camera:[[0,{zoom:1}],[8.36,{zoom:1}],[8.72,{zoom:1.06,x:32,y:4}],[8.84,{zoom:1.06,x:32,y:4}],[9.30,{zoom:1}]],
+  on:[
+    [0.97,'fade','#aside',{dur:0.28}],
+    [1.55,'pop','#payee-label',{from:0.95,spring:'soft'}],
+    [3.09,'draw','#paid-ring',{dur:0.40}],
+    [3.16,'draw','#paid-tick',{dur:0.31}],
+    [3.09,'fade','#paid-label',{dur:0.38}],
+    [5.45,'pop','#fact',{from:0.97,spring:'soft'}],
+    [7.83,'fade','#not-liable',{dur:0.28}],
+    [8.47,'highlight','#not-liable',{color:'#f2b705',opacity:0.38,dur:0.42,pad:12}]
+  ]
+})
+</script>
+</section>
