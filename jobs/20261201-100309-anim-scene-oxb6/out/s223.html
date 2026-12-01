@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s223" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="door">
+      <text id="door-title" x="160" y="246" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="850" fill="#9e1b1b">Normal IFS: payment<tspan id="door-title-add" x="750">और doorstep की सीमा</tspan></text>
+      <g id="destination-office">
+        <use href="piece:post-office-icon" transform="translate(180 333)"/>
+        <rect x="243" y="402" width="233" height="55" rx="7" fill="#fbf7ee" stroke="#665b50" stroke-width="3"/>
+        <text id="destination-sign" x="359.5" y="439" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="820" fill="#4b4f58">Destination office</text>
+      </g>
+      <g id="payee-house">
+        <use href="piece:payee-house-icon" transform="translate(1360 305)"/>
+        <text x="1560" y="655" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">Payee का दरवाज़ा</text>
+      </g>
+      <text id="destination-pin" x="360" y="677" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">payee के PIN code से</text>
+      <g id="doorstep-pill">
+        <rect x="160" y="740" width="740" height="160" rx="32" fill="#e5f2e8" stroke="#a7cbb2" stroke-width="4"/>
+        <text x="530" y="837" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="820" fill="#20613d">Doorstep: ₹20,000 तक</text>
+      </g>
+      <path id="door-route" d="M580 500H1330m-34-31 34 31-34 31" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <g id="door-route-caption">
+        <image href="photo:postman-delivering-parcel-cutout" x="765" y="282" width="390" height="204" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)" transform="rotate(-1.5 960 384)"/>
+        <text x="960" y="570" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="790" fill="#6f6a63">Postman</text>
+        <text x="960" y="606" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="650" fill="#6f6a63">Supplied photo</text>
+      </g>
+      <g id="office-pill">
+        <rect x="1000" y="740" width="760" height="220" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1050" y="805" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="820" fill="#2b2622">₹20,000 से ऊपर</text>
+        <text id="office-notice" x="1050" y="869" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="800" fill="#8a5d00">→ सूचना</text>
+        <text id="office-pay" x="1050" y="928" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">· payment post office से</text>
+      </g>
+    </g>
+    <g id="trap">
+      <g id="flag">
+        <rect x="140" y="180" width="1640" height="150" rx="28" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <path d="M204 290 L242 220 L280 290Z" fill="#f2b705" stroke="#f2b705" stroke-width="9" stroke-linejoin="round"/>
+        <rect x="238" y="241" width="8" height="28" rx="4" fill="#9e1b1b"/><circle cx="242" cy="279" r="5" fill="#9e1b1b"/>
+        <text id="trap-title" x="330" y="274" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="830" fill="#fff">परीक्षा का जाल</text>
+      </g>
+      <g id="left">
+        <rect x="140" y="370" width="780" height="390" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <path d="M168 370H892" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round"/>
+        <text id="trap-doorstep" x="202" y="550" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="820" fill="#20613d">Doorstep: ₹20,000 तक</text>
+      </g>
+    </g>
+  </svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]], shots:[[0,'#door'],[7.63,'#trap']],
+ on:[
+  [.01,'fade','#office-pill',{dur:.22}],
+  [2.98,'fade','#office-notice',{dur:.24}],
+  [4.90,'fade','#office-pay',{dur:.24}],
+  [8.85,'fade','#trap-title',{dur:.22}],
+  [10.19,'pop','#left',{from:.96,spring:'soft'}]
+ ]
+}
+</script>
+</section>
