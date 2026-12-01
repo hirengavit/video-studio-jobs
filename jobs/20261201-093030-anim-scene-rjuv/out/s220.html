@@ -54,8 +54,7 @@
       <rect x="140" y="900" width="1640" height="90" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
       <rect id="expiry-marker" x="632" y="921" width="232" height="50" rx="4" fill="#f2b705" opacity=".42"/>
       <g font-size="40" font-weight="730" font-family="'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622">
-        <text id="note-expiry" x="180" y="958" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">Payment से पहले देखें: दर्ज expiry date</text>
-        <text id="note-partner" x="950" y="958" font-family="Inter,sans-serif">+ partner instructions</text>
+        <text id="note-expiry" x="180" y="958" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">Payment से पहले देखें: दर्ज expiry date<tspan id="note-partner" x="950" font-family="Inter,sans-serif"></tspan></text>
       </g>
     </g>
     </g>
@@ -92,7 +91,6 @@
 {
  camera:[[0,{zoom:1}]], shots:[[0,'#table-shot'],[3.57,'#offices']],
  on:[
-  [.78,'type','#note-partner',{cps:23}],
   [3.57,'fade','#offices-title',{dur:.24}],
   [5.63,'pop','#branch-office',{from:.96,spring:'soft'}],
   [8.15,'pop','#noncomputer-office',{from:.96,spring:'soft'}],
@@ -100,6 +98,7 @@
   [9.85,'pop','#offices-crosses',{from:.95,spring:'soft'}]
  ],
  update(t,section,$) {
+  for(const el of $('#note-partner')) el.textContent='+ partner instructions'.slice(0, Math.max(0,Math.floor((t-.78)*23)));
   for(const el of $('#branch-office-art,#noncomputer-office-art')) {
    el.style.filter=t>=9.85 ? 'grayscale(1)' : 'none';
   }
