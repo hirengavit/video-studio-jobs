@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s102" data-in="cut" data-section="PART 5 · eIPO" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="rule">
+<g id="q">
+ <text id="currency-question" x="140" y="268" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="56" font-weight="820" fill="#2b2622">eIPO की currency period क्या है?</text>
+</g>
+
+ <g id="reg-badge">
+  <rect x="140" y="340" width="480" height="280" rx="17" fill="#9e1b1b"/>
+  <rect x="141" y="341" width="478" height="278" rx="15" fill="none" stroke="#fbf7ee" stroke-width="11" stroke-dasharray="1 19" stroke-linecap="round"/>
+  <rect x="163" y="363" width="434" height="234" rx="12" fill="none" stroke="#b8403a" stroke-width="3"/>
+  <text x="380" y="479" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="830" fill="#fff">Regulation 165</text>
+  <text id="reg-hindi" x="380" y="538" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="760" fill="#fde9a6">विनियम 165</text>
+ </g>
+ <g id="transfer-panel">
+  <rect x="700" y="340" width="1080" height="280" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+  <g id="paper-rules">
+   <rect x="730" y="385" width="344" height="190" rx="17" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text id="paper-ipo" x="902" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="780" fill="#2b2622">paper IPO</text>
+   <text id="paper-hindi" x="902" y="527" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="780" fill="#2b2622">के कुछ नियम</text>
+  </g>
+  <path id="transfer-arrow" d="M1105 500H1345M1320 483L1345 500L1320 517" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="electronic-order">
+   <rect x="1374" y="385" width="376" height="190" rx="17" fill="#fff3ca" stroke="#ead9a8" stroke-width="3"/>
+   <text id="electronic-top" x="1562" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="780" fill="#2b2622">electronic</text>
+   <text id="electronic-bottom" x="1562" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="780" fill="#2b2622">postal order</text>
+  </g>
+  <g id="also-applies">
+   <rect x="1133" y="405" width="184" height="64" rx="32" fill="#dcebdc" stroke="#80a984" stroke-width="3"/>
+   <text x="1225" y="448" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="840" fill="#27633c">भी लागू</text>
+  </g>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+   [0,'pop','#reg-badge',{from:.96,spring:'soft'}],
+   [.60,'fade','#reg-hindi',{dur:.24}],
+   [2.58,'slide','#transfer-panel',{from:'down',dist:27,spring:'soft'}],
+   [2.65,'words','#paper-ipo',{gap:.30,from:'none',dist:4}],
+   [3.60,'words','#paper-hindi',{gap:.27,from:'none',dist:4}],
+   [5.16,'draw','#transfer-arrow',{dur:.36}],
+   [5.16,'fade','#electronic-order',{dur:.23}],
+   [5.22,'fade','#electronic-top',{dur:.23}],
+   [5.48,'words','#electronic-bottom',{gap:.73,from:'none',dist:4}],
+   [7.22,'pop','#also-applies',{from:.93,spring:'soft'}]
+ ]
+}
+</script>
+</section>
