@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s222" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="door">
+      <text id="door-title" x="160" y="246" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="850" fill="#9e1b1b">Normal IFS: payment<tspan id="door-title-add" x="750">और doorstep की सीमा</tspan></text>
+      <g id="destination-office">
+        <use href="piece:post-office-icon" transform="translate(180 333)"/>
+        <rect x="243" y="402" width="233" height="55" rx="7" fill="#fbf7ee" stroke="#665b50" stroke-width="3"/>
+        <text id="destination-sign" x="359.5" y="439" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="820" fill="#4b4f58">Destination office</text>
+      </g>
+      <g id="payee-house">
+        <use href="piece:payee-house-icon" transform="translate(1360 305)"/>
+        <text x="1560" y="655" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">Payee का दरवाज़ा</text>
+      </g>
+      <text id="destination-pin" x="360" y="677" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">payee के PIN code से</text>
+      <g id="doorstep-pill">
+        <rect x="160" y="740" width="740" height="160" rx="32" fill="#e5f2e8" stroke="#a7cbb2" stroke-width="4"/>
+        <text x="530" y="837" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="820" fill="#20613d">Doorstep: ₹20,000 तक</text>
+      </g>
+      <path id="door-route" d="M580 500H1330m-34-31 34 31-34 31" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <g id="door-route-caption">
+        <image href="photo:postman-delivering-parcel-cutout" x="765" y="282" width="390" height="204" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)" transform="rotate(-1.5 960 384)"/>
+        <text x="960" y="570" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="790" fill="#6f6a63">Postman</text>
+        <text x="960" y="606" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="650" fill="#6f6a63">Supplied photo</text>
+      </g>
+    </g>
+  </svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[4.48,{zoom:1}],[5.25,{zoom:1.06,x:-20,y:18}],[6.30,{zoom:1.06,x:-20,y:18}],[7.00,{zoom:1}]],
+ on:[
+  [.01,'pop','#destination-office',{from:.96,spring:'soft'}],
+  [1.46,'pop','#payee-house',{from:.96,spring:'soft'}],
+  [2.44,'fade','#destination-pin',{dur:.26}],
+  [4.80,'pop','#doorstep-pill',{from:.95,spring:'soft'}],
+  [7.02,'draw','#door-route',{dur:.60}],
+  [7.02,'fade','#door-route-caption',{dur:.25}]
+ ]
+}
+</script>
+</section>
