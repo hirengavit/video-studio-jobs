@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s035" data-in="cut" data-section="PMSBY · PART 2" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="237" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">PMSBY · उम्र</text>
+    <use href="piece:age-track" transform="translate(160 480)"/>
+    <rect id="span" x="260" y="543" width="1400" height="50" rx="24" fill="#fde9a6"/>
+    <g id="pin18">
+      <path d="M260 540 L260 470" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="260" cy="430" r="54" fill="#9e1b1b"/>
+      <text x="260" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">18</text>
+    </g>
+    <g id="pin70">
+      <path d="M1660 540 L1660 470" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1660" cy="430" r="54" fill="#9e1b1b"/>
+      <text x="1660" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">70</text>
+    </g>
+    <g id="completed">
+      <rect x="140" y="720" width="560" height="140" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="420" y="810" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="54" font-weight="700" fill="#2b2622">18 साल पूरे</text>
+    </g>
+    <path id="connector" d="M1660 603 L1660 674 L1600 720" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="term">
+      <rect x="1000" y="720" width="780" height="240" rx="22" fill="#9e1b1b"/>
+      <rect x="1015" y="735" width="750" height="210" rx="13" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="3 12"/>
+      <text x="1390" y="807" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Age nearer birthday</text>
+      <text id="term-hi" x="1390" y="890" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" fill="#fde9a6">निकटतम जन्मदिन के आधार पर आयु</text>
+    </g>
+    <g id="birthdays">
+      <path d="M1040 408 H1510" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+        <path d="M1010 350 h80 v50 h-80 z M1020 340 h60 v10 h-60 z"/>
+        <path d="M1460 350 h80 v50 h-80 z M1470 340 h60 v10 h-60 z"/>
+        <path d="M1050 340 v-17 M1500 340 v-17" fill="none"/>
+      </g>
+      <circle cx="1050" cy="319" r="5" fill="#f2b705"/>
+      <circle cx="1500" cy="319" r="5" fill="#f2b705"/>
+      <circle cx="1390" cy="408" r="10" fill="#9e1b1b"/>
+      <text x="1390" y="377" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">आज</text>
+    </g>
+    <path id="near-arrow" d="M1414 427 Q1456 457 1495 426 M1495 426 l-17 2 M1495 426 l-7 16" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="stop" d="M1660 535 V610" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+    <text id="cover-end" x="1660" y="334" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">cover खत्म</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'highlight', '#term-hi', {color: '#f2b705', opacity: 0.3}],
+      [1.16, 'fade', '#birthdays', {dur: 0.4}],
+      [2.30, 'draw', '#near-arrow', {dur: 0.6}],
+      [5.72, 'draw', '#stop', {dur: 0.5}],
+      [7.40, 'fade', '#cover-end', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
