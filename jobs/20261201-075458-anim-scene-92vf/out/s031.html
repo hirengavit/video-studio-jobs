@@ -48,7 +48,7 @@
    <clipPath id="cf-main-clip" clipPathUnits="userSpaceOnUse"><rect x="656" y="188" width="887" height="586"/></clipPath>
    <clipPath id="cf-stub-clip" clipPathUnits="userSpaceOnUse"><rect x="378" y="188" width="278" height="586"/></clipPath>
 </defs>
-<g id="counterfoil">
+<g id="cf-composition">
   <g id="cf-main">
     <g clip-path="url(#cf-main-clip)"><use href="piece:ipo-card" transform="translate(384 190) scale(1.6)"/></g>
     <text x="712" y="282" font-family="Inter, sans-serif" font-size="51.2" font-weight="800" fill="#fff">INDIAN POSTAL ORDER</text>
@@ -76,7 +76,7 @@
 </g>
 </svg>
 <script type="text/scene">
-{shots:[[0,"#pay"],[2.30,"#counterfoil"]],on:[
+{shots:[[0,"#pay"],[2.30,"#cf-composition"]],on:[
  [0.68,"draw","#paid-route",{dur:.44}],
  [0.88,"pop","#paid-pill",{from:.96,spring:"fast"}],
  [3.89,"fade","#cf-highlight, #cf-en",{dur:.30}],
@@ -85,7 +85,7 @@
  [6.90,"draw","#cf-line2",{dur:.31}],
  [7.05,"draw","#cf-line3",{dur:.31}],
  [8.39,"fade","#tear-line, #cf-detached-edge",{dur:.23}],
- [8.48,"move","#cf-strip",{by:[-180,0],spring:"none",dur:.48}]
+ [8.48,"move","#cf-strip",{by:[-180,0],spring:"fast"}]
 ]}
 </script>
 </section>
