@@ -25,14 +25,15 @@
   </g>
   <g id="line-three">
    <rect x="640" y="679" width="1138" height="171" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-   <text x="677" y="748" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="760">विदेश में payment: वहाँ की</text>
-   <text id="local-currency" x="1263" y="748" fill="#2b2622" font-family="Inter, sans-serif" font-size="46" font-weight="760">currency</text>
+   <g id="currency-before"><text x="677" y="748" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="760">विदेश में payment: वहाँ की</text></g>
+   <g id="currency-after"><text x="677" y="748" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="760">विदेश में payment: वहाँ की currency</text></g>
   </g>
  </g>
 </svg>
 <script type="text/scene">
 {
  camera: [[0, {zoom: 1}]],
+ shots: [[0, '#currency-before'], [12.64, '#currency-after']],
  on: [
   [1.48, 'fade', '#line-one', {dur: 0.25}],
   [3.96, 'fade', '#penny', {dur: 0.22}],
@@ -41,8 +42,7 @@
   [6.24, 'fade', '#line-two', {dur: 0.25}],
   [7.12, 'fade', '#indian', {dur: 0.22}],
   [8.14, 'reveal', '#rupee', {dur: 0.44}],
-  [10.48, 'fade', '#line-three', {dur: 0.25}],
-  [12.64, 'fade', '#local-currency', {dur: 0.24}]
+  [10.48, 'fade', '#line-three', {dur: 0.25}]
  ]
 }
 </script>
