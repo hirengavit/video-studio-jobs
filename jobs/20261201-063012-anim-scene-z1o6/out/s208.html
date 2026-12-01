@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s208" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rules">
+      <rect x="160" y="190" width="1220" height="790" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M188 190H1352Q1380 190 1380 218V300H160V218Q160 190 188 190Z" fill="#9e1b1b"/>
+      <text id="payment-title" x="226" y="265" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="770" fill="#ffffff">IFS: payment की शर्तें</text>
+      <g id="row-guides" stroke="#ead9a8" stroke-width="2">
+        <path d="M224 450H1316M224 570H1316M224 690H1316M224 810H1316"/>
+      </g>
+      <g id="r1">
+        <rect id="usd-highlight" x="232" y="350" width="360" height="80" rx="14" fill="#fde9a6"/>
+        <text x="254" y="409" font-family="Inter, sans-serif" font-size="57" font-weight="830" fill="#8a5d00">USD 2,500</text>
+        <text x="621" y="409" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="670" fill="#2b2622">एक transaction</text>
+      </g>
+      <g id="r2">
+        <rect id="count-highlight" x="232" y="470" width="113" height="80" rx="14" fill="#fde9a6"/>
+        <text x="254" y="529" font-family="Inter, sans-serif" font-size="57" font-weight="830" fill="#8a5d00">30</text>
+        <text x="374" y="529" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="670" fill="#2b2622">transactions साल में</text>
+      </g>
+      <g id="r3">
+        <text x="254" y="649" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="670" fill="#2b2622">Indian rupees में</text>
+      </g>
+      <g id="r4">
+        <rect id="cash-highlight" x="237" y="712" width="147" height="70" rx="13" fill="#fde9a6"/>
+        <rect id="amount-highlight" x="392" y="712" width="210" height="70" rx="13" fill="#fde9a6"/>
+        <text x="254" y="769" font-family="Inter, sans-serif" font-size="51" font-weight="740" fill="#2b2622">Cash</text>
+        <text x="405" y="769" font-family="Inter, sans-serif" font-size="51" font-weight="740" fill="#2b2622">₹50,000</text>
+        <text x="621" y="769" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="670" fill="#2b2622">तक</text>
+      </g>
+      <g id="r5">
+        <text x="254" y="889" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="670" fill="#2b2622">ऊपर → cheque</text>
+        <use id="cheque" href="piece:cheque-leaf" transform="translate(1115 828) scale(.30)"/>
+      </g>
+    </g>
+    <g id="proof-mark" transform="translate(1460 600)">
+      <use href="piece:source-postmark"/>
+      <defs>
+        <path id="source-upper" d="M59 139A72 72 0 0 1 195 139"/>
+        <path id="source-lower" d="M55 163A73 73 0 0 0 199 163"/>
+      </defs>
+      <text font-family="Inter, sans-serif" font-weight="780" font-size="29" fill="#9e1b1b"><textPath href="#source-upper" startOffset="50%" text-anchor="middle">India Post</textPath></text>
+      <text font-family="Inter, sans-serif" font-weight="740" font-size="21" fill="#9e1b1b"><textPath href="#source-lower" startOffset="50%" text-anchor="middle">IFS Money Order</textPath></text>
+      <path d="M101 135H153V166H101ZM102 137L127 153L152 137" fill="none" stroke="#9e1b1b" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}]],
+    on:[
+      [1.06,'fade','#r3',{dur:.26}],
+      [3.44,'fade','#r4',{dur:.26}],
+      [5.08,'fade','#cash-highlight',{dur:.22}],
+      [8.06,'out','#cash-highlight',{dur:.20}],
+      [8.06,'fade','#amount-highlight',{dur:.20}],
+      [10.54,'fade','#r5',{dur:.26}],
+      [10.54,'reveal','#cheque',{from:'left',dur:.36}],
+    ],
+  }
+  </script>
+</section>
