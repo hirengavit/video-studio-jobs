@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s136" data-in="cut" data-section="PART 7 · CHANGES AND RETURNS" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="refund">
+  <g id="request-tag">
+   <rect x="160" y="220" width="540" height="180" rx="27" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+   <text x="430" y="327" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="730" fill="#9e1b1b">Stop / refund request</text>
+  </g>
+  <g id="paying-tag">
+   <rect x="1200" y="220" width="560" height="180" rx="27" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1480" y="327" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">विदेश का paying office</text>
+  </g>
+  <g id="uncertain-route" fill="none" stroke="#2b2622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M730 310h16"/><path d="M764 310h16"/><path d="M798 310h16"/><path d="M832 310h16"/><path d="M866 310h16"/><path d="M900 310h16"/><path d="M934 310h16"/><path d="M968 310h16"/><path d="M1002 310h16"/><path d="M1036 310h16"/><path d="M1070 310h16"/><path d="M1104 310h16"/><path d="M1120 289l27 21-27 21"/>
+  </g>
+  <rect id="refund-card" x="160" y="460" width="1600" height="500" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M225 599H1695" fill="none" stroke="#ead9a8" stroke-width="2"/>
+  <g fill="#2b2622" font-size="48" font-weight="680">
+   <text id="can-stop" x="245" y="553" font-family="'Noto Sans Devanagari', Inter, sans-serif">समय पर रोक पाए:</text>
+   <text id="uncertain" x="673" y="553" font-family="'Noto Sans Devanagari', Inter, sans-serif">पक्का नहीं</text>
+   <text id="not-stopped" x="245" y="699" font-family="'Noto Sans Devanagari', Inter, sans-serif">न रोक पाए →</text>
+   <text id="post-office" x="567" y="699" font-family="'Noto Sans Devanagari', Inter, sans-serif">Post Office</text>
+   <rect x="852" y="651" width="261" height="72" rx="2" fill="#f2b705" opacity=".33"/>
+   <text id="not-responsible" x="860" y="699" font-family="'Noto Sans Devanagari', Inter, sans-serif">ज़िम्मेदार नहीं</text>
+  </g>
+  <g id="second-fee">
+    <rect x="242" y="794" width="594" height="98" rx="49" fill="#e3f1e8" stroke="#2e7d4f" stroke-width="3"/>
+    <text x="539" y="859" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="800" fill="#216340">तब second fee वापस</text>
+  </g>
+ </g>
+ <g id="inward">
+   <text id="inward-term" x="160" y="270" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#9e1b1b">Inward foreign money order</text>
+   <text id="inward-hi" x="160" y="337" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">आवक विदेशी मनीऑर्डर</text>
+   <g id="payment">
+     <rect x="1315" y="217" width="445" height="78" rx="39" fill="#f3ead6"/>
+     <text x="1537" y="269" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">का payment</text>
+   </g>
+   <rect x="160" y="440" width="1600" height="460" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+   <text id="condition" x="960" y="546" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2b2622">खास foreign-service instruction न हो</text>
+   <path id="down-arrow" d="M960 607 V689 M938 668 L960 689 L982 668" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+   <g id="domestic-box">
+     <rect x="275" y="720" width="1370" height="158" rx="23" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+     <text id="domestic-term" x="960" y="786" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">domestic electronic money order</text>
+     <text id="domestic-hi" x="960" y="847" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">घरेलू इलेक्ट्रॉनिक मनीऑर्डर</text>
+   </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ shots: [[0, '#refund'], [3.23, '#inward']],
+ on: [
+  [0.52, 'pop', '#second-fee', {from: 0.88, spring: 'soft'}],
+  [3.43, 'words', '#inward-term', {gap: 0.29, dist: 14, spring: 'soft'}],
+  [4.35, 'fade', '#inward-hi', {dur: 0.37}],
+  [5.59, 'fade', '#payment', {dur: 0.3}],
+  [6.31, 'words', '#condition', {gap: 0.39, dist: 13, spring: 'soft'}],
+  [9.41, 'reveal', '#down-arrow', {from: 'up', dur: 0.41}],
+  [9.85, 'words', '#domestic-term', {gap: 0.43, dist: 14, spring: 'soft'}],
+  [10.35, 'fade', '#domestic-hi', {dur: 0.36}],
+ ]
+}
+</script>
+</section>
