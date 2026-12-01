@@ -33,8 +33,9 @@
   ],
   update(t, section, $) {
     const shell = $('#right-card')[0];
-    const u = S.clamp((t - 8.65) / .44, 0, 1);
-    if (shell) shell.setAttribute('height', 176 + 129 * u * u * (3 - 2 * u));
+    const u = S.clamp((t - 8.52) / .32, 0, 1);
+    const carry = S.clamp((t - 9.22) / .74, 0, 1);
+    if (shell) shell.setAttribute('height', 176 + 129 * u * u * (3 - 2 * u) + 435 * carry * carry * (3 - 2 * carry));
   },
 }
 </script>
