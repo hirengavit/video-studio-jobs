@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s048" data-in="cut" data-section="PMSBY · PART 2" data-series="JAN SURAKSHA">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="200" y="300" width="1520" height="480" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="5" stroke-dasharray="4 15" stroke-linecap="round"/>
+    <text x="960" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">PMSBY:</text>
+    <g id="rule-lines" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622" text-anchor="middle">
+      <text id="rule-line1" x="960" y="555">हर accident या हर दिव्यांगता पर</text>
+      <text id="rule-line2" x="960" y="665">payment नहीं</text>
+    </g>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="43" font-weight="700" text-anchor="middle" fill="#fff">
+    <g id="chip1"><rect x="130" y="602" width="520" height="94" rx="18" fill="#4b4f58"/><text x="390" y="663">Accidental injury</text></g>
+    <g id="chip2"><rect x="700" y="602" width="520" height="94" rx="18" fill="#4b4f58"/><text x="960" y="663">Permanent disability</text></g>
+    <g id="chip3"><rect x="1270" y="602" width="520" height="94" rx="18" fill="#4b4f58"/><text x="1530" y="663">Partial disability</text></g>
+  </g>
+  <text id="not-enough" x="960" y="767" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">अकेले काफ़ी नहीं</text>
+  <g id="table">
+    <rect x="250" y="804" width="470" height="208" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g stroke="#b6b5b2" stroke-width="9" stroke-linecap="round">
+      <path d="M285 840h400 M285 874h400 M285 908h400 M285 942h400 M285 976h400"/>
+    </g>
+    <path id="selected-row" d="M285 908h400" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+    <path d="M760 908h150 m-26 -20 26 20 -26 20" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text id="match" x="970" y="925" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">table की किसी line से मेल</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'move', '#rule', {by: [0, -200], spring: 'soft'}],
+    [0, 'pop', '#chip1'],
+    [1.66, 'pop', '#chip2'],
+    [3.68, 'pop', '#chip3'],
+    [6.24, 'fade', '#not-enough', {dur: 0.35}],
+    [8.32, 'fade', '#table', {dur: 0.35}],
+    [9.76, 'fade', '#selected-row', {dur: 0.25}],
+    [10.48, 'fade', '#match', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
