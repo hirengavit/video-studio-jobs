@@ -35,16 +35,22 @@
   </g>
  </g>
  <g id="meaning">
-  <rect x="1000" y="600" width="780" height="360" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
-  <path d="M1055 780H1725" fill="none" stroke="#ead9a8" stroke-width="2"/>
-  <text id="cash-rule" x="1055" y="733" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="670" fill="#2b2622">हर IPO का अलग cash payment नहीं</text>
-  <text id="entry-rule" x="1055" y="878" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="670" fill="#2b2622">रकम → तय accounts entries से settle</text>
+  <rect id="meaning-paper" x="1000" y="600" width="780" height="360" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <path id="meaning-divider" d="M1050 780H1730" fill="none" stroke="#ead9a8" stroke-width="2"/>
+  <text id="cash-rule" x="1047" y="733" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="670" fill="#2b2622">हर IPO का अलग cash payment नहीं</text>
+  <text id="entry-rule" x="1047" y="878" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="670" fill="#2b2622">रकम → तय accounts entries से settle</text>
+  <g id="meaning-kicker">
+   <rect x="1045" y="620" width="176" height="64" rx="29" fill="#f3ead6"/>
+   <text x="1133" y="664" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="690" fill="#6f6a63">मतलब</text>
+  </g>
  </g>
 </svg>
 <script type="text/scene">
 {camera:[[0,{zoom:1}]],on:[
   [0.64,'pulse','#term',{amount:0.015}],
   [0.64,'pop','#meaning',{from:0.96,spring:'soft'}],
+  [3.54,'fade','#meaning-paper',{dur:0.26}],
+  [6.38,'fade','#meaning-divider',{dur:0.28}],
   [3.54,'fade','#cash-rule',{dur:0.26}],
   [4.12,'strike','#cash-rule',{words:'cash payment',color:'#4b4f58',width:5,dur:0.34,dim:0.65}],
   [6.38,'fade','#entry-rule',{dur:0.28}],
