@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s141" data-in="cut" data-section="PART 7 · CHANGES AND RETURNS" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <defs><clipPath id="s141-globe-silhouette"><circle cx="296" cy="302" r="246"/></clipPath>
+  <mask id="s141-route-reveal" x="0" y="0" width="600" height="600" maskUnits="userSpaceOnUse"><rect width="600" height="600" fill="#000"/><path id="return-mask-path" d="M370 305C314 250 290 126 25 82" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round"/></mask>
+ </defs>
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <text id="heading" x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="800" fill="#9e1b1b">वापसी: पैसे की दिशा से</text>
+ <g id="globe-slot" transform="translate(660 280)" stroke-linecap="round" stroke-linejoin="round">
+  
+<g><circle cx="296" cy="302" r="246" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/><g fill="none" stroke="#ead9a8" stroke-width="3"><ellipse cx="296" cy="302" rx="115" ry="245"/><path d="M296 58V546M52 302H540M83 183Q296 260 509 183M83 421Q296 344 509 421"/></g></g>
+<g clip-path="url(#s141-globe-silhouette)" fill="#f3ead6" stroke="#2b2622" stroke-width="3">
+<path d="M74 185l33-28 31-4 21 18 35-4 21 35-16 25-26-1-13 29-19 11-11 36-22-13-13-39-28-14-12-24Z"/>
+<path d="M137 303l26-5 24 19 28 8 18 25-8 33-29 30-12 49-24 28-10-42-9-18 2-35-17-32-2-27Z"/>
+<path d="M273 205l23-25 34 2 18-25 29 1 26-15 38 2 27-13 46 32 31 34-15 29-30 1-24 31-22-4-11 34-27-15-23-2-13 20-7 28-13-20-13-32-24-11-29 1-13-20-34-15 3-15Z"/>
+<path d="M266 260l36 0 27 27 9 27-20 26-12 41-21 20-12-37-22-27-9-49Z"/>
+<path d="M434 388l34-21 26 15 28 9 11 23-22 25-28-4-32 12-20-24Z"/>
+<path d="M199 119l36-17 28 14-18 29-28 10-16-10Z"/>
+</g>
+<g><circle cx="370" cy="305" r="9" fill="#9e1b1b" stroke="#ffffff" stroke-width="3"/></g>
+  <g id="arrow-in" fill="none" stroke="#9e1b1b" stroke-width="6"><path d="M25 82C148 79 305 136 368 296"/><path d="M347 281L368 296L374 272"/></g>
+  <path d="M370 305C314 250 290 126 25 82" fill="none" stroke="#2b2622" stroke-width="5" stroke-dasharray="11 10" mask="url(#s141-route-reveal)"/>
+  <path id="return-head" d="M49 74L25 82L44 99" fill="none" stroke="#2b2622" stroke-width="5"/>
+ </g>
+ <g id="inward">
+  <rect x="110" y="340" width="510" height="220" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="142" y="382" width="8" height="136" rx="4" fill="#9e1b1b"/>
+  <text x="173" y="407" font-family="Inter, sans-serif" font-size="39" font-weight="830" fill="#9e1b1b">Inward undeliverable</text>
+  <text id="inward-hi" x="173" y="468" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#6f6a63">आवक, जो बँट न सका</text>
+  <text id="origin" x="173" y="526" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="760" fill="#2b2622">→ origin देश</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.00, 'fade', '#heading', {dur: 0.28}],
+  [4.10, 'draw', '#arrow-in path', {dur: 0.54, stagger: 0.4}],
+  [4.10, 'fade', '#inward', {dur: 0.25}],
+  [4.60, 'fade', '#inward-hi', {dur: 0.28}],
+  [7.14, 'reveal', '#origin', {dur: 1.10}],
+  [10.16, 'draw', '#return-mask-path', {dur: 0.65}],
+  [10.68, 'draw', '#return-head', {dur: 0.25}]
+ ]
+}
+</script>
+</section>
