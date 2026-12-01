@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s228" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" aria-label="Cancellation request from the origin country while the order is unpaid">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cancel">
+  <text x="160" y="254" font-family="Inter, sans-serif" font-size="60" font-weight="750" fill="#9e1b1b">Cancellation</text>
+  <text x="160" y="316" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="550" fill="#6f6a63">रद्द करना</text>
+  <g id="origin-card">
+    <rect x="160" y="360" width="660" height="440" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M180 360H800Q820 360 820 380V474H160V380Q160 360 180 360Z" fill="#9e1b1b"/>
+    <text x="490" y="435" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="750" fill="#fff">Origin देश</text>
+    <text x="490" y="581" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="720" fill="#2b2622">Request यहाँ</text>
+    <g id="unpaid-pill">
+      <rect x="230" y="640" width="520" height="105" rx="48" fill="#f3ead6"/>
+      <rect id="unpaid-band" x="540" y="669" width="172" height="50" rx="9" fill="#fde9a6"/>
+      <text x="530" y="711" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">जब तक order</text>
+      <text id="unpaid-word" x="552" y="709" font-family="Inter, sans-serif" font-size="45" font-weight="750" fill="#2b2622">unpaid</text>
+    </g>
+  </g>
+  <path id="cancel-flow" d="M855 580H1057M1030 554L1057 580L1030 606" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  <g id="paying-card">
+    <rect x="1100" y="360" width="660" height="440" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1120 360H1740Q1760 360 1760 380V474H1100V380Q1100 360 1120 360Z" fill="#9e1b1b"/>
+    <text x="1430" y="435" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="750" fill="#fff">Payment वाला देश</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{ on:[
+  [4.16,'pop','#origin-card',{from:0.965,spring:'soft'}],
+  [6.90,'fade','#unpaid-pill',{dur:0.32}],
+  [8.00,'fade','#unpaid-band',{dur:0.33}],
+  [9.44,'draw','#cancel-flow',{dur:0.46}],
+  [9.44,'pop','#paying-card',{from:0.965,spring:'soft'}]
+] }
+</script>
+</section>
