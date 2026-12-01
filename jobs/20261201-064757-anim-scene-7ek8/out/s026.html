@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s026" data-in="cut" data-section="PART 1 · IPO BASICS" data-series="POSTAL PRODUCTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="example-heading" x="120" y="230" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">तीन examples</text>
+    <g id="order" transform="translate(120 330) scale(.75)">
+      <use id="order-card" href="piece:ipo-card"/>
+      <text x="207" y="59" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#ffffff">INDIAN POSTAL ORDER</text>
+      <text id="order-value" x="590" y="128" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">₹100</text>
+    </g>
+    <g id="stamp-drop">
+      <g id="stamp-1" transform="translate(405 412) scale(.345)">
+        <use href="piece:postage-stamp-tile"/>
+        <text id="stamp-value-1" x="75" y="56" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#2b2622">₹1</text>
+      </g>
+    </g>
+    <g id="stamp-2" visibility="hidden" transform="translate(452 412) scale(.345)"><use href="piece:postage-stamp-tile"/></g>
+    <g id="tag">
+      <rect x="120" y="650" width="540" height="66" rx="13" fill="#fde9a6"/>
+      <text id="tag-value" x="144" y="696" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">Stamp: ₹1</text>
+    </g>
+    <g id="cases">
+      <rect id="case1-bg" x="760" y="280" width="1040" height="200" rx="25" fill="#ffffff" stroke="#2e7d4f" stroke-width="3"/>
+      <rect id="case2-bg" x="760" y="520" width="1040" height="200" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="9 10"/>
+      <rect id="case3-bg" x="760" y="760" width="1040" height="200" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="9 10"/>
+      <g fill="#2b2622" font-weight="700" font-size="56">
+        <text id="case1-ipo" x="812" y="382" font-family="Inter, sans-serif">₹10 +</text>
+        <text id="case1-stamps" x="1010" y="382" font-family="Inter, sans-serif">₹8</text>
+        <text id="case1-total" x="1160" y="382" font-family="Inter, sans-serif">= ₹18</text>
+      </g>
+      <g id="case1-ok" fill="none" stroke="#2e7d4f" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="1711" cy="361" r="34" stroke-width="3"/>
+        <path d="M1695 361l11 12 23-25" stroke-width="6"/>
+      </g>
+      <text id="case2-amount" opacity="0.72" x="812" y="622" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="56" font-weight="750" fill="#4b4f58">₹10 के stamps</text>
+      <rect id="case2-highlight" x="826" y="648" width="66" height="46" rx="8" fill="#fde9a6"/>
+      <text id="case2-note" x="812" y="684" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="37" font-weight="650" fill="#4b4f58">(₹9 सीमा)</text>
+      <circle id="case2-badge" cx="1711" cy="601" r="34" fill="none" stroke="#4b4f58" stroke-width="3"/>
+      <path id="case2-cross" d="M1697 587l28 28m0-28-28 28" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+      <text id="case3-amount" opacity="0.72" x="812" y="862" font-family="Inter, sans-serif" font-size="56" font-weight="750" fill="#4b4f58">₹100 +</text>
+      <text id="case3-stamp" opacity="0.72" x="1034" y="862" font-family="Inter, sans-serif" font-size="56" font-weight="750" fill="#4b4f58">₹1</text>
+      <circle id="case3-badge" cx="1711" cy="841" r="34" fill="none" stroke="#4b4f58" stroke-width="3"/>
+      <path id="case3-cross" d="M1697 827l28 28m0-28-28 28" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+      <text id="case1-note" x="812" y="443" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="500" fill="#6f6a63">बशर्ते 4 stamps तक</text>
+      <path id="struck-case2" d="M806 601Q1003 605 1260 598" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      <path id="struck-case3" d="M806 841Q909 845 1002 838" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      <path id="struck-stamp" d="M1028 841Q1064 845 1106 838" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      <rect id="case3-highlight" x="825" y="888" width="107" height="46" rx="8" fill="#fde9a6"/>
+      <text id="case3-note" x="812" y="924" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="650" fill="#4b4f58">(₹100 सीमा)</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.81,'fade','#case3-note',{dur:0.21}],
+      [0.81,'reveal','#case3-highlight',{from:'left',dur:0.30}],
+    ],
+    update(t, section, $) {
+      for (const [label, line] of [['#case2-amount','#struck-case2'],['#case3-amount','#struck-case3'],['#case3-stamp','#struck-stamp']]) {
+        const word=$(label)[0], strike=$(line)[0];
+        if(!word || !strike) continue;
+        const b=word.getBBox();
+        if(b.width<1) continue;
+        const y=b.y+b.height*0.55, w=b.height*0.06;
+        strike.setAttribute('d','M'+(b.x-6)+' '+y+' Q'+(b.x+b.width/2)+' '+(y+w)+' '+(b.x+b.width+6)+' '+(y-w*0.5));
+      }
+    },
+  }
+  </script>
+</section>
