@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s074" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PREMIUM · PART 4" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="215" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Insurance year · बीमा वर्ष</text>
+    <use href="piece:calendar-quarters" transform="translate(155 340) scale(1.15)"/>
+    <g font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" text-anchor="middle">
+      <text x="356" y="433">June–Aug</text>
+      <text x="759" y="433">Sep–Nov</text>
+      <text x="1161" y="433">Dec–Feb</text>
+      <text x="1564" y="433">Mar–May</text>
+    </g>
+    <g id="start-flag">
+      <rect x="155" y="260" width="240" height="66" rx="16" fill="#9e1b1b"/>
+      <text x="275" y="307" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="44" font-weight="700">1 June</text>
+    </g>
+    <g id="end-flag">
+      <rect x="1525" y="260" width="240" height="66" rx="16" fill="#9e1b1b"/>
+      <text x="1645" y="307" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="44" font-weight="700">31 May</text>
+    </g>
+    <path id="arrow" d="M 230 610 H 1670 M 1642 589 L 1670 610 L 1642 631" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="calendar-chip">
+      <rect x="300" y="690" width="610" height="122" rx="24" fill="#eef0f1" stroke="#4b4f58" stroke-width="3"/>
+      <text id="calendar-label" x="605" y="767" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">Calendar year</text>
+    </g>
+    <g id="financial-chip">
+      <rect x="1010" y="690" width="610" height="122" rx="24" fill="#eef0f1" stroke="#4b4f58" stroke-width="3"/>
+      <text id="financial-label" x="1315" y="767" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">Financial year</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.46, 'pop', '#start-flag'],
+      [3.76, 'pop', '#end-flag'],
+      [4.30, 'draw', '#arrow', {dur: 0.8}],
+      [6.16, 'fade', '#calendar-chip', {dur: 0.35}],
+      [7.02, 'strike', '#calendar-label', {color: '#4b4f58', width: 4, dim: 1}],
+      [7.94, 'fade', '#financial-chip', {dur: 0.35}],
+      [8.70, 'strike', '#financial-label', {color: '#4b4f58', width: 4, dim: 1}]
+    ]
+  }
+  </script>
+</section>
