@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s160" data-section="PART 8 · MTSS" data-series="REMITTANCES" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="140" y="245" width="10" height="42" rx="5" fill="#f2b705"/>
+      <text x="170" y="279" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="730" fill="#9e1b1b">PART 8 · भाग 8</text>
+      <text id="t1" x="140" y="417" font-family="Inter, sans-serif" font-size="100" font-weight="820" fill="#2b2622">International</text>
+      <text id="t2a" x="140" y="527" font-family="Inter, sans-serif" font-size="86" font-weight="810" fill="#2b2622">Money</text>
+      <text id="t2b" x="466" y="527" font-family="Inter, sans-serif" font-size="86" font-weight="810" fill="#2b2622">Transfer</text>
+      <text id="t2c" x="869" y="527" font-family="Inter, sans-serif" font-size="86" font-weight="810" fill="#2b2622">Service</text>
+      <text id="hindi" x="140" y="638" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="670" fill="#9e1b1b">अंतरराष्ट्रीय धन अंतरण सेवा</text>
+      <path id="uline" d="M146 665H761" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      <g id="imts">
+        <rect x="140" y="724" width="312" height="106" rx="17" fill="#9e1b1b"/>
+        <text x="296" y="797" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" letter-spacing="4" font-weight="830" fill="#ffffff">IMTS</text>
+      </g>
+      <g id="stamp">
+        <rect x="1300" y="240" width="460" height="600" rx="20" fill="#9e1b1b"/>
+        <rect x="1300" y="240" width="460" height="600" rx="20" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 24" stroke-linecap="round"/>
+        <rect x="1340" y="280" width="380" height="398" rx="12" fill="#fbf7ee"/>
+        <circle cx="1530" cy="478" r="123" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <use id="stamp-globe" href="piece:globe-arrow" transform="translate(1441.2 387.4) scale(0.3)"/>
+        <text x="1340" y="788" font-family="Inter, sans-serif" font-size="82" font-weight="820" fill="#ffffff">08</text>
+      </g>
+      <g id="progress">
+        <rect x="140" y="910" width="404" height="10" rx="5" fill="#ead9a8"/>
+        <rect x="140" y="910" width="294" height="10" rx="5" fill="#9e1b1b"/>
+        <text x="568" y="929" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="650" fill="#6f6a63">Part 8 of 11 · भाग 8 / 11</text>
+      </g>
+    </g>
+    <g id="flow">
+      <use id="inbound" href="piece:globe-arrow" transform="translate(700 200) scale(0.87)"/>
+      <g id="sender">
+        <rect x="120" y="340" width="500" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M145 369V471" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+        <text x="383" y="433" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="720" fill="#2b2622">विदेश में बैठा व्यक्ति</text>
+      </g>
+      <g id="beneficiary">
+        <rect x="1300" y="340" width="500" height="160" rx="22" fill="#9e1b1b"/>
+        <text x="1550" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="830" fill="#ffffff">Beneficiary</text>
+        <text x="1550" y="466" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#ffffff">भारत में</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0,'#title'], [4.68,'#flow']],
+    on: [
+      [0.00,'fade','#t1',{dur:0.24}],
+      [0.58,'fade','#t2a',{dur:0.22}],
+      [0.92,'fade','#t2b',{dur:0.22}],
+      [1.36,'fade','#t2c',{dur:0.22}],
+      [1.80,'fade','#hindi',{dur:0.33}],
+      [1.80,'draw','#uline',{dur:0.52}],
+      [2.92,'stamp','#imts',{from:1.12,rot:-2,spring:'soft'}],
+      [5.12,'fade','#sender',{dur:0.19}],
+      [6.64,'draw','#inbound #arrow-in',{dur:0.63}],
+      [7.56,'pop','#beneficiary',{spring:'soft',from:0.94}],
+    ],
+    update(t, section, $) {
+      for (const arrow of $('#arrow-out')) arrow.style.display = 'none';
+    },
+  }
+  </script>
+</section>
