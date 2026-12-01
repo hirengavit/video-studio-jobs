@@ -82,22 +82,27 @@
     <rect x="1270" y="893" width="120" height="68" rx="34" fill="#fde9a6"/>
     <text x="1330" y="940" text-anchor="middle" font-family="Inter,'Noto Sans Devanagari',sans-serif" font-size="36" font-weight="790" fill="#8a5d00">पूरा</text>
   </g>
-  <g id="q5">
-    <rect x="1460" y="893" width="200" height="68" rx="34" fill="#f2b705"/>
-    <text x="1560" y="940" text-anchor="middle" font-family="Inter,'Noto Sans Devanagari',sans-serif" font-size="36" font-weight="790" fill="#2b2622">+ bonus</text>
+  <g id="bonus-off"></g>
+  <g id="bonus-on">
+    <g id="q5">
+      <rect x="1460" y="893" width="200" height="68" rx="34" fill="#f2b705"/>
+      <text x="1560" y="940" text-anchor="middle" font-family="Inter,'Noto Sans Devanagari',sans-serif" font-size="36" font-weight="790" fill="#2b2622">+ bonus</text>
+    </g>
   </g>
   <path id="tick5" d="M1703 926l12 13 23-27" fill="none" stroke="#28704b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 <script type="text/scene">
 {
  camera:[[0,{zoom:1}]],
+ // Hide the pop's built-in opacity ramp; the pill becomes visible only on the spoken cue.
+ shots:[[0,'#bonus-off'],[7.68,'#bonus-on']],
  on:[
  [0.86,'fade','#k5',{dur:.29}],
  [1.84,'pop','#q1',{from:.95,spring:'fast'}],
  [3.50,'pop','#q2',{from:.95,spring:'fast'}],
  [5.08,'pop','#q3',{from:.95,spring:'fast'}],
  [6.58,'pop','#q4',{from:.95,spring:'fast'}],
- [7.68,'pop','#q5',{from:.84,spring:'fast'}],
+ [7.56,'pop','#q5',{from:.80,spring:[13,.78]}],
  [8.90,'draw','#tick5',{dur:.40}],
  ]
 }
