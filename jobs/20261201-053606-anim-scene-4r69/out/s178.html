@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="myth-strip">
+      <rect x="160" y="200" width="1600" height="180" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <rect x="221" y="234" width="6" height="31" rx="3" fill="#d7c9ac"/>
+      <text x="247" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">एक अलग बात</text>
+      <text id="remittance" x="222" y="336" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="780" fill="#2b2622">Remittance USD 2,500 के अंदर</text>
+      <text id="equals" x="1080" y="336" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#2b2622">=</text>
+      <text id="cash" x="1140" y="336" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="780" fill="#2b2622">पूरी cash में</text>
+      <g id="reject"><circle cx="1685" cy="317" r="30" fill="#ececef"/></g>
+      <path id="cross" d="M1674 306 L1696 328 M1696 306 L1674 328" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.18, 'words', '#remittance', {gap: 0.32, dist: 17, spring: 'soft'}],
+      [6.78, 'fade', '#equals', {dur: 0.2}],
+      [6.78, 'words', '#cash', {gap: 0.15, dist: 12, spring: 'soft'}],
+      [7.72, 'color', '#remittance', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'color', '#equals', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'color', '#cash', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'strike', '#cash', {color: '#4b4f58', width: 6, dur: 0.35, dim: 0.74}],
+      [7.72, 'fade', '#reject', {dur: 0.22}],
+      [7.76, 'draw', '#cross', {dur: 0.32}],
+    ],
+  }
+  </script>
+</section>
