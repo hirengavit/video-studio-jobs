@@ -7,9 +7,9 @@
     <path d="M522 198V759" fill="none" stroke="#2b2622" stroke-width="3" stroke-dasharray="3 7"/>
     <text x="956" y="280" text-anchor="middle" fill="#fff" font-size="46" font-weight="800" font-family="Inter, sans-serif">INDIAN POSTAL ORDER</text>
     <text x="1192" y="390" text-anchor="middle" fill="#2b2622" font-size="60" font-weight="800" font-family="Inter, sans-serif">₹10</text>
-    <rect id="name-wash" x="553" y="451" width="601" height="63" rx="12" fill="#fde9a6" opacity=".78"/>
-    <path id="name-line" d="M574 502H1130" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round"/>
-    <text id="blank-name" x="852" y="485" text-anchor="middle" fill="#4b4f58" font-size="37" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif">नाम खाली</text>
+    <rect id="name-wash" x="553" y="475" width="601" height="42" rx="12" fill="#fde9a6" opacity=".78"/>
+    <path id="name-focus" d="M574 502H1130" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round"/>
+    <text id="blank-name" x="852" y="493" text-anchor="middle" fill="#4b4f58" font-size="37" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif">नाम खाली</text>
   </g>
   <text id="need" x="960" y="849" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="800" font-family="'Noto Sans Devanagari', Inter, sans-serif">Payee का नाम IPO के अंदर लिखा हो</text>
   <g id="no" aria-label="No payment">
@@ -26,9 +26,9 @@
   camera: [[0, {zoom:1}], [4.12, {zoom:1}], [4.82, {zoom:1.06, x:21, y:15}], [5.56, {zoom:1.06, x:21, y:15}], [7, {zoom:1}]],
   on: [
     [0.62, 'fade', '#name-wash', {dur:0.24}],
-    [0.62, 'draw', '#name-line', {dur:0.43}],
+    [0.62, 'draw', '#name-focus', {dur:0.43}],
     [0.62, 'fade', '#need', {dur:0.40}],
-    [4.12, 'pulse', '#name-line', {amount:0.025}],
+    [4.12, 'pulse', '#name-focus', {amount:0.025}],
     [4.12, 'fade', '#blank-name', {dur:0.30}],
     [5.80, 'stamp', '#no', {from:1.05, rot:0, spring:'soft'}],
     [7.54, 'fade', '#anyone', {dur:0.34}]
