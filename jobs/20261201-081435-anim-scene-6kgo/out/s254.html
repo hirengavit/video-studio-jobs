@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s254" data-in="cut" data-section="PART 11 · POSTRANSFER UPI" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="table">
+ <rect x="474" y="163" width="104" height="72" rx="3" fill="#f2b705" opacity=".34"/>
+ <text id="compare-title" x="140" y="221" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">पूरे lecture के पाँच products</text>
+ <rect x="140" y="246" width="1640" height="604" rx="21" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+ <rect id="active-row" x="143" y="529" width="1634" height="106" fill="#fde9a6" opacity=".64"/>
+ <path d="M161 246H1759Q1780 246 1780 267V314H140V267Q140 246 161 246Z" fill="#9e1b1b"/>
+ <text x="180" y="292" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="39" font-weight="800" fill="#fff">PRODUCT · उत्पाद</text>
+ <text x="755" y="292" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="41" font-weight="800" fill="#fff">पहचान</text>
+ <path d="M702 314V848M142 421H1778M142 528H1778M142 635H1778M142 742H1778" fill="none" stroke="#ead9a8" stroke-width="2.5"/>
+ <text id="row1-en" x="305" y="361" font-size="44" font-weight="820" fill="#2b2622">Paper IPO</text>
+ <text id="row1-hi" x="305" y="401" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">कागज़ी पोस्टल ऑर्डर</text>
+ <text id="row1-detail" x="755" y="364" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44" font-weight="720" fill="#2b2622">payee को भेजा instrument</text>
+
+ <use id="paper-ipo-icon" href="piece:ipo-card" transform="translate(157 336) scale(.18)"/>
+ <text id="paper-count" x="755" y="405" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">गिनती: issue वाले महीने के अंत से</text>
+ <text id="eipo-en" x="305" y="468" font-size="44" font-weight="820" fill="#2b2622">eIPO</text>
+ <text id="eipo-hi" x="305" y="508" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">इलेक्ट्रॉनिक पोस्टल ऑर्डर</text>
+ <text id="eipo-purpose" x="755" y="471" font-size="44" font-weight="720" fill="#2b2622">RTI fee</text>
+ <text id="eipo-limit" x="755" y="512" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">international money transfer नहीं</text>
+ <use id="mtss-icon" href="piece:globe-arrow" transform="translate(174 545) scale(.12)"/>
+ <text id="mtss-en" x="305" y="575" font-size="44" font-weight="820" fill="#2b2622">MTSS</text>
+ <text id="mtss-hi" x="305" y="615" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">मनी ट्रांसफर सर्विस स्कीम</text>
+ <text id="mtss-purpose" x="755" y="578" font-size="44" font-weight="720" fill="#2b2622">inward personal remittance</text>
+ <text id="mtss-limit" x="755" y="619" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">scheme की सीमाओं के साथ</text>
+ <text id="partner-payment" x="755" y="619" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">सीमाएँ · partner के हिसाब से payment</text>
+ <text id="ifs-en" x="305" y="682" font-family="Inter, sans-serif" font-size="44" font-weight="820" fill="#2b2622">IFS money order</text>
+ <text id="ifs-hi" x="305" y="722" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63">अंतरराष्ट्रीय मनीऑर्डर</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [.66,'swap','#mtss-limit',{to:'#partner-payment',dur:.38,dist:12}],
+  [2.50,'fade','#ifs-en',{dur:.24}],
+  [2.68,'fade','#ifs-hi',{dur:.25}]
+ ],
+ update(t,section,$){
+  const p=S.clamp((t-2.50)/.30,0,1);
+  for(const e of $("#active-row")) e.setAttribute("y",String(529+107*p*p*(3-2*p)));
+ }
+}
+</script>
+</section>
