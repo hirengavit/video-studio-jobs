@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s041" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="banner">
+      <rect x="100" y="180" width="1720" height="170" rx="28" fill="#9e1b1b"/>
+      <g id="warning">
+        <path d="M143 257 L169 208 L195 257 Z" fill="#f2b705" stroke="#f2b705" stroke-width="7" stroke-linejoin="round"/>
+        <path d="M169 221 V237" stroke="#7d1414" stroke-width="6" stroke-linecap="round"/>
+        <circle cx="169" cy="247" r="3.4" fill="#7d1414"/>
+      </g>
+      <text x="222" y="251" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="760" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="cross-phrase" x="151" y="319" font-family="Inter, sans-serif" font-size="44" font-weight="790" fill="#ffffff">Crossed IPO</text>
+      <text id="bank-phrase" x="456" y="319" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="730" fill="#ffffff">· bank लाया</text>
+      <text id="name-phrase" x="740" y="319" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="730" fill="#ffffff">· payee का नाम खाली</text>
+    </g>
+    <g id="bank">
+      <g transform="translate(120 520) scale(0.7)">
+        <use href="piece:bank-icon"/>
+        <text x="160" y="129" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="800" fill="#2b2622">BANK</text>
+      </g>
+    </g>
+    <g id="order" transform="translate(380 440)">
+      <use href="piece:ipo-card"/>
+      <text x="206" y="55" font-family="Inter, sans-serif" font-size="32" font-weight="820" fill="#ffffff">INDIAN POSTAL ORDER</text>
+      <text x="590" y="129" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">₹10</text>
+      <g id="crossing-lines" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+        <path d="M222 144L316 88"/><path d="M245 155L339 99"/>
+      </g>
+      <g id="bank-mark" transform="translate(270 292) rotate(-11)" fill="none" stroke="#9e1b1b">
+        <circle r="42" stroke-width="3"/><circle r="35" stroke-width="1.5"/>
+        <text x="0" y="9" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="850" fill="#9e1b1b" stroke="none">BANK</text>
+      </g>
+      <g id="empty-name">
+        <rect x="197" y="180" width="359" height="23" rx="8" fill="#fde9a6" fill-opacity="0.76"/>
+        <path d="M204 195H551" fill="none" stroke="#8a5d00" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="212" y="191" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#514b45">खाली</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.80, 'pulse', '#warning', {amount: 0.13}],
+      [2.86, 'pop', '#order', {from: 0.94, spring: 'soft'}],
+      [2.86, 'fade', '#cross-phrase', {dur: 0.28}],
+      [4.44, 'slide', '#bank', {from: 'left', dist: 72, spring: 'soft'}],
+      [4.44, 'fade', '#bank-phrase', {dur: 0.28}],
+      [6.96, 'fade', '#name-phrase', {dur: 0.28}],
+      [7.96, 'fade', '#empty-name', {dur: 0.18}],
+      [7.96, 'pulse', '#empty-name', {amount: 0.025}],
+    ],
+  }
+  </script>
+</section>
