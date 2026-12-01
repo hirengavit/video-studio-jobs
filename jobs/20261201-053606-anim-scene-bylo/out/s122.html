@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s122" data-in="cut" data-section="PART 6 · FOREIGN MO FRAMEWORK" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="term">
+  <rect x="140" y="200" width="860" height="260" rx="28" fill="#9e1b1b"/>
+  <rect x="140" y="200" width="860" height="260" rx="28" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 25" stroke-linecap="round"/>
+  <text x="217" y="326" fill="#fff" font-family="Inter, sans-serif" font-size="70" font-weight="820">Advice of payment</text>
+  <text id="term-hi" x="217" y="407" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="720">भुगतान की सूचना</text>
+ </g>
+ <g transform="translate(1447 171) scale(1.16)">
+  <g id="source">
+   <use href="piece:source-postmark"/>
+   <path id="s122-arc-a" d="M47 149 A80 80 0 0 1 207 149" fill="none"/>
+   <path id="s122-arc-b" d="M51 165 A78 78 0 0 0 203 165" fill="none"/>
+   <g font-family="Inter, sans-serif" font-weight="800" text-anchor="middle" fill="#9e1b1b">
+    <text font-size="16.5"><textPath href="#s122-arc-a" startOffset="50%">POST OFFICE REGULATIONS 2024</textPath></text>
+    <text x="127" y="160" font-size="25">Reg. 167</text>
+    <text font-size="18"><textPath href="#s122-arc-b" startOffset="50%">REG. 166–169</textPath></text>
+   </g>
+  </g>
+ </g>
+ <g id="paid">
+  <rect x="140" y="562" width="730" height="176" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="181" y="608" width="8" height="84" rx="4" fill="#9e1b1b"/>
+  <text x="224" y="671" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="780">payee को पैसा मिला</text>
+ </g>
+ <g id="notice">
+  <rect x="1060" y="562" width="720" height="176" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="1104" y="608" width="8" height="84" rx="4" fill="#9e1b1b"/>
+  <text x="1146" y="671" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="780">remitter को सूचना</text>
+ </g>
+ <path id="transfer-arrow" d="M910 651H1018l-23-18m23 18-23 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <g id="fee">
+  <rect x="565" y="817" width="790" height="108" rx="54" fill="#fde9a6"/>
+  <text x="960" y="886" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="800">उस service की तय fee</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.50, 'fade', '#term-hi', {dur: 0.26}],
+  [3.56, 'fade', '#paid', {dur: 0.24}],
+  [4.10, 'draw', '#transfer-arrow', {dur: 0.5}],
+  [4.10, 'fade', '#notice', {dur: 0.26}],
+  [5.40, 'stamp', '#source', {from: 1.12, rot: -3}],
+  [8.32, 'pop', '#fee', {from: 0.91, spring: 'soft'}]
+ ]
+}
+</script>
+</section>
