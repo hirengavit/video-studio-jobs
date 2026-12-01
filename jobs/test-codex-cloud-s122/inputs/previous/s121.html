@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s121" data-in="cut" data-section="PART 5 · SURRENDER &amp; PAID-UP" data-series="PLI · POLICY SERVICES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="track-shot">
+    <use id="policy-track" href="piece:policy-age-track" transform="translate(160 500) scale(0.95)"/>
+    <text id="heading" x="960" y="260" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Default के समय की सुरक्षा</text>
+    <rect id="track-fill" x="217" y="606" width="1111" height="32" fill="#fde9a6"/>
+    <g id="months"><text x="1085" y="458" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">कम से कम 36 महीने</text><path d="M1328 475 V600" stroke="#9e1b1b" stroke-width="5"/></g>
+    <g id="premium-pin"><path d="M1430 650 V777" fill="none" stroke="#2b2622" stroke-width="5"/><circle cx="1430" cy="650" r="12" fill="#2b2622"/><rect id="pin-box-old" x="1275" y="777" width="310" height="90" rx="15" fill="#2b2622"/><rect id="pin-box-new" x="1200" y="777" width="460" height="90" rx="15" fill="#2b2622"/><text id="pin-old" x="1430" y="837" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="46" font-weight="600" fill="#ffffff">premium रुका</text><text id="pin-new" x="1430" y="832" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="600" fill="#ffffff">पहला न भरा premium</text></g>
+    <g id="bracket"><path d="M1445 690 V710 H1750 V690" fill="none" stroke="#8a5d00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <text id="twelve" x="1595" y="765" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#8a5d00">12 महीने</text>
+    <text id="no-claim" x="220" y="815" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="600" fill="#2b2622">न claim</text>
+    <text id="no-request" x="220" y="895" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="600" fill="#2b2622">न surrender / paid-up request</text>
+    <path id="result-arrow" d="M1750 680 V400 H1630 M1655 380 L1630 400 L1655 420" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="result" x="1650" y="352" text-anchor="end" font-family="Noto Sans Devanagari, sans-serif" font-size="46" font-weight="700" fill="#2e7d4f">अपने-आप paid-up value तक चालू</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [1.02, 'swap', '#pin-box-old', {to: '#pin-box-new', dur: 0.3}],
+    [1.02, 'swap', '#pin-old', {to: '#pin-new', dur: 0.3}],
+    [1.82, 'grow', '#bracket', {axis: 'x', origin: 'left'}],
+    [2.08, 'fade', '#twelve', {dur: 0.25}],
+    [3.44, 'fade', '#no-claim', {dur: 0.25}],
+    [6.32, 'fade', '#no-request', {dur: 0.25}],
+    [7.88, 'draw', '#result-arrow', {dur: 0.6}],
+    [10.42, 'fade', '#result', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
