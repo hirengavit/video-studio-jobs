@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="who">
+  <text id="office-en" x="122" y="244" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="40" font-weight="800">Government / semi-government offices</text>
+  <text id="office-hi" x="122" y="312" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="650">सरकारी / अर्ध-सरकारी कार्यालय</text>
+ </g>
+ <g id="stack">
+  <g id="extra-orders">
+   <use href="piece:ipo-card" transform="translate(200 500) rotate(-10 288 144) scale(.8)"/>
+   <use href="piece:ipo-card" transform="translate(245 509) rotate(9 288 144) scale(.8)"/>
+   <use href="piece:ipo-card" transform="translate(220 479) rotate(-4 288 144) scale(.8)"/>
+  </g>
+  <g id="first-order">
+   <use href="piece:ipo-card" transform="translate(223 534) scale(.8)"/>
+   <text x="695" y="633" font-family="Inter, sans-serif" font-weight="800" font-size="30" text-anchor="middle" fill="#2b2622">₹10</text>
+  </g>
+ </g>
+ <g id="term">
+  <rect x="1000" y="190" width="780" height="240" rx="26" fill="#9e1b1b"/>
+  <rect x="1000" y="190" width="780" height="240" rx="26" fill="none" stroke="#fbf7ee" stroke-width="13" stroke-dasharray="0 25" stroke-linecap="round"/>
+  <text x="1064" y="291" font-family="Inter, sans-serif" font-weight="820" font-size="69" fill="#fff">Book adjustment</text>
+  <text id="term-hi" x="1064" y="369" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="730" font-size="47" fill="#fde9a6">खाता समायोजन</text>
+ </g>
+ <g id="chips">
+  <g id="crossed">
+   <rect x="1000" y="468" width="370" height="88" rx="44" fill="#2e7d4f"/>
+   <text x="1162" y="526" font-family="Inter, sans-serif" font-size="42" font-weight="750" text-anchor="middle" fill="#fff">crossed IPO</text>
+   <path d="m1302 512 10 10 18-20" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+  <g id="uncrossed">
+   <rect x="1410" y="468" width="370" height="88" rx="44" fill="#2e7d4f"/>
+   <text x="1568" y="526" font-family="Inter, sans-serif" font-size="39" font-weight="750" text-anchor="middle" fill="#fff">uncrossed IPO</text>
+   <path d="m1719 512 10 10 18-20" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g id="meaning">
+  <rect x="1000" y="600" width="780" height="360" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <path d="M1055 780H1725" fill="none" stroke="#ead9a8" stroke-width="2"/>
+  <text id="cash-rule" x="1055" y="733" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="670" fill="#2b2622">हर IPO का अलग cash payment नहीं</text>
+  <text id="entry-rule" x="1055" y="878" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="670" fill="#2b2622">रकम → तय accounts entries से settle</text>
+ </g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1}]],on:[
+  [0.64,'pulse','#term',{amount:0.015}],
+  [0.64,'pop','#meaning',{from:0.96,spring:'soft'}],
+  [3.54,'fade','#cash-rule',{dur:0.26}],
+  [4.12,'strike','#cash-rule',{words:'cash payment',color:'#4b4f58',width:5,dur:0.34,dim:0.65}],
+  [6.38,'fade','#entry-rule',{dur:0.28}],
+  [7.36,'highlight','#entry-rule',{words:'settle',color:'#fde9a6',opacity:0.95,pad:8,dur:0.34}]
+]}
+</script>
+</section>
