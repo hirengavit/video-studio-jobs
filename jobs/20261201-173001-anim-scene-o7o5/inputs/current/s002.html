@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="OVERVIEW" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="925" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="800" fill="#9e1b1b">PMSBY and PMJJBY</text>
+    <text id="subtitle" x="925" y="420" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="56" font-weight="600" fill="#2b2622">जन सुरक्षा बीमा</text>
+    <g transform="translate(1600 330) rotate(-10)" fill="none" stroke="#9e1b1b">
+      <g id="postmark-lines"><circle r="90" stroke-width="5"/><circle r="78" stroke-width="2"/><path d="M-64 -36 H64 M-64 35 H64" stroke-width="2"/></g>
+      <text id="postmark-text" x="0" y="8" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="800" fill="#9e1b1b" stroke="none">9 MAY 2015</text>
+    </g>
+    <g id="pmsby" transform="translate(250 520) scale(0.85)">
+      <use href="piece:scheme-stamp-card"/>
+      <use id="shield" href="piece:icon-shield-bandage" transform="translate(260 50)"/>
+      <text x="360" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#fff">PMSBY</text>
+      <g id="full-en" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#fff" text-anchor="middle">
+        <text x="360" y="392">Pradhan Mantri Suraksha</text><text x="360" y="444">Bima Yojana</text>
+      </g>
+      <text id="full-hi" x="360" y="487" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="38" font-weight="600" fill="#fde9a6">प्रधानमंत्री सुरक्षा बीमा योजना</text>
+      <rect id="band" x="30" y="501" width="660" height="14" fill="#f2b705"/>
+      <rect id="band-return" x="30" y="501" width="660" height="14" fill="#f2b705"/>
+    </g>
+    <g id="pmjjby" transform="translate(1060 520) scale(0.85)">
+      <use href="piece:scheme-stamp-card"/>
+      <text x="360" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#fff">PMJJBY</text>
+      <g id="pmjjby-en" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#fff" text-anchor="middle">
+        <text x="360" y="392">Pradhan Mantri Jeevan Jyoti</text><text x="360" y="444">Bima Yojana</text>
+      </g>
+      <text id="pmjjby-hi" x="360" y="487" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="38" font-weight="600" fill="#fde9a6">प्रधानमंत्री जीवन ज्योति बीमा योजना</text>
+      <rect id="pmjjby-band" x="30" y="501" width="660" height="14" fill="#f2b705"/>
+    </g>
+    <text id="accident" x="556" y="1020" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="44" font-weight="600" fill="#2b2622">दुर्घटना से मृत्यु</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [5.83, {zoom: 1}], [7.85, {zoom: 1.04}]],
+    on: [
+      [0, 'out', '#band', {dur: 0.25}],
+      [0, 'grow', '#pmjjby-band', {axis: 'x', origin: 'left'}],
+      [2.32, 'fade', '#pmjjby-en', {dur: 0.4}],
+      [4.36, 'fade', '#pmjjby-hi', {dur: 0.4}],
+      [5.83, 'color', '#title', {to: '#6f6a63', dur: 0.8}],
+      [5.83, 'color', '#subtitle', {to: '#6f6a63', dur: 0.8}],
+      [5.83, 'color', '#postmark-lines', {to: '#6f6a63', prop: 'stroke', dur: 0.8}],
+      [5.83, 'color', '#postmark-text', {to: '#6f6a63', dur: 0.8}],
+      [7.85, 'out', '#pmjjby-band', {dur: 0.25}],
+      [7.85, 'grow', '#band-return', {axis: 'x', origin: 'left'}],
+      [7.85, 'pop', '#shield'],
+      [9.45, 'fade', '#accident', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
