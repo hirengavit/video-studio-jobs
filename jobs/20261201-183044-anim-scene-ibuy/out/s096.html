@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s096" data-in="cut" data-section="PREMIUM · PART 4" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="later">
+      <rect x="200" y="300" width="1520" height="500" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="later-line-1" x="960" y="500" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Launch पर नहीं जुड़े / बाद में छोड़ दिया</text>
+      <text id="later-line-2" x="960" y="600" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">आगे किसी भी साल जुड़ सकते हैं</text>
+      <g id="eligibility">
+        <rect x="390" y="665" width="1140" height="92" rx="46" fill="#2e7d4f"/>
+        <text x="960" y="725" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">शर्त: eligibility, जब तक scheme चल रही है</text>
+      </g>
+    </g>
+    <g id="tax">
+      <text x="960" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">Tax</text>
+      <g id="pmsby-card" transform="translate(302 260) scale(0.8)">
+        <use href="piece:scheme-stamp-card"/>
+        <use href="piece:icon-shield-bandage" transform="translate(260 50)"/>
+        <text x="360" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#ffffff">PMSBY</text>
+        <text x="360" y="445" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#fde9a6">दुर्घटना बीमा</text>
+        <rect id="pmsby-band" x="55" y="480" width="610" height="14" fill="#f2b705"/>
+      </g>
+      <g id="pmjjby-card" transform="translate(1042 260) scale(0.8)">
+        <use href="piece:scheme-stamp-card"/>
+        <use href="piece:icon-umbrella-family" transform="translate(260 50)"/>
+        <text x="360" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#ffffff">PMJJBY</text>
+        <text x="360" y="445" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#fde9a6">जीवन बीमा</text>
+        <rect id="pmjjby-band" x="55" y="480" width="610" height="14" fill="#f2b705"/>
+      </g>
+      <g id="premium-label">
+        <rect x="460" y="750" width="1000" height="180" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="960" y="861" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">भरा गया premium</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#later'], [7.59, '#tax']],
+    on: [
+      [0, 'fade', '#later-line-2', {dur: 0.5}],
+      [2.74, 'fade', '#eligibility', {dur: 0.5}],
+      [9.95, 'grow', '#pmsby-band', {axis: 'x', origin: 'left'}],
+      [11.35, 'grow', '#pmjjby-band', {axis: 'x', origin: 'left'}],
+      [13.35, 'fade', '#premium-label', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
