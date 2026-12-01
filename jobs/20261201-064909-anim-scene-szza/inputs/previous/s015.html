@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s015" data-in="cut" data-section="PART 1 · IPO BASICS" data-series="POSTAL PRODUCTS">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="denoms" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+      <text id="denom-en" x="160" y="228" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#9e1b1b">Denominations</text>
+      <text id="denom-hi" x="160" y="282" font-size="36" font-weight="600" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">मूल्यवर्ग</text>
+      <g id="four-chip">
+        <rect x="1162" y="183" width="338" height="80" rx="40" fill="#f3ead6" stroke="#ded0b9" stroke-width="2"/>
+        <text x="1331" y="235" text-anchor="middle" font-size="39" font-weight="800" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif">4 मूल्यवर्ग</text>
+      </g>
+      <g id="denom-table">
+        <rect x="160" y="320" width="1340" height="640" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M184 320H1476Q1500 320 1500 344V430H160V344Q160 320 184 320Z" fill="#9e1b1b"/>
+        <rect x="162" y="430" width="1336" height="130" fill="#fbf7ee"/><path d="M162 430H1498" stroke="#ead9a8" stroke-width="2"/>
+        <rect x="162" y="560" width="1336" height="130" fill="#fff"/><path d="M162 560H1498" stroke="#ead9a8" stroke-width="2"/>
+        <rect x="162" y="690" width="1336" height="130" fill="#fbf7ee"/><path d="M162 690H1498" stroke="#ead9a8" stroke-width="2"/>
+        <rect x="162" y="820" width="1336" height="126" fill="#fff" rx="18"/><path d="M162 820H1498" stroke="#ead9a8" stroke-width="2"/>
+        <path d="M606 430V945 M1054 430V945" stroke="#ead9a8" stroke-width="2"/>
+        <path d="M606 340V410 M1054 340V410" stroke="#b8403a" stroke-width="2"/>
+        <text x="383" y="390" text-anchor="middle" font-size="43" font-weight="800" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif">IPO मूल्य</text>
+        <text id="commission-header" x="830" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#fff">Commission</text>
+        <text x="830" y="409" text-anchor="middle" font-size="34" font-weight="600" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif">कमीशन</text>
+        <text x="1277" y="390" text-anchor="middle" font-size="43" font-weight="800" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif">कीमत</text>
+        <g id="denomination-values" text-anchor="middle" fill="#2b2622" font-family="Inter, Arial, sans-serif" font-size="60" font-weight="800">
+          <text id="value-1" x="383" y="516">₹10</text>
+          <text id="value-2" x="383" y="646">₹20</text>
+          <text id="value-3" x="383" y="776">₹50</text>
+          <text id="value-4" x="383" y="906">₹100</text>
+          <text id="commission-1" x="830" y="516">₹1</text>
+          <text id="commission-2" x="830" y="646">₹2</text>
+          <text id="commission-3" x="830" y="776">₹5</text>
+          <text id="commission-4" x="830" y="906">₹10</text>
+        </g>
+      </g>
+      <g id="ipo-source">
+        <g transform="translate(1535 695) scale(0.9)">
+          <use href="piece:source-postmark"/>
+          <defs>
+            <path id="schedule-top" d="M50 138A80 80 0 0 1 204 138"/>
+            <path id="schedule-bottom" d="M52 175A79 79 0 0 0 202 175"/>
+          </defs>
+          <text font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800" fill="#9e1b1b" text-anchor="middle"><textPath href="#schedule-top" startOffset="50%">PO REGULATIONS 2024</textPath><textPath href="#schedule-bottom" startOffset="50%">SCHEDULE V</textPath></text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    shots: [[0, "#denoms"]],
+    on: [
+      [0, 'pop', '#value-1', {from: 0.94, spring: 'soft'}],
+      [1.1, 'pop', '#value-2', {from: 0.94, spring: 'soft'}],
+      [2.06, 'pop', '#value-3', {from: 0.94, spring: 'soft'}],
+      [3.12, 'pop', '#value-4', {from: 0.94, spring: 'soft'}],
+      [4.20, 'stamp', '#ipo-source', {from: 1.09, rot: -4, spring: 'soft'}],
+      [6.10, 'highlight', '#commission-header', {color: '#ffd54a', opacity: 0.50, dur: 0.36, pad: 6}],
+      [6.78, 'pop', '#commission-1', {from: 0.94, spring: 'soft'}],
+      [8.08, 'pop', '#commission-2', {from: 0.94, spring: 'soft'}],
+      [9.26, 'pop', '#commission-3', {from: 0.94, spring: 'soft'}],
+      [10.22, 'pop', '#commission-4', {from: 0.94, spring: 'soft'}]
+    ]
+  })
+  </script>
+</section>
