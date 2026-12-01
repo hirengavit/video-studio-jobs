@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s019" data-in="cut" data-section="PART 1 · IPO BASICS" data-series="POSTAL PRODUCTS">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="offices">
+      <rect x="140" y="184" width="1640" height="83" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="140" y="190" width="10" height="71" rx="5" fill="#9e1b1b"/>
+      <text id="office-heading" x="175" y="239" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="800">IPO बेचने और payment के regular offices</text>
+      <rect id="lower-envelope-band" x="140" y="760" width="1640" height="200" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+
+      <g id="head-office">
+        <g transform="translate(282 254) scale(1.24)">
+          <use href="piece:post-office-icon"/>
+          <text id="head-sign" x="160" y="101" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="850" fill="#9e1b1b">HO</text>
+        </g>
+        <text x="480" y="648" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="820" fill="#2b2622">Head Post Office</text>
+        <text id="head-hi" x="480" y="699" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="720" fill="#6f6a63">प्रधान डाकघर</text>
+      </g>
+      <g id="sub-office">
+        <g transform="translate(1242 254) scale(1.24)">
+          <use href="piece:post-office-icon"/>
+          <text id="sub-sign" x="160" y="101" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="850" fill="#9e1b1b">SO</text>
+        </g>
+        <text x="1440" y="648" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="820" fill="#2b2622">Sub Post Office</text>
+        <text id="sub-hi" x="1440" y="699" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="720" fill="#6f6a63">उप डाकघर</text>
+      </g>
+      <text id="cash-rule" x="365" y="875" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">cash से भी</text>
+      <g id="cash-tick">
+        <circle cx="635" cy="857" r="30" fill="#d8ecdc"/>
+        <path d="M620 857l10 10 19-23" fill="none" stroke="#20613d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <use id="cheque" href="piece:cheque-leaf" transform="translate(947 777) scale(.6)"/>
+      <text id="cheque-rule" x="1352" y="875" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="780" fill="#2b2622">cheque से भी</text>
+      <g id="cheque-tick">
+        <circle cx="1703" cy="857" r="30" fill="#d8ecdc"/>
+        <path d="M1688 857l10 10 19-23" fill="none" stroke="#20613d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}]],
+    on:[
+      [0,'pop','#head-office',{from:.96,spring:'soft'}],
+      [.50,'fade','#head-hi',{dur:.22}],
+      [1.70,'pop','#sub-office',{from:.96,spring:'soft'}],
+      [2.20,'fade','#sub-hi',{dur:.22}],
+      [4.28,'words','#cash-rule',{gap:.38,dist:7,from:'none'}],
+      [5.38,'draw','#cash-tick',{dur:.26}],
+      [7.22,'pop','#cheque',{from:.96,spring:'soft'}],
+      [7.22,'words','#cheque-rule',{gap:.25,dist:7,from:'none'}],
+      [7.74,'draw','#cheque-tick',{dur:.26}]
+    ],
+  }
+  </script>
+</section>
