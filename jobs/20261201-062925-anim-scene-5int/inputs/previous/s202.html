@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s202" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="s202-title">
+ <rect x="160" y="249" width="9" height="44" rx="4" fill="#f2b705"/>
+ <text x="191" y="282" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="45" font-weight="760" fill="#9e1b1b">PART 10 · भाग 10</text>
+ <text x="160" y="425" font-size="108" font-weight="820" fill="#2b2622">IFS Money Order</text>
+ <text x="160" y="530" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">आईएफएस मनी ऑर्डर</text>
+ <path d="M163 571Q370 561 662 571" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+ <text id="s202-english" x="160" y="662" font-size="52" font-weight="700" fill="#2b2622">International Financial System</text>
+ <text id="s202-hindi" x="160" y="726" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">अंतरराष्ट्रीय वित्तीय प्रणाली</text>
+ <circle cx="173" cy="832" r="8" fill="#9e1b1b"/><circle cx="205" cy="832" r="8" fill="#9e1b1b"/><circle cx="237" cy="832" r="8" fill="#9e1b1b"/><circle cx="269" cy="832" r="8" fill="#9e1b1b"/><circle cx="301" cy="832" r="8" fill="#9e1b1b"/><circle cx="333" cy="832" r="8" fill="#9e1b1b"/><circle cx="365" cy="832" r="8" fill="#9e1b1b"/><circle cx="397" cy="832" r="8" fill="#9e1b1b"/><circle cx="429" cy="832" r="8" fill="#9e1b1b"/><circle cx="461" cy="832" r="8" fill="#f2b705"/><circle cx="493" cy="832" r="8" fill="#e6dcc4"/>
+ <text x="160" y="895" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="640" fill="#6f6a63">भाग 10 / 11</text>
+ <rect x="1260" y="259" width="460" height="582" rx="20" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+ <rect x="1260" y="259" width="460" height="582" rx="20" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 27" stroke-linecap="round"/>
+ <rect x="1300" y="299" width="380" height="395" rx="13" fill="#fbf7ee"/>
+ <g fill="none" stroke="#2b2622" stroke-width="6">
+  <circle cx="1490" cy="495" r="119" fill="#f3ead6"/><ellipse cx="1490" cy="495" rx="53" ry="119"/>
+  <path d="M1371 495h238m-212-72q93 51 186 0m-186 144q93-51 186 0m-93-191v238"/>
+ </g>
+ <text x="1316" y="798" font-size="104" font-weight="850" fill="#ffffff">10</text>
+</g>
+<g id="s202-ifs">
+ <use href="piece:system-screen-icon" transform="translate(70 122) scale(2)"/>
+ <text id="s202-ifs-name" x="470" y="490" text-anchor="middle" font-size="108" font-weight="850" fill="#9e1b1b">IFS</text>
+ <text id="s202-software" x="470" y="828" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="58" font-weight="750" fill="#2b2622">UPU का software</text>
+ <use id="s202-world" href="piece:globe-arrow" transform="translate(1140 230) scale(0.93)"/>
+ <rect id="s202-upu-box" x="1070" y="819" width="720" height="145" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+ <text id="s202-upu-en" x="1430" y="879" text-anchor="middle" font-size="46" font-weight="740" fill="#9e1b1b">Universal Postal Union (UPU)</text>
+ <text id="s202-upu-hi" x="1430" y="937" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="620" fill="#6f6a63">विश्व डाक संघ</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,"#s202-title"],[4.68,"#s202-ifs"]],
+ on:[
+  [2.22,"words","#s202-english",{gap:0.34,dist:12}],
+  [2.72,"fade","#s202-hindi",{dur:0.34}],
+  [4.68,"fade","#s202-ifs-name",{dur:0.20}],
+  [5.04,"fade","#s202-upu-box",{dur:0.24}],
+  [5.08,"fade","#s202-upu-en",{dur:0.28}],
+  [5.54,"fade","#s202-upu-hi",{dur:0.29}],
+  [10.90,"fade","#s202-software",{dur:0.28}]
+ ],
+ update(t,section,$){
+   for(const selector of ["#arrow-in","#arrow-out"]) for(const element of $(selector)) element.setAttribute("visibility","hidden");
+ }
+}
+</script>
+</section>
