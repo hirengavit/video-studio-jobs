@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s140" data-in="cut" data-section="PART 7 · CHANGES AND RETURNS" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="retain">
+   <use id="retain-house" href="piece:payee-house-icon" transform="translate(1160 129) scale(1.9)"/>
+   <rect id="absent-door" x="1502" y="577.4" width="83.6" height="140.6" rx="6" fill="#f3ead6" stroke="#4b4f58" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round"/>
+   <rect id="retain-card" x="160" y="220" width="1080" height="200" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="retain-first" x="226" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="760" fill="#271f1a">Payee पते पर न मिले</text>
+   <text id="retain-second" x="226" y="367" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="690" fill="#615b53">या कहे: अभी पैसा नहीं ले सकता</text>
+ </g>
+ <g id="pill">
+   <rect id="pill-bg" x="160" y="480" width="656" height="120" rx="28" fill="#9e1b1b"/>
+   <rect id="day-mark" x="640" y="503" width="373" height="69" rx="13" fill="#fde9a6"/>
+   <text id="pill-count" x="225" y="558" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="850" fill="#fff">7 दिन तक</text>
+   <text id="pill-next" x="450" y="558" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="850" fill="#fff">, फिर पहला</text>
+   <text id="pill-day" x="650" y="558" font-family="Inter, sans-serif" font-size="54" font-weight="850" fill="#fff">working day</text>
+ </g>
+ <g id="retain-count" font-size="40" font-weight="690">
+   <text id="count-presentation" x="225" y="690" font-family="Noto Sans Devanagari, Inter, sans-serif" fill="#2b2622">गिनती: presentation से,</text>
+   <text id="count-payment" x="225" y="754" font-family="Noto Sans Devanagari, Inter, sans-serif" fill="#2b2622">या payment के लिए</text>
+   <text id="count-date" x="596" y="754" font-family="Noto Sans Devanagari, Inter, sans-serif" fill="#2b2622">भेजने की तारीख से</text>
+   <text id="applies" x="917" y="754" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="670" fill="#615b53">(जो लागू हो)</text>
+ </g>
+ <g id="foreign-note">
+   <rect x="160" y="820" width="1080" height="140" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <rect x="176" y="841" width="9" height="98" rx="4.5" fill="#f2b705"/>
+   <text id="foreign-first" x="225" y="877" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="760" fill="#2b2622">खास foreign-service instruction</text>
+   <text id="foreign-different" x="225" y="931" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="760" fill="#805800">→ अलग व्यवस्था भी</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ update(t,section,$){
+  const p=S.clamp((t-3.52)/.46,0,1);
+  const e=p*p*(3-2*p);
+  const [bg]=$('#pill-bg');
+  if(bg) bg.setAttribute('width',String(656+424*e));
+ },
+ on:[
+   [1.72,'write','#applies',{dur:.5}],
+   [3.60,'write','#pill-next',{dur:.35}],
+   [4.18,'fade','#day-mark',{dur:.14}],
+   [4.18,'write','#pill-day',{dur:.39}],
+   [4.18,'color','#pill-day',{to:'#6c250d',dur:.12}],
+   [8.32,'slide','#foreign-note',{from:'down',dist:29,spring:'soft'}],
+   [8.42,'write','#foreign-first',{dur:.66}],
+   [10.68,'write','#foreign-different',{dur:.55}]
+ ]
+}
+</script>
+</section>
