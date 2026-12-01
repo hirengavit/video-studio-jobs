@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="TOPIC" data-series="POSTAL PRODUCTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="regs">
+  <g id="ipo" transform="translate(120 330) scale(0.8)" font-family="Inter" font-weight="800">
+    <use href="piece:ipo-card"/>
+    <text x="207" y="56" font-size="34" fill="#ffffff">INDIAN POSTAL ORDER</text>
+    <text x="590" y="113" dy=".34em" text-anchor="middle" font-size="45" fill="#2b2622">₹10</text>
+  </g>
+  <g id="easy" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="40" fill="#2b2622">
+    <text id="easy-first" x="120" y="670" font-family="'Noto Sans Devanagari', Inter, sans-serif">छोटी रकम भेजने का</text>
+    <text id="easy-last" x="120" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif">आसान साधन</text>
+  </g>
+  <g id="doc">
+    <rect id="doc-paper-top" x="820" y="200" width="980" height="239" rx="19" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <rect id="doc-paper" x="820" y="200" width="980" height="500" rx="19" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M875 408H1745" stroke="#ead9a8" stroke-width="2"/>
+    <text id="doc-title" x="875" y="315" font-family="Inter" font-weight="800" font-size="52" fill="#9e1b1b">Post Office Regulations 2024</text>
+    <text id="doc-hi" x="875" y="374" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="500" font-size="36" fill="#6f6a63">डाकघर विनियम 2024</text>
+    <text id="doc-row-one" x="875" y="506" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-weight="600" font-size="38" fill="#2b2622">Indian Postal Order के नियम</text>
+  </g>
+  <g id="postmark" transform="translate(1500 640) scale(0.93)" fill="#9e1b1b">
+    <defs><path id="s002-date-arc" d="M58 150 A69 69 0 0 1 196 150" fill="none"/></defs>
+    <use href="piece:source-postmark"/>
+    <text font-family="Inter" font-weight="800" font-size="25" textLength="207" lengthAdjust="spacingAndGlyphs"><textPath href="#s002-date-arc" startOffset="50%" text-anchor="middle">16 DECEMBER 2024</textPath></text>
+    <text x="127" y="196" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="750" font-size="39">से लागू</text>
+  </g>
+      <text id="doc-row-two" x="875" y="604" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">विदेशी money orders के नियम भी</text>
+      <g id="chapter-x">
+        <rect x="1467" y="552" width="246" height="70" rx="35" fill="#9e1b1b"/>
+        <text x="1590" y="599" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">Chapter X</text>
+      </g>
+    </g>
+    <g id="two-lines">
+      <g id="strips" fill="#f3ead6" stroke="#ead9a8" stroke-width="3">
+        <rect x="120" y="220" width="1680" height="340" rx="28"/>
+        <rect x="120" y="600" width="1680" height="360" rx="28"/>
+      </g>
+      <g id="line-ipo" transform="translate(160 300) scale(.45)" font-family="Inter" font-weight="800">
+        <use href="piece:ipo-card"/>
+        <text x="207" y="56" font-family="Inter, sans-serif" font-size="34" fill="#fff">INDIAN POSTAL ORDER</text>
+        <text x="590" y="113" dy=".34em" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" fill="#2b2622">₹10</text>
+      </g>
+      <text id="instrument" x="322" y="513" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">instrument</text>
+      <text id="buyer" x="620" y="404" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">खरीदार</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#regs'], [5.85, '#two-lines']],
+    on: [
+      [0.58, 'words', '#doc-row-two', {gap: 0.25, dist: 12, spring: 'soft'}],
+      [4.32, 'stamp', '#chapter-x', {from: 1.28, rot: -4, spring: 'soft'}],
+      [9.75, 'fade', '#instrument', {dur: 0.25}],
+      [11.83, 'fade', '#buyer', {dur: 0.22}],
+    ],
+  }
+  </script>
+</section>
