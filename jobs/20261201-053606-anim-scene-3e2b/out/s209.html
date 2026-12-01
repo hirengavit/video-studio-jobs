@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s209" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="heading" x="160" y="239" font-family="Inter, sans-serif" font-weight="790" font-size="65" fill="#271f1a">Beneficiary</text>
+    <text id="heading-hi" x="163" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="550" font-size="42" fill="#615b53">लाभार्थी देता है</text>
+    <g id="number-card">
+      <rect x="160" y="337" width="740" height="330" rx="26" fill="#4a291a" opacity=".065"/>
+      <rect x="160" y="330" width="740" height="330" rx="26" fill="#fff" stroke="#dfcfb4" stroke-width="2"/>
+      <path d="M188 331H872" stroke="#e7bf5a" stroke-width="5" stroke-linecap="round"/>
+      <g fill="#faf5ea" stroke="#bfa77f" stroke-width="2">
+        <rect x="289" y="414" width="65" height="70" rx="10"/>
+        <rect x="370" y="414" width="65" height="70" rx="10"/>
+        <rect x="451" y="414" width="65" height="70" rx="10"/>
+        <rect x="532" y="414" width="65" height="70" rx="10"/>
+        <rect x="613" y="414" width="65" height="70" rx="10"/>
+      </g>
+      <g fill="#8c7051"><circle cx="711" cy="451" r="4"/><circle cx="730" cy="451" r="4"/><circle cx="749" cy="451" r="4"/></g>
+      <text id="order-number" x="530" y="590" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="660" fill="#271f1a">Money order का unique number</text>
+    </g>
+    <g id="identity-card">
+      <rect x="1020" y="337" width="740" height="330" rx="26" fill="#4a291a" opacity=".065"/>
+      <rect x="1020" y="330" width="740" height="330" rx="26" fill="#fff" stroke="#dfcfb4" stroke-width="2"/>
+      <path d="M1048 331H1732" stroke="#e7bf5a" stroke-width="5" stroke-linecap="round"/>
+      <g>
+        <use href="piece:id-card" transform="translate(1300 391) scale(.6)"/>
+        <path d="M1316 407h68" stroke="#9e1b1b" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <text id="valid-id" x="1390" y="590" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="660" fill="#271f1a">Valid पहचान</text>
+    </g>
+    <g id="uae">
+      <rect x="260" y="700" width="600" height="100" rx="46" fill="#f7ebd1" stroke="#dac49a" stroke-width="2"/>
+      <rect id="uae-highlight" x="532" y="721" width="56" height="60" rx="12" fill="#edc96c"/>
+      <text x="560" y="767" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="740" fill="#271f1a">UAE: 9 digits</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'type', '#heading', {cps:26}],
+      [.50, 'fade', '#heading-hi', {dur:.28}],
+      [1.94, 'pop', '#number-card', {spring:'soft', from:.92}],
+      [2.02, 'fade', '#order-number', {dur:.24}],
+      [3.50, 'pop', '#identity-card', {spring:'soft', from:.92}],
+      [3.58, 'fade', '#valid-id', {dur:.24}],
+      [5.46, 'pop', '#uae', {spring:'soft', from:.91}],
+      [7.12, 'fade', '#uae-highlight', {dur:.22}],
+    ],
+  }
+  </script>
+</section>
