@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s020" data-in="cut" data-section="BASICS · PART 1" data-series="JAN SURAKSHA">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="key">
+ <rect x="260" y="170" width="1400" height="220" fill="#9e1b1b"/>
+ <rect x="290" y="190" width="1340" height="180" fill="none" stroke="#b8403a" stroke-width="3"/>
+ <text id="insurance" x="960" y="250" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="62" font-weight="700" fill="white">ये बीमा है,</text>
+ <text id="savings" x="960" y="335" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="62" font-weight="700" fill="white">बचत नहीं</text>
+ <line x1="856" y1="312" x2="953" y2="312" stroke="#4b4f58" stroke-width="5"/>
+</g>
+<g id="year-panel">
+ <rect id="year-bg" x="140" y="630" width="760" height="330" rx="24" fill="#f3ead6"/>
+ <text id="year" x="520" y="770" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="90" font-weight="700" fill="#2b2622">1 साल</text>
+ <path id="loop" d="M 330 821 C 330 900 710 900 710 821 M 710 821 l -24 21 M 710 821 l 24 21" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="renew" x="520" y="925" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">हर साल renew</text>
+</g>
+<g id="balance-panel">
+ <rect id="balance-bg" x="1020" y="440" width="760" height="530" rx="24" fill="#f3ead6"/>
+ <text id="claim-free" x="1400" y="492" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">बिना claim साल</text>
+ <g id="balance">
+  <rect x="1080" y="530" width="640" height="90" rx="18" fill="#eceae6" stroke="#4b4f58" stroke-width="3"/>
+  <use href="piece:icon-passbook" transform="translate(1090 535) scale(0.22)"/>
+  <text x="1195" y="590" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Balance</text>
+  <text id="no-balance" x="1510" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">नहीं बनता</text>
+ </g>
+ <path id="cross" d="M 1190 570 L 1380 570" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+ <g id="maturity-chip"><rect x="1080" y="650" width="640" height="90" rx="18" fill="#eceae6" stroke="#4b4f58" stroke-width="3"/><text id="maturity-text" x="1400" y="710" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">Maturity की रकम</text></g>
+ <g id="premium-chip"><rect x="1080" y="780" width="640" height="90" rx="18" fill="#eceae6" stroke="#4b4f58" stroke-width="3"/><text id="premium-text" x="1400" y="840" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">Premium वापस</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0, 'fade', '#claim-free', {dur: 0.4}],
+  [3.38, 'slide', '#maturity-chip', {from: 'down', dist: 40}],
+  [4.48, 'strike', '#maturity-text', {color: '#4b4f58', dur: 0.35, dim: 1}],
+  [6.98, 'slide', '#premium-chip', {from: 'down', dist: 40}],
+  [7.32, 'strike', '#premium-text', {color: '#4b4f58', dur: 0.35, dim: 1}]
+ ]
+}
+</script>
+</section>
