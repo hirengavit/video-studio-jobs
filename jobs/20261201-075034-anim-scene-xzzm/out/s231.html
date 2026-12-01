@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s231" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="returns">
+  <text id="return-title" x="140" y="254" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="780" fill="#9e1b1b">IFS order: पाँच हालात में वापसी</text>
+  <g id="return-list">
+    <rect x="140" y="300" width="1040" height="680" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g fill="#f8f2e5" stroke="#ead9a8" stroke-width="2.5" stroke-dasharray="9 8">
+      <rect x="173" y="321" width="974" height="114" rx="17"/>
+      <rect x="173" y="451" width="974" height="114" rx="17"/>
+      <rect x="173" y="581" width="974" height="114" rx="17"/>
+      <rect x="173" y="711" width="974" height="114" rx="17"/>
+      <rect x="173" y="841" width="974" height="114" rx="17"/>
+    </g>
+    <g id="return-1">
+      <circle cx="238" cy="378" r="30" fill="#9e1b1b"/>
+      <text x="238" y="391" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">1</text>
+      <text x="302" y="394" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">Payee की death</text>
+    </g>
+    <g id="return-2">
+      <circle cx="238" cy="508" r="30" fill="#9e1b1b"/>
+      <text x="238" y="521" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">2</text>
+      <text x="302" y="524" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">मना किया</text>
+    </g>
+    <g id="return-3">
+      <circle cx="238" cy="638" r="30" fill="#9e1b1b"/>
+      <text x="238" y="651" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">3</text>
+      <text x="302" y="654" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">गलत पता</text>
+    </g>
+    <g id="return-4">
+      <circle cx="238" cy="768" r="30" fill="#9e1b1b"/>
+      <text x="238" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">4</text>
+      <text x="302" y="784" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">enabled network से बाहर</text>
+    </g>
+    <g id="return-5">
+      <circle cx="238" cy="898" r="30" fill="#9e1b1b"/>
+      <text x="238" y="911" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">5</text>
+      <text x="302" y="914" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">सीमा पार</text>
+    </g>
+  </g>
+  <use id="return-globe" href="piece:globe-arrow" transform="translate(1260 340) scale(0.87)"/>
+  <g transform="translate(1260 340) scale(0.87)">
+    <defs>
+      <mask id="return-dash-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="600" height="600" style="mask-type:luminance">
+        <path id="return-dash-reveal" d="M370 305C299 219 145 166 25 82" pathLength="100" fill="none" stroke="white" stroke-width="18" stroke-dasharray="100 100" stroke-dashoffset="100"/>
+      </mask>
+    </defs>
+    <path id="return-dashed" d="M370 305C299 219 145 166 25 82" fill="none" stroke="#9e1b1b" stroke-width="5.5" stroke-dasharray="14 12" stroke-linecap="round" mask="url(#return-dash-mask)"/>
+    <path id="return-head" d="M44 109L25 82L57 84" fill="none" stroke="#9e1b1b" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text id="return-note" text-anchor="middle" x="1520" y="927" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="760" fill="#2b2622">Undeliverable inward → origin देश</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.52, 'reveal', '#return-5', {from:'left', dur:0.42}],
+  [6.06, 'draw', '#arrow-in', {dur:0.60}],
+  [8.12, 'draw', '#return-head', {dur:0.17}],
+  [8.20, 'reveal', '#return-note', {from:'below', dur:0.34}],
+ ],
+ update(t, section, $) {
+   for (const part of $('#arrow-out')) part.style.display='none';
+   const progress = Math.max(0, Math.min(1, (t - 7.52) / 0.60));
+   for (const reveal of $('#return-dash-reveal')) reveal.setAttribute('stroke-dashoffset', (1 - progress) * 100);
+ },
+}
+</script>
+</section>
