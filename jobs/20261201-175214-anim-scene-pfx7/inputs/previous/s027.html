@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s027" data-in="cut" data-section="BASICS · PART 1" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="475" y="285" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="55" font-weight="700">Participating bank</text>
+    <text x="475" y="343" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif" font-size="38">भाग लेने वाला bank</text>
+    <use href="piece:icon-bank-building" transform="translate(280 390) scale(1.5)"/>
+
+    <g id="insurer1"><use href="piece:icon-insurance-company" transform="translate(1380 185) scale(0.8)"/></g>
+    <g id="insurer2"><use href="piece:icon-insurance-company" transform="translate(1380 445) scale(0.8)"/></g>
+    <g id="insurer3"><use href="piece:icon-insurance-company" transform="translate(1380 705) scale(0.8)"/></g>
+
+    <path id="tie-line" d="M690 550 H1348" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+    <g id="tie-label">
+      <rect x="865" y="493" width="300" height="110" rx="55" fill="#9e1b1b"/>
+      <text x="1015" y="564" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="54" font-weight="700">tie-up</text>
+    </g>
+    <defs><clipPath id="group-clip"><rect x="683" y="0" width="217" height="300"/></clipPath></defs>
+    <g id="subscribers">
+      <g transform="translate(-258 745) scale(0.85)"><g clip-path="url(#group-clip)"><use href="piece:person-icons"/></g></g>
+    </g>
+    <text id="sub-label" x="700" y="935" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600">अपने subscribers के लिए</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.82, 'pop', '#insurer1'],
+      [2.02, 'pop', '#insurer2'],
+      [2.22, 'pop', '#insurer3'],
+      [4.60, 'draw', '#tie-line', {dur: 0.8}],
+      [4.60, 'pop', '#tie-label'],
+      [6.92, 'fade', '#subscribers', {dur: 0.45}],
+      [7.64, 'fade', '#sub-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
