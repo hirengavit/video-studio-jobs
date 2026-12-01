@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s034" data-in="cut" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs><clipPath id="torn-body"><rect x="521" y="190" width="885" height="576"/></clipPath></defs>
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="order" aria-label="Uncrossed ten rupee Indian Postal Order, counterfoil removed">
+    <g clip-path="url(#torn-body)"><use href="piece:ipo-card" transform="translate(248 190) scale(1.6)"/></g>
+    <path d="M522 198V759" fill="none" stroke="#2b2622" stroke-width="3" stroke-dasharray="3 7"/>
+    <text x="956" y="280" text-anchor="middle" fill="#fff" font-size="46" font-weight="800" font-family="Inter, sans-serif">INDIAN POSTAL ORDER</text>
+    <text x="1192" y="390" text-anchor="middle" fill="#2b2622" font-size="60" font-weight="800" font-family="Inter, sans-serif">₹10</text>
+    <rect id="name-wash" x="553" y="451" width="601" height="63" rx="12" fill="#fde9a6" opacity=".78"/>
+    <path id="name-line" d="M574 502H1130" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round"/>
+    <text id="blank-name" x="852" y="485" text-anchor="middle" fill="#4b4f58" font-size="37" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif">नाम खाली</text>
+  </g>
+  <text id="need" x="960" y="849" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="800" font-family="'Noto Sans Devanagari', Inter, sans-serif">Payee का नाम IPO के अंदर लिखा हो</text>
+  <g id="no" aria-label="No payment">
+    <circle cx="1668" cy="540" r="109" fill="#fbf7ee" stroke="#4b4f58" stroke-width="5"/>
+    <circle cx="1668" cy="540" r="96" fill="none" stroke="#4b4f58" stroke-width="2"/>
+    <path d="M1651 488l34 34m0-34l-34 34" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    <text x="1668" y="563" text-anchor="middle" fill="#4b4f58" font-size="38" font-weight="800" font-family="Inter, sans-serif">payment</text>
+    <text x="1668" y="607" text-anchor="middle" fill="#4b4f58" font-size="38" font-weight="800" font-family="'Noto Sans Devanagari', Inter, sans-serif">नहीं</text>
+  </g>
+  <text id="anyone" x="960" y="944" text-anchor="middle" fill="#6f6a63" font-size="41" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">चाहे कोई भी लेकर आए</text>
+</svg>
+<script type="text/scene">
+({
+  camera: [[0, {zoom:1}], [4.12, {zoom:1}], [4.82, {zoom:1.06, x:21, y:15}], [5.56, {zoom:1.06, x:21, y:15}], [7, {zoom:1}]],
+  on: [
+    [0.62, 'fade', '#name-wash', {dur:0.24}],
+    [0.62, 'draw', '#name-line', {dur:0.43}],
+    [0.62, 'fade', '#need', {dur:0.40}],
+    [4.12, 'pulse', '#name-line', {amount:0.025}],
+    [4.12, 'fade', '#blank-name', {dur:0.30}],
+    [5.80, 'stamp', '#no', {from:1.05, rot:0, spring:'soft'}],
+    [7.54, 'fade', '#anyone', {dur:0.34}]
+  ]
+})
+</script>
+</section>
