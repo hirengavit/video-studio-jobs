@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s032" data-in="cut" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs>
+   <clipPath id="cf-main-clip" clipPathUnits="userSpaceOnUse"><rect x="656" y="188" width="887" height="586"/></clipPath>
+   <clipPath id="cf-stub-clip" clipPathUnits="userSpaceOnUse"><rect x="378" y="188" width="278" height="586"/></clipPath>
+</defs>
+<g id="cf-composition">
+  <g id="cf-main">
+    <g clip-path="url(#cf-main-clip)"><use href="piece:ipo-card" transform="translate(384 190) scale(1.6)"/></g>
+    <text x="712" y="282" font-family="Inter, sans-serif" font-size="51.2" font-weight="800" fill="#fff">INDIAN POSTAL ORDER</text>
+    <text x="1328" y="396.4" text-anchor="middle" font-family="Inter, sans-serif" font-size="84.8" font-weight="800" fill="#2b2622">₹10</text>
+    <text x="710.4" y="490.8" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38.4" font-weight="700" fill="#514b45">Payee का नाम</text>
+    <path id="tear-line" d="M656 204V754" fill="none" stroke="#4f4740" stroke-width="5" stroke-dasharray="2 10" stroke-linecap="round"/>
+  </g>
+  <g id="cf-strip" transform="translate(-180 0)">
+    <g clip-path="url(#cf-stub-clip)"><use href="piece:ipo-card" transform="translate(384 190) scale(1.6)"/></g>
+    <g id="cf-highlight">
+      <rect x="397" y="214" width="247" height="528" rx="9" fill="#ffd54a" fill-opacity=".29"/>
+      <rect x="397" y="214" width="247" height="528" rx="9" fill="none" stroke="#c89418" stroke-opacity=".65" stroke-width="2"/>
+    </g>
+    <g id="cf-fill-lines" stroke="#4b4238" stroke-width="6" stroke-linecap="round" fill="none">
+      <path id="cf-line1" d="M429 374H609"/>
+      <path id="cf-line2" d="M429 481.2H609"/>
+      <path id="cf-line3" d="M429 588.4H609"/>
+    </g>
+    <path id="cf-detached-edge" d="M655 202V757" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="2 10" stroke-linecap="round"/>
+    <g id="cf-term">
+      <text id="cf-en" x="521" y="844" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">Counterfoil</text>
+      <text id="cf-hi" x="521" y="893" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" font-weight="690" fill="#6f6a63">प्रतिपर्ण</text>
+    </g>
+  </g>
+</g>
+<g id="cf-usage">
+  <text id="buyer-hold" x="341" y="946" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="680" fill="#6f6a63">खरीदार के पास</text>
+  <g id="enq">
+    <text id="enq-title" x="700" y="854" font-family="Inter, sans-serif" font-size="45" font-weight="830" fill="#2b2622">Enquiry:</text>
+    <text id="enq-detail" x="925" y="854" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">counterfoil से IPO की पहचान</text>
+  </g>
+  <text id="comp" x="700" y="951" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="740" fill="#2b2622">सिर्फ counterfoil → compensation</text>
+  <g id="comp-cross" transform="translate(1518 936)">
+    <circle r="29" fill="#e6e6e9" stroke="#c8cbd0" stroke-width="2"/>
+    <path d="M-10 -10L10 10M10 -10L-10 10" fill="none" stroke="#4b4f58" stroke-width="5.5" stroke-linecap="round"/>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.90,'fade','#buyer-hold',{dur:.27}],
+  [2.40,'type','#enq-title',{cps:20}],
+  [7.02,'words','#enq-detail',{gap:.115,dist:4,from:'none',spring:'soft'}],
+  [7.02,'pulse','#cf-highlight',{amount:.035}],
+  [8.92,'words','#comp',{gap:.46,dist:5,from:'none',spring:'soft'}],
+  [12.46,'strike','#comp',{color:'#4b4f58',width:6,dur:.36,dim:.20}],
+  [12.46,'color','#comp',{to:'#4b4f58',dur:.24}],
+  [12.59,'pop','#comp-cross',{from:.94,spring:'soft'}],
+ ]
+}
+</script>
+</section>
