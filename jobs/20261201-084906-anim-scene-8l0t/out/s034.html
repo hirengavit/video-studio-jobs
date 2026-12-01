@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s034" data-in="cut" data-section="PMSBY · PART 2" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="237" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">PMSBY · उम्र</text>
+    <use href="piece:age-track" transform="translate(160 480)"/>
+    <rect id="span" x="260" y="543" width="1400" height="50" rx="24" fill="#fde9a6"/>
+    <g id="pin18">
+      <path d="M260 540 L260 470" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="260" cy="430" r="54" fill="#9e1b1b"/>
+      <text x="260" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">18</text>
+    </g>
+    <g id="pin70">
+      <path d="M1660 540 L1660 470" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1660" cy="430" r="54" fill="#9e1b1b"/>
+      <text x="1660" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">70</text>
+    </g>
+    <g id="completed">
+      <rect x="140" y="720" width="560" height="140" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="420" y="810" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="54" font-weight="700" fill="#2b2622">18 साल पूरे</text>
+    </g>
+    <path id="connector" d="M1660 603 L1660 674 L1600 720" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="term">
+      <rect x="1000" y="720" width="780" height="240" rx="22" fill="#9e1b1b"/>
+      <rect x="1015" y="735" width="750" height="210" rx="13" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="3 12"/>
+      <text x="1390" y="807" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Age nearer birthday</text>
+      <text x="1390" y="890" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" fill="#fde9a6">निकटतम जन्मदिन के आधार पर आयु</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.56, 'pop', '#pin18'],
+      [1.54, 'pop', '#pin70'],
+      [1.54, 'grow', '#span', {axis: 'x', origin: 'left'}],
+      [4.14, 'fade', '#completed', {dur: 0.5}],
+      [8.02, 'slide', '#term', {from: 'down', dist: 100}],
+      [8.02, 'draw', '#connector', {dur: 0.8}]
+    ]
+  }
+  </script>
+</section>
