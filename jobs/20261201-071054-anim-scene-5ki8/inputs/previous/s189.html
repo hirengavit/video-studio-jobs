@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s189" data-in="cut" data-section="PART 9 · PARTNER SERVICES" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="payment-steps">
+  <text x="140" y="229" font-family="Inter, sans-serif" font-size="60" font-weight="840" fill="#9e1b1b">Western Union payment</text>
+  <text x="925" y="226" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="690" fill="#6f6a63">जब service चलती थी</text>
+  <g id="steps-pill">
+   <rect x="1448" y="165" width="332" height="75" rx="37.5" fill="#fde9a6"/>
+   <text x="1614" y="217" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="780" fill="#2b2622">पाँच कदम</text>
+  </g>
+  <rect id="row-1-frame" x="140" y="270" width="1640" height="130" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="8 7"/>
+  <rect id="row-2-frame" x="140" y="410" width="1640" height="130" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="8 7"/>
+  <rect id="row-3-frame" x="140" y="550" width="1640" height="130" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="8 7"/>
+  <rect id="row-4-frame" x="140" y="690" width="1640" height="130" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="8 7"/>
+  <rect id="row-5-frame" x="140" y="830" width="1640" height="130" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3" stroke-dasharray="8 7"/>
+  <g id="step-1">
+   <rect x="164" y="294" width="82" height="82" rx="41" fill="#9e1b1b"/>
+   <text x="205" y="353" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="850" fill="#fff">1</text>
+   <text x="282" y="355" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="760" fill="#6f6a63">विदेश:</text>
+  </g>
+  <text id="location" x="493" y="355" font-family="Inter, sans-serif" font-size="49" font-weight="760" fill="#6f6a63">Western Union location</text>
+  <g id="location-icon" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M1694 304c-19 0-33 14-33 32 0 24 33 49 33 49s33-25 33-49c0-18-14-32-33-32z"/>
+   <circle cx="1694" cy="335" r="10"/>
+  </g>
+  <text id="send-form" x="493" y="355" font-family="Inter, sans-serif" font-size="49" font-weight="760" fill="#2b2622">'To Send Money' form</text>
+  <text id="send-charges" x="1025" y="355" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#2b2622">, रकम और charges</text>
+  <g id="step-2">
+   <rect x="164" y="434" width="82" height="82" rx="41" fill="#9e1b1b"/>
+   <text x="205" y="493" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="850" fill="#fff">2</text>
+   <text id="mtcn-label" x="282" y="495" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">Receipt पर MTCN</text>
+   <use id="receipt-icon" href="piece:receipt-slip" transform="translate(1660 428) scale(.25)"/>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.52,'swap','#location',{to:'#send-form',dur:.31,dist:13}],
+  [2.50,'fade','#send-charges',{dur:.24}],
+  [5.69,'pop','#step-2',{from:.95,spring:'soft'}],
+  [7.62,'highlight','#mtcn-label',{words:'MTCN',color:'#edc759',opacity:.48,pad:7,dur:.30}],
+ ]
+}
+</script>
+</section>
