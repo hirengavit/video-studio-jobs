@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s249" data-in="cut" data-section="PART 11 · POSTRANSFER UPI" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="247" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800" fill="#9e1b1b">इस corridor में</text>
+    <g id="office">
+      <use href="piece:post-office-icon" transform="translate(160 304) scale(1.125)"/>
+      <text x="340" y="416" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="800" fill="#2b2622">Post Office</text>
+    </g>
+    <g id="cash-chip">
+      <rect x="160" y="680" width="400" height="86" rx="43" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="cash" x="360" y="737" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#4b4f58">Cash</text>
+    </g>
+    <g id="cheque-chip">
+      <rect x="160" y="800" width="400" height="86" rx="43" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="cheque" x="360" y="857" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#4b4f58">Cheque</text>
+    </g>
+    <g id="office-cross">
+      <circle cx="478" cy="575" r="50" fill="#fbf7ee" stroke="#4b4f58" stroke-width="5"/>
+      <path d="M459 556 L497 594 M497 556 L459 594" stroke="#4b4f58" stroke-width="8" stroke-linecap="round" fill="none"/>
+    </g>
+    <path id="route" d="M640 560 H1298 M1267 533 L1298 560 L1267 587" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <text id="activation" x="969" y="501" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">ज़रूरी activation के बाद</text>
+    <g id="destination">
+      <use href="piece:phone-transfer" transform="translate(1380 290) scale(1.1)"/>
+      <g id="confirmation"><circle cx="1503.2" cy="558" r="62" fill="#e3f1e8"/></g>
+      <path id="tick" d="M1468 558 L1493 583 L1541 529" stroke="#2e7d4f" stroke-width="11" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+      <text id="bank" x="1528" y="944" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">सीधे bank खाते में</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.40, 'pop', '#cash-chip', {from: 0.90, spring: 'soft'}],
+      [2.66, 'pop', '#cheque-chip', {from: 0.90, spring: 'soft'}],
+      [4.02, 'strike', '#cash', {color: '#4b4f58', width: 6, dur: 0.34, dim: 0.74}],
+      [4.02, 'strike', '#cheque', {color: '#4b4f58', width: 6, dur: 0.34, dim: 0.74}],
+      [4.02, 'pop', '#office-cross', {from: 0.78, spring: 'soft'}],
+      [6.06, 'slide', '#destination', {from: 'right', dist: 57, spring: 'soft'}],
+      [6.06, 'draw', '#route', {dur: 0.62}],
+      [6.70, 'words', '#activation', {gap: 0.16, dist: 13, spring: 'soft'}],
+      [9.66, 'words', '#bank', {gap: 0.16, dist: 13, spring: 'soft'}],
+      [9.66, 'fade', '#confirmation', {dur: 0.22}],
+      [9.70, 'draw', '#tick', {dur: 0.37}],
+    ],
+  }
+  </script>
+</section>
