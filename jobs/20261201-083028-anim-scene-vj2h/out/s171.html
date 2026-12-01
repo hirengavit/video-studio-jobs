@@ -30,8 +30,13 @@
  </g>
 </svg>
 <script type="text/scene">
-({shots:[[0,'#table']],on:[
- [1.26,'swap','#r2-question',{to:'#r2-value',dur:.31,dist:13}],
+({shots:[[0,'#table']],
+ update(t,section,$){
+   const [question]=$('#r2-question');
+   if(question) question.setAttribute('display',t<1.26?'inline':'none');
+ },
+ on:[
+ [1.26,'write','#r2-value',{dur:.27}],
  [1.58,'highlight','#r2-value',{color:'#f2b705',opacity:.35,pad:9,dur:.34}],
  [4.22,'write','#r3-left',{dur:.39}],
  [5.96,'write','#r3-value',{dur:.44}],
