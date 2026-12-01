@@ -25,7 +25,11 @@
     <text font-family="Inter" font-weight="800" font-size="25" textLength="207" lengthAdjust="spacingAndGlyphs"><textPath href="#s002-date-arc" startOffset="50%" text-anchor="middle">16 DECEMBER 2024</textPath></text>
     <text x="127" y="196" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="750" font-size="39">से लागू</text>
   </g>
-      <text id="doc-row-two" x="875" y="604" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">विदेशी money orders के नियम भी</text>
+      <g id="doc-row-two">
+        <text id="foreign-word" x="875" y="604" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">विदेशी</text>
+        <text id="money-orders" x="980" y="604" font-family="Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">money orders</text>
+        <text id="rules-extension" x="1240" y="604" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">के नियम भी</text>
+      </g>
       <g id="chapter-x">
         <rect x="1467" y="552" width="246" height="70" rx="35" fill="#9e1b1b"/>
         <text x="1590" y="599" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">Chapter X</text>
@@ -50,7 +54,9 @@
     camera: [[0, {zoom: 1}]],
     shots: [[0, '#regs'], [5.85, '#two-lines']],
     on: [
-      [0.58, 'words', '#doc-row-two', {gap: 0.25, dist: 12, spring: 'soft'}],
+      [0.58, 'fade', '#foreign-word', {dur: 0.18}],
+      [0.72, 'fade', '#money-orders', {dur: 0.22}],
+      [1.22, 'fade', '#rules-extension', {dur: 0.25}],
       [4.32, 'stamp', '#chapter-x', {from: 1.28, rot: -4, spring: 'soft'}],
       [9.75, 'fade', '#instrument', {dur: 0.25}],
       [11.83, 'fade', '#buyer', {dur: 0.22}],
