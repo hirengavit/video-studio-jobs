@@ -73,7 +73,6 @@
         <use href="piece:ipo-card"/>
         <text x="206" y="55" font-family="Inter, sans-serif" font-size="32" font-weight="820" fill="#fff">INDIAN POSTAL ORDER</text>
         <text id="original-value" x="590" y="129" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">₹10</text>
-        <text id="changed-value" x="590" y="129" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#8a5d00">₹50</text>
         <path id="inked-name" d="M215 182Q241 171 261 181T302 180T347 181T389 179T437 181" stroke="#77737b" stroke-width="7" stroke-linecap="round" fill="none"/>
         <g id="eraser-smudge" fill="none" stroke-linecap="round">
           <path d="M224 182C265 182 297 179 332 184S401 183 430 181" stroke="#eeeae0" stroke-width="21"/>
@@ -108,8 +107,10 @@
       [11.60, 'pop', '#changed-chip', {from: 0.88, spring: 'soft'}],
     ],
     update(t, section, $) {
-      for (const e of $('#original-value')) e.setAttribute('visibility', t < 11.60 ? 'visible' : 'hidden');
-      for (const e of $('#changed-value')) e.setAttribute('visibility', t < 11.60 ? 'hidden' : 'visible');
+      for (const e of $('#original-value')) {
+        e.textContent = t < 11.60 ? '₹10' : '₹50';
+        e.setAttribute('fill', t < 11.60 ? '#2b2622' : '#8a5d00');
+      }
     }
   }
   </script>
