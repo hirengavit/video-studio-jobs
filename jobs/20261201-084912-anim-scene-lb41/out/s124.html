@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s124" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="BOTH SCHEMES · PART 7" data-series="JAN SURAKSHA">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><clipPath id="adult-only"><rect x="40" y="0" width="145" height="300"/></clipPath></defs>
+  <g transform="translate(887 163) scale(0.65)"><g clip-path="url(#adult-only)"><use href="piece:person-icons"/></g></g>
+  <path id="link-pmsby" d="M 907 320 C 790 320, 680 330, 550 380" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+  <path id="link-pmjjby" d="M 1013 320 C 1130 320, 1340 330, 1370 380" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+  <g transform="translate(262 380) scale(0.8)">
+    <use href="piece:scheme-stamp-card"/>
+    <use href="piece:icon-shield-bandage" transform="translate(260 50)"/>
+    <text x="360" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#fff">PMSBY</text>
+    <text x="360" y="435" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" fill="#fde9a6">दुर्घटना बीमा</text>
+    <rect id="band-pmsby" x="55" y="484" width="610" height="14" fill="#f2b705"/>
+  </g>
+  <g transform="translate(1082 380) scale(0.8)">
+    <use href="piece:scheme-stamp-card"/>
+    <use href="piece:icon-umbrella-family" transform="translate(260 50)"/>
+    <text x="360" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#fff">PMJJBY</text>
+    <text x="360" y="435" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" fill="#fde9a6">जीवन बीमा</text>
+    <rect id="band-pmjjby" x="55" y="484" width="610" height="14" fill="#f2b705"/>
+  </g>
+  <g id="ticks" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M 782 410 l 20 20 38 -45"/><path d="M 1602 410 l 20 20 38 -45"/>
+  </g>
+  <g id="duplicate-chip">
+    <rect x="300" y="860" width="1320" height="110" rx="25" fill="#e7e5e1" stroke="#4b4f58" stroke-width="3"/>
+    <text x="985" y="930" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">एक ही scheme में दोबारा membership</text>
+  </g>
+  <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"><path d="M 350 895 l 38 38 M 388 895 l -38 38"/></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.18, 'draw', '#link-pmsby', {dur: 0.6}],
+    [2.18, 'grow', '#band-pmsby', {axis: 'x', origin: 'left'}],
+    [4.62, 'draw', '#link-pmjjby', {dur: 0.6}],
+    [4.62, 'grow', '#band-pmjjby', {axis: 'x', origin: 'left'}],
+    [6.28, 'pop', '#ticks'],
+    [7.74, 'fade', '#duplicate-chip'],
+    [10.64, 'pop', '#cross']
+  ]
+}
+</script>
+</section>
