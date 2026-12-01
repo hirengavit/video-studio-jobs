@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s010" data-in="cut" data-section="BASICS · PART 1" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs>
+      <filter id="slate-filter" color-interpolation-filters="sRGB"><feColorMatrix type="matrix" values="0 0 0 0 .294  0 0 0 0 .31  0 0 0 0 .345  0 0 0 1 0"/></filter>
+      <clipPath id="guardian-clip"><rect x="450" y="0" width="225" height="300"/></clipPath>
+      <clipPath id="child-clip"><rect x="290" y="0" width="94" height="300"/></clipPath>
+      <clipPath id="adult-clip"><rect x="43" y="0" width="138" height="300"/></clipPath>
+    </defs>
+    <text x="490" y="250" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, sans-serif" font-size="56" font-weight="700">ज़्यादातर परिवार</text>
+    <g id="family">
+    <g transform="translate(-340 450) scale(1.3)"><g clip-path="url(#guardian-clip)"><use href="piece:person-icons"/></g></g>
+    <g transform="translate(210 450) scale(1.3)"><g clip-path="url(#child-clip)"><use href="piece:person-icons"/></g></g>
+    </g>
+    <g id="links" fill="none" stroke="#2b2622" stroke-width="4" stroke-dasharray="12 12" stroke-linecap="round">
+      <path d="M690 530 C750 500 790 500 840 530"/>
+      <path d="M690 670 C750 690 790 690 840 670"/>
+    </g>
+    <g id="earner">
+      <ellipse cx="960" cy="840" rx="150" ry="25" fill="none" stroke="#f2b705" stroke-width="12"/>
+      <g transform="translate(780 365) scale(1.6)"><g clip-path="url(#adult-clip)"><use href="piece:person-icons"/></g></g>
+      <g id="earner-slate" transform="translate(780 365) scale(1.6)" filter="url(#slate-filter)"><g clip-path="url(#adult-clip)"><use href="piece:person-icons"/></g></g>
+    </g>
+    <text id="earner-label" x="960" y="930" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, sans-serif" font-size="52" font-weight="700">एक कमाने वाला</text>
+    <g font-family="Noto Sans Devanagari, sans-serif" fill="#2b2622" font-weight="700" text-anchor="middle">
+      <g id="worker"><rect class="pill-bg" x="1300" y="300" width="480" height="110" rx="55" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="1540" y="374" font-size="52">मज़दूर</text></g>
+      <g id="farmer"><rect class="pill-bg" x="1300" y="440" width="480" height="110" rx="55" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="1540" y="514" font-size="52">किसान</text></g>
+      <g id="shopkeeper"><rect class="pill-bg" x="1300" y="580" width="480" height="110" rx="55" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="1540" y="654" font-size="52">दुकानदार</text></g>
+      <g id="other"><rect class="pill-bg" x="1300" y="720" width="480" height="140" rx="55" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="1540" y="779" font-size="44"><tspan x="1540">घर का कोई और</tspan><tspan x="1540" dy="56">कमाने वाला</tspan></text></g>
+    </g>
+    <g id="event-chip">
+      <rect x="700" y="260" width="520" height="88" rx="20" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+      <text x="960" y="319" text-anchor="middle" fill="#4b4f58" font-family="Noto Sans Devanagari, sans-serif" font-weight="700" font-size="40">मृत्यु या स्थायी दिव्यांगता</text>
+    </g>
+    <g id="income">
+      <rect x="1110" y="480" width="80" height="240" rx="12" fill="#9e1b1b"/>
+      <text x="1150" y="455" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari, sans-serif" font-size="40" font-weight="700">आमदनी</text>
+    </g>
+    <path id="down-arrow" d="M1230 490 L1230 700 M1206 676 L1230 700 L1254 676" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="term">
+      <rect x="1300" y="405" width="480" height="350" rx="30" fill="#9e1b1b"/>
+      <text x="1540" y="485" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="52" font-weight="700"><tspan x="1540">Social security</tspan><tspan x="1540" dy="66">insurance</tspan></text>
+      <text x="1540" y="650" text-anchor="middle" fill="#fde9a6" font-family="Noto Sans Devanagari, sans-serif" font-size="36" font-weight="700">सामाजिक सुरक्षा बीमा</text>
+    </g>
+    <g id="support"><use href="piece:icon-claim-cheque" transform="translate(120 670) scale(2.0)"/></g>
+    <text id="support-label" x="640" y="980" text-anchor="start" fill="#2b2622" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700">पैसे का सहारा</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'color', '.pill-bg', {to: '#d8d8d8', dur: 0.1}],
+      [0.42, 'fade', '#earner-slate', {dur: 0.3}],
+      [0.42, 'fade', '#event-chip', {dur: 0.4}],
+      [3.22, 'fade', '#income', {dur: 0.4}],
+      [4.60, 'draw', '#down-arrow', {dur: 0.6}],
+      [5.64, 'out', '#worker'],
+      [5.64, 'out', '#farmer'],
+      [5.64, 'out', '#shopkeeper'],
+      [5.64, 'out', '#other'],
+      [5.98, 'fade', '#term', {dur: 0.4}],
+      [9.06, 'move', '#family', {by: [0, -120], spring: 'soft'}],
+      [9.06, 'pop', '#support'],
+      [9.86, 'fade', '#support-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
