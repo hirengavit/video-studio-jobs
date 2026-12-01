@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s124" data-in="cut" data-section="PART 6 · FOREIGN MO FRAMEWORK" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="fee">
+      <text id="title" x="140" y="257" font-family="Inter, sans-serif" font-size="58" font-weight="760" fill="#9e1b1b">fee</text>
+      <rect id="base-block" x="140" y="700" width="800" height="200" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="base-fee" x="192" y="818" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Foreign money order fee</text>
+      <rect id="top-block" x="140" y="480" width="800" height="200" rx="26" fill="#ffffff" stroke="#f2b705" stroke-width="4"/>
+      <text id="advice-fee" x="192" y="599" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Advice of payment fee</text>
+      <g id="separate">
+        <rect x="727" y="547" width="174" height="69" rx="33" fill="#fde9a6"/>
+        <text x="814" y="593" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="720" fill="#8a5d00">अलग से</text>
+      </g>
+      <text id="fee-myth" opacity="0.72" x="1050" y="432" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">एक fixed fee, सभी services के लिए</text>
+      <path id="held-strike" d="M1044 418Q1370 421 1711 417" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+      <g id="fee-fact">
+        <rect x="1039" y="523" width="741" height="130" rx="22" fill="#edf6ef" stroke="#d3e7d9" stroke-width="3"/>
+        <path d="M1090 588l14 14 27-31" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1165" y="603" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="780" fill="#2e7d4f">fee: उसी service की</text>
+      </g>
+    </g>
+    <g id="auth">
+      <text id="authority-title" x="153" y="262" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="790" fill="#9e1b1b">तीन authorities, अलग शक्तियाँ</text>
+      <rect x="120" y="307" width="1680" height="624" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="151" y="329" width="1618" height="162" rx="18" fill="#f3ead6"/>
+      <rect x="151" y="529" width="1618" height="162" rx="18" fill="#fbf7ee"/>
+      <rect x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6"/>
+      <path d="M742 353v114m0 86v114m0 86v114" stroke="#e1d2aa" stroke-width="3" stroke-linecap="round"/>
+      <g id="central">
+        <rect x="188" y="361" width="9" height="105" rx="4.5" fill="#9e1b1b"/>
+        <text x="222" y="404" font-family="Inter, sans-serif" font-size="47" font-weight="810" fill="#2b2622">Central Government</text>
+        <text id="central-hi" x="222" y="457" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="680" fill="#6f6a63">केंद्र सरकार</text>
+      </g>
+      <g id="agreement">
+        <path d="M789 419h50m-17-17l17 17-17 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="875" y="437" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="730" fill="#2b2622">agreement चालू या बंद</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    shots:[[0,'#fee'],[2.34,'#auth']],
+    on:[
+      [0.20,'fade','#fee-fact',{dur:0.24}],
+      [2.56,'fade','#authority-title',{dur:0.32}],
+      [6.62,'fade','#central',{dur:0.30}],
+      [7.20,'fade','#central-hi',{dur:0.27}],
+      [10.30,'fade','#agreement',{dur:0.28}],
+    ],
+    update(t, section, $) {
+      if (t >= 2.34) return;
+      const words = $('#fee-myth')[0], strike = $('#held-strike')[0];
+      if (!words || !strike) return;
+      const b = words.getBBox();
+      if (b.width < 1) return;
+      const y = b.y + b.height * 0.55, wob = b.height * 0.06;
+      strike.setAttribute('d', 'M'+(b.x-6)+' '+y+' Q'+(b.x+b.width/2)+' '+(y+wob)+' '+(b.x+b.width+6)+' '+(y-wob*0.5));
+    },
+  })
+  </script>
+</section>
