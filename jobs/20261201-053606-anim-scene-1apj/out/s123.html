@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s123" data-in="cut" data-section="PART 6 · FOREIGN MO FRAMEWORK" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="fee">
+      <text id="title" x="140" y="257" font-family="Inter, sans-serif" font-size="58" font-weight="760" fill="#9e1b1b">fee</text>
+      <rect id="base-block" x="140" y="700" width="800" height="200" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="base-fee" x="192" y="818" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Foreign money order fee</text>
+      <rect id="top-block" x="140" y="480" width="800" height="200" rx="26" fill="#ffffff" stroke="#f2b705" stroke-width="4"/>
+      <text id="advice-fee" x="192" y="599" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Advice of payment fee</text>
+      <g id="separate">
+        <rect x="727" y="547" width="174" height="69" rx="33" fill="#fde9a6"/>
+        <text x="814" y="593" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="720" fill="#8a5d00">अलग से</text>
+      </g>
+      <text id="fee-myth" x="1050" y="432" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">एक fixed fee, सभी services के लिए</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    on:[
+      [1.16,'grow','#base-block',{axis:'y',origin:'bottom'}],
+      [1.27,'fade','#base-fee',{dur:.29}],
+      [3.20,'grow','#top-block',{axis:'y',origin:'bottom'}],
+      [3.32,'fade','#advice-fee',{dur:.29}],
+      [3.68,'pop','#separate',{from:.90}],
+      [5.26,'fade','#fee-myth',{dur:.28}],
+      [7.80,'strike','#fee-myth',{color:'#4b4f58',width:5,dur:.34,dim:.72}]
+    ]
+  })
+  </script>
+</section>
