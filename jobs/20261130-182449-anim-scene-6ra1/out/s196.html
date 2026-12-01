@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s196" data-in="fade" data-in-dur="0.4" data-section="PART 12 · PROPOSAL &amp; PREMIUM" data-series="INSURANCE">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="trap-banner">
+  <rect x="100" y="170" width="1720" height="80" rx="21" fill="#9e1b1b"/>
+  <text x="150" y="224" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#fff">Exam trap · Premium की receipt</text>
+ </g>
+ <defs><clipPath id="counter-desk-only"><rect x="100" y="768" width="811" height="241"/></clipPath></defs>
+ <g id="left-counter-plate" transform="translate(-20 -99) scale(1.1)">
+  <g id="counter">
+   <g clip-path="url(#counter-desk-only)"><use href="piece:posting-counter" transform="translate(120 634.7) scale(.85)"/></g>
+   <g id="premium-sign" transform="translate(250 634.7) scale(.85)">
+    <path d="M300 0V22M600 0V22" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    <rect x="230" y="22" width="440" height="96" rx="10" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect x="242" y="34" width="416" height="72" rx="6" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <circle cx="300" cy="22" r="4" fill="#2b2622"/><circle cx="600" cy="22" r="4" fill="#2b2622"/>
+   </g>
+   <text x="632.5" y="712" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#2b2622">Premium</text>
+  </g>
+  <g id="receipt-photo">
+   <use href="piece:receipt-slip" transform="translate(144 417.2) scale(1)"/>
+  </g>
+  <g id="pill-paid">
+   <rect x="300" y="336" width="400" height="86" rx="43" fill="#2e7d4f"/>
+   <text x="468" y="395" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#fff">पैसा मिला</text>
+   <path d="M596 377 L612 394 L645 360" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+  </g>
+ </g>
+ <g id="accept-card">
+  <rect x="980" y="300" width="840" height="183" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="accept-en" x="1028" y="371" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Acceptance letter</text>
+  <text x="1028" y="440" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" style="line-height:1.3" fill="#6f6a63">स्वीकृति पत्र</text>
+ </g>
+ <path id="x-accept" d="M1721,347 L1765,391 M1765,347 L1721,391" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+ <g id="stamp-fact">
+  <use href="piece:stamp-fact-card" transform="translate(1130,510) scale(.90)"/>
+  <text x="1400" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#fff">Receipt ≠</text>
+  <text x="1400" y="709" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#fff">Acceptance</text>
+ </g>
+ <text id="no-proof" x="1400" y="883" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#4b4f58">हर शर्त मानने का सबूत नहीं</text>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [2.22,'slide','#receipt-photo',{from:'up',dist:95,spring:'soft'}],
+  [4.70,'pop','#pill-paid',{spring:'soft'}],
+  [5.86,'fade','#accept-card',{dur:.38}],
+  [6.98,'strike','#accept-en',{color:'#4b4f58',width:5,dur:.31,dim:.86}],
+  [6.98,'draw','#x-accept',{dur:.36}],
+  [7.50,'stamp','#stamp-fact',{from:1.12,rot:-4}],
+  [9.16,'fade','#no-proof',{dur:.36}],
+  [13.46,'underline','#no-proof',{words:'हर शर्त',color:'#4b4f58',width:5,gap:7,dur:.47}]
+ ]
+}
+</script>
+</section>
