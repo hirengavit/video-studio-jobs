@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s040" data-in="cut" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="order-body-only"><rect x="272.8" y="219" width="496" height="327"/></clipPath></defs>
+    <g id="crossed-order" clip-path="url(#order-body-only)">
+      <use id="ipo-card" href="piece:ipo-card" transform="translate(120 220) scale(.9)"/>
+      <text x="519" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="760" fill="#ffffff">INDIAN POSTAL ORDER</text>
+      <text x="651" y="334" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="770" fill="#2b2622">₹10</text>
+      <path d="M403.8 423.3L573.2 331.7M414.4 444.5L583.8 352.9" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g id="bank-receipt-stamp"><g transform="translate(342 498) rotate(-11)">
+        <circle r="31" fill="#fff" fill-opacity="0.87" stroke="#9e1b1b" stroke-width="3"/>
+        <circle r="26" fill="none" stroke="#9e1b1b" stroke-width="1.6"/>
+        <text x="0" y="7" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="870" fill="#9e1b1b">BANK</text>
+      </g></g>
+    </g>
+    <g id="receiving-bank" transform="translate(0 -60)">
+      <use href="piece:bank-icon" transform="translate(300 620) scale(.9)"/>
+      <text x="444" y="739" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="775" fill="#2b2622">BANK</text>
+    </g>
+    <g id="rules">
+      <rect x="860" y="190" width="940" height="800" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M885 190H1775Q1800 190 1800 215V280H860V215Q860 190 885 190Z" fill="#9e1b1b"/>
+      <text id="rules-heading" x="909" y="251" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Crossing के तीन नियम</text>
+      <path d="M900 525H1760M900 755H1760" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <g id="rule-1-number">
+        <circle cx="956" cy="386" r="31" fill="#9e1b1b"/>
+        <text x="956" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">1</text>
+      </g>
+      <text id="rule-1-condition" x="1028" y="387" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">बिना bank नाम</text>
+      <text id="rule-1-result" x="1028" y="457" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">→ किसी bank से</text>
+      <g id="rule-2-number">
+        <circle cx="956" cy="616" r="31" fill="#9e1b1b"/>
+        <text x="956" y="631" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">2</text>
+      </g>
+      <text id="rule-2-condition" x="1028" y="617" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Bank का नाम</text>
+      <text id="rule-2-result" x="1028" y="687" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">→ सिर्फ उसी bank से</text>
+      <rect id="rule-3-band" x="885" y="760" width="890" height="213" rx="15" fill="#fde9a6" opacity=".56"/>
+      <g id="rule-3-number">
+        <circle cx="956" cy="846" r="31" fill="#9e1b1b"/>
+        <text x="956" y="861" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">3</text>
+      </g>
+      <text id="rule-3-condition" x="1028" y="847" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Bank का नाम</text>
+      <text id="bank-or-stamp" x="1297" y="847" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">या stamp</text>
+      <text id="enough-receipt" x="1028" y="905" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="750" fill="#2e7d4f">→ काफ़ी receipt</text>
+      <text id="no-other-receipt" x="1030" y="954" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">और receipt नहीं चाहिए</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {on:[
+   [1.10,'fade','#bank-or-stamp',{dur:0.28}],
+   [1.10,'stamp','#bank-receipt-stamp',{from:1.26,rot:-5,spring:'fast'}],
+   [4.28,'fade','#enough-receipt',{dur:0.27}],
+   [5.30,'underline','#enough-receipt',{words:'receipt',color:'#2e7d4f',width:4,dur:0.38,gap:6}],
+   [8.62,'fade','#no-other-receipt',{dur:0.28}]
+  ]}
+  </script>
+</section>
