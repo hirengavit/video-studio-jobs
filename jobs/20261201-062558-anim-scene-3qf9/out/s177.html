@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s177" data-section="PART 8 · MTSS" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="example">
+      <rect x="560" y="260" width="800" height="600" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M639 318h84M1197 318h84" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+      <text x="960" y="334" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="690" fill="#6f6a63">एक example</text>
+      <text id="benef" x="960" y="447" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="790" fill="#2b2622">एक beneficiary</text>
+      <text id="year" x="960" y="526" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650" fill="#6f6a63">इस calendar year में</text>
+      <rect x="706" y="593" width="508" height="207" rx="24" fill="#f3ead6"/>
+      <g id="counter">
+        <rect id="counter-face" x="706" y="593" width="508" height="207" rx="24" fill="#9e1b1b"/>
+        <text id="number" x="960" y="750" text-anchor="middle" font-family="Inter, sans-serif" font-size="150" font-weight="830" fill="#ffffff">0</text>
+        <text id="number-next" x="960" y="750" text-anchor="middle" font-family="Inter, sans-serif" font-size="150" font-weight="830" fill="#ffffff">31</text>
+        <path id="limit-strike" d="M859 699Q966 708 1064 696" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+        <g id="limit-x">
+          <circle cx="1150" cy="697" r="31" fill="#dedfe3"/>
+          <path d="M1138 685l24 24m0-24l-24 24" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+        </g>
+      </g>
+      <text id="arrived" x="960" y="574" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">MTSS remittances मिल चुके</text>
+    </g>
+    <g id="envelope">
+      <rect x="160" y="440" width="280" height="180" rx="19" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M164 444L300 542L436 444Z" fill="#f3ead6"/>
+      <path d="M164 444L300 542L436 444M165 614L257 528M435 614L343 528" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="300" cy="542" r="19" fill="#9e1b1b"/>
+    </g>
+    <text id="small-transfer" x="300" y="678" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="660" fill="#6f6a63">छोटी सी remittance</text>
+    <g id="limit-result">
+      <rect x="678" y="884" width="564" height="88" rx="22" fill="#e9eaed"/>
+      <text x="960" y="943" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="790" fill="#4b4f58">30 की गिनती पार</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.00,'count','#number',{from:0,to:30,dur:2.00}],
+      [2.20,'fade','#arrived',{dur:0.23}],
+      [4.08,'slide','#envelope',{from:'left',dist:96,spring:'soft'}],
+      [4.50,'fade','#small-transfer',{dur:0.23}],
+      [6.16,'out','#arrived',{dur:0.20,scale:1}],
+      [6.16,'swap','#number',{to:'#number-next',dist:37,dur:0.34}],
+      [7.38,'color','#counter-face',{to:'#ebebed',dur:0.15}],
+      [7.38,'draw','#limit-strike',{dur:0.26}],
+      [7.38,'fade','#limit-x',{dur:0.20}],
+      [7.38,'fade','#limit-result',{dur:0.23}],
+    ],
+    update(t, section, $) {
+      for(const number of $('#number-next')) number.style.fill = t < 7.43 ? '#ffffff' : '#4b4f58';
+    },
+  }
+  </script>
+</section>
