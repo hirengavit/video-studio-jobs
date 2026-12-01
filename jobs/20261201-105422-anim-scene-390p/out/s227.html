@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s227" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="poste">
+      <text id="poste-title" x="160" y="246" font-family="Inter,sans-serif" font-size="52" font-weight="850" fill="#9e1b1b">Normal IFS Money Order</text>
+      <g id="poste-card">
+        <rect x="160" y="320" width="800" height="480" rx="28" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <rect x="160" y="320" width="800" height="480" rx="28" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 28" stroke-linecap="round"/>
+        <text id="poste-term" x="230" y="536" font-family="Inter,sans-serif" font-size="72" font-weight="850" fill="#fff">Poste restante</text>
+        <path d="M230 581H353" stroke="#f2b705" stroke-width="7" stroke-linecap="round"/>
+        <text id="poste-meaning" x="230" y="665" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#fde9a6">post office पर लेने की व्यवस्था</text>
+      </g>
+      <path id="collection-route" d="M1007 519H1218l-37-31m37 31-37 31" stroke="#9e1b1b" stroke-width="9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="collection-office">
+        <use href="piece:post-office-icon" transform="translate(1260 342) scale(1.1)"/>
+        <rect x="1357" y="414" width="178" height="62" rx="6" fill="#fbf7ee" stroke="#665b50" stroke-width="3"/>
+        <text x="1446" y="455" text-anchor="middle" font-family="Inter,sans-serif" font-size="27" font-weight="820" fill="#4b4f58">Post Office</text>
+      </g>
+      <text id="collection-caption" x="1440" y="733" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">order लेने के लिए यहाँ भेजा जाता है</text>
+      <g id="collection-payee">
+        <rect x="160" y="850" width="1600" height="110" rx="31" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text id="collection-payee-line" x="215" y="920" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="810" fill="#2b2622">Payee: ज़रूरी पहचान के साथ payment</text>
+      </g>
+    </g>
+  </svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.62,'pop','#collection-office',{from:.96,spring:'soft'}],
+  [.62,'draw','#collection-route',{dur:.54}],
+  [2.26,'fade','#collection-caption',{dur:.26}],
+  [4.20,'pop','#collection-payee',{from:.97,spring:'soft'}],
+  [5.82,'highlight','#collection-payee-line',{words:'ज़रूरी पहचान',color:'#f2b705',opacity:.42,dur:.24}]
+ ]
+}
+</script>
+</section>
