@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s221" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="offices">
+      <text id="offices-title" x="160" y="246" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="850" fill="#9e1b1b">IFS का direct payment</text>
+      <g id="branch-office">
+        <g id="branch-office-art" style="filter:grayscale(1)">
+          <use href="piece:post-office-icon" transform="translate(170 340)"/>
+          <rect x="275" y="407" width="148" height="59" rx="5" fill="#fbf7ee" stroke="#665b50" stroke-width="3"/>
+          <text x="349" y="446" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="850" fill="#4b4f58">BO</text>
+        </g>
+        <text id="branch-office-en" text-decoration="line-through" opacity=".55" x="350" y="738" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="800" fill="#4b4f58">Branch Office</text>
+        <text id="branch-office-hi" text-decoration="line-through" opacity=".55" x="350" y="838" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="720" fill="#4b4f58">शाखा डाकघर</text>
+      </g>
+      <g id="noncomputer-office">
+        <g id="noncomputer-office-art" style="filter:grayscale(1)">
+          <use href="piece:post-office-icon" transform="translate(610 340)"/>
+          <rect x="715" y="407" width="148" height="59" rx="5" fill="#fbf7ee" stroke="#665b50" stroke-width="3"/>
+          <text x="789" y="446" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="850" fill="#4b4f58">PO</text>
+        </g>
+        <text id="noncomputer-office-en" text-decoration="line-through" opacity=".55" x="790" y="738" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="800" fill="#4b4f58">Non-computerised</text>
+        <text id="noncomputer-office-office" text-decoration="line-through" opacity=".55" x="790" y="784" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="800" fill="#4b4f58">office</text>
+        <text id="noncomputer-office-hi" text-decoration="line-through" opacity=".55" x="790" y="838" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="720" fill="#4b4f58">बिना computer वाला office</text>
+      </g>
+      <g id="offices-crosses" stroke="#4b4f58" stroke-width="8" fill="none" stroke-linecap="round">
+        <circle cx="476" cy="588" r="46" fill="#f4f3ef"/>
+        <path d="M457 569l38 38m0-38l-38 38"/>
+        <circle cx="916" cy="588" r="46" fill="#f4f3ef"/>
+        <path d="M897 569l38 38m0-38l-38 38"/>
+      </g>
+      <g id="ifs-enabled-office">
+        <rect id="office-right-panel" x="1100" y="320" width="660" height="640" rx="28" fill="#f7faf6" stroke="#a7cbb2" stroke-width="3"/>
+        <rect x="1229" y="328" width="402" height="327" rx="24" fill="#e5f1e8" stroke="#2e7d4f" stroke-width="5"/>
+        <use href="piece:post-office-icon" transform="translate(1250 340)"/>
+        <rect x="1355" y="407" width="148" height="59" rx="5" fill="#fbf7ee" stroke="#2e7d4f" stroke-width="3"/>
+        <text x="1429" y="446" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="850" fill="#20613d">IFS</text>
+        <text id="ifs-enabled-label" x="1400" y="736" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="51" font-weight="810" fill="#20613d">IFS के लिए enabled</text>
+        <path id="ifs-tick" d="M1594 718l18 18 37-41" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+      <path id="ordinary-strike" d="M1129 850H1558" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      <text id="ordinary-money-order" x="1130" y="862" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="760" fill="#4b4f58">सिर्फ money order की सुविधा<tspan id="money-order-not-enough" x="1600" font-weight="840"></tspan></text>
+    </g>
+    <g id="door">
+      <text id="door-title" x="160" y="246" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="850" fill="#9e1b1b">Normal IFS: payment<tspan id="door-title-add" x="750"></tspan></text>
+    </g>
+  </svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]], shots:[[0,'#offices'],[7.19,'#door']],
+ on:[
+  [1.74,'pop','#ifs-enabled-office',{from:.96,spring:'soft'}],
+  [1.83,'draw','#ifs-tick',{dur:.32}],
+  [4.20,'fade','#ordinary-money-order',{dur:.24}],
+  [5.92,'draw','#ordinary-strike',{dur:.18}],
+  [7.19,'fade','#door-title',{dur:.26}]
+ ],
+ update(t,section,$) {
+  for(const el of $('#money-order-not-enough')) el.textContent=t>=5.92?'काफ़ी नहीं':'';
+  for(const el of $('#door-title-add')) el.textContent=t>=10.05?'और doorstep की सीमा':'';
+ }
+}
+</script>
+</section>
