@@ -80,11 +80,7 @@
     <use href="piece:policy-shield-icon" transform="translate(169 650) scale(.3)"/>
     <text x="299" y="735" font-size="52" font-weight="850" fill="#9e1b1b">PLI</text>
   </g>
-  <g id="d1-pli-items">
-    <text id="d1-job" x="220" y="803" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="720" fill="#2b2622">नौकरी ·</text>
-    <text id="d1-prof" x="350" y="803" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="720" fill="#2b2622">पेशा ·</text>
-    <text id="d1-degree" x="465" y="803" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="720" fill="#2b2622">मान्यता वाली degree</text>
-  </g>
+  <text id="d1-pli-items" x="220" y="803" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="720" fill="#2b2622">नौकरी · पेशा · मान्यता वाली degree</text>
  </g>
 </g>
 </svg>
@@ -101,11 +97,12 @@
    [7.05,'move','#step-grid',{by:[0,-40],spring:'fast'}],
    [7.20,'fade','#detail-shell',{dur:.30}],
    [7.26,'fade','#d1-head',{dur:.29}],
-   [9.34,'fade','#d1-pli',{dur:.29}],
-   [10.30,'fade','#d1-job',{dur:.16}],
-   [11.30,'fade','#d1-prof',{dur:.16}],
-   [11.32,'fade','#d1-degree',{dur:.16}]
- ]
+   [9.34,'fade','#d1-pli',{dur:.29}]
+ ],
+ update(t, section, $) {
+   const items = $('#d1-pli-items')[0];
+   if (items) items.textContent = t < 10.30 ? '' : t < 11.30 ? 'नौकरी' : t < 11.32 ? 'नौकरी · पेशा' : 'नौकरी · पेशा · मान्यता वाली degree';
+ }
 }
 </script>
 </section>
