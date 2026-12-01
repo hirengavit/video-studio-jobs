@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="PART 4 · LOST IPO AND RECORDS" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <defs><clipPath id="s075-no-counterfoil"><rect x="312" y="316" width="552" height="370"/></clipPath></defs>
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="keep">
+  <text x="140" y="236" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="790" fill="#9e1b1b">संदिग्ध या अधूरा IPO</text>
+  <g id="bare-ipo">
+   <g clip-path="url(#s075-no-counterfoil)"><use href="piece:ipo-card" transform="translate(140 320)"/></g>
+   <path d="M312 326l-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8 5 8-5 8" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+   <text x="730" y="442" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="820" fill="#2b2622">₹10</text>
+  </g>
+  <g id="doubt-mark" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round">
+   <path d="M804 274q10-22 30-18 15 4 13 20-1 9-13 15-11 6-11 15"/>
+   <path d="M822 318h.5"/>
+  </g>
+  <g id="genuine">
+   <rect x="960" y="300" width="820" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1020" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">असली है या नहीं?</text>
+  </g>
+  <g id="complete">
+   <rect x="960" y="450" width="820" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1020" y="525" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">पूरा भरा है या नहीं?</text>
+  </g>
+  <g id="receipt">
+   <use href="piece:receipt-slip" transform="translate(1215 655) scale(.82)"/>
+   <rect x="1236" y="751" width="168" height="52" rx="6" fill="#fff"/>
+   <text id="receipt-label" x="1321" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="33" font-weight="750" fill="#2b2622">Receipt देकर</text>
+  </g>
+  <text id="postmaster" x="1321" y="633" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="820" fill="#9e1b1b">Postmaster</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [1.87, 'draw', '#doubt-mark path', {dur: 0.48, stagger: 0.12}],
+  [3.40, 'pop', '#genuine', {from: 0.94, spring: 'soft'}],
+  [5.62, 'pop', '#complete', {from: 0.94, spring: 'soft'}],
+  [8.90, 'slide', '#receipt', {from: 'right', dist: 185, spring: 'soft'}],
+  [8.90, 'fade', '#postmaster', {dur: 0.24}],
+  [10.28, 'fade', '#receipt-label', {dur: 0.24}]
+ ]
+}
+</script>
+</section>
