@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="PMSBY · PART 2" data-series="JAN SURAKSHA">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><clipPath id="lost-clip"><rect x="0" y="0" width="180" height="220"/></clipPath></defs>
+  <g id="example">
+    <rect x="120" y="240" width="780" height="700" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1020" y="240" width="780" height="700" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g transform="translate(328 275)">
+      <use href="piece:name-plate" transform="scale(0.7)"/>
+      <text x="205" y="76" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="45" font-weight="700" fill="#2b2622">पहला member</text>
+    </g>
+    <g transform="translate(1228 275)">
+      <use href="piece:name-plate" transform="scale(0.7)"/>
+      <text x="205" y="76" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="45" font-weight="700" fill="#2b2622">दूसरा member</text>
+    </g>
+    <text id="accident" x="510" y="485" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" fill="#6f6a63">Accident के बाद</text>
+    <g id="lost-eye" transform="translate(411 500) scale(1.1)" clip-path="url(#lost-clip)">
+      <use href="piece:body-part-icons" transform="translate(-180 0)"/>
+    </g>
+    <g id="loss-text" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#2b2622">
+      <text x="510" y="800">एक आँख की रोशनी</text>
+      <text x="510" y="865">हमेशा के लिए गई</text>
+    </g>
+    <g id="payout">
+      <rect x="200" y="884" width="620" height="50" rx="25" fill="#2e7d4f"/>
+      <text x="335" y="920" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#fff">PMSBY से</text>
+      <text id="amount" x="625" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#fff">₹1,00,000</text>
+    </g>
+    <g id="arm-plaster" transform="translate(1311 500) scale(1.1)" clip-path="url(#lost-clip)">
+      <use href="piece:body-part-icons" transform="translate(-720 0)"/>
+    </g>
+    <g id="plaster-text" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#2b2622">
+      <text x="1410" y="800">बाँह पर कुछ समय का</text>
+      <text x="1410" y="865">plaster</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.18, 'pop', '#payout'],
+    [3.40, 'count', '#amount', {to: 100000, prefix: '₹', locale: 'en-IN', dur: 0.8}],
+    [4.74, 'pop', '#arm-plaster'],
+    [6.64, 'fade', '#plaster-text', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
