@@ -5,7 +5,7 @@
       <g id="sheet-copy">
         <path d="M427 234H639L695 290V539H427Z" fill="#fff" stroke="#c0b094" stroke-width="3" stroke-linejoin="round"/>
         <path d="M639 234V290H695" fill="#f3ead6" stroke="#c0b094" stroke-width="3" stroke-linejoin="round"/>
-        <text x="467" y="288" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#6f6a63">copy</text>
+        <text id="sheet-copy-label" x="467" y="288" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#6f6a63">copy</text>
       </g>
       <g id="document" transform="translate(160 308) scale(1.6)">
         <use href="piece:id-card"/>
@@ -65,6 +65,7 @@
     shots: [[0, '#id'], [9.62, '#table']],
     on: [
       [2.28, 'slide', '#sheet-copy', {from: 'down', dist: 84, spring: 'soft'}],
+      [2.62, 'fade', '#sheet-copy-label', {dur: 0.20}],
       [2.28, 'fade', '#kyc-copy', {dur: 0.28}],
       [3.42, 'words', '#identity-rule', {gap: 0.32, dist: 15, spring: 'soft'}],
       [5.00, 'highlight', '#identity-rule', {words: 'उसी service', color: '#f2b705', opacity: 0.43, dur: 0.43, pad: 6}],
