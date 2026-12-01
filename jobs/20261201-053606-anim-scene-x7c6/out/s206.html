@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s206" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="myth">
+      <rect x="160" y="200" width="1600" height="320" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <rect x="238" y="247" width="158" height="62" rx="31" fill="#e7e8eb"/>
+      <text x="317" y="289" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="800" fill="#4b4f58">भ्रम</text>
+      <text id="member" x="238" y="422" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="790" fill="#2b2622">सिर्फ UPU member</text>
+      <text id="not-partner" x="794" y="422" font-family="Inter, sans-serif" font-size="56" font-weight="790" fill="#4b4f58">→ IFS partner</text>
+      <g id="reject" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round">
+        <circle cx="1605" cy="397" r="52"/>
+        <path d="M1587 379 L1623 415 M1623 379 L1587 415" stroke-width="8"/>
+      </g>
+    </g>
+    <g id="fact">
+      <rect x="160" y="580" width="1600" height="380" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <rect x="238" y="626" width="158" height="62" rx="31" fill="#2e7d4f"/>
+      <text x="317" y="669" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">सही</text>
+      <text id="agreement" x="238" y="803" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Operating agreement चालू हो</text>
+      <text id="agreement-hi" x="238" y="873" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#6f6a63">परिचालन समझौता</text>
+      <g id="seal" fill="none" stroke="#2e7d4f">
+        <circle cx="1608" cy="770" r="106" stroke-width="5"/>
+        <circle cx="1608" cy="770" r="88" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+        <text x="1608" y="789" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="800" stroke="none" fill="#2e7d4f">सही</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.76, 'words', '#member', {gap: 0.46, dist: 16, spring: 'soft'}],
+      [4.12, 'words', '#not-partner', {gap: 0.16, dist: 12, spring: 'soft'}],
+      [5.10, 'strike', '#not-partner', {color: '#4b4f58', width: 6, dur: 0.31, dim: 0.76}],
+      [5.10, 'pop', '#reject', {from: 0.78, spring: 'soft'}],
+      [6.78, 'slide', '#fact', {from: 'down', dist: 34, spring: 'soft'}],
+      [7.56, 'words', '#agreement', {gap: 0.37, dist: 17, spring: 'soft'}],
+      [8.06, 'fade', '#agreement-hi', {dur: 0.41}],
+      [8.68, 'highlight', '#agreement', {words: 'चालू', color: '#f2b705', opacity: 0.44, dur: 0.32, pad: 6}],
+      [9.38, 'stamp', '#seal', {from: 1.36, rot: -7, spring: 'soft'}],
+    ],
+  }
+  </script>
+</section>
