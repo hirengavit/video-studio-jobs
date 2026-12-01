@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PMJJBY · PART 3" data-series="JAN SURAKSHA">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="245" fill="#9e1b1b" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="72" font-weight="700">PMJJBY · उम्र</text>
+    <text id="two" x="850" y="245" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">दो numbers</text>
+    <use href="piece:age-track" transform="translate(160 480)"/>
+    <rect id="span" x="260" y="542" width="920" height="52" fill="#f2b705"/>
+    <rect id="span-renew" x="1180" y="542" width="260" height="52" fill="#fde9a6"/>
+    <g id="pin18">
+      <text x="260" y="364" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="46" font-weight="700">Entry</text>
+      <line x1="260" y1="486" x2="260" y2="540" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="260" cy="445" r="58" fill="#9e1b1b"/>
+      <text x="260" y="465" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="56" font-weight="700">18</text>
+    </g>
+    <g id="pin50">
+      <line x1="1180" y1="486" x2="1180" y2="540" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1180" cy="445" r="58" fill="#9e1b1b"/>
+      <text x="1180" y="465" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="56" font-weight="700">50</text>
+    </g>
+    <g id="pin55">
+      <line x1="1440" y1="486" x2="1440" y2="540" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1440" cy="445" r="58" fill="#9e1b1b"/>
+      <text x="1440" y="465" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="56" font-weight="700">55</text>
+    </g>
+    <g id="renew" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1218 338 a20 20 0 1 1 4 20 M1222 358 l-1 -11 m1 11 l10 -4"/>
+      <path d="M1298 338 a20 20 0 1 1 4 20 M1302 358 l-1 -11 m1 11 l10 -4"/>
+      <path d="M1378 338 a20 20 0 1 1 4 20 M1382 358 l-1 -11 m1 11 l10 -4"/>
+    </g>
+    <path id="stop" d="M1440 530 L1440 614" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+    <text id="ended" x="1480" y="660" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700">cover खत्म</text>
+    <g id="completed">
+      <rect x="160" y="700" width="460" height="115" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="390" y="773" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">18 साल पूरे</text>
+    </g>
+    <g id="term">
+      <rect x="1060" y="700" width="700" height="200" rx="20" fill="#9e1b1b"/>
+      <text x="1110" y="776" fill="#ffffff" font-family="Inter, sans-serif" font-size="49" font-weight="700">Age nearer birthday</text>
+      <text x="1110" y="850" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">निकटतम जन्मदिन के आधार पर आयु</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pulse', '#pin50'],
+      [2.22, 'draw', '#renew', {dur: 0.8}],
+      [3.16, 'pop', '#pin55'],
+      [3.16, 'grow', '#span-renew', {axis: 'x', origin: 'left'}],
+      [7.42, 'draw', '#stop', {dur: 0.5}],
+      [7.42, 'fade', '#ended']
+    ]
+  }
+  </script>
+</section>
