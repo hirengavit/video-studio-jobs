@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s042" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES" data-in="cut" data-dur="12.240">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Inter, 'Noto Sans Devanagari', sans-serif" fill="#2b2622">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="signs">
+  <g id="open-card">
+    <rect x="140" y="220" width="500" height="440" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <g transform="translate(210 378) scale(1.5)" stroke="#2b2622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M9 14 L120 -61 L231 14 V119 H9Z" fill="#f3ead6"/>
+      <use href="piece:envelope-icon"/>
+      <path d="M9 15 H231 L120 94Z" fill="#f3ead6"/>
+    </g>
+    <text id="open-label" x="390" y="622" text-anchor="middle" class="hi" font-size="48" font-weight="750">खुला</text>
+  </g>
+  <g id="damaged-card">
+    <rect x="710" y="220" width="500" height="440" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:parcel-damaged-icon" transform="translate(780 240)"/>
+    <text x="960" y="571" text-anchor="middle" font-size="56" font-weight="750">damaged</text>
+    <text x="960" y="622" text-anchor="middle" class="hi" font-size="36" fill="#6f6a63">क्षतिग्रस्त</text>
+  </g>
+  <g id="tamper-card">
+    <rect x="1280" y="220" width="500" height="440" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <g transform="translate(1350 330) scale(1.5)">
+      <use href="piece:envelope-icon"/>
+      <path d="M101 11 L127 38 L107 58 L139 73 L114 109 L139 149" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M101 11 L127 38 L107 58 L139 73 L114 109 L139 149" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="1530" y="622" text-anchor="middle" class="hi" font-size="48" font-weight="750">छेड़ा हुआ</text>
+  </g>
+  <g id="notify-card">
+    <rect x="140" y="740" width="960" height="200" rx="26" fill="#9e1b1b"/>
+    <text x="217" y="849" class="hi" font-size="48" font-weight="750" fill="#fff">तुरंत →</text>
+    <text x="492" y="834" font-size="56" font-weight="750" fill="#fff">Postmaster</text>
+    <text x="492" y="885" class="hi" font-size="36" fill="#f3ead6">पोस्टमास्टर</text>
+  </g>
+  <g id="insured-card">
+    <rect x="1180" y="740" width="600" height="200" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1226" y="833" font-size="56" font-weight="750">Insured articles</text>
+    <text x="1226" y="885" class="hi" font-size="36" fill="#6f6a63">बीमाकृत वस्तुएँ: <tspan id="special-care" fill="#2b2622" font-weight="700">खास ध्यान</tspan></text>
+  </g>
+</g>
+<g id="two">
+  <use href="piece:parcel-damaged-icon" transform="translate(780 200)"/>
+  <g id="record-card">
+    <rect x="1020" y="540" width="740" height="420" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:postmans-book" transform="translate(1050 650) scale(.5)"/>
+    <rect x="1518" y="608" width="211" height="80" rx="40" fill="#9e1b1b"/>
+    <text x="1623.5" y="666" text-anchor="middle" font-size="56" font-weight="750" fill="#fff">MS-27</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#signs'], [9.60, '#two']],
+  on: [
+    [0.72, 'fade', '#open-label', {dur:.26}],
+    [1.86, 'pop', '#damaged-card', {from:.92}],
+    [3.16, 'pop', '#tamper-card', {from:.92}],
+    [4.70, 'slide', '#notify-card', {from:'down',dist:54}],
+    [7.08, 'slide', '#insured-card', {from:'down',dist:54}],
+    [8.40, 'underline', '#special-care', {color:'#f2b705', width:6, gap:8, dur:.32}],
+    [11.34, 'pop', '#record-card', {from:.94}]
+  ]
+}
+</script>
+</section>
