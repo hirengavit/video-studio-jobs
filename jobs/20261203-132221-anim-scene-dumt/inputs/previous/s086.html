@@ -1,0 +1,73 @@
+<section class="vs-scene" id="s086" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="identifier">
+      <text x="160" y="235" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">पहचान करने वाला</text>
+      <g id="emo-form">
+        <rect x="160" y="290" width="700" height="650" rx="12" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <path d="M162 304 Q162 292 176 292 H844 Q858 292 858 304 V385 H162Z" fill="#9e1b1b"/>
+        <path d="M205 450 H815 M205 515 H815 M205 580 H815 M205 770 H815 M205 835 H815" fill="none" stroke="#d7d0c6" stroke-width="3"/>
+      </g>
+      <text id="emo-header" x="205" y="358" fill="#fff" font-family="Inter, sans-serif" font-size="54" font-weight="700">eMO</text>
+      <g id="payee-row">
+        <text id="payee-text" x="210" y="689" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">payee (पाने वाला) का स्थायी पता</text>
+      </g>
+      <g id="term-card">
+        <use href="piece:stamp-term-card" transform="translate(980 220) scale(0.55)"/>
+        <path d="M1070 278 H1135 L1153 296 V395 H1070 Z M1135 278 V298 H1153 M1085 320 H1138 M1085 341 H1138 M1085 362 H1125" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linejoin="round"/>
+        <text x="1235" y="320" fill="#fff" font-family="Inter, sans-serif" font-size="38" font-weight="700">Identifier's Certificate</text>
+        <text id="term-hi" x="1235" y="389" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34">पहचानकर्ता का प्रमाणपत्र</text>
+      </g>
+      <g id="certificate">
+        <rect x="1020" y="540" width="700" height="420" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M1060 610 H1680 M1060 665 H1680 M1060 720 H1510" stroke="#d7d0c6" stroke-width="3" fill="none"/>
+        <path d="M1100 780 H1600" stroke="#6f6a63" stroke-width="3"/>
+      </g>
+      <path id="signature" d="M1125 766 C1150 720 1150 790 1185 748 S1200 780 1228 749 S1250 775 1285 746 S1300 769 1330 751" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g id="address">
+        <text x="1100" y="850" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">अपना पता</text>
+        <path d="M1330 840 H1650 M1100 905 H1650" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      </g>
+      <g id="refusal-tag">
+        <rect x="1435" y="788" width="240" height="66" rx="12" fill="#4b4f58"/>
+        <text x="1555" y="835" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">मना करे</text>
+      </g>
+      <g id="caution-strip">
+        <rect x="1020" y="860" width="700" height="100" rx="10" fill="#4b4f58"/>
+        <text id="caution-text" x="1050" y="925" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700">→ Postman और ज़्यादा सावधान</text>
+      </g>
+    </g>
+    <g id="stop">
+      <rect x="160" y="190" width="1600" height="140" rx="14" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text id="condition" x="960" y="280" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">पहचान पूरी और साफ़ न हो</text>
+      <path id="negation-underline" d="M1153 306 Q1170 312 1188 306" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      <use id="office" href="piece:post-office-icon" transform="translate(200 500) scale(1.2)"/>
+      <g id="house" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <path d="M1490 650 L1610 550 L1730 650 V850 H1490Z" fill="#f3ead6"/>
+        <path d="M1470 660 L1610 540 L1750 660" fill="none" stroke="#9e1b1b" stroke-width="14"/>
+        <rect x="1575" y="720" width="70" height="130" fill="#fff"/>
+        <rect x="1515" y="685" width="45" height="48" fill="#fff"/>
+        <rect x="1660" y="685" width="45" height="48" fill="#fff"/>
+      </g>
+      <g id="items">
+        <use href="piece:envelope-icon" transform="translate(1170 690) scale(0.85)"/>
+        <use href="piece:rupee-notes-bundle" transform="translate(1220 800) scale(0.65)"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#identifier'], [7.26, '#stop']],
+    on: [
+      [1.60, 'strike', '#address', {color: '#4b4f58', dim: 0.7}],
+      [1.60, 'fade', '#refusal-tag', {dur: 0.25}],
+      [2.92, 'fade', '#caution-strip', {dur: 0.3}],
+      [5.12, 'highlight', '#caution-text', {words: 'और ज़्यादा सावधान', color: '#f2b705'}],
+      [7.26, 'words', '#condition', {gap: 0.12}],
+      [7.81, 'highlight', '#condition', {words: 'पूरी और साफ़', color: '#f2b705'}],
+      [8.81, 'draw', '#negation-underline', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
