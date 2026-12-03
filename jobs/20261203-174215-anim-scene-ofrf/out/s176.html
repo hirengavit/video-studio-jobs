@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s176" data-in="cut" data-dur="10.180" data-section="PART 7 · DAMAGE AND TAMPERING" data-series="RULES">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+    <g id="notice-layout">
+      <rect x="708" y="208" width="198" height="71" rx="7" fill="#f2b705" opacity=".28"/>
+      <text id="notice-heading" x="240" y="263" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="750">Damaged item notice</text>
+      <text x="240" y="322" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="550">खराब item का notice</text>
+      <path id="notice-arrow" d="M248 437 H367 M345 415 L367 437 L345 459" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="recipient">
+        <text x="410" y="439" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="750">Addressee</text>
+        <text x="410" y="493" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="550">पाने वाला</text>
+      </g>
+      <g id="option-card">
+        <rect x="240" y="560" width="1440" height="200" rx="24" fill="#fff" stroke="#a7a4a0" stroke-width="3"/>
+        <text x="292" y="625" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36" font-weight="700">Option:</text>
+        <text id="option-line" x="292" y="710" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="620">“sender को delivery office बुलाया जाता है”</text>
+      </g>
+    </g>
+      <path id="wrong-cross" d="M1538 664 L1574 700 M1574 664 L1538 700" stroke="#4b4f58" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <g id="correct-pill">
+        <rect x="240" y="800" width="1440" height="150" rx="40" fill="#2e7d4f"/>
+        <text x="960" y="866" fill="#fff" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="750">Addressee attends, not sender</text>
+        <text x="960" y="919" fill="#fff" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="560">addressee आता है, sender नहीं</text>
+      </g>
+    </g>
+    <g id="tamper">
+      <text x="160" y="300" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="750">Accountable item</text>
+      <path d="M160 587 H546" stroke="#c6b48e" stroke-width="3" stroke-linecap="round"/>
+      <use href="piece:envelope-icon" transform="translate(160 360) scale(1.4)"/>
+      <g id="flap-lens">
+        <use href="piece:magnifier-icon" transform="translate(300 361) scale(0.8)"/>
+      </g>
+      <text id="tamper-word" x="160" y="780" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="720">छेड़छाड़ का शक</text>
+      <g id="receipt-card">
+        <rect x="1040" y="380" width="740" height="380" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M1110 464 H1240" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+        <text id="receipt-term" x="1110" y="576" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="750">Receipt</text>
+        <text id="receipt-hindi" x="1110" y="659" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="590">आम तरीका</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap'], [2.80, '#tamper']],
+    on: [
+      [0.34, 'strike', '#option-line', {color:'#4b4f58', width:6, dur:0.35, dim:0.60}],
+      [0.34, 'pop', '#wrong-cross', {spring:'fast'}],
+      [0.34, 'pop', '#correct-pill', {spring:'fast'}],
+      [5.34, 'pop', '#flap-lens', {spring:'fast'}],
+      [5.78, 'fade', '#tamper-word', {dur:0.34}],
+      [8.10, 'pop', '#receipt-card', {spring:'fast'}],
+      [9.32, 'strike', '#receipt-term, #receipt-hindi', {color:'#4b4f58', width:6, dur:0.34, dim:0.60}]
+    ]
+  }
+  </script>
+</section>
