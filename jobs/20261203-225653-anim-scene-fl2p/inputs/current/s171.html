@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s171" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1680" height="790" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:scales-icon" transform="translate(885 200) scale(0.38)"/>
+    <g id="top-active">
+      <rect x="160" y="375" width="600" height="185" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:treasurer-desk" transform="translate(185 386) scale(0.38)"/>
+      <rect x="419" y="428" width="244" height="62" rx="5" fill="#fde9a6"/>
+    <text id="treasurer" x="430" y="477" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Treasurer</text>
+      <path d="M1150 468 H810 M810 468 l28 -18 M810 468 l28 18" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect id="top-chip" x="1180" y="405" width="560" height="126" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="1460" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Postage · fees · customs</text>
+    </g>
+    <g id="vp-chip">
+      <rect x="1180" y="665" width="560" height="150" rx="22" fill="#9e1b1b"/>
+    </g>
+    <text id="vp-label" x="1460" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">VP का पैसा</text>
+    <g id="recipient">
+      <rect x="160" y="620" width="700" height="260" rx="22" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+    </g>
+    <text id="recipient-en" x="510" y="687" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Registration / Parcel Assistant</text>
+    <text id="recipient-hi" x="510" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">रजिस्ट्रेशन / पार्सल सहायक</text>
+    <rect x="576" y="788" width="190" height="48" rx="5" fill="#fde9a6"/>
+    <text id="issuer" x="510" y="826" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">जिसने VP articles issue किए</text>
+    <path id="vp-arrow" d="M1150 740 H905 M905 740 l32 -21 M905 740 l32 21" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="vp-rcpt" href="piece:receipt-slip" transform="translate(973 770) scale(0.4)"/>
+    <text id="receipt-label" x="960" y="949" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">receipt → Postman's book में</text>
+    <g id="myth-frame">
+      <text x="1260" y="238" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">Option में:</text>
+      <rect x="1260" y="250" width="500" height="110" rx="18" fill="#ffffff" stroke="#4b4f58" stroke-width="3"/>
+    </g>
+    <text id="myth-text" x="1510" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">VP का पैसा → treasurer</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pulse', '#vp-chip'],
+      [1.86, 'highlight', '#issuer', {words: 'issue किए', color: '#f2b705', opacity: 0.55, dur: 0.4}],
+      [3.08, 'pulse', '#recipient'],
+      [4.18, 'fade', '#myth-frame', {dur: 0.4}],
+      [5.02, 'type', '#myth-text', {cps: 12}]
+    ]
+  }
+  </script>
+</section>
