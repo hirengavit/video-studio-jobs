@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s158" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-card">
+      <rect x="120" y="220" width="810" height="680" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M142 220 H908 Q930 220 930 242 V345 H120 V242 Q120 220 142 220Z" fill="#9e1b1b"/>
+      <text id="left-title" x="525" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Postman के initials</text>
+      <text id="remark" x="525" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">Non-delivery remark पर</text>
+      <line x1="300" y1="575" x2="750" y2="575" stroke="#b8aea1" stroke-width="3" stroke-dasharray="5 10"/>
+      <path id="left-sign" d="M360 552 C380 498 385 593 410 540 C431 497 413 577 447 548 C466 532 456 568 482 548 C503 532 504 561 525 547 C541 538 545 555 561 545 M573 548 C589 526 596 567 614 545 C632 524 638 552 658 540" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="left-meaning" x="525" y="745" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">कारण किसने लिखा</text>
+    </g>
+    <g id="right-card">
+      <rect x="990" y="220" width="810" height="680" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1012 220 H1778 Q1800 220 1800 242 V345 H990 V242 Q990 220 1012 220Z" fill="#f3ead6"/>
+      <text x="1395" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Assistant या treasurer के initials</text>
+      <line x1="1170" y1="575" x2="1620" y2="575" stroke="#b8aea1" stroke-width="3" stroke-dasharray="5 10"/>
+      <path id="right-sign" d="M1235 551 C1257 500 1256 590 1284 539 C1300 512 1295 568 1321 548 C1346 529 1336 571 1363 548 C1386 528 1391 562 1411 545 M1424 548 C1447 520 1450 567 1475 543 C1492 527 1505 559 1536 540" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="right-meaning" x="1395" y="745" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Postman ने क्या सौंपा</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'reveal', '#remark', {dur: 0.8}],
+      [1.18, 'reveal', '#left-title', {dur: 0.7}],
+      [2.06, 'draw', '#left-sign', {dur: 0.8}],
+      [3.96, 'fade', '#left-meaning', {dur: 0.5}],
+      [5.28, 'slide', '#right-card', {from: 'right', dist: 120, spring: 'soft'}],
+      [7.16, 'draw', '#right-sign', {dur: 0.8}],
+      [9.8, 'fade', '#right-meaning', {dur: 0.3}],
+      [10.16, 'highlight', '#right-meaning', {words: 'क्या सौंपा', color: '#f2b705', opacity: 0.35, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
