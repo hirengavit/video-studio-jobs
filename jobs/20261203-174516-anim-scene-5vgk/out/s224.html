@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s224" data-in="cut" data-section="PART 9 · RETURN AND RECORDS" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="lost-list">
+    <rect id="list-card" x="140" y="250" width="980" height="600" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    
+    <text id="a1" x="196" y="316" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">eMO</text>
+    <text id="h1" x="198" y="369" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">ई-मनीऑर्डर</text>
+    <path id="line2" d="M180 400H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a2" x="196" y="466" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Insured article</text>
+    <text id="h2" x="198" y="519" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">बीमाकृत वस्तु</text>
+    <path id="line3" d="M180 550H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a3" x="196" y="616" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Registered letter mail article</text>
+    <text id="h3" x="198" y="669" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पंजीकृत पत्र डाक वस्तु</text>
+    <path id="line4" d="M180 700H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a4" x="196" y="766" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Parcel mail article</text>
+    <text id="h4" x="198" y="819" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पार्सल डाक वस्तु</text>
+    <g id="now">
+      <rect x="1200" y="250" width="580" height="80" rx="40" fill="#9e1b1b"/>
+      <text x="1490" y="305" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">तुरंत office लौटे</text>
+    </g>
+    <use id="po-building" href="piece:post-office-building" transform="translate(1328 420) scale(.9)"/>
+    <text id="report" x="1490" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster को report</text>
+    <rect x="140" y="870" width="1640" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text id="other1" x="180" y="946" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">कोई और article खोए</text>
+    <text id="other2" x="760" y="946" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">→ office लौटने पर report</text>
+  </g>
+  <g id="periods">
+    <rect id="period-card" x="140" y="180" width="1640" height="780" rx="26" fill="#fff"/>
+    <path d="M166 180H1754Q1780 180 1780 206V290H140V206Q140 180 166 180Z" fill="#9e1b1b"/>
+    <path d="M140 890H1780V934Q1780 960 1754 960H166Q140 960 140 934Z" fill="#f3ead6"/>
+    <path d="M140 440H1780M140 590H1780M140 740H1780M140 890H1780M1240 290V890" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <rect x="140" y="180" width="1640" height="780" rx="26" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <text x="180" y="255" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">Custody periods</text>
+    <text id="hdr-hi" x="1740" y="252" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#fbf7ee">चार अवधियाँ</text>
+    <text id="row-num1" x="198" y="381" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">1</text>
+    <text id="row-num2" x="198" y="531" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">2</text>
+    <text id="row-num3" x="198" y="681" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">3</text>
+    <text id="row-num4" x="198" y="831" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">4</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#lost-list'], [4.95, '#periods']],
+  on: [
+    [0, 'reveal', '#other1', {from:'left', dur:.45}],
+    [2.68, 'fade', '#other2', {dur:.28}],
+    [5.09, 'fade', '#hdr-hi', {dur:.30}],
+    [5.09, 'pop', '#row-num1,#row-num2,#row-num3,#row-num4', {stagger:.10, spring:'gentle'}]
+  ]
+}
+</script>
+</section>
