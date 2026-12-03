@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s097" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="locked">
+<ellipse cx="393" cy="906" rx="258" ry="8" fill="#ead9a8"/>
+<use id="house" href="piece:doorstep-house" transform="translate(120 300) scale(1.3)"/>
+<g id="lock"><use href="piece:padlock-door" transform="translate(308 605) scale(0.62)"/></g>
+<text id="locked-title" x="760" y="280" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">Locked house</text>
+<text id="locked-hi" x="760" y="350" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">बंद मकान</text>
+<g id="known"><rect x="760" y="410" width="1040" height="100" rx="24" fill="#2e7d4f"/>
+<text x="807" y="475" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#ffffff">बस इतना: उस बार delivery नहीं हुई</text></g>
+<text id="not-proved" x="760" y="610" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">इससे साबित नहीं होता:</text>
+<text id="moved-item" x="760" y="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="700" fill="#4b4f58">addressee चला गया</text>
+<path id="moved-strike" d="M758 680 L1193 680" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+</g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1}]],on:[
+ [.24,'pop','#lock',{from:.8,spring:'soft'}],
+ [.54,'type','#locked-title',{cps:28}],
+ [1.04,'fade','#locked-hi',{dur:.28}],
+ [3.46,'pop','#known',{from:.92,spring:'soft'}],
+ [8.18,'fade','#not-proved',{dur:.3}],
+ [10.66,'fade','#moved-item',{dur:.28}],
+ [11.58,'draw','#moved-strike',{dur:.25}]
+]}
+</script>
+</section>
