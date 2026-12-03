@@ -60,7 +60,17 @@
   [7.19,'fade','#base-value',{dur:.24}],
   [9.13,'pop','#fee-band',{from:.70,spring:'soft'}],
   [9.39,'pulse','#fee-value',{amount:.075}],
- ]
+ ],
+ update(t,section,$){
+  const p = S.clamp((t - .67) / .23, 0, 1);
+  const eased = p * p * (3 - 2 * p);
+  for(const phrase of $("#r3-hi")){
+   phrase.setAttribute("font-size", String(34 - 2 * eased));
+   phrase.setAttribute("x", String(688 - 28 * eased));
+  }
+  for(const heading of $("#r3-payment")) heading.setAttribute("x", String(688 + 24 * eased));
+  for(const extension of $("#no-payment")) extension.setAttribute("opacity", String(eased));
+ }
 }
 </script>
 </section>
