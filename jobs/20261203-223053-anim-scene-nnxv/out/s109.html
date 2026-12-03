@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s109" data-section="DELIVERY RULES · PART 5" data-series="RULES" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="id">
+      <text id="heading" x="120" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">पहचान</text>
+      <use id="identity-icon" href="piece:id-card-icon" transform="translate(156 210) scale(1.1)"/>
+      <rect x="640" y="300" width="1160" height="240" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="condition" x="680" y="380" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">delivery office का staff न जानता हो</text>
+      <text id="result" x="680" y="470" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">→ delivery करने वाला official पहचान माँग सकता है</text>
+    </g>
+    <g id="route1-card">
+      <rect x="120" y="580" width="820" height="400" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="badge1"><circle cx="180" cy="625" r="34" fill="#9e1b1b"/><text x="180" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">1</text></g>
+    </g>
+    <g id="route2-card">
+      <rect x="980" y="580" width="820" height="400" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="badge2"><circle cx="1040" cy="625" r="34" fill="#9e1b1b"/><text x="1040" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">2</text></g>
+    </g>
+    <use id="person" href="piece:person-icon" transform="translate(160 663) scale(0.9)"/>
+    <text id="route1-line1" x="320" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">Staff का जाना-पहचाना व्यक्ति</text>
+    <text id="route1-line2" x="320" y="840" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">उसे पहचाने</text>
+    <text id="route2-line1" x="1040" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">ऐसा सबूत दे,</text>
+    <text id="route2-line2" x="1040" y="840" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">जिससे Postmaster संतुष्ट हों</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'highlight', '#result', {words: 'पहचान माँग', color: '#fde9a6', dur: 0.01}],
+      [0.34, 'fade', '#route1-card'],
+      [0.34, 'fade', '#route2-card'],
+      [1.92, 'pop', '#person'],
+      [1.92, 'words', '#route1-line1'],
+      [4.40, 'words', '#route1-line2'],
+      [6.56, 'words', '#route2-line1'],
+      [7.76, 'words', '#route2-line2']
+    ]
+  }
+  </script>
+</section>
