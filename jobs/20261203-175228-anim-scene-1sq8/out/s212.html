@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s212" data-in="cut" data-section="PART 9 · RETURN AND RECORDS" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="custody">
+  <rect x="140" y="260" width="780" height="640" rx="27" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M141.5 287a25.5 25.5 0 0 1 25.5-25.5h726a25.5 25.5 0 0 1 25.5 25.5V409H141.5Z" fill="#f3ead6"/>
+  <text x="530" y="354" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">Postman के पास</text>
+  <use href="piece:postman-mail-bag-icon" transform="translate(350 440) scale(.9)"/>
+  <rect x="1000" y="260" width="780" height="640" rx="27" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M1001.5 287a25.5 25.5 0 0 1 25.5-25.5h726a25.5 25.5 0 0 1 25.5 25.5V409h-777Z" fill="#9e1b1b"/>
+  <text x="1390" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#ffffff">Post office deposit</text>
+  <text x="1390" y="381" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" fill="#f3ead6">डाकघर में जमा</text>
+  <use href="piece:post-office-building" transform="translate(1264 499) scale(.7)"/>
+  <text id="neq" x="960" y="619" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="750" fill="#2b2622" stroke="#fbf7ee" stroke-width="8" paint-order="stroke fill">≠</text>
+  <text id="custody-line" x="1390" y="820" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">office की हिरासत</text>
+  <text id="private" x="1390" y="880" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650" fill="#4b4f58">Postman का निजी कब्ज़ा</text>
+</g>
+<g id="steps">
+  <use href="piece:envelope-icon" transform="translate(230 486) scale(1.5)"/>
+  <path id="reason-box" d="M314 624H516Q525 624 525 633V683Q525 692 516 692H314Q305 692 305 683V633Q305 624 314 624Z" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+  <text id="reason" x="415" y="672" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">कारण</text>
+  <text id="h-en" x="800" y="250" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Undelivered article</text>
+  <text id="h-hi" x="800" y="310" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">लौटाते समय: 4 काम</text>
+  <g id="badge-1">
+    <path d="M896 380H1780" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="840" cy="450" r="34" fill="#9e1b1b"/>
+    <text x="840" y="463" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">1</text>
+  </g>
+  <g id="badge-2">
+    <path d="M896 520H1780" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="840" cy="590" r="34" fill="#9e1b1b"/>
+    <text x="840" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">2</text>
+  </g>
+  <g id="badge-3">
+    <path d="M896 660H1780" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="840" cy="730" r="34" fill="#9e1b1b"/>
+    <text x="840" y="743" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">3</text>
+  </g>
+  <g id="badge-4">
+    <path d="M896 800H1780" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="840" cy="870" r="34" fill="#9e1b1b"/>
+    <text x="840" y="883" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">4</text>
+  </g>
+  <text id="step1" x="910" y="466" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622"><tspan font-weight="850">Address</tspan> वाली तरफ़: छोटा, साफ़ कारण</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#custody'], [2.46, '#steps']],
+  on: [
+    [0, 'highlight', '#custody-line', {words: 'हिरासत', color: '#f2b705', opacity: .35, dur: .01}],
+    [.62, 'fade', '#private', {dur: .28}],
+    [1.68, 'strike', '#private', {color: '#4b4f58', width: 5, dur: .28}],
+    [2.46, 'words', '#h-en', {gap: .14, from: 'none'}],
+    [5.80, 'fade', '#h-hi', {dur: .25}],
+    [5.8, 'pop', '#badge-1', {spring: 'soft'}],
+    [5.92, 'pop', '#badge-2', {spring: 'soft'}],
+    [6.04, 'pop', '#badge-3', {spring: 'soft'}],
+    [6.16, 'pop', '#badge-4', {spring: 'soft'}],
+    [7.96, 'words', '#step1', {gap: .09, from: 'none'}],
+    [11.08, 'draw', '#reason-box', {dur: .4}],
+    [11.18, 'fade', '#reason', {dur: .24}]
+  ]
+}
+</script>
+</section>
