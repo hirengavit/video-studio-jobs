@@ -12,8 +12,8 @@
     <text x="1600" y="263" text-anchor="middle" fill="#fde9a6" font-family="Inter, sans-serif" font-size="40" font-weight="800">5</text>
 <rect data-row-surface="1" id="active-1" x="180" y="343" width="1560" height="115" rx="16" fill="#fbf7ee"/><circle class="badge" cx="248" cy="401" r="28" fill="#f3ead6"/><text class="badge" x="248" y="411" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">1</text>
     <rect id="active2" data-row-surface="1" x="180" y="471" width="1560" height="115" rx="16" fill="#f8f2e5"/><circle class="badge" cx="248" cy="529" r="28" fill="#f3ead6"/><text class="badge" x="248" y="539" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">2</text>
-    <rect data-row-surface="1" x="180" y="599" width="1560" height="115" rx="16" fill="none" stroke="#ddceae" stroke-width="2.5" stroke-dasharray="8 7"/><rect id="active3" data-row-surface="1" x="180" y="599" width="1560" height="115" rx="16" fill="#fbf7ee"/><circle class="badge" cx="248" cy="657" r="28" fill="#f3ead6"/><text class="badge" x="248" y="667" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">3</text>
-    <rect data-row-surface="1" x="180" y="727" width="1560" height="115" rx="16" fill="none" stroke="#ddceae" stroke-width="2.5" stroke-dasharray="8 7"/><rect id="active4" data-row-surface="1" x="180" y="727" width="1560" height="115" rx="16" fill="#f8f2e5"/><circle class="badge" cx="248" cy="785" r="28" fill="#f3ead6"/><text class="badge" x="248" y="795" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">4</text>
+    <rect id="waiting3" data-row-surface="1" x="180" y="599" width="1560" height="115" rx="16" fill="none" stroke="#ddceae" stroke-width="2.5" stroke-dasharray="8 7"/><rect id="active3" data-row-surface="1" x="180" y="599" width="1560" height="115" rx="16" fill="#fbf7ee"/><circle class="badge" cx="248" cy="657" r="28" fill="#f3ead6"/><text class="badge" x="248" y="667" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">3</text>
+    <rect id="waiting4" data-row-surface="1" x="180" y="727" width="1560" height="115" rx="16" fill="none" stroke="#ddceae" stroke-width="2.5" stroke-dasharray="8 7"/><rect id="active4" data-row-surface="1" x="180" y="727" width="1560" height="115" rx="16" fill="#f8f2e5"/><circle class="badge" cx="248" cy="785" r="28" fill="#f3ead6"/><text class="badge" x="248" y="795" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">4</text>
     <rect data-row-surface="1" x="180" y="855" width="1560" height="115" rx="16" fill="none" stroke="#ddceae" stroke-width="2.5" stroke-dasharray="8 7"/><circle class="badge" cx="248" cy="913" r="28" fill="#f3ead6"/><text class="badge" x="248" y="923" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30" font-weight="750">5</text>
   </g>
   <g id="k1">
@@ -32,8 +32,8 @@
   <text id="k2-without" x="800" y="517" fill="#2b2622" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="680">24 तक: बिना second commission</text>
   <text id="k2-with" x="800" y="558.6" fill="#2b2622" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="680">36 तक: second commission सहित</text>
   <g id="k2-pill">
-    <rect x="1420" y="497" width="220" height="65" rx="32.5" fill="#fde9a6"/>
-    <text x="1530" y="540" text-anchor="middle" fill="#8a5d00" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="790">फिर forfeited</text>
+    <rect x="1388" y="497" width="252" height="65" rx="32.5" fill="#fde9a6"/>
+    <text x="1514" y="540" text-anchor="middle" fill="#8a5d00" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="790">फिर forfeited</text>
   </g>
   <path id="k2-tick" d="M1677 529L1692 545L1723 512" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
 
@@ -52,12 +52,14 @@
 <script type="text/scene">
 ({
   on:[
+    [0,'out','#waiting3',{dur:0.20,scale:1}],
     [0,'fade','#active3',{dur:0.20}],
     [0,'fade','#k3-en',{dur:0.20}],
     [0.08,'fade','#k3-hi',{dur:0.24}],
     [2.58,'fade','#k3-pill',{dur:0.22}],
     [4.42,'fade','#k3-office',{dur:0.26}],
     [7.46,'draw','#k3-tick',{dur:0.27}],
+    [8.36,'out','#waiting4',{dur:0.22,scale:1}],
     [8.36,'fade','#active4',{dur:0.22}],
     [8.36,'fade','#k4-en',{dur:0.22}],
     [8.47,'fade','#k4-hi',{dur:0.25}],
