@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s144" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="emo">
+      <g id="term"><use href="piece:stamp-term-card" transform="translate(140 190) scale(0.5)"/><use href="piece:rupee-notes-bundle" transform="translate(202 272) scale(0.4)"/><text x="380" y="285" fill="#ffffff" font-family="Inter, sans-serif" font-size="72" font-weight="700">eMO</text><text x="380" y="345" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">इलेक्ट्रॉनिक मनीऑर्डर</text></g>
+      <text id="accounts" x="900" y="310" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="60">का हिसाब</text>
+      <g id="chipA"><rect x="140" y="440" width="900" height="180" rx="18" fill="#f3ead6"/><text x="180" y="525" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">Payment के लिए मिले सारे eMOs</text><text id="paid" x="180" y="585" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">paid</text><text id="unpaid" x="305" y="585" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">या unpaid</text></g>
+      <g id="chipB"><rect x="140" y="680" width="900" height="140" rx="18" fill="#f3ead6"/><text x="180" y="766" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="700">+</text><text x="245" y="740" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">acknowledgements</text><text x="245" y="795" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">पावतियाँ</text></g>
+      <path id="arrow" d="M 1065 590 L 1155 590 M 1132 570 L 1155 590 L 1132 610" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="assistant"><rect x="1180" y="470" width="620" height="230" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1490" y="565" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="700">eMO Assistant</text><text x="1490" y="630" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">eMO सहायक</text></g>
+      <g id="pill"><rect x="1180" y="760" width="620" height="90" rx="18" fill="#fde9a6"/><text id="deadline" x="1490" y="820" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">office बंद होने से पहले</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'fade', '#paid'],
+      [0.88, 'fade', '#unpaid'],
+      [1.88, 'slide', '#chipB', {from: 'left', dist: 100}],
+      [3.44, 'draw', '#arrow', {dur: 0.6}],
+      [3.44, 'pop', '#assistant'],
+      [6.94, 'fade', '#pill'],
+      [7.68, 'highlight', '#deadline', {words: 'बंद', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
