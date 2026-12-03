@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s031" data-in="cut" data-section="DELIVERY RULES · PART 2" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="q" fill="#2b2622" font-weight="700" font-size="60">
+      <text x="120" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">लौटे</text>
+      <text id="q2" x="230" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">article</text>
+      <text id="q3" x="430" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">के साथ</text>
+      <text id="q4" x="614" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">POD?</text>
+    </g>
+    <use id="env" href="piece:domestic-envelope" transform="translate(120 520) scale(1.1)"/>
+    <g id="pod-arrival">
+      <g id="pod" transform="translate(640 265) rotate(4 260 170) scale(1.0)">
+        <use href="piece:pod-card"/>
+        <text x="35" y="53" fill="#ffffff" font-family="Inter, sans-serif" font-size="44" font-weight="700">POD</text>
+        <text x="35" y="130" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Proof of delivery</text>
+        <rect x="30" y="151" width="290" height="52" fill="#ffffff"/>
+        <text id="translation" x="35" y="192" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">वितरण का प्रमाण</text>
+      </g>
+      <path id="clip" d="M700 585 l20 -38 c9 -17 32 -5 23 12 l-25 47 c-12 22 -44 5 -32 -17 l23 -43" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.45, 'fade', '#q2', {dur: 0.15}],
+      [0.90, 'fade', '#q3', {dur: 0.15}],
+      [1.35, 'fade', '#q4', {dur: 0.15}],
+      [1.92, 'slide', '#pod-arrival', {from: 'up', dist: 120, spring: 'soft'}],
+      [1.92, 'draw', '#clip', {dur: 0.5}],
+      [2.40, 'fade', '#translation', {dur: 0.3}],
+      [3.42, 'pulse', '#q', {amount: 0.04}]
+    ]
+  }
+  </script>
+</section>
