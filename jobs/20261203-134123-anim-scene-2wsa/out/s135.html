@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s135" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="230" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">Postage का हिसाब</text>
+    <use id="envelope" href="piece:envelope-icon" transform="translate(140 320) scale(1.4)"/>
+    <use id="due-mark" href="piece:postage-due-mark" transform="translate(300 360) scale(0.35)"/>
+    <text id="letter-label" x="140" y="610" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">बिना चुकाए postage वाली letter mail</text>
+    <path id="arrow-one" d="M490 440 H592 M576 425 L592 440 L576 455" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="due-chip"><rect x="620" y="400" width="320" height="80" rx="20" fill="#fde9a6"/><text x="780" y="454" text-anchor="middle" fill="#8a5d00" font-family="Inter, sans-serif" font-size="48" font-weight="700">due postage</text></g>
+    <path id="arrow-two" d="M966 440 H1140 M1124 425 L1140 440 L1124 455" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="register" href="piece:form-register" transform="translate(1180 300) scale(0.7)"/>
+    <path id="writing" d="M1398 415 q10 -8 20 0 t20 0 t20 0 M1398 429 q9 -6 18 0 t18 0" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    <g id="register-label" text-anchor="middle"><text x="1376" y="620" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Postage account</text><text x="1376" y="670" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">Postmaster लिखता है</text></g>
+    <text id="assistant-label" x="140" y="770" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">Delivery Assistant:</text>
+    <g id="charged"><rect x="140" y="820" width="460" height="150" rx="18" fill="#f3ead6"/><text x="370" y="878" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44"><tspan x="370">Postman के नाम</tspan><tspan x="370" dy="57">postage</tspan></text></g>
+    <g id="deduction"><text x="640" y="910" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56">−</text><rect x="680" y="820" width="280" height="150" rx="18" fill="#f3ead6"/><text x="820" y="907" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44">due postage</text></g>
+    <g id="balance"><text x="1000" y="910" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56">=</text><rect x="1040" y="820" width="260" height="150" rx="18" fill="#f3ead6"/><text x="1170" y="907" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">बाकी रकम</text></g>
+    <g id="cash"><path d="M1308 895 H1342 M1328 882 L1342 895 L1328 908" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><use href="piece:rupee-notes-bundle" transform="translate(1350 846) scale(0.6)"/></g>
+    <g id="cash-pill"><rect x="1340" y="730" width="200" height="70" rx="20" fill="#fde9a6"/><text x="1440" y="777" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">तुरंत नकद</text></g>
+    <g id="treasurer"><rect x="1540" y="820" width="260" height="150" rx="18" fill="#f3ead6"/><text x="1670" y="880" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Treasurer</text><text x="1670" y="933" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">खजांची</text></g>
+  </svg>
+  <script type="text/scene">
+  { on: [
+    [0.44, 'fade', '#assistant-label'],
+    [3.46, 'pop', '#charged'],
+    [5.04, 'pop', '#deduction'],
+    [6.52, 'pop', '#balance'],
+    [7.66, 'slide', '#cash', {from: 'left', dist: 100}],
+    [8.24, 'pop', '#cash-pill'],
+    [8.84, 'pop', '#treasurer']
+  ] }
+  </script>
+</section>
