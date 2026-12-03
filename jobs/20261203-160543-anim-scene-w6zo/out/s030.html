@@ -8,29 +8,38 @@
       <circle cx="530" cy="421" r="62" fill="#ffffff" stroke="#4b4f58" stroke-width="4"/>
       <path d="M505 396 L555 446 M555 396 L505 446" fill="none" stroke="#4b4f58" stroke-width="13" stroke-linecap="round"/>
     </g>
-    <text id="other-title" x="530" y="640" font-size="44" font-weight="700" text-anchor="middle" lang="hi">दूसरे Postman की</text>
-    <text id="other-sub" x="530" y="700" font-size="44" font-weight="700" text-anchor="middle" lang="hi">beat का article</text>
-    <text id="other-stop" x="530" y="800" font-size="48" font-weight="750" fill="#4b4f58" text-anchor="middle" lang="hi">नहीं लेता</text>
+    <text id="other-title" x="530" y="640" font-size="44" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">दूसरे Postman की</text>
+    <text id="other-sub" x="530" y="700" font-size="44" font-weight="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">beat का article</text>
+    <text id="other-stop" x="530" y="800" font-size="48" font-weight="750" fill="#4b4f58" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">नहीं लेता</text>
   </g>
   <g id="deposit-card">
-    <rect x="1000" y="220" width="780" height="680" rx="28" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
-    <text x="1390" y="300" font-size="56" font-weight="750" fill="#9e1b1b" text-anchor="middle" lang="hi">छूट · सिर्फ एक</text>
+    <rect id="deposit-paper" x="1000" y="220" width="780" height="680" rx="28" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    <text x="1390" y="300" font-size="56" font-weight="750" fill="#9e1b1b" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">छूट · सिर्फ एक</text>
     <g id="deposit-envelope">
       <use href="piece:envelope-icon" transform="translate(1060 360) scale(1.05)"/>
       <text x="1360" y="430" font-size="56" font-weight="750">deposit</text>
-      <text x="1360" y="481" font-size="40" font-weight="650" fill="#6f6a63" lang="hi">जमा</text>
+      <text x="1360" y="481" font-size="40" font-weight="650" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">जमा</text>
     </g>
-    <text id="enquiry-1" x="1390" y="620" font-size="44" font-weight="650" text-anchor="middle" lang="hi">पूछताछ के लिए</text>
-    <text id="enquiry-2" x="1390" y="680" font-size="44" font-weight="650" text-anchor="middle" lang="hi">खास तौर पर दिया गया</text>
+    <text id="enquiry-1" x="1390" y="620" font-size="44" font-weight="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">पूछताछ के लिए</text>
+    <text id="enquiry-2" x="1390" y="680" font-size="44" font-weight="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">खास तौर पर दिया गया</text>
     <g id="can-take">
       <rect x="1210" y="740" width="360" height="80" rx="40" fill="#2e7d4f"/>
-      <text x="1390" y="794" font-size="44" font-weight="750" fill="#ffffff" text-anchor="middle" lang="hi">ले सकता है</text>
+      <text x="1390" y="794" font-size="44" font-weight="750" fill="#ffffff" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" lang="hi">ले सकता है</text>
     </g>
   </g>
 </g>
 </svg>
 <script type="text/scene">
 {
+  update(t, section, $) {
+    const ramp = (at, dur) => {
+      const q = Math.max(0, Math.min(1, (t - at) / dur));
+      return q * q * (3 - 2 * q);
+    };
+    const h = 122 + 212 * ramp(4.92, 0.32) + 124 * ramp(6.46, 0.28)
+      + 64 * ramp(7.78, 0.28) + 158 * ramp(9.35, 0.28);
+    for (const paper of $('#deposit-paper')) paper.setAttribute('height', h);
+  },
   on: [
     [0, 'words', '#other-title', {gap: 0.43, dist: 9}],
     [1.34, 'words', '#other-sub', {gap: 0.30, dist: 9}],
