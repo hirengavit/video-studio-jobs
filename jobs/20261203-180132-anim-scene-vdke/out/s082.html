@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s082" data-in="cut" data-section="DELIVERY RULES · PART 4" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="due-mark" href="piece:postage-due-mark" transform="translate(200 250) scale(1.5)"/>
+    <g id="amount-label">
+      <text x="300" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">रकम</text>
+      <path d="M385 380 L400 451" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="chip1">
+      <rect x="1000" y="260" width="780" height="140" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1040" y="320" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text>
+      <text id="hi1" x="1040" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">पोस्टमास्टर</text>
+    </g>
+    <g id="chip2">
+      <rect x="1000" y="440" width="780" height="140" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1040" y="500" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Officer in charge</text>
+      <text id="hi2" x="1040" y="555" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">प्रभारी अधिकारी</text>
+    </g>
+    <g id="chip3">
+      <rect x="1000" y="620" width="780" height="140" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1040" y="680" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Authorised official</text>
+      <text id="hi3" x="1040" y="735" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">प्राधिकृत अधिकारी</text>
+    </g>
+    <path id="bracket" d="M976 330 H945 V690 H976 M945 600 H720" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="initials" x="770" y="565" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">initials</text>
+    <g id="caption">
+      <rect x="200" y="880" width="1580" height="90" rx="14" fill="#f3ead6"/>
+      <text x="990" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">initials से रकम पक्की</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'draw', '#due-mark', {dur: 0.6}],
+      [0.62, 'highlight', '#amount-box'],
+      [0.62, 'fade', '#amount-label'],
+      [1.92, 'slide', '#chip1', {from: 'right', dist: 100}],
+      [2.42, 'fade', '#hi1'],
+      [2.82, 'slide', '#chip2', {from: 'right', dist: 100}],
+      [3.32, 'fade', '#hi2'],
+      [5.18, 'slide', '#chip3', {from: 'right', dist: 100}],
+      [5.68, 'fade', '#hi3'],
+      [7.02, 'draw', '#bracket', {dur: 0.5}],
+      [7.02, 'highlight', '#initials-line'],
+      [7.02, 'fade', '#initials'],
+      [7.88, 'fade', '#caption']
+    ]
+  }
+  </script>
+</section>
