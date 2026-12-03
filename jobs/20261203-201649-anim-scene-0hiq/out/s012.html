@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s012" data-in="cut" data-section="PART 1 · DELIVERY AND BEAT" data-series="RULES">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="door">
+    <g id="house"><use href="piece:doorstep-house" transform="translate(300 260) scale(1.4)"/></g>
+    <g id="envelope"><use href="piece:envelope-icon" transform="translate(1150 260) scale(0.9)"/></g>
+    <g id="guest"><use href="piece:guest-figure-icon" transform="translate(374 438) scale(1.1)"/></g>
+    <text id="claim" x="1000" y="719" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">हर article ले सकता है</text>
+    <g id="deny" fill="none" stroke="#4b4f58" stroke-linecap="round">
+      <circle id="deny-ring" cx="1720" cy="700" r="56" stroke-width="5"/>
+      <path id="deny-x" d="M1698 678L1742 722 M1742 678L1698 722" stroke-width="8"/>
+    </g>
+    <text id="guest-label" x="594" y="980" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650" fill="#6f6a63">मेहमान</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [2.98,'words','#claim',{gap:0.055,dist:9,spring:'fast'}],
+    [3.46,'strike','#claim',{color:'#4b4f58',width:6,dim:0.79}],
+    [3.46,'draw','#deny-ring',{dur:0.34}],
+    [3.46,'draw','#deny-x',{dur:0.34}],
+    [5.72,'fade','#guest-label',{dur:0.30}],
+    [8.06,'pulse','#guest',{amount:0.09}],
+    [10.76,'pulse','#envelope',{amount:0.10}],
+    [12.22,'pulse','#deny',{amount:0.10}]
+  ]
+}
+</script>
+</section>
