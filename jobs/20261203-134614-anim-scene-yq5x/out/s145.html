@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s145" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="lines" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round">
+      <path id="line-a" d="M456 586 L864 354"/>
+      <path id="line-b" d="M1056 354 L1464 586"/>
+      <path id="line-c" d="M470 640 L1450 640"/>
+    </g>
+    <g id="postman">
+      <circle cx="360" cy="640" r="110" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:postman-bag-icon" transform="translate(300 580) scale(0.4)"/>
+      <text x="360" y="802" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Postman</text>
+    </g>
+    <g id="treasurer">
+      <circle cx="960" cy="300" r="110" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:treasury-bank-icon" transform="translate(908 252) scale(0.4)"/>
+      <text x="960" y="462" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Treasurer</text>
+      <text x="960" y="510" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">खजांची</text>
+    </g>
+    <g id="assistant">
+      <circle cx="1560" cy="640" r="110" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:envelope-icon" transform="translate(1500 600) scale(0.5)"/>
+      <text x="1560" y="802" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">eMO Assistant</text>
+    </g>
+    <g id="cash">
+      <rect x="560" y="790" width="430" height="100" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:rupee-notes-bundle" transform="translate(585 808) scale(0.4)"/>
+      <text x="820" y="855" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="44" fill="#2b2622">न बँटा पैसा</text>
+    </g>
+    <g id="match">
+      <rect x="784" y="598" width="352" height="84" rx="20" fill="#fbf7ee"/>
+      <text x="960" y="660" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="52" fill="#9e1b1b">हिसाब मिलान</text>
+    </g>
+    <g id="closing">
+      <rect x="650" y="875" width="620" height="90" rx="45" fill="#fde9a6"/>
+      <text x="960" y="935" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">office बंद होने से पहले</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.26, 'pop', '#cash'],
+      [1.62, 'pop', '#treasurer'],
+      [1.62, 'move', '#cash', {by: [800, -510]}],
+      [2.50, 'pulse', '#postman'],
+      [3.74, 'pulse', '#treasurer'],
+      [5.14, 'pop', '#assistant'],
+      [6.76, 'draw', '#line-a', {dur: 0.7}],
+      [6.96, 'draw', '#line-b', {dur: 0.7}],
+      [7.16, 'draw', '#line-c', {dur: 0.7}],
+      [7.98, 'fade', '#closing'],
+      [9.58, 'pop', '#match']
+    ]
+  }
+  </script>
+</section>
