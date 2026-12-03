@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="OVERVIEW" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="first">
+      <text x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="56" fill="#9e1b1b">Postman की पहली ज़िम्मेदारी</text>
+      <rect id="left-card" x="160" y="300" width="740" height="580" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect id="right-card" x="1020" y="300" width="740" height="580" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <use id="envelope" href="piece:envelope-icon" transform="translate(265 405) scale(1.2)"/>
+      <use id="parcel" href="piece:parcel-icon" transform="translate(515 335) scale(0.85)"/>
+      <g id="left-lines" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" text-anchor="middle">
+        <text x="530" y="700">सौंपे गए articles</text>
+        <text x="530" y="770">की सही delivery</text>
+      </g>
+      <use id="notes" href="piece:rupee-notes-bundle" transform="translate(1208 395) scale(1.4)"/>
+      <text id="right-line" x="1390" y="735" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">eMOs का सही payment</text>
+    </g>
+    <g id="hp">
+      <rect x="120" y="170" width="900" height="360" rx="18" fill="#9e1b1b"/>
+      <rect x="137" y="187" width="866" height="326" rx="10" fill="none" stroke="#fff" stroke-width="10" stroke-dasharray="2 16" stroke-linecap="round"/>
+      <rect x="158" y="208" width="824" height="284" rx="5" fill="none" stroke="#b8403a" stroke-width="4"/>
+      <text x="570" y="337" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#fff">Head Postman</text>
+      <text x="570" y="423" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="52" fill="#fde9a6">प्रधान डाकिया</text>
+      <text id="offices" x="1100" y="345" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#2b2622">बड़े offices में</text>
+      <g id="chip-cash">
+        <rect x="160" y="640" width="480" height="280" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+        <use href="piece:rupee-notes-bundle" transform="translate(322 670) scale(0.6)"/>
+        <text x="400" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="56" fill="#2b2622">Cash</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#first'], [5.74, '#hp']],
+    on: [
+      [0.9, 'fade', '#left-card', {dur: 0.2}],
+      [1.08, 'pop', '#envelope'],
+      [1.23, 'pop', '#parcel'],
+      [1.98, 'fade', '#left-lines'],
+      [3.62, 'fade', '#right-card', {dur: 0.2}],
+      [3.82, 'pop', '#notes'],
+      [4.58, 'fade', '#right-line'],
+      [6.62, 'fade', '#offices'],
+      [8.02, 'pop', '#chip-cash']
+    ]
+  }
+  </script>
+</section>
