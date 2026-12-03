@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s146" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:post-office-icon" transform="translate(172 190) scale(0.7)"/>
+    <text x="284" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Sub Office</text>
+    <text x="284" y="510" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">उप डाकघर</text>
+    <g id="notes"><use href="piece:rupee-notes-bundle" transform="translate(595 250) scale(0.8)"/></g>
+    <text id="cash-label" x="699" y="445" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700" fill="#2b2622">unpaid eMOs का cash</text>
+    <path id="arrow" d="M850 330 H1115 M1080 300 L1115 330 L1080 360" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="assistant-card">
+      <rect x="1180" y="230" width="620" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1490" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">eMO Assistant</text>
+      <text x="1490" y="375" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">eMO सहायक</text>
+    </g>
+    <g id="exception">
+      <rect x="140" y="570" width="1660" height="420" rx="24" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+      <rect x="180" y="592" width="170" height="62" rx="31" fill="#9e1b1b"/>
+      <text x="265" y="637" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="40" font-weight="700" fill="#fff">अपवाद</text>
+    </g>
+    <text id="some-emos" x="390" y="638" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">इनके नाम कुछ eMOs:</text>
+    <g id="officers">
+      <rect x="180" y="680" width="520" height="130" rx="16" fill="#f3ead6"/>
+      <text x="440" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Government officers</text>
+      <text x="440" y="783" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">सरकारी अधिकारी</text>
+    </g>
+    <g id="district">
+      <rect x="740" y="680" width="520" height="130" rx="16" fill="#f3ead6"/>
+      <text x="1000" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">District Local Boards</text>
+      <text x="1000" y="783" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">ज़िला स्थानीय बोर्ड</text>
+    </g>
+    <g id="municipal">
+      <rect x="1300" y="680" width="460" height="130" rx="16" fill="#f3ead6"/>
+      <text x="1530" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Municipal Boards</text>
+      <text x="1530" y="783" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">नगरपालिका बोर्ड</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.42, 'pop', '#notes'],
+      [1.42, 'fade', '#cash-label'],
+      [3.64, 'draw', '#arrow', {dur: 0.7}],
+      [3.64, 'pop', '#assistant-card'],
+      [7.07, 'pop', '#exception'],
+      [8.53, 'slide', '#officers', {from: 'down', dist: 60}],
+      [10.79, 'slide', '#district', {from: 'down', dist: 60}],
+      [12.55, 'slide', '#municipal', {from: 'down', dist: 60}],
+      [14.09, 'fade', '#some-emos']
+    ]
+  }
+  </script>
+</section>
