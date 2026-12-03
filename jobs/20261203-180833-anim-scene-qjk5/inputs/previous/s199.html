@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s199" data-in="cut" data-section="PART 8 · FIRMS AND OFFICERS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rlo">
+      <use href="piece:envelope-icon" transform="translate(140 300) scale(1.1)"/>
+      <text id="no-sender" x="140" y="620" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">sender details नहीं</text>
+      <path id="rlo-arrow" d="M560 396 C595 390 637 390 675 396 M657 379 L678 396 L655 410" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="rlo-building" transform="translate(700 250)">
+        <use href="piece:post-office-building" transform="scale(.75)"/>
+        <text x="135" y="69" fill="#9e1b1b" font-family="Inter, sans-serif" text-anchor="middle" font-size="34" font-weight="800">RLO</text>
+      </g>
+      <g id="rlo-term">
+        <text x="700" y="600" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="800">RLO</text>
+        <text x="700" y="650" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">Returned Letter Office</text>
+      </g>
+      <g id="rlo-photo">
+        <g transform="rotate(1.5 1480 470)">
+          <rect x="1180" y="240" width="600" height="460" rx="4" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+          <image href="photo:dead-letter-office-racks" x="1192" y="252" width="576" height="436" preserveAspectRatio="xMidYMid slice"/>
+        </g>
+        <text x="1184" y="740" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">RLO racks</text>
+        <text x="1184" y="781" fill="#6f6a63" font-family="Inter, sans-serif" font-size="27">Historic U.S. photo · Library of Congress</text>
+      </g>
+      <text id="undeliverable" x="140" y="780" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">न बँट सकने वाली डाक संभालता है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.46, 'fade', '#no-sender', {dur: 0.28}],
+      [1.72, 'draw', '#rlo-arrow', {dur: 0.40}],
+      [1.72, 'pop', '#rlo-building', {spring: 'fast', from: 0.78}],
+      [2.18, 'fade', '#rlo-term', {dur: 0.32}],
+      [4.18, 'slide', '#rlo-photo', {from: 'right', dist: 100, spring: 'fast'}],
+      [7.0, 'fade', '#undeliverable', {dur: 0.34}]
+    ]
+  }
+  </script>
+</section>
