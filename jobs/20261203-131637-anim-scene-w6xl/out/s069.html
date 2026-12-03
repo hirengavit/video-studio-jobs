@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s069" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="refused-shot">
+      <g fill="#2b2622" font-size="52">
+        <text id="line1" x="140" y="310" font-family="'Noto Sans Devanagari', Inter, sans-serif">Addressee article न लेना चाहे</text>
+        <text id="line2" x="140" y="430" font-family="'Noto Sans Devanagari', Inter, sans-serif">तो रकम देने को बाध्य नहीं</text>
+        <text id="line3" x="140" y="570" font-family="'Noto Sans Devanagari', Inter, sans-serif">Postman cover पर आड़ा लिखता है:</text>
+      </g>
+      <path d="M 493 445 Q 618 455 737 445" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+      <use href="piece:envelope-icon" transform="translate(1000 260) scale(3)"/>
+      <text id="refused" x="1360" y="525" text-anchor="middle" transform="rotate(-20 1360 525)" font-family="Caveat, cursive" font-size="142" font-weight="700" fill="#2b2622">Refused</text>
+      <g id="label" text-anchor="middle">
+        <text x="1360" y="830" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Refused</text>
+        <text x="1360" y="890" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">अस्वीकृत</text>
+      </g>
+      <rect id="band" x="140" y="660" width="800" height="110" rx="12" fill="#fde9a6"/>
+      <text id="take" x="160" y="733" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">जो article ले ले →</text>
+      <text id="pay" x="525" y="733" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">लिखी रकम देनी होगी</text>
+    </g>
+    <g id="receipt-shot">
+      <text id="heading" x="160" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">अब receipt</text>
+      <g id="term-card">
+        <use href="piece:stamp-term-card" transform="translate(140 280) scale(0.52)"/>
+        <use href="piece:envelope-icon" transform="translate(205 364) scale(0.45)"/>
+        <text x="378" y="390" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Accountable item</text>
+        <text id="meaning" x="378" y="454" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#fde9a6">जिसका हिसाब रखा जाता है</text>
+      </g>
+      <use id="slip" href="piece:receipt-slip" transform="translate(1100 280) scale(1.3)"/>
+      <g id="receipt-label" fill="#2b2622" font-family="Inter, sans-serif" font-size="52">
+        <text x="1480" y="470">booking</text>
+        <text x="1480" y="540">receipt</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#refused-shot'], [4.57, '#receipt-shot']],
+    on: [
+      [0.46, 'pop', '#band'],
+      [0.46, 'words', '#take', {gap: 0.12}],
+      [2.64, 'words', '#pay', {gap: 0.12}],
+      [4.57, 'fade', '#heading', {dur: 0.4}],
+      [5.65, 'stamp', '#term-card', {from: 1.15, rot: -2}],
+      [6.10, 'fade', '#meaning', {dur: 0.4}],
+      [7.05, 'slide', '#slip', {from: 'right', dist: 240}],
+      [7.33, 'fade', '#receipt-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
