@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s064" data-in="cut" data-section="PART 3 · CURRENCY AND REPAYMENT" data-series="POSTAL PRODUCTS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g font-family="Inter, 'Noto Sans Devanagari', sans-serif">
+  <rect x="120" y="182" width="1680" height="219" rx="25" fill="#9e1b1b"/>
+  <text x="182" y="262" fill="#fde9a6" font-size="49" font-weight="780">EXAM TRAP</text>
+  <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" x="510" y="262" fill="#fde9a6" font-size="44" font-weight="650">· परीक्षा का जाल</text>
+  <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" id="rule" x="182" y="349" fill="#fff" font-size="52" font-weight="650">‘please pay cash’ सिर्फ खरीदार की repayment के लिए</text>
+  <g id="buyer">
+   <rect x="140" y="450" width="760" height="486" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" x="204" y="570" fill="#9e1b1b" font-size="61" font-weight="720">खरीदार</text>
+   <text x="204" y="686" fill="#2b2622" font-size="63" font-weight="765">Repayment</text>
+   <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" x="204" y="755" fill="#6f6a63" font-size="44" font-weight="570">रकम की वापसी</text>
+   <g id="good">
+    <circle cx="768" cy="756" r="60" fill="#e9f3ed"/>
+    <path id="tick" d="M738 756 l21 21 39 -48" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <g id="payee">
+   <rect x="1020" y="450" width="760" height="486" rx="27" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+   <text x="1084" y="570" fill="#9e1b1b" font-size="64" font-weight="770">Payee</text>
+   <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" x="1084" y="628" fill="#6f6a63" font-size="41" font-weight="560">प्राप्तकर्ता</text>
+   <g id="claim">
+    <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" id="claim-first" x="1084" y="732" fill="#2b2622" font-size="43" font-weight="620">यही शब्द लिखकर crossed IPO का</text>
+    <text id="claim-second" x="1084" y="800" fill="#2b2622" font-size="47" font-weight="735">cash payment</text>
+   </g>
+   <g id="wrong">
+    <circle cx="1650" cy="815" r="42" fill="#eef0f1"/>
+    <path d="M1633 798L1667 832M1667 798L1633 832" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+   </g>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+({
+on: [
+ [0.24,"fade","#rule",{dur:0.25}],
+ [0.52,"pop","#buyer",{from:0.96}],
+ [2.30,"fade","#good",{dur:0.14}],
+ [2.30,"draw","#tick",{dur:0.35}],
+ [3.30,"pop","#payee",{from:0.96}],
+ [3.94,"fade","#claim",{dur:0.32}],
+ [7.66,"strike","#claim-first",{color:"#4b4f58",width:4,dur:0.29,dim:0.78}],
+ [7.66,"strike","#claim-second",{color:"#4b4f58",width:5,dur:0.29,dim:0.78}],
+ [7.66,"fade","#wrong",{dur:0.25}]
+]
+})
+</script>
+</section>
