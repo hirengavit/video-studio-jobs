@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s091" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="beat">
+  <use id="beat-map" href="piece:beat-route-map" transform="translate(260 230)"/>
+  <use id="beat-bag" href="piece:postman-mail-bag-icon" transform="translate(45 545) scale(.7)"/>
+  <g id="beat-extension">
+    <path d="M1564 486H1814" fill="none" stroke="#fbf7ee" stroke-width="14"/>
+    <path d="M1564 486H1814" fill="none" stroke="#4b4f58" stroke-width="8" stroke-dasharray="17 15" stroke-linecap="round"/>
+  </g>
+  <path id="beat-cross" d="M1797 462l46 48m0-48-46 48" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+  <text id="beat-caption" x="960" y="900" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#2b2622">अपनी मर्ज़ी से beat नहीं बढ़ाता</text>
+</g>
+<g id="pass">
+  <use id="bag-a" href="piece:postman-mail-bag-icon" transform="translate(175 309) scale(.9)"/>
+  <use id="bag-b" href="piece:postman-mail-bag-icon" transform="translate(1385 309) scale(.9)"/>
+  <text id="bag-a-label" x="355" y="695" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#2b2622">Postman</text>
+  <text id="bag-b-label" x="1565" y="695" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#2b2622">दूसरा Postman</text>
+  <use id="article-envelope" href="piece:envelope-icon" transform="translate(840 385)"/>
+  <g id="pass-arrow" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M520 600H1384" stroke-dasharray="18 16"/>
+    <path d="M1357 574l29 26-29 26"/>
+  </g>
+  <g id="pass-cross">
+    <circle cx="960" cy="600" r="47" fill="#fbf7ee"/>
+    <path d="M938 578l44 44m0-44-44 44" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+  </g>
+  <text id="pass-caption" x="960" y="760" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#4b4f58">चुपचाप नहीं थमाता</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  shots:[[0,'#beat'],[4.16,'#pass']],
+  on:[
+    [2.42,'color','#stop-8',{to:'#f2b705',dur:.16}],
+    [2.66,'reveal','#beat-extension',{from:'left',dur:.40}],
+    [2.66,'pop','#beat-cross',{from:.74,spring:'soft'}],
+    [3.08,'fade','#beat-caption',{dur:.24}],
+    [4.48,'pop','#article-envelope',{from:.72,spring:'soft'}],
+    [5.44,'reveal','#pass-arrow',{from:'left',dur:.63}],
+    [7.60,'pop','#pass-cross',{from:.76,spring:'soft'}],
+    [7.60,'fade','#pass-caption',{dur:.28}]
+  ]
+}
+</script>
+</section>
