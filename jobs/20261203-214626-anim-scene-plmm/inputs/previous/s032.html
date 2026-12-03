@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s032" data-in="cut" data-section="DELIVERY RULES · PART 2" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="q" fill="#2b2622" font-weight="700" font-size="60">
+      <text x="120" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">लौटे</text>
+      <text id="q2" x="270" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">article</text>
+      <text id="q3" x="485" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">के साथ</text>
+      <text id="q4" x="705" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif">POD?</text>
+    </g>
+    <use id="env" href="piece:domestic-envelope" transform="translate(120 560) scale(0.9)"/>
+    <g id="pod-arrival">
+      <g id="pod" transform="translate(640 330) rotate(4 208 136) scale(0.8)">
+        <use href="piece:pod-card"/>
+        <text x="35" y="53" fill="#ffffff" font-family="Inter, sans-serif" font-size="44" font-weight="700">POD</text>
+        <text x="35" y="130" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Proof of delivery</text>
+        <rect x="30" y="151" width="290" height="52" fill="#ffffff"/>
+        <text id="translation" x="35" y="192" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">वितरण का प्रमाण</text>
+      </g>
+      <path id="clip" d="M700 545 l20 -38 c9 -17 32 -5 23 12 l-25 47 c-12 22 -44 5 -32 -17 l23 -43" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <path id="pod-strike" d="M740 405 L1140 435" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    <g id="nasht" transform="translate(790 425) rotate(-8)">
+      <rect x="0" y="0" width="185" height="76" rx="5" fill="#fbf7ee" stroke="#4b4f58" stroke-width="5"/>
+      <text x="92" y="55" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="49" fill="#4b4f58">नष्ट</text>
+    </g>
+    <g id="doc">
+      <rect x="1220" y="300" width="580" height="460" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="quote1" x="1250" y="370" font-family="Georgia, serif" font-size="48" fill="#2b2622">“… removed and</text>
+      <text id="quote" x="1250" y="432" font-family="Georgia, serif" font-size="48" fill="#2b2622">destroyed”</text>
+      <text x="1250" y="493" font-family="Inter, sans-serif" font-size="28" fill="#6f6a63">Post Office Regulations 2024</text>
+      <text x="1250" y="532" font-family="Inter, sans-serif" font-size="28" fill="#6f6a63">Regulation 65(2)</text>
+      <text x="1250" y="594" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">सार (gist)</text>
+      <text x="1250" y="649" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">लौटे article से POD अलग</text>
+      <text x="1250" y="702" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">करके नष्ट</text>
+    </g>
+    <g id="line">
+      <rect x="1220" y="800" width="580" height="160" rx="12" fill="#f3ead6"/>
+      <text id="line1" x="1250" y="865" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Article sender को,</text>
+      <text id="line2" x="1250" y="930" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">POD नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.58, 'pulse', '#pod', {amount: 0.04}],
+      [2.62, 'move', '#pod-arrival', {by: [90, -70], spring: 'soft'}],
+      [3.50, 'stamp', '#nasht'],
+      [3.50, 'draw', '#pod-strike', {dur: 0.35}],
+      [4.90, 'fade', '#doc'],
+      [5.30, 'highlight', '#quote1', {color: '#fde9a6', words: 'removed and'}],
+      [5.30, 'highlight', '#quote', {color: '#fde9a6'}],
+      [6.14, 'fade', '#line'],
+      [6.14, 'words', '#line1', {gap: 0.12}],
+      [9.38, 'words', '#line2', {gap: 0.12}]
+    ]
+  }
+  </script>
+</section>
