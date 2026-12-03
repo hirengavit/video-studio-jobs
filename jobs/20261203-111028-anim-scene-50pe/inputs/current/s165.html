@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+      <g id="first">
+      <text id="first-title" x="140" y="250" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="820" fill="#9e1b1b">MTSS की पहली पहचान</text>
+      <use id="first-world" href="piece:globe-arrow" transform="translate(660 290)"/>
+      <g id="inward-card">
+        <rect x="1300" y="300" width="500" height="240" rx="27" fill="#edf6ef" stroke="#a5c6ad" stroke-width="3"/>
+        <rect id="only-mark" x="1340" y="323" width="104" height="44" rx="10" fill="#fde9a6"/>
+        <text x="1392" y="355" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="33" font-weight="830" fill="#235f3d">सिर्फ</text>
+        <text font-family="Inter, sans-serif" font-size="46" font-weight="830" fill="#235f3d"><tspan x="1340" y="414">Inward personal</tspan><tspan x="1340" y="463">remittance</tspan></text>
+        <text id="inward-hi" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="650" fill="#235f3d"><tspan x="1340" y="500">भारत में आने वाला</tspan><tspan x="1340" y="530">निजी पैसा</tspan></text>
+      </g>
+      <g id="outward-card">
+        <rect x="1300" y="640" width="500" height="200" rx="27" fill="#eef0f2" stroke="#cbd0d4" stroke-width="3"/>
+        <text id="outward-text" x="1340" y="755" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="760" fill="#4b4f58">भारत से बाहर भेजना</text>
+        <path id="outward-cross" d="M1729 717l31 31m0-31-31 31" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots:[[0,'#first']],
+    on:[
+      [.88,'draw','#arrow-in path',{dur:.66}],
+      [.88,'pop','#inward-card',{from:.96,spring:'soft'}],
+      [1.07,'reveal','#only-mark',{from:'left',dur:.30}],
+      [3.46,'fade','#inward-hi',{dur:.33}],
+      [7.34,'draw','#arrow-out path',{dur:.61}],
+      [7.34,'fade','#outward-card',{dur:.25}],
+      [7.34,'write','#outward-text',{dur:.62}],
+      [9.10,'strike','#outward-text',{dur:.34,color:'#4b4f58',width:5,dim:.72}],
+      [9.10,'draw','#outward-cross',{dur:.34}]
+    ],
+    update(t, section, $) {
+      for (const [selector,start,color] of [['#arrow-in',.88,'#2e7d4f'],['#arrow-out',7.34,'#4b4f58']]) {
+        for (const e of $(selector)) {
+          e.setAttribute('visibility',t<start?'hidden':'visible');
+          e.setAttribute('stroke',color);
+          e.setAttribute('stroke-width','8');
+        }
+      }
+    }
+  }
+  </script>
+</section>
