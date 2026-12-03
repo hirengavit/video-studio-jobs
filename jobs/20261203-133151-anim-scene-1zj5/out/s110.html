@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s110" data-in="cut" data-section="PART 4 · PROHIBITIONS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="any">
+      <g id="any-card">
+        <use href="piece:stamp-term-card" transform="translate(510 180) scale(0.643)"/>
+        <rect x="560" y="230" width="195" height="195" fill="#9e1b1b"/>
+        <text x="960" y="355" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">कोई भी parcel</text>
+      </g>
+      <use href="piece:parcel-icon" transform="translate(1450 210) scale(0.8)"/>
+      <g id="wrong-chip">
+        <rect x="160" y="640" width="740" height="300" rx="24" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+        <text id="wrong-text" x="530" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">सिर्फ insured parcel</text>
+        <path d="M 280 781 H 780 M 810 680 l 38 38 m 0 -38 l -38 38" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+      </g>
+      <g id="right-chip">
+        <rect x="1020" y="640" width="740" height="300" rx="24" fill="#f3ead6" stroke="#2e7d4f" stroke-width="4"/>
+        <text x="1370" y="775" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2e7d4f">साधारण parcel भी</text>
+        <text id="return" x="1370" y="832.2" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2e7d4f">→ तुरंत लौटना</text>
+        <path id="tick" d="M 1640 690 l 18 18 l 38 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g id="exam">
+      <text id="exam-heading" x="120" y="235" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">परीक्षा की नज़र से</text>
+      <rect x="120" y="280" width="1680" height="200" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M 725 305 V 455" stroke="#ead9a8" stroke-width="3"/>
+      <text id="private" x="190" y="397" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">निजी पर्चे</text>
+      <path id="cross" d="M 420 355 l 42 42 m 0 -42 l -42 42" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      <text id="direct" x="770" y="397" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2e7d4f">Direct Post के pamphlets</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#any'], [4.54, '#exam']],
+    on: [
+      [0, 'pop', '#right-chip'],
+      [2.86, 'fade', '#return', {dur: 0.3}],
+      [2.86, 'draw', '#tick', {dur: 0.3}],
+      [4.92, 'fade', '#exam-heading', {dur: 0.3}],
+      [5.74, 'fade', '#private', {dur: 0.3}],
+      [6.96, 'pop', '#cross'],
+      [7.50, 'fade', '#direct', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
