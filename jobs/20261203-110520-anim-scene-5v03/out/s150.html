@@ -42,13 +42,8 @@
     }
     const line=$('#reject-line')[0];
     if(line) {
-      const state = String(beats.slice(0,7).filter(([,at])=>t>=at).length);
-      if(line.getAttribute('data-layout')!==state) {
-        line.removeAttribute('textLength');
-        const natural=line.getComputedTextLength();
-        if(natural>0) line.setAttribute('textLength',String(natural*.92));
-        line.setAttribute('data-layout',state);
-      }
+      if(t>=5.08) line.setAttribute('textLength','980');
+      else line.removeAttribute('textLength');
     }
   }
 }
