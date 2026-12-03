@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s140" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="main">
+      <use href="piece:rupee-notes-bundle" transform="translate(140 300) scale(1)"/>
+      <text id="payer" x="270" y="520" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">पैसा लेने वाला</text>
+      <path id="arrow" d="M430 380 H550 M530 360 L550 380 L530 400" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <use id="book" href="piece:postmans-book" transform="translate(600 280) scale(0.35)"/>
+      <use id="sheet" href="piece:registered-list-sheet" transform="translate(1000 270) scale(0.45)"/>
+      <text id="receipt" x="600" y="560" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">पावती: Postman's book या delivery slip में</text>
+      <g id="exception">
+        <rect x="140" y="640" width="1660" height="345" rx="20" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+        <rect x="180" y="650" width="200" height="50" rx="25" fill="#9e1b1b"/>
+        <text x="280" y="688" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="38">अपवाद</text>
+      </g>
+      <rect id="carried-highlight" x="610" y="713" width="380" height="58" rx="4" fill="#fde9a6" opacity="0.35"/>
+      <text id="exception-line" x="190" y="760" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">Parcel Assistant ही Treasurer का काम कर रहा हो</text>
+      <text id="collection" x="190" y="840" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">+ वसूली उसे सौंपी गई हो</text>
+      <text id="amount" x="190" y="920" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">→ रकम उसे, Treasurer की हैसियत में</text>
+    </g>
+    <g id="seq">
+      <text id="seq-title" x="200" y="250" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700">Parcel receipts का क्रम</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#main'], [6.14, '#seq']],
+    on: [
+      [0.32, 'fade', '#collection', {dur: 0.5}],
+      [2.76, 'fade', '#amount', {dur: 0.5}],
+      [4.80, 'highlight', '#amount', {words: 'Treasurer की हैसियत', color: '#fde9a6'}],
+      [6.14, 'fade', '#seq-title', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
