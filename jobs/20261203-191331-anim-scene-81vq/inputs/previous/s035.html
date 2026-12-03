@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s035" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" font-family="Inter" fill="#2b2622">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="slips">
+      <text id="title" x="120" y="250" font-size="56" font-weight="800">Delivery slip</text>
+      <text id="hindi" x="120" y="295" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">वितरण पर्ची</text>
+      <use id="delivery-sheet" href="piece:delivery-slip" transform="translate(120 360) scale(.8)"/>
+      <text id="band-title" x="149" y="411" font-size="44" font-weight="800" fill="#fff">Delivery slip</text>
+      <g id="slip-rows-highlight" fill="#f2b705" opacity=".28">
+        <rect x="195" y="477" width="316" height="33" rx="7"/>
+        <rect x="195" y="522" width="316" height="33" rx="7"/>
+        <rect x="195" y="567" width="316" height="33" rx="7"/>
+        <rect x="195" y="612" width="316" height="33" rx="7"/>
+        <rect x="195" y="657" width="316" height="33" rx="7"/>
+        <rect x="195" y="702" width="316" height="33" rx="7"/>
+      </g>
+      <use id="ms-book" href="piece:postmans-book" transform="translate(1040 372) scale(.85)"/>
+      <text id="book-tag" x="1170" y="401" text-anchor="middle" font-family="Caveat" font-size="42" font-weight="700">MS-27</text>
+      <path id="transfer-arrow" d="M870 590 Q950 551 1030 590 M1001 563 L1030 590 L991 593" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="no-repeat" x="950" y="900" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700" fill="#495668">दोबारा नहीं</text>
+      <g id="no-repeat-cross">
+        <circle cx="950" cy="571" r="29" fill="#fbf7ee" stroke="#495668" stroke-width="4"/>
+        <path d="M939 560 L961 582 M961 560 L939 582" fill="none" stroke="#495668" stroke-width="7" stroke-linecap="round"/>
+      </g>
+
+      <g id="slip-proof">
+        <rect x="120" y="860" width="640" height="80" rx="24" fill="#dfeee5" stroke="#c5dece" stroke-width="2"/>
+        <text x="440" y="911" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#266346">Slip ही वो काम करती है</text>
+      </g>
+      <g id="file-at-close" fill="#6f6a63" font-size="40">
+        <text x="1090" y="883" font-family="Noto Sans Devanagari, Inter, sans-serif">दिन के अंत में →</text>
+        <text x="1090" y="936" font-family="Noto Sans Devanagari, Inter, sans-serif">delivery department में file</text>
+      </g>
+    </g>
+    <g id="table">
+      <rect x="160" y="190" width="1600" height="800" rx="26" fill="#fff" stroke="#e4d1a4" stroke-width="3"/>
+      <path d="M160 290 V216 Q160 190 186 190 H1734 Q1760 190 1760 216 V290 Z" fill="#9e1b1b"/>
+      <text x="230" y="258" font-size="56" font-weight="800" fill="#fff">Delivery records</text>
+      <text x="715" y="256" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#fff1c3">वितरण के रिकॉर्ड</text>
+      <path d="M162 290 H1758 V360 H162 Z" fill="#f1ede6"/>
+      <text x="240" y="337" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">Record · रिकॉर्ड</text>
+      <text x="1450" y="337" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">Form · फ़ॉर्म</text>
+      <path d="M168 360 H1752 M168 486 H1752 M168 612 H1752 M168 738 H1752 M168 864 H1752 M1404 291 V988" fill="none" stroke="#e7dbbf" stroke-width="2"/>
+      <g id="badge-1"><circle cx="190" cy="423" r="23" fill="#9e1b1b"/><text x="190" y="435" text-anchor="middle" fill="#fff" font-size="34" font-weight="800">1</text></g>
+      <g id="badge-2"><circle cx="190" cy="549" r="23" fill="#9e1b1b"/><text x="190" y="561" text-anchor="middle" fill="#fff" font-size="34" font-weight="800">2</text></g>
+      <g id="badge-3"><circle cx="190" cy="675" r="23" fill="#9e1b1b"/><text x="190" y="687" text-anchor="middle" fill="#fff" font-size="34" font-weight="800">3</text></g>
+      <g id="badge-4"><circle cx="190" cy="801" r="23" fill="#9e1b1b"/><text x="190" y="813" text-anchor="middle" fill="#fff" font-size="34" font-weight="800">4</text></g>
+      <g id="badge-5"><circle cx="190" cy="927" r="23" fill="#9e1b1b"/><text x="190" y="939" text-anchor="middle" fill="#fff" font-size="34" font-weight="800">5</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+    {
+      shots: [[0, '#slips'], [6.63, '#table']],
+      on: [
+        [0.62, 'pop', '#slip-proof', {spring:'snap'}],
+        [3.72, 'fade', '#file-at-close', {dur:0.35}],
+        [7.43, 'pop', '#badge-1', {spring:'snap'}],
+        [7.53, 'pop', '#badge-2', {spring:'snap'}],
+        [7.63, 'pop', '#badge-3', {spring:'snap'}],
+        [7.73, 'pop', '#badge-4', {spring:'snap'}],
+        [7.83, 'pop', '#badge-5', {spring:'snap'}]
+      ]
+    }
+  </script>
+</section>
