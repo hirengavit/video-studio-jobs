@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s093" data-in="cut" data-section="PART 4 · PROHIBITIONS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="200" width="780" height="760" rx="26" fill="#f3ead6"/>
+    <rect id="right-panel" x="1020" y="200" width="780" height="760" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="shop" stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M204 339h224v150H204z" fill="#fff"/><path d="M195 339l25-68h192l25 68z" fill="#f3ead6"/>
+      <path d="M220 271h48l-9 68h-64z M316 271h48l8 68h-57z M412 271l25 68h-34l-16-68z" fill="#9e1b1b" stroke="none"/>
+      <path d="M195 339l25-68h192l25 68z M235 489v-91h75v91 M345 383h58v53h-58z" fill="none"/>
+      <text x="316" y="550" text-anchor="middle" stroke="none" fill="#2b2622" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" font-weight="700">दुकानदार</text>
+    </g>
+    <g id="house" stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M558 355l118-96 118 96v134H558z" fill="#fff"/><path d="M542 360l134-110 134 110" fill="none" stroke="#9e1b1b" stroke-width="9"/>
+      <path d="M651 489v-93h54v93 M582 381h46v44h-46z M729 381h42v44h-42z" fill="#f3ead6"/>
+      <text x="676" y="550" text-anchor="middle" stroke="none" fill="#2b2622" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" font-weight="700">पड़ोसी</text>
+    </g>
+    <g id="arrows" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="10 10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M320 577 Q335 645 405 665 M385 646l20 19-26 5"/><path d="M672 577 Q660 645 600 665 M621 646l-21 19 26 5"/>
+    </g>
+    <use href="piece:postman-bag-icon" transform="translate(400 570) scale(0.7)"/>
+    <g id="cross" stroke="#4b4f58" stroke-width="15" stroke-linecap="round"><path d="M438 621l135 135 M573 621L438 756"/></g>
+    <text id="not-work" x="510" y="885" text-anchor="middle" fill="#4b4f58" font-family="'Noto Sans Devanagari', sans-serif" font-size="48" font-weight="700">डाक का काम नहीं</text>
+    <g id="term">
+      <rect x="1050" y="220" width="720" height="288" rx="22" fill="#9e1b1b"/>
+      <rect x="1061" y="231" width="698" height="266" rx="16" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="1 22" stroke-linecap="round"/>
+      <rect x="1083" y="253" width="654" height="222" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="1410" y="350" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="72" font-weight="800">Direct Post</text>
+      <text x="1410" y="428" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', sans-serif" font-size="44" font-weight="700">डायरेक्ट पोस्ट</text>
+    </g>
+    <text id="different" x="1410" y="570" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif" font-size="44" font-weight="700">अलग है</text>
+    <g id="pamphlets">
+      <circle cx="1115" cy="665" r="12" fill="#2e7d4f"/>
+      <text x="1150" y="680" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">ठीक से दिए गए pamphlets</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.33, 'draw', '#shop', {dur: 0.7}],
+      [1.37, 'draw', '#house', {dur: 0.7}],
+      [1.7, 'draw', '#arrows', {dur: 0.6}],
+      [4.37, 'fade', '#not-work', {dur: 0.35}],
+      [4.37, 'pop', '#cross', {spring: 'soft'}],
+      [5.75, 'fade', '#right-panel', {dur: 0.2}],
+      [5.86, 'stamp', '#term', {spring: 'soft', from: 1.2, rot: -3}],
+      [7.28, 'fade', '#different', {dur: 0.35}],
+      [7.45, 'underline', '#different', {words: 'अलग', color: '#f2b705', dur: 0.4}],
+      [10.94, 'fade', '#pamphlets', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
