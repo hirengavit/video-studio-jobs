@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s060" data-in="cut" data-section="DELIVERY RULES · PART 3" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="half-coin"><rect x="1100" y="350" width="80" height="160"/></clipPath></defs>
+    <g id="three">
+      <rect x="100" y="170" width="1720" height="820" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="title" x="160" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Exam की 3 बातें</text>
+      <g id="row1"><rect x="150" y="330" width="1620" height="200" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/><circle cx="190" cy="430" r="29" fill="#9e1b1b"/><text x="190" y="444" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">1</text></g>
+      <g id="row2"><rect x="150" y="560" width="1620" height="200" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/><circle cx="190" cy="660" r="29" fill="#9e1b1b"/><text x="190" y="674" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">2</text></g>
+      <g id="row3"><rect x="150" y="790" width="1620" height="180" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/><circle cx="190" cy="880" r="29" fill="#9e1b1b"/><text x="190" y="894" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">3</text></g>
+      <text id="part" x="260" y="415" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Part payment</text>
+      <text id="partial" x="260" y="475" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#6f6a63">आंशिक भुगतान</text>
+      <g id="half"><g clip-path="url(#half-coin)"><use href="piece:rupee-icon" transform="translate(1100 350) scale(0.8)"/></g><path d="M1180 350 A80 80 0 0 1 1180 510 M1180 350 V510" fill="none" stroke="#6f6a63" stroke-width="3" stroke-dasharray="8 7"/></g>
+      <g id="x"><circle cx="1280" cy="395" r="23" fill="#4b4f58"/><path d="M1270 385 l20 20 m0 -20 l-20 20" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/></g>
+      <text id="not-enough" x="1420" y="445" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">काफ़ी नहीं</text>
+      <text id="q" x="260" y="675" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">“बाकी बाद में दे दूँगा”</text>
+      <text id="incomplete" x="1100" y="675" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">→ वसूली पूरी नहीं</text>
+      <text id="change" x="260" y="866" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Postman छुट्टे पैसे देने के लिए बाध्य नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#part', {spring: 'soft'}],
+      [0.50, 'fade', '#partial', {dur: 0.3}],
+      [0.50, 'pop', '#half', {spring: 'soft'}],
+      [1.19, 'pop', '#x', {spring: 'soft'}],
+      [1.19, 'fade', '#not-enough', {dur: 0.3}],
+      [1.91, 'words', '#q', {gap: 0.25, dist: 12, spring: 'soft'}],
+      [4.67, 'words', '#incomplete', {gap: 0.2, dist: 12, spring: 'soft'}],
+      [5.57, 'strike', '#q', {color: '#4b4f58', dur: 0.35}],
+      [6.50, 'words', '#change', {gap: 0.4, dist: 12, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
