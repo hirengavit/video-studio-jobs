@@ -15,7 +15,7 @@
    </g>
    <text class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" id="condition" x="740" y="756" fill="#6f6a63" font-size="43" font-weight="600">लागू शर्तों के साथ</text>
    <path id="s134-rule" d="M740 582H1700" fill="none" stroke="#ead9a8" stroke-width="3"/>
-   <text id="s134-refund" x="740" y="667" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="45" font-weight="750" fill="#2b2622"><tspan id="u1" opacity="0">Unpaid</tspan><tspan id="u2" dx="13" opacity="0">money</tspan><tspan id="u3" dx="13" opacity="0">order</tspan><tspan id="s134-stop" dx="16" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="650">रोककर →</tspan><tspan id="s134-return" dx="16" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif">पैसा वापस</tspan></text>
+   <text id="s134-refund" opacity="0" x="740" y="667" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="45" font-weight="750" fill="#2b2622"><tspan id="u1" opacity="0">Unpaid</tspan><tspan id="u2" dx="13" opacity="0">money</tspan><tspan id="u3" dx="13" opacity="0">order</tspan><tspan id="s134-stop" dx="16" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="650">रोककर →</tspan><tspan id="s134-return" dx="16" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif">पैसा वापस</tspan></text>
    <text id="s134-terms" x="740" y="782" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="43" font-weight="640" fill="#6f6a63">service की शर्तों पर</text>
   </g>
  </g>
@@ -36,11 +36,12 @@
    y("#remitter-row",432,365);
    y("#s134-fee-box",555,398);
    set("#s134-fee-box","height",129-39*a);
-   y("#s134-fee-en",615,439);
+   y("#s134-fee-en",615,437);
    set("#s134-fee-en","font-size",51-9*a);
-   y("#second-hi",662,476);
+   y("#second-hi",662,473);
    set("#second-hi","font-size",38-4*a);
    y("#condition",756,546);
+   set("#s134-refund","opacity",t<2.26?0:1);
    for(const [id,start,dur] of [["#u1",2.26,.18],["#u2",2.94,.18],["#u3",3.30,.18],["#s134-stop",4.54,.22],["#s134-return",5.60,.26]]) {
      set(id,"opacity",S.clamp((t-start)/dur,0,1));
    }
