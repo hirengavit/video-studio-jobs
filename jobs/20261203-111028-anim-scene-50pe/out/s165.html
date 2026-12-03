@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <style>
+      [data-piece="globe-arrow"] [id$="-arrow-in"],
+      [data-piece="globe-arrow"] [id$="-arrow-out"] { display: none; }
+    </style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="first">
+      <text id="first-title" x="140" y="250" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="60" font-weight="820" fill="#9e1b1b">MTSS की पहली पहचान</text>
+      <use id="first-world" href="piece:globe-arrow" transform="translate(560 290)"/>
+      <g transform="translate(560 290)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <g id="arrow-in" stroke="#2e7d4f" stroke-width="8">
+          <path d="M25 82 C148 79 305 136 368 296"/>
+          <path d="M347 281 L368 296 L374 272"/>
+        </g>
+        <g id="arrow-out" stroke="#4b4f58" stroke-width="8">
+          <path d="M370 305 C430 388 536 360 579 265"/>
+          <path d="M553 277 L579 265 L582 292"/>
+        </g>
+        <g id="route-cross">
+          <circle cx="481" cy="351" r="42" fill="#fbf7ee" stroke="#4b4f58" stroke-width="2"/>
+          <path d="M460 330 L502 372 M502 330 L460 372" stroke="#4b4f58" stroke-width="4"/>
+        </g>
+      </g>
+      <g id="inward-card">
+        <rect x="1260" y="260" width="560" height="340" rx="27" fill="#edf6ef" stroke="#a5c6ad" stroke-width="3"/>
+        <rect id="only-mark" x="1300" y="296" width="122" height="56" rx="10" fill="#fde9a6"/>
+        <text x="1361" y="335" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="820" fill="#8a5d00">सिर्फ</text>
+        <text font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#2e7d4f"><tspan x="1300" y="412">Inward personal</tspan><tspan x="1300" y="465">remittance</tspan></text>
+        <text id="inward-hi" x="1300" y="547" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" fill="#235f3d">भारत में आने वाला निजी पैसा</text>
+      </g>
+      <g id="outward-card">
+        <rect x="1260" y="660" width="560" height="200" rx="27" fill="#eef0f2" stroke="#cbd0d4" stroke-width="3"/>
+        <text id="outward-text" x="1300" y="777" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="760" fill="#4b4f58">भारत से बाहर भेजना</text>
+        <path id="outward-cross" d="M1732 746 L1764 778 M1764 746 L1732 778" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#first']],
+    on: [
+      [.88, 'draw', '#arrow-in', {dur: .66}],
+      [.88, 'pop', '#inward-card', {from: .96, spring: 'soft'}],
+      [3.46, 'fade', '#inward-hi', {dur: .33}],
+      [7.34, 'draw', '#arrow-out', {dur: .80}],
+      [7.34, 'fade', '#outward-card', {dur: .25}],
+      [7.34, 'fade', '#outward-text', {dur: .40}],
+      [9.10, 'strike', '#outward-text', {dur: .34, color: '#4b4f58', width: 5, dim: .78}],
+      [9.10, 'draw', '#outward-cross', {dur: .34}],
+      [9.10, 'fade', '#route-cross', {dur: .25}]
+    ]
+  }
+  </script>
+</section>
