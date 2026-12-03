@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s111" data-in="cut" data-section="DELIVERY RULES · PART 5" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="heading" x="100" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">छेड़छाड़ का शक</text>
+  <g id="stepsAB">
+    <use id="cover" href="piece:sealed-insured-cover" transform="translate(260 290) scale(0.78)"/>
+    <path id="tear" d="M389 336 l17 12 15 -13 16 14 15 -12 17 14 16 -12" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse id="ring" cx="438" cy="342" rx="76" ry="35" fill="none" stroke="#f2b705" stroke-width="7"/>
+    <text id="outside" x="510" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">Cover बाहर से देखकर</text>
+    <text id="ordinary" x="510" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">आम signature वाला case</text>
+    <path d="M285 746 H735" stroke="#4b4f58" stroke-width="4"/>
+    <path id="ab" d="M785 450 H875 M850 427 L875 450 L850 473" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office"><use href="piece:post-office-icon" transform="translate(960 290) scale(1.125)"/><rect x="1005" y="369" width="270" height="45" rx="6" fill="#9e1b1b"/></g>
+    <text id="sign" x="1140" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">Post office</text>
+    <text id="postmaster" x="1140" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Postmaster के सामने</text>
+    <text id="opened" x="1140" y="730" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">खुलता है</text>
+  </g>
+  <use id="inventory1" href="piece:inventory-sheet" transform="translate(1300 290) scale(0.62)"/>
+  <use id="inventory2" href="piece:inventory-sheet" transform="translate(1580 290) scale(0.62)"/>
+  <text id="inventory-label" x="1555" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" fill="#2b2622">inventory · 2 copies</text>
+  <text id="addressee" x="1555" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">Addressee sign करता है</text>
+  <path id="inv-sign" d="M1405 538 q10 -18 14 -5 t10 0 q8 -16 10 1 t12 -4 q8 -9 14 2 t20 -3" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect id="send" x="680" y="830" width="1140" height="160" rx="14" fill="#f3ead6"/>
+  <text id="signed-copy" x="720" y="895" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">एक signed copy +</text>
+  <text id="unsigned-pod" x="720" y="955" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">बिना signature वाला POD</text>
+  <g id="pod"><use href="piece:pod-card" transform="translate(1640 858) scale(0.3)"/><text x="1718" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="700" fill="#fff">POD</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'move', '#stepsAB', {by:[-160,0], spring:'soft'}],
+    [0, 'color', '#outside, #postmaster, #opened', {to:'#6f6a63', dur:0.5}],
+    [1.40, 'pop', '#inventory1'],
+    [2.36, 'pop', '#inventory2'],
+    [2.36, 'fade', '#inventory-label'],
+    [4.26, 'fade', '#addressee'],
+    [6.36, 'draw', '#inv-sign'],
+    [7.82, 'fade', '#send'],
+    [8.18, 'words', '#signed-copy'],
+    [9.32, 'words', '#unsigned-pod'],
+    [11.00, 'pop', '#pod']
+  ]
+}
+</script>
+</section>
