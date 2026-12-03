@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s018" data-in="cut" data-section="PART 1 · DELIVERY AND BEAT" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term">
+      <g transform="rotate(-1.5 380 570)">
+        <rect x="148" y="259" width="480" height="640" rx="16" fill="#2b2622" opacity=".09"/>
+        <rect x="140" y="250" width="480" height="640" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="156" y="266" width="448" height="545" rx="10" fill="#f3ead6"/>
+        <image href="photo:postman-delivering-parcel-cutout" x="156" y="266" width="448" height="545" preserveAspectRatio="xMidYMid meet"/>
+        <text x="380" y="846" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">डाक बाँटते Postman</text>
+        <text x="380" y="876" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" fill="#6f6a63">Sikh postman 01</text>
+      </g>
+      <text id="beat" x="760" y="400" font-family="Inter, sans-serif" font-size="120" font-weight="800" fill="#9e1b1b">Beat</text>
+      <text id="beat-hi" x="760" y="470" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">बीट</text>
+      <text id="definition-a" x="760" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="650" fill="#2b2622">delivery के लिए दिया गया</text>
+      <text id="definition-b" x="760" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="650" fill="#2b2622">इलाका और रास्ता</text>
+    </g>
+    <g id="map">
+      <use id="beat-route" href="piece:beat-route-map" transform="translate(380 340)"/>
+      <use id="beat-bag" href="piece:postman-mail-bag-icon" transform="translate(60 566) scale(.8)"/>
+      <g id="beat-pm">
+        <rect x="560" y="180" width="800" height="140" rx="70" fill="#9e1b1b"/>
+        <text x="960" y="242" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="750" fill="#ffffff">Postmaster fixes the beat</text>
+        <text x="960" y="292" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#ffffff">beat, Postmaster तय करते हैं</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#term'], [5.85, '#map']],
+    on: [
+      [0.16, 'pop', '#beat'],
+      [0.79, 'fade', '#beat-hi', {dur: .32}],
+      [2.11, 'words', '#definition-a', {gap: .12, dist: 15}],
+      [4.13, 'words', '#definition-b', {gap: .12, dist: 15}],
+      [7.75, 'pop', '#beat-pm'],
+      [7.75, 'pulse', '#po', {amount: .1}],
+    ]
+  }
+  </script>
+</section>
