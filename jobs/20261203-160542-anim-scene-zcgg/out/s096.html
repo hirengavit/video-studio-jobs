@@ -1,0 +1,27 @@
+<section class="vs-scene" id="s096" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use id="route" href="piece:beat-route-map" transform="translate(330 190) scale(.9)"/>
+  <use id="bag" href="piece:postman-mail-bag-icon" transform="translate(64 443) scale(.7)"/>
+  <use id="receipt-slip" href="piece:intimation-slip" transform="translate(702 351) scale(.5)"/>
+  <text id="wait" x="960" y="790" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#4b4f58">आखिरी वापसी तक रुकना</text>
+  <path id="wait-strike" d="M709 778H1211" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+  <g id="first-attempt">
+    <rect x="460" y="860" width="1000" height="120" rx="60" fill="#2e7d4f"/>
+    <path d="M555 919l16 17 32-35" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="982" y="938" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#ffffff">पहले प्रयास के बाद ही खबर</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.92, 'fade', '#wait', {dur: 0.28}],
+    [3.22, 'draw', '#wait-strike', {dur: 0.32}],
+    [6.66, 'color', '#stop-3', {to: '#f2b705', dur: 0.24}],
+    [7.30, 'pop', '#receipt-slip', {from: 0.82, spring: 'soft'}],
+    [8.32, 'pop', '#first-attempt', {from: 0.88, spring: 'soft'}]
+  ]
+}
+</script>
+</section>
