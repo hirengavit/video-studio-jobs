@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s110" data-in="cut" data-section="DELIVERY RULES · PART 5" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="heading" x="100" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">छेड़छाड़ का शक</text>
+  <g id="stepsAB">
+    <use id="cover" href="piece:sealed-insured-cover" transform="translate(260 290) scale(0.78)"/>
+    <path id="tear" d="M389 336 l17 12 15 -13 16 14 15 -12 17 14 16 -12" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse id="ring" cx="438" cy="342" rx="76" ry="35" fill="none" stroke="#f2b705" stroke-width="7"/>
+    <text id="outside" x="510" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">Cover बाहर से देखकर</text>
+    <text id="ordinary" x="510" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">आम signature वाला case</text>
+    <path id="ab" d="M785 450 H875 M850 427 L875 450 L850 473" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office">
+      <use href="piece:post-office-icon" transform="translate(960 290) scale(1.125)"/>
+      <rect x="1005" y="369" width="270" height="45" rx="6" fill="#9e1b1b"/>
+    </g>
+    <text id="sign" x="1140" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">Post office</text>
+    <text id="postmaster" x="1140" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Postmaster के सामने</text>
+    <text id="opened" x="1140" y="730" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">खुलता है</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.16, 'words', '#heading'],
+    [1.56, 'fade', '#outside'],
+    [3.00, 'draw', '#tear'],
+    [3.82, 'draw', '#ring'],
+    [5.16, 'words', '#ordinary'],
+    [6.68, 'strike', '#ordinary', {color:'#4b4f58'}],
+    [7.78, 'draw', '#ab'],
+    [8.54, 'draw', '#office'],
+    [8.54, 'fade', '#sign'],
+    [9.92, 'words', '#postmaster'],
+    [11.66, 'fade', '#opened']
+  ]
+}
+</script>
+</section>
