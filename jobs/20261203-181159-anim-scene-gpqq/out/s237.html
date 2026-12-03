@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s237" data-in="cut" data-section="PART 9 · RETURN AND RECORDS" data-series="RULES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="minutes" font-family="Inter, sans-serif">
+  <use id="clock" href="piece:clock-icon" transform="translate(82 162) scale(1.4)"/>
+  <text id="de" x="640" y="300" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Data entry</text>
+  <text id="de-hi" x="640" y="353" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डेटा एंट्री</text>
+  <text id="duty" x="640" y="413" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">duty hours के अंदर</text>
+  <text id="n80" x="640" y="600" font-family="Inter, sans-serif" font-size="160" font-weight="800" fill="#9e1b1b">80</text>
+  <text id="min" x="868" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="650" fill="#2b2622">मिनट</text>
+</g>
+
+<g stroke-linejoin="round">
+ <rect id="seg60" x="640" y="730" width="825" height="70" fill="#9e1b1b"/>
+ <rect id="seg20" x="1465" y="730" width="275" height="70" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+</g>
+<text id="lab60" x="640" y="850" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">60 मिनट · delivery से पहले</text>
+<text id="lab20" x="1740" y="850" text-anchor="end" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">20 मिनट · लौटने के बाद</text>
+<g font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#2b2622">
+ <text id="sum60" x="640" y="950">60</text>
+ <text id="sum20" x="753" y="950">+ 20 =</text>
+ <g id="total">
+  <rect x="1017" y="879" width="147" height="96" rx="48" fill="#28553e"/>
+  <text x="1090.5" y="950" fill="#fff" text-anchor="middle">80</text>
+ </g>
+</g>
+<text id="source" x="1600" y="1000" fill="#6f6a63" font-family="Inter, sans-serif" font-size="32">Rule 112</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'grow', '#seg60', {axis:'x',origin:'left',dur:0.62}],
+    [0.90, 'fade', '#lab60', {dur:0.28}],
+    [2.86, 'grow', '#seg20', {axis:'x',origin:'left',dur:0.54}],
+    [3.54, 'fade', '#lab20', {dur:0.28}],
+    [5.62, 'fade', '#sum60', {dur:0.24}],
+    [7.62, 'fade', '#sum20', {dur:0.24}],
+    [8.90, 'pop', '#total', {dur:0.32}],
+    [8.90, 'fade', '#source', {dur:0.28}],
+  ]
+}
+</script>
+</section>
