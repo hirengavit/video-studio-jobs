@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s203" data-in="cut" data-section="PART 8 · FIRMS AND OFFICERS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <g id="trap-banner">
+        <rect x="140" y="220" width="1640" height="120" rx="24" fill="#b72b2b"/>
+        <path d="M188 307 L218 252 L248 307 Z" fill="#f2b705" stroke-linejoin="round"/>
+        <path d="M218 270 V285" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="218" cy="295" r="3" fill="#2b2622"/>
+        <text x="280" y="298" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="800" fill="#fff3c2">Exam trap · परीक्षा का जाल</text>
+      </g>
+      <g id="mythcard">
+        <rect x="140" y="400" width="1640" height="240" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="210" y="505" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">Deceased addressee</text>
+        <text x="212" y="575" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#6f6a63">हर मृत addressee वाला item</text>
+        <text id="unclaimed" x="1100" y="505" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">= Unclaimed</text>
+        <path id="strike-unclaimed" d="M1102 486 H1486" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+        <text id="incomplete" x="1100" y="575" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">अधूरा जवाब</text>
+        <path id="trap-cross" d="M1618 471 L1698 551 M1698 471 L1618 551" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+      </g>
+      <g id="correct-card">
+        <rect x="140" y="700" width="1640" height="240" rx="26" fill="#eaf5ed" stroke="#2e7d4f" stroke-width="3"/>
+        <rect x="210" y="775" width="172" height="90" rx="45" fill="#2e7d4f"/>
+        <text x="296" y="837" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="800" fill="#fff">सही</text>
+        <text id="sender-answer" x="445" y="840" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="800" fill="#215b3b">Sender details हैं → Sender को</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap']],
+    on: [
+      [0.95, 'fade', '#unclaimed', {dur: 0.30}],
+      [2.85, 'draw', '#strike-unclaimed', {dur: 0.37}],
+      [2.85, 'draw', '#trap-cross', {dur: 0.50}],
+      [2.85, 'fade', '#incomplete', {dur: 0.36}],
+      [5.62, 'pop', '#correct-card', {from: 0.91, spring: 'soft'}],
+      [6.11, 'fade', '#sender-answer', {dur: 0.36}],
+    ],
+  }
+  </script>
+</section>
