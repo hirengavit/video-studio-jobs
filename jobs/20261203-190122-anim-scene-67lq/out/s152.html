@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s152" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="slip">
+      <g id="slip-paper"><use href="piece:delivery-slip" transform="translate(498 300)"/></g>
+      <text id="slip-band" x="950" y="356" text-anchor="middle" fill="#ffffff" font-size="44" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Delivery slip · वितरण पर्ची</text>
+      <text id="heading" x="960" y="235" text-anchor="middle" fill="#9e1b1b" font-size="48" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">signature दर्ज करने का एक और तरीका</text>
+      <rect id="row-3" x="502" y="552" width="899" height="53" fill="#fde9a6" opacity="0.7"/>
+      <path id="sig-3" d="M1227 591 C1242 568 1242 605 1257 578 C1253 600 1267 594 1277 580 C1270 598 1285 596 1298 581 C1294 596 1308 595 1319 584 C1315 595 1330 593 1343 586 M1229 598 C1260 601 1301 601 1348 596" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="pill">
+      <rect x="520" y="900" width="880" height="80" rx="40" fill="#9e1b1b"/>
+      <text id="office" x="675" y="953" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="700" font-family="Inter, sans-serif">HO / SO</text>
+      <text id="order" x="790" y="953" fill="#ffffff" font-size="40" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">· SSPO या SPO के आदेश से</text>
+    </g>
+    <g id="rcpt"><use href="piece:receipt-slip" transform="translate(190 380) scale(0.7)"/>
+      <text id="rcpt-label" x="281" y="700" text-anchor="middle" fill="#2b2622" font-size="40" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">अलग-अलग receipts</text>
+    </g>
+    <g id="paper-note"><rect x="1425" y="400" width="415" height="380" rx="18" fill="#f3ead6"/>
+      <text x="1632" y="520" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">कागज़ बदलता है</text>
+    </g>
+    <g id="signature-note">
+      <text id="sig-words" x="1632" y="620" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">signature की ज़रूरत</text>
+      <text x="1632" y="680" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">नहीं बदलती</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.00, 'fade', '#rcpt', {dur: 0.35}],
+      [1.40, 'strike', '#rcpt-label', {color: '#4b4f58', dur: 0.4}],
+      [5.12, 'fade', '#row-3', {dur: 0.4}],
+      [6.12, 'write', '#sig-3', {dur: 0.8}],
+      [7.72, 'fade', '#paper-note', {dur: 0.4}],
+      [9.30, 'fade', '#signature-note', {dur: 0.4}],
+      [10.06, 'highlight', '#sig-words', {color: '#fde9a6', dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
