@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s145" data-in="wipe" data-in-opts='{"from":"right"}' data-section="DELIVERY RULES · PART 7" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="open">
+    <g transform="translate(140 400) scale(.75)" stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <rect x="710" y="20" width="340" height="600" rx="8" fill="#f3ead6"/><rect x="750" y="60" width="260" height="560" fill="#fbf7ee"/><circle cx="952" cy="330" r="10" fill="#2b2622"/>
+      <path d="M0 335 L205 335 L310 395 L250 515 L0 480Z" fill="#d8c6a4"/><path d="M205 335 Q245 300 295 328 L380 378 L345 460 L250 515" fill="#f3ead6"/>
+      <rect x="300" y="300" width="420" height="250" rx="5" fill="white"/><path d="M300 300 L510 430 L720 300" fill="none"/>
+      <path d="M1050 352 L925 352 Q870 325 825 365 L725 425 Q706 440 720 462 Q731 478 753 466 L815 436 L785 474 Q770 493 789 506 Q805 518 822 502 L870 465 L1050 500Z" fill="#f3ead6"/>
+      <path d="M530 315 h145 v245 h-145 l-9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12 -9 -12 9 -12Z" fill="white"/><path d="M550 360 h100 M550 390 h100 M550 420 h80" stroke="#6f6a63"/>
+      <circle cx="520" cy="165" r="50" fill="#f3ead6"/><text x="520" y="184" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" stroke="none" fill="#2b2622">₹</text><path d="M520 215 V280" stroke-dasharray="4 10"/>
+    </g>
+    <ellipse id="halo" cx="1360" cy="696" rx="350" ry="225" fill="#fde9a6"/>
+    <g transform="translate(1100 500)"><use href="piece:treasurer-desk"/><text x="260" y="285" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Treasurer</text></g>
+  </g>
+  <g id="firm">
+    <g id="building" transform="translate(120 220)"><use href="piece:icon-firm" transform="scale(1.1)"/><text x="198" y="39" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">Firm</text></g>
+    <g id="bundle" transform="translate(610 245)">
+      <g transform="translate(0 0) rotate(-4 240 145)"><use href="piece:domestic-envelope" transform="scale(.58)"/></g>
+      <g transform="translate(28 46) rotate(3 240 145)"><use href="piece:domestic-envelope" transform="scale(.58)"/></g>
+      <g transform="translate(52 90) rotate(-1 240 145)"><use href="piece:domestic-envelope" transform="scale(.58)"/></g>
+      <path d="M290 12 L270 320 M45 200 L500 205" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/><path d="M278 195 q-55 -52 -74 -19 q-7 28 74 31 q58 -55 75 -24 q8 26 -75 24" fill="none" stroke="#2b2622" stroke-width="6"/>
+    </g>
+    <text id="caption" x="870" y="615" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" fill="#6f6a63">Registered articles</text>
+    <g id="sheet1" transform="translate(1240 190)"><use href="piece:registered-list-sheet" transform="scale(.85)"/><text x="136" y="48" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="34" font-weight="700">List</text></g>
+    <g id="sheet2" transform="translate(1450 220)"><use href="piece:registered-list-sheet" transform="scale(.85)"/><text x="136" y="48" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="34" font-weight="700">List</text></g>
+    <text id="term" x="1450" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Duplicate list</text>
+    <text id="translation" x="1450" y="695" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">दोहरी सूची</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#open'], [0.98, '#firm']],
+  on: [
+    [0, 'fade', '#halo', {dur: 0.5}],
+    [0.98, 'pop', '#building'],
+    [1.76, 'slide', '#bundle', {from: 'right', dist: 180}],
+    [2.58, 'fade', '#caption', {dur: 0.45}],
+    [5.50, 'pop', '#sheet1'],
+    [5.70, 'pop', '#sheet2'],
+    [6.28, 'pop', '#term'],
+    [6.80, 'fade', '#translation', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
