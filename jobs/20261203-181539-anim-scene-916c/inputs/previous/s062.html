@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s062" data-in="cut" data-section="DELIVERY RULES · PART 3" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">उदाहरण</text>
+    <use id="parcel" href="piece:parcel-box-icon" transform="translate(480 420) scale(1.2)"/>
+    <use id="person" href="piece:person-icon" transform="translate(1300 510) scale(1.5)"/>
+    <text id="addressee" x="1420" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Addressee</text>
+    <text id="recipient" x="1420" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">प्राप्तकर्ता</text>
+    <g id="bar">
+      <rect x="440" y="810" width="520" height="50" rx="8" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    </g>
+    <rect id="paid" x="444" y="814" width="512" height="42" rx="5" fill="#f3ead6"/>
+    <use id="rupee" href="piece:rupee-icon" transform="translate(365 805) scale(0.3)"/>
+    <text id="amount-label" x="700" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">लिखी रकम</text>
+    <g id="say">
+      <path d="M1030 250 H1750 Q1780 250 1780 280 V380 Q1780 410 1750 410 H1650 L1605 460 L1615 410 H1030 Q1000 410 1000 380 V280 Q1000 250 1030 250 Z" fill="#ffffff" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <text x="1390" y="345" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">बाकी अगली बार ले लेना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#addressee', {dur: 0.4}],
+      [0.5, 'fade', '#recipient', {dur: 0.4}],
+      [0.72, 'pulse', '#parcel'],
+      [2.64, 'draw', '#bar', {dur: 0.7}],
+      [2.64, 'fade', '#rupee', {dur: 0.4}],
+      [2.64, 'fade', '#amount-label', {dur: 0.4}],
+      [4.32, 'grow', '#paid', {axis: 'x', origin: 'left', to: 0.4}],
+      [6.86, 'pop', '#say']
+    ]
+  }
+  </script>
+</section>
