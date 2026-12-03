@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s109" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="example">
+ <g id="neighbour-house">
+  <use href="piece:doorstep-house" transform="translate(120 470) scale(.9)"/>
+  <text x="309" y="968" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">पड़ोसी</text>
+ </g>
+ <g id="addressee-house">
+  <use href="piece:doorstep-house" transform="translate(560 470) scale(.9)"/>
+  <text x="749" y="968" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="44" font-weight="800" fill="#2b2622">Addressee</text>
+ </g>
+ <g id="house-lock"><use href="piece:padlock-door" transform="translate(663 673) scale(.43)"/></g>
+ <g id="neighbour-speech"><use href="piece:speech-bubble" transform="translate(380 220)"/></g>
+ <text id="neighbour-work" x="640" y="312" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="750" fill="#2b2622">काम पर गए हैं</text>
+ <text id="neighbour-resides" x="640" y="374" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">यहीं रहते हैं</text>
+ <g id="case-a">
+  <rect x="1040" y="220" width="760" height="300" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="failed-attempt" x="1110" y="373" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">असफल प्रयास दर्ज</text>
+  <g id="intimation-step">
+   <use href="piece:intimation-slip" transform="translate(1580 278) scale(.6)"/>
+   <text id="intimation-label" x="1670" y="449" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">+ intimation</text>
+  </g>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ shots: [[0,'#example']],
+ on: [
+   [0.10,'pop','#neighbour-work',{spring:'soft'}],
+   [2.14,'fade','#neighbour-resides',{dur:.28}],
+   [4.90,'slide','#case-a',{from:'right',dist:36,spring:'soft'}],
+   [4.90,'type','#failed-attempt',{cps:19}],
+   [7.76,'pop','#intimation-step',{spring:'soft'}]
+ ]
+}
+</script>
+</section>
