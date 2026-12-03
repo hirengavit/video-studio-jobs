@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s117" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="letter-box-shot">
+  <use id="delivery-box" href="piece:letter-delivery-box" transform="translate(220 400) scale(1.3)"/>
+  <text x="760" y="300" font-family="Inter,sans-serif" font-size="64" font-weight="840" fill="#9e1b1b">Letter delivery box</text>
+  <text x="760" y="364" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="680" fill="#6f6a63">पत्र वितरण पेटी</text>
+  <g id="accountable-row">
+    <rect x="760" y="431" width="974" height="139" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="802" y="492" font-family="Inter,sans-serif" font-size="56" font-weight="810" fill="#2b2622">Accountable items</text>
+    <text x="802" y="541" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="640" fill="#6f6a63">जवाबदेह वस्तुएँ</text>
+  </g>
+  <path id="accountable-strike" d="M799 474H1318M799 524H1020" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  <path id="accountable-cross" d="M1647 480l37 37m0-37l-37 37" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+  <g id="other-mail">
+    <rect x="760" y="605" width="539" height="92" rx="46" fill="#2e7d4f"/>
+    <path d="M800 652l12 12 22-26" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="857" y="670" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760" fill="#ffffff">बाकी डाक के लिए</text>
+  </g>
+  <g id="post-box-bag">
+    <rect x="760" y="735" width="645" height="136" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="802" y="794" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Post box · Post bag</text>
+    <text x="802" y="843" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="640" fill="#6f6a63">डाक पेटी · डाक थैला</text>
+  </g>
+  <text id="same-source" x="1435" y="823" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#2e7d4f">→ उसी से डाक</text>
+</g>
+<g id="home">
+  <path d="M180 965H745" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+  <use href="piece:doorstep-house" transform="translate(180 320) scale(1.4)"/>
+  <text x="900" y="300" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">बाकी addressees</text>
+  <g id="premises">
+    <text x="900" y="460" font-family="Inter,sans-serif" font-size="60" font-weight="810" fill="#2b2622">Premises</text>
+    <text x="902" y="518" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">परिसर</text>
+  </g>
+  <g id="mounted-box">
+    <use href="piece:letter-delivery-box" transform="translate(523 565) scale(.6)"/>
+    <rect id="plate-accent" x="605.2" y="675.4" width="75.6" height="34.2" rx="3.6" fill="#f2b705" stroke="#2b2622" stroke-width="1.8"/>
+  </g>
+  <path id="plate-leader" d="M692 692.5H778Q799 692.5 814 710L842 742Q856 758 878 758H900" fill="none" stroke="#8a5d00" stroke-width="3" stroke-linecap="round"/>
+  <g id="name-card">
+    <rect x="900" y="680" width="830" height="187" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="931" y="716" width="7" height="112" rx="3.5" fill="#f2b705"/>
+    <text x="966" y="757" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="680" fill="#6f6a63">Box पर: addressee का</text>
+    <text id="name-address" x="966" y="824" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="820" fill="#2b2622">नाम + पता</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom:1}]],
+  shots: [[0, '#letter-box-shot'], [2.64, '#home']],
+  on: [
+    [0.82, 'fade', '#same-source', {dur:0.28}],
+    [4.72, 'pop', '#premises', {from:0.90, spring:'soft'}],
+    [5.54, 'pop', '#mounted-box', {from:0.88, spring:'soft'}],
+    [8.13, 'fade', '#plate-accent', {dur:0.27}],
+    [9.81, 'draw', '#plate-leader', {dur:0.34}],
+    [9.81, 'pop', '#name-card', {from:0.94, spring:'soft'}],
+    [10.59, 'highlight', '#name-address', {color:'#f2b705', opacity:0.38, dur:0.30}]
+  ]
+}
+</script>
+</section>
