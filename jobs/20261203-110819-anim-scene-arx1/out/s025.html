@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s025" data-in="cut" data-section="PART 1 · HEAD POSTMAN" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="record">
+      <text x="960" y="230" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">Head Postman का cash record</text>
+      <use id="cash" href="piece:rupee-notes-bundle" transform="translate(700 400) scale(1)"/>
+      <g id="bank-group">
+        <use href="piece:treasury-bank-icon" transform="translate(140 330) scale(1.15)"/>
+        <text x="290" y="670" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">Treasury</text>
+      </g>
+      <text id="sub-treasury" x="290" y="722" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">sub-treasury</text>
+      <text id="bank-label" x="290" y="774" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">bank</text>
+      <path id="withdraw-arrow" d="M460 440 H680 M660 422 L680 440 L660 458" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="withdraw-label" x="570" y="414" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">निकाली</text>
+      <path id="deposit-arrow" d="M680 540 H460 M480 522 L460 540 L480 558" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="deposit-label" x="570" y="598" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">जमा</text>
+      <use id="book" href="piece:postmans-book" transform="translate(1100 330) scale(0.75)"/>
+      <g id="book-label">
+        <text x="1438" y="800" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="700">Postman's book</text>
+        <text x="1438" y="860" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">डाकिए की पुस्तक</text>
+      </g>
+      <path id="book-arrow" d="M980 480 H1080 M1060 462 L1080 480 L1060 498" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#record']],
+    on: [
+      [0, 'pop', '#bank-group', {spring: 'soft'}],
+      [1.54, 'fade', '#sub-treasury'],
+      [3.00, 'fade', '#bank-label'],
+      [3.56, 'draw', '#withdraw-arrow', {dur: 0.5}],
+      [3.56, 'fade', '#withdraw-label', {dur: 0.3}],
+      [4.22, 'draw', '#deposit-arrow', {dur: 0.5}],
+      [4.22, 'fade', '#deposit-label', {dur: 0.3}],
+      [6.18, 'pop', '#book', {spring: 'soft'}],
+      [7.00, 'fade', '#book-label', {dur: 0.35}],
+      [7.48, 'draw', '#book-arrow', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
