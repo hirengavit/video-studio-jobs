@@ -65,6 +65,16 @@
  ],
  update(t,section,$) {
   for (const part of $('#arrow-out')) part.style.display='none';
+  for (const part of $('#arrow-in')) {
+   part.style.stroke='#9e1b1b';
+   part.style.strokeWidth='12px';
+   for (const path of part.querySelectorAll('path')) {
+    if (path.getAttribute('fill')==='none') {
+     path.style.stroke='#9e1b1b';
+     path.style.strokeWidth='12px';
+    }
+   }
+  }
  },
 }
 </script>
