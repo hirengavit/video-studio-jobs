@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s047" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="m32" font-family="Inter, sans-serif" fill="#2b2622">
+      <text x="140" y="250" font-size="56" font-weight="750" fill="#9e1b1b">Beat instruction register</text>
+      <text x="140" y="295" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">बीट निर्देश रजिस्टर</text>
+      <use href="piece:form-register" transform="translate(140 340) scale(1.55)"/>
+      <text id="ledger-form" x="380.25" y="476" text-anchor="middle" font-size="48" font-weight="750">M-32</text>
+      <g id="department">
+        <text x="1100" y="400" font-size="56" font-weight="750">delivery department</text>
+        <text x="1100" y="450" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">वितरण विभाग</text>
+      </g>
+      <g id="superintendent">
+        <text x="1100" y="539" font-size="56" font-weight="750">Superintendent</text>
+        <text x="1100" y="585" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">अधीक्षक</text>
+      </g>
+      <g id="approval">
+        <rect x="1560" y="520" width="220" height="70" rx="35" fill="#2e7d4f"/>
+        <text x="1670" y="570" font-family="Noto Sans Devanagari, sans-serif" font-size="40" font-weight="700" fill="#fff" text-anchor="middle">मंज़ूरी</text>
+      </g>
+      <g id="m32-card">
+        <rect x="1100" y="680" width="680" height="280" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <g id="form-pill">
+          <rect x="1130" y="702" width="362" height="76" rx="38" fill="#9e1b1b"/>
+          <text x="1311" y="759" text-anchor="middle" fill="#fff" font-size="56" font-weight="750">Form M-32</text>
+        </g>
+        <text id="book-line-1" x="1130" y="837" font-size="56" font-weight="750">Book of Addressees'</text>
+        <text id="book-line-2" x="1130" y="899" font-size="56" font-weight="750">Instructions</text>
+        <text id="handmade" x="1130" y="943" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">या हाथ से बना register</text>
+      </g>
+    </g>
+    <g id="pages" font-family="Inter, sans-serif" fill="#2b2622">
+      <use href="piece:form-register" transform="translate(140 240) scale(1.9)"/>
+      <text id="beat-one" x="434.5" y="401" text-anchor="middle" font-size="48" font-weight="750">Beat 1</text>
+      <text id="beat-two" x="909.5" y="401" text-anchor="middle" font-size="48" font-weight="750">Beat 2</text>
+      <g id="delivery-assistant">
+        <text x="1280" y="330" font-size="56" font-weight="750">Delivery Assistant</text>
+        <text x="1280" y="381" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">वितरण सहायक</text>
+      </g>
+      <g id="form34">
+        <rect x="1280" y="470" width="405" height="80" rx="40" fill="#9e1b1b"/>
+        <text x="1482.5" y="528" text-anchor="middle" font-size="56" font-weight="750" fill="#fff">Form M-34</text>
+      </g>
+      <text id="received" x="1280" y="620" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">M-34 से आए निर्देश</text>
+      <g id="entries" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+        <path id="entry-one" d="M289 470 Q353 463 425 469 T576 468"/>
+        <path id="entry-two" d="M289 535 Q352 529 418 534 T535 533"/>
+        <path id="entry-three" d="M289 600 Q358 595 427 600 T563 599"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#m32'], [3.86, '#pages']],
+    on: [
+      [1.82, 'fade', '#handmade', {dur: 0.27}],
+      [3.86, 'fade', '#delivery-assistant', {dur: 0.30}],
+      [5.82, 'type', '#beat-one', {cps: 32}],
+      [6.82, 'type', '#beat-two', {cps: 32}],
+      [8.88, 'pop', '#form34'],
+      [10.12, 'fade', '#received', {dur: 0.30}],
+      [11.40, 'draw', '#entry-one, #entry-two, #entry-three', {dur: 0.27, stagger: 0.20}],
+    ],
+  }
+  </script>
+</section>
