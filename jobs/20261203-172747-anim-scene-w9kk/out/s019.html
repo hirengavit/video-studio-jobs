@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s019" data-dur="9.820" data-in="cut" data-section="PART 1 · DELIVERY AND BEAT" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="map">
+      <use id="beat-route" href="piece:beat-route-map" transform="translate(380 340)"/>
+      <use id="beat-bag" href="piece:postman-mail-bag-icon" transform="translate(60 566) scale(.8)"/>
+      <g id="beat-pm">
+        <rect x="560" y="180" width="800" height="140" rx="70" fill="#9e1b1b"/>
+        <text x="960" y="242" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="750" fill="#ffffff">Postmaster fixes the beat</text>
+        <text x="960" y="292" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#ffffff">beat, Postmaster तय करते हैं</text>
+      </g>
+
+      <g fill="none" stroke="#6f6a63" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path id="det1" d="M877 616L877 605"/>
+        <path id="det2" d="M878 596L879 585"/>
+        <path id="det3" d="M880 576L882 565"/>
+        <path id="det4" d="M884 556L887 545"/>
+        <path id="det5" d="M890 536L894 525"/>
+        <path id="det6" d="M898 517L904 505"/>
+        <path id="det-tip" d="M909 496L920 480L921 499M920 480L903 488"/>
+        <path id="det-cross-a" d="M892 422L948 478" stroke-width="9"/>
+        <path id="det-cross-b" d="M948 422L892 478" stroke-width="9"/>
+      </g>
+      <text id="det-label" x="978" y="465" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">हट नहीं सकता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.35, 'pulse', '#beat-route', {amount:.022}],
+      [1.89, 'draw', '#det1', {dur:.06}],
+      [1.94, 'draw', '#det2', {dur:.06}],
+      [1.99, 'draw', '#det3', {dur:.06}],
+      [2.04, 'draw', '#det4', {dur:.06}],
+      [2.09, 'draw', '#det5', {dur:.06}],
+      [2.14, 'draw', '#det6', {dur:.06}],
+      [2.19, 'draw', '#det-tip', {dur:.14}],
+      [2.35, 'draw', '#det-cross-a', {dur:.17}],
+      [2.47, 'draw', '#det-cross-b', {dur:.17}],
+      [2.35, 'fade', '#det-label', {dur:.25}],
+      [4.75, 'pulse', '#po', {amount:.10}],
+      [7.51, 'color', '#stop-1', {to:'#f2b705',dur:.14}],
+      [7.61, 'color', '#stop-2', {to:'#f2b705',dur:.14}],
+      [7.71, 'color', '#stop-3', {to:'#f2b705',dur:.14}],
+      [7.81, 'color', '#stop-4', {to:'#f2b705',dur:.14}],
+      [7.91, 'color', '#stop-5', {to:'#f2b705',dur:.14}],
+      [8.01, 'color', '#stop-6', {to:'#f2b705',dur:.14}],
+      [8.11, 'color', '#stop-7', {to:'#f2b705',dur:.14}],
+      [8.21, 'color', '#stop-8', {to:'#f2b705',dur:.14}],
+      [8.35, 'pulse', '#beat-bag', {amount:.08}],
+    ]
+  }
+  </script>
+</section>
