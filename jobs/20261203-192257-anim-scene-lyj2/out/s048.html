@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s048" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="pages" font-family="Inter, sans-serif" fill="#2b2622">
+      <use href="piece:form-register" transform="translate(140 240) scale(1.9)"/>
+      <text id="beat-one" x="434.5" y="401" text-anchor="middle" font-size="48" font-weight="750">Beat 1</text>
+      <text id="beat-two" x="909.5" y="401" text-anchor="middle" font-size="48" font-weight="750">Beat 2</text>
+      <g id="delivery-assistant">
+        <text x="1280" y="330" font-size="56" font-weight="750">Delivery Assistant</text>
+        <text x="1280" y="381" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">वितरण सहायक</text>
+      </g>
+      <g id="form34">
+        <rect x="1280" y="470" width="405" height="80" rx="40" fill="#9e1b1b"/>
+        <text x="1482.5" y="528" text-anchor="middle" font-size="56" font-weight="750" fill="#fff">Form M-34</text>
+      </g>
+      <text id="received" x="1280" y="620" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">M-34 से आए निर्देश</text>
+      <g id="entries" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+        <path id="entry-one" d="M337 470 Q353 463 425 469 T576 468"/>
+        <path id="entry-two" d="M337 535 Q352 529 418 534 T535 533"/>
+        <path id="entry-three" d="M337 600 Q358 595 427 600 T563 599"/>
+      </g>
+      <g id="registered-initials" fill="none" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+        <path id="initial-one" d="M252 468 L260 453 Q276 449 267 458 L256 459 M273 466 Q282 449 289 450 L282 468 M274 460 L285 459"/>
+        <path id="initial-two" d="M253 534 L263 518 M258 526 L271 519 M258 526 L267 534 M274 534 Q294 524 284 521 Q277 521 273 525"/>
+        <path id="initial-three" d="M254 600 L264 581 L266 594 L281 581 L274 600 M282 598 Q297 596 291 590 Q282 586 291 581"/>
+      </g>
+      <text id="postman-initials" x="1280" y="760" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40"><tspan font-family="Inter, sans-serif" font-size="56" font-weight="750">Postman</tspan> के initials</text>
+    </g>
+    <g id="small" fill="#2b2622" font-family="Inter, sans-serif">
+      <use href="piece:post-office-building" transform="translate(120.4 373.8) scale(1.12)"/>
+      <text id="small-office-label" x="322" y="770" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650">छोटा office</text>
+      <g id="instruction-letter">
+        <use href="piece:envelope-icon" transform="translate(660 392) scale(2.5)"/>
+        <text x="960" y="860" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="650">निर्देश वाली चिट्ठी</text>
+      </g>
+      <g id="small-office-postman">
+        <use href="piece:postman-mail-bag-icon" transform="translate(1380 382) scale(1.05)"/>
+        <text x="1590" y="810" text-anchor="middle" font-size="56" font-weight="750">Postman</text>
+      </g>
+      <path id="small-office-arrow" d="M1280 584 Q1334 568 1405 583 M1382 564 L1405 583 L1379 596" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#pages'], [4.52, '#small']],
+    on: [
+      [1.38, 'draw', '#initial-one, #initial-two, #initial-three', {dur: 0.32, stagger: 0.20}],
+      [3.18, 'fade', '#postman-initials', {dur: 0.28}],
+      [5.00, 'fade', '#small-office-label', {dur: 0.28}],
+      [6.96, 'pop', '#instruction-letter'],
+      [7.52, 'pop', '#small-office-postman'],
+      [8.22, 'draw', '#small-office-arrow', {dur: 0.36}],
+    ],
+  }
+  </script>
+</section>
