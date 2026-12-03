@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s203" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="s202-ifs">
+ <use href="piece:system-screen-icon" transform="translate(70 122) scale(2)"/>
+ <text id="s202-ifs-name" x="470" y="490" text-anchor="middle" font-size="108" font-weight="850" fill="#9e1b1b">IFS</text>
+ <text id="s202-software" x="470" y="828" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="58" font-weight="750" fill="#2b2622">UPU का software</text>
+ <use id="s202-world" href="piece:globe-arrow" transform="translate(1140 230) scale(0.93)"/>
+ <rect id="s202-upu-box" x="1070" y="819" width="720" height="145" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+ <text id="s202-upu-en" x="1430" y="879" text-anchor="middle" font-size="46" font-weight="740" fill="#9e1b1b">Universal Postal Union (UPU)</text>
+ <text id="s202-upu-hi" x="1430" y="937" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#6f6a63">विश्व डाक संघ</text>
+</g>
+    <g id="flow">
+      <text id="flow-title" x="160" y="254" font-family="Inter, sans-serif" font-size="64" font-weight="850" fill="#9e1b1b">IFS Money Order</text>
+      <text id="flow-hi" x="160" y="323" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="650" fill="#6f6a63">आईएफएस मनी ऑर्डर</text>
+      <text id="flow-description" x="160" y="378" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">India Post की अपनी postal remittance service</text>
+      <circle id="stop1-disc" cx="330" cy="560" r="140" fill="#fbf7ee" stroke="#eaddbd" stroke-width="3" stroke-dasharray="3 8"/>
+      <circle id="stop2-disc" cx="960" cy="560" r="140" fill="#fbf7ee" stroke="#eaddbd" stroke-width="3" stroke-dasharray="3 8"/>
+      <g id="stop3">
+        <circle id="stop3-disc" cx="1590" cy="560" r="140" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:post-office-icon" transform="translate(1454 429) scale(.85)"/>
+        <text x="1590" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" font-weight="800" fill="#2b2622">India Post</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#s202-ifs'], [6.07, '#flow']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [3.22, 'draw', '#arrow-in', {dur: 0.51}],
+      [3.62, 'draw', '#arrow-out', {dur: 0.51}],
+      [6.07, 'words', '#flow-title', {gap: 0.16, dist: 14, spring: 'soft'}],
+      [6.57, 'fade', '#flow-hi', {dur: 0.35}],
+      [8.57, 'pop', '#stop3', {from: 0.84, spring: 'soft'}],
+      [10.07, 'type', '#flow-description', {cps: 32}],
+    ],
+    update(t, section, $) {
+      for (const [selector, start] of [['#arrow-in',3.22], ['#arrow-out',3.62]]) {
+        for (const element of $(selector)) element.setAttribute('visibility', t < start ? 'hidden' : 'visible');
+      }
+    }
+  }
+  </script>
+</section>
