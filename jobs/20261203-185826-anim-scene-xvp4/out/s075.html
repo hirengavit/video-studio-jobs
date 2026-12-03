@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="DELIVERY RULES · PART 3" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="myth">
+      <text id="option" x="160" y="230" font-size="44" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">Option में लिखा हो:</text>
+      <g id="myth-card">
+        <rect x="140" y="280" width="1640" height="260" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="180" y="315" width="150" height="68" rx="34" fill="#4b4f58"/>
+        <text x="255" y="363" text-anchor="middle" font-size="42" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif">भ्रम</text>
+        <text id="myth-line" x="200" y="460" font-size="56" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">Post Office Act के fine की तरह वसूली</text>
+      </g>
+      <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><circle cx="1660" cy="410" r="52" fill="none"/><path d="M1638 388 L1682 432 M1682 388 L1638 432"/></g>
+      <g id="fact-card">
+        <rect x="140" y="590" width="1640" height="350" rx="22" fill="#f3ead6"/>
+        <g id="fact-pill"><rect x="180" y="640" width="150" height="68" rx="34" fill="#2e7d4f"/><text x="255" y="688" text-anchor="middle" font-size="42" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif">सही</text></g>
+        <text id="fact-line" x="200" y="800" font-size="60" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">land revenue के बकाये की तरह</text>
+        <g id="postmark" fill="none" stroke="#2e7d4f" stroke-width="6"><circle cx="1620" cy="780" r="90"/><circle cx="1620" cy="780" r="76"/><text x="1620" y="799" text-anchor="middle" font-size="48" font-weight="700" fill="#2e7d4f" stroke="none" font-family="'Noto Sans Devanagari', Inter, sans-serif">सही</text></g>
+      </g>
+    </g>
+    <g id="case">
+      <text x="160" y="230" font-size="60" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">खास case</text>
+      <use id="envelope" href="piece:domestic-envelope" transform="translate(160 360) scale(1.1)"/>
+      <g id="addressee">
+        <text x="1650" y="500" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Addressee</text>
+        <text x="1650" y="560" text-anchor="middle" font-size="38" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">प्राप्तकर्ता</text>
+        <use href="piece:person-icon" transform="translate(1554 588) scale(1.2)"/>
+      </g>
+      <g id="tag"><rect x="160" y="840" width="840" height="110" rx="18" fill="#f3ead6"/><text id="tag-line" x="200" y="911" font-size="48" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">सिर्फ परेशान करने के लिए भेजा</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#myth'], [5.84, '#case']],
+    on: [
+      [0.66, 'strike', '#myth-line', {color: '#4b4f58', dim: 0.45}],
+      [0.66, 'pop', '#cross'],
+      [1.12, 'slide', '#fact-card', {from: 'right', dist: 100}],
+      [1.12, 'fade', '#fact-pill', {dur: 0.3}],
+      [2.62, 'words', '#fact-line', {gap: 0.26, dist: 12}],
+      [3.52, 'highlight', '#fact-line', {words: 'land revenue', color: '#f2b705', opacity: 0.35}],
+      [4.98, 'stamp', '#postmark'],
+      [7.66, 'pop', '#envelope'],
+      [8.58, 'pop', '#addressee'],
+      [9.50, 'slide', '#tag', {from: 'left', dist: 100}],
+      [9.50, 'words', '#tag-line', {gap: 0.16, dist: 12}]
+    ]
+  }
+  </script>
+</section>
