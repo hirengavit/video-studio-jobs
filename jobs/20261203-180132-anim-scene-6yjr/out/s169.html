@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s169" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1680" height="790" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:scales-icon" transform="translate(885 200) scale(0.38)"/>
+    <g id="top-route" opacity="0.58">
+      <rect x="160" y="375" width="600" height="185" rx="20" fill="#f3ead6" stroke="#b9b4ad" stroke-width="3"/>
+      <use href="piece:treasurer-desk" transform="translate(185 386) scale(0.38)"/>
+      <text x="430" y="477" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">Treasurer</text>
+      <path d="M1150 468 H810 M810 468 l28 -18 M810 468 l28 18" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1180" y="405" width="560" height="126" rx="20" fill="#f3ead6" stroke="#b9b4ad" stroke-width="3"/>
+      <text x="1460" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">Postage · fees · customs</text>
+    </g>
+    <g id="vp-chip">
+      <rect x="1180" y="665" width="560" height="150" rx="22" fill="#9e1b1b"/>
+    </g>
+    <text id="vp-label" x="1460" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">VP का पैसा</text>
+    <g id="recipient">
+      <rect x="160" y="620" width="700" height="260" rx="22" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+    </g>
+    <text id="recipient-en" x="510" y="687" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Registration / Parcel Assistant</text>
+    <text id="recipient-hi" x="510" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">रजिस्ट्रेशन / पार्सल सहायक</text>
+    <text id="issuer" x="510" y="826" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">जिसने VP articles issue किए</text>
+    <path id="vp-arrow" d="M1150 740 H905 M905 740 l32 -21 M905 740 l32 21" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#vp-chip'],
+      [0.9, 'fade', '#vp-label', {dur: 0.35}],
+      [2.14, 'fade', '#recipient', {dur: 0.35}],
+      [2.14, 'type', '#recipient-en', {cps: 22}],
+      [2.64, 'fade', '#recipient-hi', {dur: 0.4}],
+      [5.02, 'draw', '#vp-arrow', {dur: 0.6}],
+      [5.84, 'fade', '#issuer', {dur: 0.5}],
+      [7.62, 'highlight', '#issuer', {words: 'issue किए', color: '#fde9a6', opacity: 0.8, dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
