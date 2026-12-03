@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s066" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="220" font-size="60" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">अब रकम: article पर बाकी</text>
+    <use href="piece:parcel-icon" transform="translate(60 190) scale(1.5)"/>
+    <use id="due-mark" href="piece:postage-due-mark" transform="translate(300 370) scale(0.4)"/>
+    <g id="postage">
+      <rect x="700" y="300" width="470" height="120" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="735" y="350" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Postage</text>
+      <text id="postage-hi" x="735" y="397" font-size="36" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif">डाक शुल्क</text>
+    </g>
+    <g id="customs">
+      <rect x="1230" y="300" width="470" height="120" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="1265" y="350" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Customs duty</text>
+      <text x="1265" y="397" font-size="36" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif">सीमा शुल्क</text>
+    </g>
+    <g id="other">
+      <rect x="700" y="450" width="470" height="120" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="735" y="527" font-size="48" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', sans-serif">कोई और रकम</text>
+    </g>
+    <g id="rule-card">
+      <rect x="160" y="680" width="1600" height="220" rx="24" fill="#9e1b1b"/>
+      <g id="rule-words" fill="#fff" font-size="56" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+        <text id="full-amount" x="480" y="815">पूरी रकम</text>
+        <text x="755" y="815">मिलने पर ही article</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.68, 'stamp', '#due-mark'],
+      [1.68, 'pop', '#postage'],
+      [2.18, 'fade', '#postage-hi'],
+      [2.70, 'pop', '#customs'],
+      [4.10, 'pop', '#other'],
+      [6.46, 'slide', '#rule-card', {from: 'down'}],
+      [6.72, 'fade', '#rule-words', {dur: 0.35}],
+      [7.56, 'color', '#full-amount', {to: '#fde9a6', dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
