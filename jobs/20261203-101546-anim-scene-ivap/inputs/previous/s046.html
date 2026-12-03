@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s046" data-section="PART 2 · FILLING AND PAYMENT" data-series="POSTAL PRODUCTS" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="nostamp">
+      <g id="clean-order" transform="translate(384 190) scale(1.6)">
+        <use href="piece:ipo-card"/>
+        <text x="208" y="55" font-family="Inter, sans-serif" font-size="32" font-weight="820" fill="#fff">INDIAN POSTAL ORDER</text>
+      </g>
+      <circle id="issue-stamp-halo" cx="1403.2" cy="633.2" r="73" fill="none" stroke="#f2b705" stroke-width="9"/>
+      <text id="what" x="960" y="855" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="740" fill="#2b2622">जारी करने वाले postmaster का stamp या signature</text>
+      <path id="missing-stamp-cross" d="M1368 598L1438 668M1438 598L1368 668" fill="none" stroke="#505661" stroke-width="12" stroke-linecap="round"/>
+    </g>
+    <g id="refuse">
+      <rect x="384" y="900" width="556" height="90" rx="45" fill="#ececef" stroke="#cbc9ce" stroke-width="3"/>
+      <text x="662" y="959" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="780" fill="#4b4f58">payment मना हो सकता है</text>
+    </g>
+    <g id="refund">
+      <rect x="980" y="900" width="556" height="90" rx="45" fill="#ececef" stroke="#cbc9ce" stroke-width="3"/>
+      <text id="refund-word" x="1104" y="959" font-family="Inter, sans-serif" font-size="40" font-weight="770" fill="#4b4f58">refund</text>
+      <text id="refund-no" x="1292" y="959" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="780" fill="#4b4f58">नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+    {on:[
+      [1.14,'pop','#refuse',{from:.96,spring:'fast'}],
+      [4.48,'pop','#refund',{from:.96,spring:'fast'}],
+      [4.77,'strike','#refund-word',{color:'#4b4f58',dur:.24}],
+      [5.14,'fade','#refund-no',{dur:.26}]
+    ]}
+  </script>
+</section>
