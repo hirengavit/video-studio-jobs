@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s057" data-section="DELIVERY RULES · PART 3" data-series="RULES" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <circle id="money-halo" cx="1015" cy="440" r="88" fill="#fde9a6"/>
+    <use id="hand" href="piece:doorstep-handover" transform="translate(410 320) scale(1)"/>
+    <text id="rule" x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">पूरी रकम नहीं → article नहीं</text>
+    <g id="pl">
+      <rect x="80" y="330" width="310" height="630" rx="18" fill="#f3ead6"/>
+      <text x="106" y="395" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">इसमें शामिल:</text>
+      <text id="postage" x="106" y="485" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Postage due</text>
+      <text id="postage-hi" x="106" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">देय डाक शुल्क</text>
+      <text id="customs" x="106" y="645" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Customs duty</text>
+      <text id="customs-hi" x="106" y="695" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">सीमा शुल्क</text>
+      <g id="all-amounts" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">
+        <text x="106" y="810" font-family="'Noto Sans Devanagari', Inter, sans-serif">वसूलने वाली</text>
+        <text x="106" y="858" font-family="'Noto Sans Devanagari', Inter, sans-serif">हर रकम</text>
+      </g>
+    </g>
+    <g id="pr">
+      <rect x="1530" y="330" width="310" height="630" rx="18" fill="#f3ead6"/>
+      <text x="1556" y="405" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Value-payable</text>
+      <text x="1556" y="449" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">(VP)</text>
+      <text x="1556" y="493" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">article</text>
+      <text id="vp-hi" x="1556" y="549" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">मूल्य देय article</text>
+      <g id="cash" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">
+        <text x="1556" y="645">Cash on</text>
+        <text x="1556" y="689">Delivery</text>
+      </g>
+      <g id="cod"><rect x="1556" y="722" width="110" height="50" rx="25" fill="#9e1b1b"/><text x="1611" y="758" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#fff">COD</text></g>
+      <g id="cod-hi" fill="#6f6a63">
+        <text x="1556" y="830" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32">डिलीवरी पर</text>
+        <text x="1556" y="872" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32">भुगतान</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [4.20, 'slide', '#pr', {from: 'right', dist: 240}],
+      [4.70, 'fade', '#vp-hi', {dur: 0.3}],
+      [6.66, 'fade', '#cash', {dur: 0.3}],
+      [8.86, 'pop', '#cod'],
+      [9.36, 'fade', '#cod-hi', {dur: 0.3}],
+      [9.94, 'highlight', '#rule', {words: 'पूरी रकम', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
