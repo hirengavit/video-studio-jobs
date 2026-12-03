@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s179" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="two">
+    <g id="myth-strip">
+      <rect x="160" y="200" width="1600" height="180" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <rect x="221" y="234" width="6" height="31" rx="3" fill="#d7c9ac"/>
+      <text x="247" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">एक अलग बात</text>
+      <text id="remittance" x="222" y="336" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="780" fill="#4b4f58">Remittance USD 2,500 के अंदर</text>
+      <text id="equals" x="1080" y="336" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#4b4f58">=</text>
+      <text id="cash" opacity="0.74" x="1140" y="336" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="780" fill="#4b4f58">पूरी cash में</text>
+      <g id="reject"><circle cx="1685" cy="317" r="30" fill="#ececef"/></g>
+      <path id="cross" d="M1674 306 L1696 328 M1696 306 L1674 328" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" fill="none"/>
+      <path d="M1134 338Q1280 344 1410 336" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+    </g>
+
+  <g id="transfer-limit">
+    <rect x="160" y="480" width="700" height="380" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M202 553H312" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+    <text x="211" y="631" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="750" fill="#9e1b1b">एक remittance →</text>
+    <text x="211" y="756" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="76" font-weight="820" fill="#2b2622">USD 2,500 तक</text>
+  </g>
+  <g id="cash-limit">
+    <rect x="1060" y="480" width="700" height="380" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1102 553H1212" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+    <text x="1111" y="631" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#9e1b1b">Cash →</text>
+    <rect x="1097" y="671" width="584" height="118" rx="14" fill="#fde9a6"/>
+    <text x="1111" y="756" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="76" font-weight="820" fill="#2b2622">₹50,000 तक</text>
+  </g>
+  <g id="separate-limits">
+    <circle cx="960" cy="664" r="55" fill="#f3ead6"/>
+    <text x="960" y="683" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="780" fill="#4b4f58">≠</text>
+    <text x="960" y="929" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#6f6a63">अलग सवाल</text>
+  </g>
+</g>
+<g id="id">
+  <text x="140" y="257" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="720" fill="#6f6a63">अब पहचान</text>
+  <rect x="140" y="300" width="460" height="320" rx="25" fill="#f3ead6"/>
+  <use id="proof" href="piece:id-card" transform="translate(220 352)"/>
+  <g id="paying-term">
+    <rect x="680" y="190" width="1100" height="140" rx="22" fill="#9e1b1b"/>
+    <text x="732" y="251" font-family="Inter, sans-serif" font-size="55" font-weight="800" fill="#fff">Paying office</text>
+    <text id="paying-hi" x="732" y="303" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="620" fill="#fde9a6">भुगतान करने वाला office</text>
+  </g>
+  <g id="beneficiary-check">
+    <rect x="680" y="360" width="1100" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="732" y="476" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="57" font-weight="720" fill="#2b2622">लेने वाला = वही beneficiary</text>
+    <g id="beneficiary-tick">
+      <circle cx="1660" cy="460" r="45" fill="#e8f2ec"/>
+      <path d="M1640 460l13 14 27-30" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</g>
+  </svg>
+  <script type="text/scene">
+  {shots:[[0,'#two'],[3.02,'#id']],on:[
+    [0,'pop','#transfer-limit',{from:0.96,spring:'fast'}],
+    [0.40,'pop','#cash-limit',{from:0.96,spring:'fast'}],
+    [1.28,'fade','#separate-limits',{dur:0.28}],
+    [4.28,'fade','#paying-term',{dur:0.28}],
+    [5.10,'fade','#paying-hi',{dur:0.27}],
+    [7.04,'fade','#beneficiary-check',{dur:0.28}],
+    [8.88,'pop','#beneficiary-tick',{from:0.69,spring:'fast'}]
+  ]}
+  </script>
+</section>
