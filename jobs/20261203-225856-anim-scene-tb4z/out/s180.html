@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="KEY POINTS" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Recap envelope: the flap carries the title and seal, with room for the continuing rows. -->
+  <rect x="110" y="190" width="1700" height="800" rx="28" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+  <path d="M112 218 Q112 190 140 190 H1780 Q1808 190 1808 218 V365 L960 430 L112 365 Z" fill="#fffdf8" stroke="#9e1b1b" stroke-width="4"/>
+  <path d="M112 218 L960 385 L1808 218" fill="none" stroke="#d4bfa2" stroke-width="3"/>
+  <text x="960" y="282" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700">मुख्य बातें</text>
+  <circle cx="960" cy="385" r="48" fill="#9e1b1b" stroke="#7d1414" stroke-width="4"/>
+  <text x="960" y="402" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="50" font-weight="700">3</text>
+  <g id="chip1">
+    <rect x="200" y="450" width="470" height="145" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="435" y="508" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">Unpaid</text>
+    <text id="chip1-detail" x="435" y="565" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38">prepaid rate का दोगुना</text>
+  </g>
+  <g id="chip2">
+    <rect x="725" y="450" width="470" height="145" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="960" y="508" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700">कम paid</text>
+    <text x="960" y="565" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">कमी का दोगुना</text>
+  </g>
+  <g id="chip3">
+    <rect x="1250" y="450" width="470" height="145" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1485" y="508" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700">कम से कम</text>
+    <text x="1485" y="565" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700">₹1</text>
+  </g>
+  <path id="tick1" d="M145 520 l17 18 l30 -38" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="row2">
+    <rect x="200" y="635" width="1520" height="135" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="250" y="690" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="47" font-weight="700">Signed receipt</text>
+    <text x="250" y="742" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38">हस्ताक्षरित रसीद</text>
+    <g id="receipt-pill">
+      <rect x="900" y="646" width="740" height="112" rx="30" fill="#f3ead6"/>
+      <text id="receipt-before" x="1270" y="690" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38">पहले Postman के हाथ में</text>
+      <text id="receipt-after" x="1270" y="738" text-anchor="middle" fill="#2e7d4f" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38">→ फिर article आगे</text>
+    </g>
+  </g>
+  <path id="tick2" d="M1700 700 l17 18 l30 -38" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="row3">
+    <rect x="200" y="780" width="750" height="180" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="row3-label" x="245" y="886" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">Receipt ✓ · ack पर मना</text>
+    <g id="result-pill">
+      <rect x="980" y="820" width="700" height="140" rx="24" fill="#ffffff"/>
+      <text id="delivery" x="1000" y="856" fill="#2e7d4f" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">delivery होती है</text>
+      <text id="remark" x="1000" y="901" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36">ack + Postmaster signature वाला remark</text>
+      <text id="sender" x="1000" y="944" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36">→ sender</text>
+    </g>
+  </g>
+  <path id="tick3" d="M1700 870 l17 18 l30 -38" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.18, 'fade', '#receipt-after', {dur: 0.3}],
+    [1.50, 'draw', '#tick2', {dur: 0.35}],
+    [2.58, 'fade', '#row3', {dur: 0.25}],
+    [2.58, 'type', '#row3-label', {cps: 16}],
+    [5.70, 'fade', '#result-pill', {dur: 0.3}],
+    [5.70, 'fade', '#delivery', {dur: 0.3}],
+    [7.30, 'words', '#remark', {gap: 0.65, dist: 0}]
+    , [12.62, 'fade', '#sender', {dur: 0.3}],
+    [13.60, 'draw', '#tick3', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
