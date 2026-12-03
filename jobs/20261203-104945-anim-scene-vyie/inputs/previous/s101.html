@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s101" data-in="cut" data-section="PART 5 · eIPO" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cpio">
+ <use id="cpio-monitor" href="piece:system-screen-icon" transform="translate(62 240) scale(1.80)"/>
+ <g id="cpio-eipo">
+  <rect x="296" y="472" width="252" height="104" rx="52" fill="#fde9a6" stroke="#e0b74a" stroke-width="3"/>
+  <text x="422" y="543" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="830" fill="#9e1b1b">eIPO</text>
+ </g>
+ <g fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="830">
+  <text id="cpio-title-a" x="780" y="290">Central Public</text>
+  <text id="cpio-title-b" x="780" y="357">Information Officer</text>
+ </g>
+ <text id="cpio-hindi" x="780" y="421" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="740" fill="#5d554d">केंद्रीय जन सूचना अधिकारी</text>
+
+ <g id="record-lines" fill="none" stroke="#766c5e" stroke-width="5" stroke-linecap="round">
+   <path d="M256 601H570"/><path d="M256 627H554"/><path d="M256 653H526"/>
+ </g>
+ <text id="received-record" x="780" y="520" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="760" fill="#2b2622">आए हुए eIPOs का record</text>
+ <text id="single-use" x="780" y="660" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="760" fill="#2b2622">ताकि एक ही eIPO बार-बार न चले</text>
+</g>
+<g id="q">
+ <text id="currency-question" x="140" y="268" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="56" font-weight="820" fill="#2b2622">eIPO की currency period क्या है?</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#cpio'],[7.61,'#q']],
+ on:[
+  [.96,'draw','#record-lines',{dur:.61}],
+  [2.26,'words','#received-record',{gap:.13,dist:4,from:'none'}],
+  [4.14,'words','#single-use',{gap:.24,dist:4,from:'none'}],
+  [6.26,'underline','#single-use',{words:'बार-बार न',color:'#f2b705',width:5,gap:5,dur:.31}],
+  [7.61,'type','#currency-question',{cps:23}]
+ ]
+}
+</script>
+</section>
