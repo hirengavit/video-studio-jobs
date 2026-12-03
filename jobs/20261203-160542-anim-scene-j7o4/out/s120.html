@@ -2,6 +2,7 @@
 <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
  <rect width="1920" height="1080" fill="#fbf7ee"/>
  <use id="delivery-box" href="piece:letter-delivery-box" transform="translate(260 240) scale(1.9)"/>
+ <rect id="aperture-focus" x="472.8" y="428.1" width="353.4" height="66.5" rx="11.4" fill="none" stroke="#f2b705" stroke-width="9"/>
  <g id="upper" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">
   <rect x="960" y="306" width="840" height="108" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
   <text x="1018" y="380" fill="#2b2622" font-size="52" font-weight="750" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">मुँह ऊपर</text>
@@ -10,7 +11,7 @@
   <rect x="960" y="486" width="840" height="108" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
   <text x="1018" y="560" fill="#2b2622" font-size="52" font-weight="750" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">और सामने की तरफ़</text>
  </g>
- <path id="lower-tip" d="M949 760H912Q881 760 869 729L818 497m-10 22 10-22 19 16" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <path id="lower-tip" d="M949 760H923Q903 760 897 733L864 536Q860 511 829 494m9 22-9-22 24 3" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
  <g id="inward" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">
   <rect x="960" y="706" width="840" height="108" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
   <text x="1018" y="780" fill="#2b2622" font-size="52" font-weight="750" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">अंदर की ओर सीधी पट्टी</text>
@@ -20,11 +21,11 @@
 {
  camera:[[0,{zoom:1}]],
  on:[
-  [1.00,'color','#mouth',{to:'#f2b705',dur:0.27}],
+  [1.00,'fade','#aperture-focus',{dur:0.18}],
   [1.00,'pop','#upper',{from:0.92,spring:'soft'}],
   [2.28,'pop','#front',{from:0.92,spring:'soft'}],
   [4.54,'draw','#lower-tip',{dur:0.46}],
-  [7.24,'color','#mouth',{to:'#7d1414',dur:0.25}],
+  [7.24,'out','#aperture-focus',{dur:0.20,scale:false}],
   [7.24,'color','#strip',{to:'#f2b705',dur:0.25}],
   [7.82,'pop','#inward',{from:0.92,spring:'soft'}]
  ]
