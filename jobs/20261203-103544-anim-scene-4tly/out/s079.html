@@ -27,8 +27,7 @@
    </g>
    <text id="s3-term" x="360" y="700" font-family="Inter, sans-serif" font-size="48" font-weight="780" fill="#2b2622">SO:</text>
    <text id="s3-denominations" x="625" y="700" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680" fill="#2b2622">IPO के denominations</text>
-   <text id="s3-count" x="625" y="755" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622">गिनती मिलाकर</text>
-   <text id="s3-ack" x="875" y="755" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622">→ पावती</text>
+   <text id="s3-count" x="625" y="755" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622">गिनती मिलाकर<tspan id="s3-ack" dx="13" opacity="0" style="font-family:'Noto Sans Devanagari', Inter, sans-serif"> → पावती</tspan></text>
   </g>
   <g id="s4">
    <g id="s4-icon"><use href="piece:invoice-sheet" transform="translate(172.5 810) scale(0.45)"/></g>
@@ -39,7 +38,6 @@
 <script type="text/scene">
 {
  on:[
-  [1.30,'fade','#s3-ack',{dur:.26}],
   [6.00,'pop','#s4-icon',{from:.96,spring:'soft'}],
   [6.48,'fade','#s4-term',{dur:.26}]
  ],
@@ -49,6 +47,7 @@
   $('#stock-grid')[0].setAttribute('d',(p>0?'M160 450H1760M160 630H1760M160 810H1760':'M160 450H1760M160 630H1760')+'M320 290V'+(790+180*q));
   $('#stock-h3')[0].setAttribute('y',String(648+180*q));
   $('#s4-icon')[0].style.opacity=String(q);
+  $('#s3-ack')[0].setAttribute('opacity',String(S.clamp((t-1.30)/.26,0,1)));
  }
 }
 </script>
