@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s015" data-in="cut" data-section="PART 1 · HEAD POSTMAN" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="office">
+      <use href="piece:post-office-icon" transform="translate(1290 190) scale(1.05)"/>
+      <text x="1458" y="580" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Head Office</text>
+      <text x="1458" y="635" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="36">प्रधान डाकघर</text>
+    </g>
+    <g id="ndc-card">
+      <use href="piece:stamp-term-card" transform="translate(120 190) scale(0.64)"/>
+      <use href="piece:post-office-icon" transform="translate(184 260) scale(0.43)"/>
+      <text x="415" y="310" fill="#ffffff" font-family="Inter, sans-serif" font-size="52" font-weight="700">Nodal Delivery Centre</text>
+      <text id="ndc-hindi" x="415" y="375" fill="#fde9a6" font-family="Noto Sans Devanagari, sans-serif" font-size="44">नोडल वितरण केंद्र</text>
+      <g id="ndc-pill">
+        <rect x="415" y="405" width="225" height="76" rx="16" fill="#7d1414"/>
+        <text x="527" y="463" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="64" font-weight="700">NDC</text>
+      </g>
+    </g>
+    <g id="hp-card">
+      <use href="piece:stamp-term-card" transform="translate(200 730) scale(0.32)"/>
+      <use href="piece:postman-bag-icon" transform="translate(232 765) scale(0.27)"/>
+      <text x="349" y="820" fill="#ffffff" font-family="Inter, sans-serif" font-size="40" font-weight="700">Head Postman</text>
+    </g>
+    <path id="arrow" d="M690 820 H968 M942 796 L968 820 L942 844" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="services" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48">
+      <text x="1020" y="800">यहाँ भी उसकी services</text>
+      <text x="1020" y="870">ली जा सकती हैं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.86, 'pop', '#ndc-card'],
+      [1.36, 'fade', '#ndc-hindi'],
+      [3.20, 'stamp', '#ndc-pill'],
+      [5.64, 'slide', '#hp-card', {from: 'left'}],
+      [6.10, 'draw', '#arrow', {dur: 0.5}],
+      [6.56, 'fade', '#services']
+    ]
+  }
+  </script>
+</section>
