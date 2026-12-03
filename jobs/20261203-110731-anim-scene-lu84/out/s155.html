@@ -36,10 +36,10 @@
   [8.78,'fade','#p3-hi',{dur:.25}],
   [9.78,'fade','#p3-country',{dur:.24}],
  ],
- update(t, section) {
+ update(t, section, $) {
   const grow = Math.min(1, Math.max(0, (t-.24)/.32));
-  section.querySelector('#s154-p1').setAttribute('height', 145 + 12*grow);
-  section.querySelector('#receipt-ap-key').setAttribute('opacity', Math.min(1, Math.max(0,(t-1.68)/.18)));
+  $('#s154-p1')[0]?.setAttribute('height', 145 + 12*grow);
+  $('#receipt-ap-key')[0]?.setAttribute('opacity', Math.min(1, Math.max(0,(t-1.68)/.18)));
  }
 }
 </script>
