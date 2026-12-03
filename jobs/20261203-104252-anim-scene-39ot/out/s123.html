@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s123" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="four">
+      <use id="book" href="piece:postmans-book" transform="translate(140 260) scale(0.6)"/>
+      <g id="book-label">
+        <text x="140" y="620" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Postman's book</text>
+        <text x="140" y="675" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डाकिए की पुस्तक</text>
+      </g>
+      <use id="envelope" href="piece:envelope-icon" transform="translate(160 720) scale(1.2)"/>
+      <rect id="remark-box" x="193" y="815" width="120" height="48" rx="4" fill="none" stroke="#4b4f58" stroke-width="3" stroke-dasharray="8 6"/>
+      <g id="emo"><rect x="500" y="780" width="180" height="80" rx="20" fill="#f3ead6"/><text x="590" y="836" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMO</text></g>
+      <text id="title" x="800" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">वापसी पर Postman के 4 काम</text>
+      <g id="step1"><rect x="900" y="300" width="900" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="840" cy="370" r="42" fill="#9e1b1b"/><text x="840" y="388" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">1</text>
+        <text id="step1-main" x="945" y="357" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">कारण, पते वाली तरफ़</text>
+        <g id="truth-chip"><rect x="1375" y="347" width="410" height="65" rx="18" fill="#fde9a6"/><text id="truth-text" x="1580" y="391" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">सच्चा · standard remark</text></g>
+        <text id="step1-sub" x="945" y="414" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">छोटा और साफ़</text>
+      </g>
+      <g id="step2"><rect x="900" y="460" width="900" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="840" cy="530" r="42" fill="#9e1b1b"/><text x="840" y="548" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">2</text>
+        <text id="step2-main" x="945" y="517" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">तारीख सहित initials</text>
+        <text id="step2-sub" x="945" y="574" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">+ Beat Number</text>
+      </g>
+      <g id="step3"><rect x="900" y="620" width="900" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="840" cy="690" r="42" fill="#9e1b1b"/><text x="840" y="708" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">3</text>
+        <g id="step3-text"><text x="945" y="677" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Postman's book या delivery slip</text><text x="945" y="734" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">में remark</text></g>
+      </g>
+      <g id="step4"><rect id="step4-card" x="900" y="780" width="900" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle id="badge4" cx="840" cy="850" r="42" fill="#9e1b1b"/><text id="number4" x="840" y="868" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">4</text><path id="tick4" d="M820 850 l14 14 l28 -30" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="step4-main" x="945" y="837" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">article या eMO सौंपना</text>
+        <text id="step4-sub" x="945" y="894" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">और वापसी का record पूरा</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.58, 'fade', '#step4-main'],
+      [3.50, 'fade', '#step4-sub'],
+      [4.48, 'color', '#step4-card', {to: '#f3ead6', dur: 0.3}],
+      [4.48, 'color', '#badge4', {to: '#2e7d4f', dur: 0.3}],
+      [4.48, 'out', '#number4', {dur: 0.15}],
+      [4.48, 'draw', '#tick4', {dur: 0.45}],
+      [5.81, 'pulse', '#step1', {amount: 0.025}],
+      [6.19, 'pop', '#truth-chip'],
+      [8.07, 'underline', '#truth-text', {words: 'standard remark', color: '#8a5d00', dur: 0.5}]
+
+    ]
+  }
+  </script>
+</section>
