@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="120" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Letter mail: लौटे articles का हिसाब</text>
+    <use href="piece:post-office-icon" transform="translate(150 300) scale(1)"/>
+    <g id="postmaster-label" text-anchor="middle" fill="#2b2622">
+      <text x="310" y="650" font-family="Inter, sans-serif" font-size="44" font-weight="700">Postmaster</text>
+      <text x="310" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">पोस्टमास्टर</text>
+    </g>
+    <g id="desk-group">
+      <use id="treasurer-desk" href="piece:treasurer-desk" transform="translate(1500 470) scale(0.6)"/>
+      <text id="treasurer" x="1656" y="661" text-anchor="middle" font-family="Inter, sans-serif" font-size="25" font-weight="700" fill="#2b2622">Treasurer</text>
+    </g>
+    <g id="envelopes">
+      <use href="piece:domestic-envelope" transform="translate(1515 315) scale(0.35)"/>
+      <g id="envelope-lower"><use href="piece:domestic-envelope" transform="translate(1515 445) scale(0.35)"/>
+        <rect x="1692" y="453" width="80" height="53" rx="3" fill="#fde9a6" fill-opacity="0.75" stroke="#f2b705" stroke-width="3"/>
+      </g>
+      <g id="frank-highlights" fill="#fde9a6" fill-opacity="0.75" stroke="#f2b705" stroke-width="3">
+        <rect x="1692" y="323" width="80" height="53" rx="3"/>
+      </g>
+    </g>
+    <path id="ret-arrow" d="M1480 390 H1205 M1205 390 l25 -16 M1205 390 l25 16" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="register" href="piece:form-register" transform="translate(640 300) scale(0.95)"/>
+    <text id="postage" x="787" y="383" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">Postage</text>
+    <text id="account" x="1024" y="383" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">account</text>
+    <text id="account-hi" x="906" y="705" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डाक शुल्क खाता</text>
+    <path id="entries" d="M744 449 h45 M744 472 h45 M744 495 h45" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/>
+    <g id="eq-card">
+      <rect x="120" y="750" width="1680" height="240" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="assistant" x="160" y="805" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Delivery Assistant</text>
+    <text id="assistant-hi" x="160" y="851" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">वितरण सहायक</text>
+    <text id="charged" x="160" y="938" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Postman पर लगी postage</text>
+    <text id="minus" x="700" y="938" font-family="Inter, sans-serif" font-size="48" fill="#2b2622">−</text>
+    <text id="returned" x="770" y="938" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">लौटे articles की postage</text>
+    <text id="equals" x="1320" y="938" font-family="Inter, sans-serif" font-size="48" fill="#2b2622">=</text>
+    <g id="bal">
+      <rect x="1395" y="879" width="280" height="82" rx="10" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1535" y="935" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">balance</text>
+    </g>
+    <path id="cash-arrow" d="M1535 879 L1450 840 L1450 740 L1500 700 M1500 700 L1472 708 M1500 700 L1495 728" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="cash-label" x="1195" y="820" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">तुरंत · cash</text>
+    <g id="desk-label" text-anchor="middle">
+      <rect x="1578" y="734" width="156" height="40" rx="4" fill="#fbf7ee"/>
+      <text x="1656" y="720" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Treasurer</text>
+      <text x="1656" y="768" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">कोषपाल</text>
+    </g>
+    <path id="tr-init" d="M1000 449 l12 -12 -3 23 15 -20 -1 18 12 -12" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pulse', '#bal', {amount: 0.06}],
+      [0, 'move', '#envelopes', {by: [5, -15], spring: 'fast'}],
+      [0, 'move', '#envelope-lower', {by: [0, -70], spring: 'fast'}],
+      [0, 'move', '#ret-arrow', {by: [5, -15], spring: 'fast'}],
+      [1.08, 'draw', '#treasurer-desk', {dur: 0.6}],
+      [1.08, 'type', '#treasurer', {cps: 24}],
+      [1.08, 'fade', '#desk-label', {dur: 0.4}],
+      [1.94, 'draw', '#cash-arrow', {dur: 0.6}],
+      [1.94, 'fade', '#cash-label', {dur: 0.4}],
+      [4.88, 'write', '#tr-init', {dur: 0.6}],
+      [6.58, 'underline', '#account', {color: '#f2b705', width: 4, dur: 0.5}]
+
+    ]
+  }
+  </script>
+</section>
