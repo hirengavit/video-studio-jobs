@@ -62,12 +62,12 @@
    update(t,section,$){
      const u=Math.max(0,Math.min(1,(t-5.42)/.54));
      const dx=120*u*u*(3-2*u);
-     $('#table-copy').setAttribute('transform','translate('+dx+' 0)');
-     const shell=$('#table-shell');
+     $('#table-copy')[0].setAttribute('transform','translate('+dx+' 0)');
+     const shell=$('#table-shell')[0];
      shell.setAttribute('x',120+dx);
      shell.setAttribute('width',1680-dx);
      for (const y of [329,529,729]){
-       const row=$('#row-'+y);
+       const row=$('#row-'+y)[0];
        row.setAttribute('x',151+dx);
        row.setAttribute('width',1618-dx);
      }
