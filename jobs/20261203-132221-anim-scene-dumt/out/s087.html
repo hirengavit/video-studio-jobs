@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s087" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="stop">
+      <rect x="160" y="190" width="1600" height="140" rx="14" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <rect x="798" y="223" width="270" height="68" rx="4" fill="#fde9a6"/>
+      <text id="condition" x="960" y="280" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">पहचान पूरी और साफ़ न हो</text>
+      <path id="negation-underline" d="M1153 306 Q1170 312 1188 306" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      <use id="office" href="piece:post-office-icon" transform="translate(200 500) scale(1.2)"/>
+      <g id="house" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <path d="M1490 650 L1610 550 L1730 650 V850 H1490Z" fill="#f3ead6"/>
+        <path d="M1470 660 L1610 540 L1750 660" fill="none" stroke="#9e1b1b" stroke-width="14"/>
+        <rect x="1575" y="720" width="70" height="130" fill="#fff"/>
+        <rect x="1515" y="685" width="45" height="48" fill="#fff"/>
+        <rect x="1660" y="685" width="45" height="48" fill="#fff"/>
+      </g>
+      <g id="items">
+        <use href="piece:envelope-icon" transform="translate(1170 690) scale(0.85)"/>
+        <use href="piece:rupee-notes-bundle" transform="translate(1220 800) scale(0.65)"/>
+      </g>
+      <g id="delivery-label">
+        <rect x="935" y="370" width="420" height="74" rx="12" fill="#f3ead6"/>
+        <text x="1145" y="420" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="40" font-weight="600">delivery / payment</text>
+      </g>
+      <g id="postmark">
+        <circle cx="1260" cy="550" r="105" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="8"/>
+        <circle cx="1260" cy="550" r="90" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1260" y="570" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700">रोक</text>
+      </g>
+      <g id="return-label">
+        <rect x="250" y="925" width="790" height="90" rx="12" fill="#f3ead6"/>
+        <text x="645" y="986" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">Article / eMO → office वापस</text>
+      </g>
+      <g id="slip">
+        <use href="piece:intimation-slip" transform="translate(1170 700) scale(1)"/>
+      </g>
+      <g id="claimant-label">
+        <rect x="1090" y="920" width="400" height="96" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1290" y="983" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700">दावेदार: office आएँ</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.46, 'fade', '#delivery-label', {dur: 0.3}],
+      [1.96, 'stamp', '#postmark'],
+      [3.82, 'move', '#items', {by: [-660, 0], spring: 'soft'}],
+      [6.13, 'fade', '#return-label', {dur: 0.3}],
+      [7.86, 'pop', '#slip'],
+      [9.36, 'fade', '#claimant-label', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
