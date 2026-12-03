@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s064" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">निकलने से पहले</text>
+    <text id="title-end" x="630" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">: तीन सावधानियाँ</text>
+    <g id="step-1">
+      <rect x="160" y="290" width="1600" height="170" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="220" cy="375" r="34" fill="#9e1b1b"/>
+      <text x="220" y="394" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">1</text>
+      <rect x="280" y="310" width="145" height="130" rx="14" fill="#f3ead6"/>
+      <use href="piece:envelope-icon" transform="translate(296 336) scale(0.47)"/>
+      <path d="M320 374 l13 -3 12 5 15 -4 11 4" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <text id="line-1" x="460" y="357" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">पते की भाषा न पढ़ सके,</text>
+    <text id="line-2" x="460" y="418" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">तो addressee का नाम article पर ऐसे लिखवाए</text>
+    <text id="line-3" x="1320" y="418" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">कि वो पढ़ सके</text>
+    <path id="name-line" d="M320 391 L383 391" fill="none" stroke="#f2b705" stroke-width="5" stroke-linecap="round"/>
+    <g id="step-2">
+      <rect x="160" y="490" width="1600" height="170" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="220" cy="575" r="34" fill="#9e1b1b"/>
+      <text x="220" y="594" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">2</text>
+      <rect x="280" y="510" width="145" height="130" rx="14" fill="#f3ead6"/>
+      <use href="piece:postman-bag-icon" transform="translate(292 514) scale(0.39)"/>
+    </g>
+    <text id="step-2-text" x="460" y="590" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">दूसरे Postman की beat के articles नहीं लेता</text>
+    <g id="chip">
+      <rect x="360" y="680" width="1400" height="90" rx="18" fill="#fde9a6"/>
+      <text x="395" y="739" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#8a5d00">अपवाद:</text>
+      <text id="chip-text" x="590" y="739" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">deposit में रखा article,</text>
+      <text id="chip-complete" x="1050" y="739" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">पूछताछ के लिए निकाला गया</text>
+    </g>
+    <g id="entry-panel">
+      <rect x="360" y="770" width="1400" height="82" rx="18" fill="#fde9a6"/>
+      <text id="entry-text" x="395" y="824" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">उसकी book में अलग से लिखा जाता है</text>
+      <use id="book" href="piece:postmans-book" transform="translate(1620 772) scale(0.12)"/>
+    </g>
+    <g id="step-3">
+      <rect x="160" y="870" width="1600" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="220" cy="940" r="34" fill="#9e1b1b"/>
+      <text x="220" y="959" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">3</text>
+      <rect x="280" y="880" width="145" height="120" rx="14" fill="#f3ead6"/>
+      <use href="piece:parcel-icon" transform="translate(260 840) scale(0.45)"/>
+    </g>
+    <text id="step-3-text" x="460" y="955" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">हर article की जाँच</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.50, 'words', '#chip-complete', {gap: 0.18, dist: 12, spring: 'soft'}],
+      [3.76, 'fade', '#entry-panel', {dur: 0.3}],
+      [3.76, 'words', '#entry-text', {gap: 0.2, dist: 12, spring: 'soft'}],
+      [4.70, 'underline', '#entry-text', {words: 'book', color: '#6f6a63', width: 3, dur: 0.5}],
+      [7.20, 'pop', '#step-3', {from: 0.8, spring: 'soft'}],
+      [7.20, 'color', '#step-2-text', {to: '#6f6a63', dur: 0.4}],
+      [7.20, 'color', '#chip-text', {to: '#6f6a63', dur: 0.4}],
+      [7.20, 'color', '#chip-complete', {to: '#6f6a63', dur: 0.4}],
+      [7.20, 'color', '#entry-text', {to: '#6f6a63', dur: 0.4}],
+      [7.60, 'words', '#step-3-text', {gap: 0.24, dist: 12, spring: 'soft'}],
+      [9.02, 'highlight', '#step-3-text', {words: 'जाँच', color: '#fde9a6', opacity: 0.8, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
