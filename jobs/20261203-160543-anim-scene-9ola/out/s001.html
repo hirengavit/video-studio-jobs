@@ -1,0 +1,62 @@
+<section class="vs-scene clip" id="s001" data-in="cut" data-section="DELIVERY OF MAILS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <text x="140" y="440" font-family="Inter" font-size="120" font-weight="800" fill="#2b2622">Delivery of Mails</text>
+      <text x="140" y="570" font-family="Noto Sans Devanagari" font-size="84" font-weight="700" fill="#9e1b1b">डाक वितरण</text>
+      <path id="hook-line" d="M142 599 Q330 592 526 599" fill="none" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+      <rect x="1180" y="220" width="560" height="640" rx="24" fill="#9e1b1b"/>
+      <rect x="1193" y="233" width="534" height="614" rx="16" fill="none" stroke="#fbf7ee" stroke-width="11" stroke-linecap="round" stroke-dasharray="1 24"/>
+      <rect x="1250" y="340" width="420" height="400" rx="20" fill="#fff"/>
+      <use href="piece:envelope-icon" transform="translate(1328 452) scale(1.1)"/>
+    </g>
+    <g id="what">
+      <!-- Photo: https://commons.wikimedia.org/wiki/File:India_Post_letter_box_in_Bhopal_-1.jpg ; cutout of original; license https://creativecommons.org/licenses/by-sa/4.0/ -->
+      <g transform="rotate(-1.5 520 545)">
+        <rect x="140" y="260" width="760" height="570" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="163" y="283" width="714" height="524" rx="12" fill="#f3ead6"/>
+        <ellipse cx="520" cy="786" rx="128" ry="13" fill="#e2d3b6"/>
+        <image href="photo:india-post-letter-box-cutout" x="420" y="294" width="200" height="501" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+      </g>
+      <text x="520" y="896" text-anchor="middle" font-family="Inter" font-size="32" font-weight="650" fill="#514940">Suyash.dwivedi · Wikimedia Commons</text>
+      <text x="520" y="938" text-anchor="middle" font-family="Inter" font-size="30" fill="#514940">CC BY-SA 4.0 · Photo cutout</text>
+      <g id="postman-bag">
+        <use href="piece:postman-mail-bag-icon" transform="translate(1150 300) scale(1.5)"/>
+      </g>
+      <g id="mail1"><use href="piece:envelope-icon" transform="translate(1488 588) rotate(-8) scale(.35)"/></g>
+      <g id="mail2"><use href="piece:envelope-icon" transform="translate(1593 551) rotate(-5) scale(.35)"/></g>
+      <g id="mail3"><use href="piece:envelope-icon" transform="translate(1702 515) rotate(-2) scale(.35)"/></g>
+    </g>
+    <g id="date">
+      <g id="postmark">
+        <circle cx="380" cy="490" r="224" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="12"/>
+        <circle cx="380" cy="490" r="194" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+        <path d="M230 435 A160 160 0 0 1 530 435" id="date-ring" fill="none"/>
+        <text font-family="Inter" font-weight="750" font-size="30" fill="#9e1b1b" text-anchor="middle"><textPath href="#date-ring" startOffset="50%">RULES &amp; REGULATIONS 2024</textPath></text>
+        <path d="M208 450 H552 M214 582 H546" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="380" y="515" text-anchor="middle" font-family="Inter" font-size="64" font-weight="800" fill="#9e1b1b">16 DEC 2024</text>
+        <text x="380" y="562" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#9e1b1b">से लागू</text>
+        <circle cx="354" cy="629" r="5" fill="#9e1b1b"/><circle cx="380" cy="629" r="5" fill="#9e1b1b"/><circle cx="406" cy="629" r="5" fill="#9e1b1b"/>
+      </g>
+      <g id="rules2024">
+        <rect x="700" y="230" width="1080" height="170" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="745" y="305" font-family="Inter" font-size="60" font-weight="750" fill="#2b2622">Post Office Rules 2024</text>
+        <text x="745" y="366" font-family="Noto Sans Devanagari" font-size="40" font-weight="650" fill="#514940">डाकघर नियम 2024</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [4.28, '#what'], [8.08, '#date']],
+    on: [
+      [0.30, 'draw', '#hook-line', {dur:.5}],
+      [4.98, 'pop', '#postman-bag', {spring:'snap'}],
+      [7.00, 'slide', '#mail1', {from:'left', dist:148}],
+      [7.15, 'slide', '#mail2', {from:'left', dist:253}],
+      [7.30, 'slide', '#mail3', {from:'left', dist:362}],
+      [8.08, 'stamp', '#postmark', {from:1.06, rot:-4}],
+      [10.92, 'slide', '#rules2024', {from:'right', dist:92}],
+    ],
+  }
+  </script>
+</section>
