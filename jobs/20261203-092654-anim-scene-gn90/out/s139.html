@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s139" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:rupee-notes-bundle" transform="translate(140 300) scale(1)"/>
+    <text id="payer" x="270" y="520" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">पैसा लेने वाला</text>
+    <path id="arrow" d="M430 380 H550 M530 360 L550 380 L530 400" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="book" href="piece:postmans-book" transform="translate(600 280) scale(0.35)"/>
+    <use id="sheet" href="piece:registered-list-sheet" transform="translate(1000 270) scale(0.45)"/>
+    <text id="receipt" x="600" y="560" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">पावती: Postman's book या delivery slip में</text>
+    <g id="exception">
+      <rect x="140" y="640" width="1660" height="345" rx="20" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+      <rect x="180" y="670" width="200" height="62" rx="31" fill="#9e1b1b"/>
+      <text x="280" y="716" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="38">अपवाद</text>
+    </g>
+    <text id="exception-line" x="190" y="800" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">Parcel Assistant ही Treasurer का काम कर रहा हो</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.60, 'fade', '#payer'],
+      [1.50, 'draw', '#arrow'],
+      [1.50, 'pop', '#book'],
+      [3.92, 'pop', '#sheet'],
+      [5.04, 'fade', '#receipt'],
+      [7.04, 'pop', '#exception'],
+      [7.96, 'fade', '#exception-line'],
+      [10.52, 'highlight', '#exception-line', {words: 'Treasurer का काम', color: '#fde9a6'}]
+    ]
+  }
+  </script>
+</section>
