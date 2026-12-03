@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s172" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="myth">
+      <rect x="560" y="440" width="800" height="160" rx="22" fill="#ffffff" stroke="#4b4f58" stroke-width="4"/>
+      <text id="myth-text" x="960" y="538" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">VP का पैसा → treasurer</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round">
+        <path d="M1405 475 l55 55 M1460 475 l-55 55"/>
+      </g>
+    </g>
+    <g id="check">
+      <rect x="160" y="190" width="1600" height="790" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="heading" x="240" y="260" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Registration Assistant</text>
+      <text id="hindi-heading" x="240" y="328" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">रजिस्ट्रेशन सहायक की जाँच</text>
+      <line x1="240" y1="365" x2="1680" y2="365" stroke="#ead9a8" stroke-width="3"/>
+      <g id="badge1"><circle cx="275" cy="427" r="32" fill="#9e1b1b"/><text x="275" y="441" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">1</text></g>
+      <text id="row1a" x="335" y="440" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#2b2622">लेने वाले का signature</text>
+      <text id="row1b" x="335" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#2b2622">या सही तरह attest हुआ निशान</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#myth'], [1.74, '#check']],
+    on: [
+      [0.68, 'strike', '#myth-text', {color: '#4b4f58', width: 6, dim: 0.8}],
+      [0.68, 'pop', '#cross'],
+      [1.74, 'type', '#heading', {cps: 25}],
+      [3.74, 'fade', '#hindi-heading', {dur: 0.35}],
+      [5.36, 'pop', '#badge1'],
+      [5.36, 'words', '#row1a', {gap: 0.16}],
+      [7.68, 'words', '#row1b', {gap: 0.16}]
+    ]
+  }
+  </script>
+</section>
