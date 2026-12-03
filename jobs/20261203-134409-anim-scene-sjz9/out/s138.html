@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s138" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="140" y="200" width="560" height="160" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <g id="postage" fill="#2b2622">
+    <text x="175" y="260" font-family="Inter, sans-serif" font-weight="700" font-size="52">Postage</text>
+    <text x="175" y="315" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">वसूला गया डाक महसूल</text>
+  </g>
+  <g id="fees">
+    <rect x="140" y="380" width="560" height="160" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="175" y="440" font-family="Inter, sans-serif" font-weight="700" font-size="52" fill="#2b2622">Postal fees</text>
+    <text x="175" y="495" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">डाक शुल्क</text>
+  </g>
+  <g id="customs">
+    <rect x="140" y="560" width="560" height="160" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="175" y="620" font-family="Inter, sans-serif" font-weight="700" font-size="52" fill="#2b2622">Customs duty</text>
+    <text x="175" y="675" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">सीमा शुल्क</text>
+  </g>
+  <g id="arrows" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M730 280 H850 Q890 280 925 310 L1010 380 H1160 M1138 360 L1160 380 L1138 400"/>
+    <path d="M730 460 H850 Q890 460 925 450 H1160 M1138 430 L1160 450 L1138 470"/>
+    <path d="M730 640 H850 Q890 640 925 610 L1010 520 H1160 M1138 500 L1160 520 L1138 540"/>
+  </g>
+  <g id="treasurer">
+    <rect x="1180" y="300" width="600" height="300" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1480" y="417" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">Treasurer</text>
+    <text x="1480" y="486" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">खजांची</text>
+    <path id="tick" d="M1445 536 l22 22 47 -52" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="rejected">
+    <rect x="140" y="770" width="1660" height="210" rx="20" fill="#f3ead6" stroke="#c8c3b9" stroke-width="3"/>
+    <text id="wrong-text" x="205" y="850" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">Delivery Assistant या Parcel Assistant को नहीं</text>
+    <path id="cross" d="M1700 810 l46 46 m0 -46 l-46 46" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    <text id="reason" x="205" y="930" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">सिर्फ इसलिए नहीं कि articles उन्होंने दिए थे</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [2.02, 'slide', '#fees', {from: 'left', dist: 100}],
+    [3.42, 'slide', '#customs', {from: 'left', dist: 100}],
+    [5.26, 'draw', '#arrows', {dur: 0.7}],
+    [5.26, 'pop', '#treasurer'],
+    [6.08, 'draw', '#tick', {dur: 0.5}],
+    [6.98, 'fade', '#rejected', {dur: 0.4}],
+    [9.74, 'strike', '#wrong-text', {words: 'Delivery Assistant या Parcel Assistant', color: '#4b4f58', dur: 0.4}],
+    [9.74, 'draw', '#cross', {dur: 0.4}],
+    [10.46, 'fade', '#reason', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
