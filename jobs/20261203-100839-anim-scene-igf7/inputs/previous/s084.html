@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s084" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="witness">
+      <use href="piece:insured-envelope-emblem" transform="translate(160 190) scale(0.7)"/>
+      <text x="600" y="255" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">Insured article</text>
+      <text x="600" y="320" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">बीमाकृत वस्तु</text>
+      <text id="condition" x="600" y="415" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">गवाह की शर्त</text>
+      <path d="M600 430 H918" stroke="#9e1b1b" stroke-width="5"/>
+      <rect id="wrong-panel" x="160" y="540" width="1600" height="160" rx="20" fill="#f3ead6"/>
+      <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M230 594 L282 646 M282 594 L230 646"/></g>
+      <text id="wrong" x="330" y="642" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="600">गवाह सिर्फ मौजूद हो</text>
+      <path d="M330 618 H820" stroke="#4b4f58" stroke-width="5"/>
+      <rect id="rule-panel" x="160" y="760" width="1600" height="180" rx="20" fill="#edf5ec"/>
+      <path id="tick" d="M226 842 L250 866 L293 813" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="rule" x="330" y="865" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">गवाह addressee को पहचाने भी</text>
+    </g>
+    <g id="table">
+      <text x="160" y="230" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">अनजान पाने वाले की पहचान</text>
+      <rect x="160" y="275" width="1600" height="705" rx="16" fill="#fff" stroke="#d9cbb6" stroke-width="3"/>
+      <rect x="160" y="275" width="1600" height="84" rx="16" fill="#9e1b1b"/>
+      <path d="M160 342 H1760 V359 H160Z" fill="#9e1b1b"/>
+      <text x="195" y="333" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">वस्तु / दावेदार</text>
+      <text x="850" y="333" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">पहचान की शर्त</text>
+      <rect id="row-band" x="163" y="738" width="1594" height="239" fill="#fff1c4"/>
+      <path d="M815 359 V980 M160 558 H1760 M160 738 H1760" stroke="#d9cbb6" stroke-width="3"/>
+      <g id="r1" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">
+        <text x="195" y="410">Uninsured registered</text><text x="195" y="465">letter mail या</text><text x="195" y="520">registered parcel</text>
+        <text x="850" y="424">सम्मानित local गवाह,</text><text x="850" y="480">नाम receipt पर</text>
+      </g>
+      <g id="r2" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">
+        <text x="195" y="665">Insured article</text><text x="850" y="665">गवाह addressee को पहचाने</text>
+      </g>
+      <g id="r3" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">
+        <text x="195" y="817">eMO का अनजान</text><text x="195" y="873">दावेदार</text>
+        <text x="850" y="807">Postman का जाना-पहचाना</text><text x="850" y="863">भरोसेमंद व्यक्ति</text>
+        <text id="question" x="850" y="932" fill="#2e7d4f" font-weight="700">Postman पूछे: कैसे जानता है</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#witness'], [3.32, '#table']],
+    on: [
+      [0.44, 'fade', '#rule-panel', {dur: 0.15}],
+      [0.44, 'pop', '#tick'],
+      [0.44, 'words', '#rule'],
+      [1.32, 'highlight', '#rule', {words: 'पहचाने भी', color: '#f2b705'}],
+      [4.72, 'words', '#question'],
+      [8.32, 'underline', '#question', {words: 'कैसे', color: '#2e7d4f'}]
+    ]
+  }
+  </script>
+</section>
