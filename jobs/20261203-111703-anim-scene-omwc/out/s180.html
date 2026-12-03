@@ -10,14 +10,22 @@
     <text x="732" y="251" font-family="Inter, sans-serif" font-size="55" font-weight="800" fill="#fff">Paying office</text>
     <text id="paying-hi" x="732" y="303" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="620" fill="#fde9a6">भुगतान करने वाला office</text>
   </g>
+
   <g id="beneficiary-check">
-    <path id="beneficiary-bg" d="M704 360H1756Q1780 360 1780 384V536Q1780 560 1756 560H704Q680 560 680 536V384Q680 360 704 360Z" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
-    <text id="beneficiary-full" x="732" y="476" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="57" font-weight="720" fill="#2b2622">लेने वाला = वही beneficiary</text>
+    <rect x="680" y="360" width="1100" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="732" y="476" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="57" font-weight="720" fill="#2b2622">लेने वाला = वही beneficiary</text>
     <g id="beneficiary-tick">
       <circle cx="1660" cy="460" r="45" fill="#e8f2ec"/>
       <path d="M1640 460l13 14 27-30" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
     </g>
-    <text id="beneficiary-compact" x="732" y="429" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">लेने वाला = वही beneficiary</text>
+  </g>
+  <g id="beneficiary-compact">
+    <rect x="680" y="360" width="1100" height="108" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="732" y="429" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">लेने वाला = वही beneficiary</text>
+    <g>
+      <circle cx="1660" cy="414" r="45" fill="#e8f2ec"/>
+      <path d="M1640 414l13 14 27-30" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 </g>
 <g id="kyc-row">
@@ -42,10 +50,7 @@
 </svg>
 <script type="text/scene">
 {on:[
- [0.64,"morph","#beneficiary-bg",{to:"M704 360H1756Q1780 360 1780 384V444Q1780 468 1756 468H704Q680 468 680 444V384Q680 360 704 360Z",dur:0.28}],
- [0.64,"move","#beneficiary-tick",{by:[0,-46],spring:"fast"}],
- [0.66,"out","#beneficiary-full",{scale:1,dur:0.12}],
- [0.80,"fade","#beneficiary-compact",{dur:0.18}],
+ [0.63,"swap","#beneficiary-check",{to:"#beneficiary-compact",dist:0,dur:0.26}],
  [0.92,"fade","#kyc-row",{dur:0.22}],
  [2.36,"pop","#kyc-tick",{from:0.7,spring:"fast"}],
  [3.44,"fade","#reference-bg",{dur:0.22}],
