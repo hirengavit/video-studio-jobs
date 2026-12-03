@@ -27,20 +27,20 @@
       </g>
       <g id="administrative-list">
         <text id="countries" x="1023" y="604" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">कौन से देश</text>
-        <text id="amounts" x="1023" y="696" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">कम से कम और</text>
-        <text id="amounts-upper" x="1023" y="748" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">ज़्यादा से ज़्यादा रकम</text>
+        <text id="amounts" x="1023" y="693" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">कम से कम और</text>
+        <text id="amounts-upper" x="1023" y="745" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">ज़्यादा से ज़्यादा रकम</text>
         <g id="fee">
-          <text x="1023" y="802" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#2b2622">Service fee</text>
-          <text x="1023" y="854" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">सेवा शुल्क</text>
+          <text x="1023" y="799" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#2b2622">Service fee</text>
+          <text x="1023" y="851" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">सेवा शुल्क</text>
         </g>
-        <text id="year-limit" x="1023" y="906" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">एक remitter: एक calendar year में</text>
-        <text id="remit-count" x="1023" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">कितने remittances</text>
+        <text id="year-limit" x="1023" y="898" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">एक remitter: एक calendar year में</text>
+        <text id="remit-count" x="1023" y="950" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">कितने remittances</text>
       </g>
     </g>
   </svg>
   <script type="text/scene">
   {update(t, section, $) {
-    const rows = [[0,590,590],[1.26,700,682],[5.12,810,788],[6.94,920,892]];
+    const rows = [[0,590,590],[1.26,700,679],[5.12,810,785],[6.94,920,884]];
     rows.forEach(([cue,from,to], i) => {
       const p = Math.min(1, Math.max(0,(t-cue)/0.24));
       const row = $(`#slot${i+1}`)[0];
@@ -56,7 +56,7 @@
     [5.12,'fade','#fee',{dur:0.28}],
     [6.94,'fade','#year-limit',{dur:0.29}],
     [9.54,'fade','#remit-count',{dur:0.29}],
-    [10.06,'highlight','#remit-count',{color:'#fde9a6',opacity:0.95,pad:8,dur:0.33}]
+    [10.06,'highlight','#remit-count',{color:'#fde9a6',opacity:0.95,pad:6,dur:0.33}]
   ]}
   </script>
 </section>
