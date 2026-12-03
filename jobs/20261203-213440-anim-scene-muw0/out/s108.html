@@ -29,8 +29,9 @@
   <use href="piece:doorstep-house" transform="translate(560 470) scale(.9)"/>
   <text x="749" y="968" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="44" font-weight="800" fill="#2b2622">Addressee</text>
  </g>
- <g id="house-lock"><use href="piece:padlock-door" transform="translate(746 648) scale(.43)"/></g>
- <!-- Bubble and reserved right panel enter at the next narration beat, in s109. -->
+ <g id="house-lock"><use href="piece:padlock-door" transform="translate(663 673) scale(.43)"/></g>
+ <g id="neighbour-speech"><use href="piece:speech-bubble" transform="translate(380 220)"/></g>
+ <!-- The neighbour's spoken text and right panel enter in s109. -->
 </g>
 </svg>
 <script type="text/scene">
@@ -40,11 +41,12 @@
  on: [
    [0,'highlight','#sender-condition-address',{words:'नाम-पता',color:'#f2b705',opacity:.40,dur:0}],
    [.60,'fade','#otherwise',{dur:.24}],
-   [1.18,'slide','#rlo-card',{from:'down',dist:34,spring:'soft'}],
+   [1.18,'slide','#rlo-card',{from:'down',dist:18,spring:'soft'}],
    [1.70,'fade','#rlo-hindi',{dur:.25}],
    [4.66,'highlight','#rlo-name',{words:'(RLO)',color:'#f2b705',opacity:.47,dur:.3}],
    [8.61,'pop','#house-lock',{spring:'soft'}],
-   [10.07,'pop','#neighbour-house',{spring:'snap'}]
+   [10.07,'pop','#neighbour-house',{spring:'snap'}],
+   [10.57,'pop','#neighbour-speech',{spring:'snap'}]
  ]
 }
 </script>
