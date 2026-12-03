@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s182" data-in="fade" data-in-dur="0.5" data-section="CLOSE" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>[id$="-halo-receipt"], [id$="-halo-envelope"], [id$="-halo-rupee"] { opacity: 1; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="handover" href="piece:doorstep-handover" transform="translate(492.5 356) scale(0.85)"/>
+    <text id="line" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">हर फ़ैसले का एक कागज़</text>
+    <g id="right-pill">
+      <rect x="1460" y="600" width="360" height="88" rx="44" fill="#2e7d4f"/>
+      <text x="1640" y="657" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Delivery सही ✓</text>
+    </g>
+    <g id="left-pill">
+      <rect x="100" y="600" width="360" height="88" rx="44" fill="#2e7d4f"/>
+      <text x="280" y="657" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">हिसाब साफ़ ✓</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.62, 'words', '#line', {gap: 0.30, from: 'none'}],
+      [1.90, 'highlight', '#line', {words: 'कागज़', color: '#f2b705'}],
+      [3.60, 'fade', '#halo-receipt'],
+      [5.58, 'fade', '#halo-envelope'],
+      [5.58, 'pop', '#right-pill'],
+      [7.48, 'fade', '#halo-rupee'],
+      [7.48, 'pop', '#left-pill']
+    ]
+  }
+  </script>
+</section>
