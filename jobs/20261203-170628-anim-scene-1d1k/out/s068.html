@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s068" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="id">
+    <text id="title" x="160" y="246" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="72" font-weight="800" text-anchor="start" fill="#9e1b1b">पहचान</text>
+    <g id="delivery-card">
+      <rect x="160" y="320" width="740" height="360" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use id="delivery-icon" href="piece:envelope-icon" transform="translate(446 381) scale(.7)"/>
+      <text id="delivery-label" x="530" y="603" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="750" text-anchor="middle" fill="#6f6a63">सही delivery</text>
+    </g>
+    <g id="payment-card">
+      <rect x="1020" y="320" width="740" height="360" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use id="payment-icon" href="piece:rupee-note" transform="translate(1230 254) scale(.8)"/>
+      <text id="emo-label" x="1390" y="548" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="800" text-anchor="middle" fill="#6f6a63">eMO</text>
+      <text id="emo-expanded" x="1390" y="597" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="650" text-anchor="middle" fill="#6f6a63">ई-मनी ऑर्डर</text>
+      <text id="payment-label" x="1390" y="649" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="750" text-anchor="middle" fill="#6f6a63">का सही payment</text>
+    </g>
+    <g id="responsibility">
+      <rect x="160" y="720" width="1600" height="100" rx="24" fill="#9e1b1b"/>
+      <text id="who" x="960" y="787" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="800" text-anchor="middle" fill="#fff">Postman खुद ज़िम्मेदार</text>
+    </g>
+    <g id="doubt">
+      <rect x="160" y="860" width="1600" height="130" rx="24" fill="#f3ead6"/>
+      <use id="doubt-icon" href="piece:magnifier-icon" transform="translate(206 850) scale(.38)"/>
+      <text id="doubt-label" x="405" y="943" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="750" text-anchor="start" fill="#2b2622">पहचान पर शक?</text>
+      <text id="enquiry" x="850" y="943" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="780" fill="#2b2622">→ पहले ठीक से पूछताछ</text>
+    </g>
+  </g>
+  <g id="reg54">
+    <g id="reg54-stamp">
+      <rect x="140" y="260" width="460" height="640" rx="30" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+      <rect x="140" y="260" width="460" height="640" rx="30" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 25" stroke-linecap="round"/>
+      <text x="370" y="404" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#fff">Regulation</text>
+      <text x="370" y="602" text-anchor="middle" font-family="Inter, sans-serif" font-size="180" font-weight="800" fill="#fff">54</text>
+      <text x="370" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">विनियम 54</text>
+      <g id="two-points">
+        <rect x="256" y="749" width="228" height="82" rx="41" fill="#fde9a6"/>
+        <text x="370" y="803" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="800" fill="#9e1b1b">2 बातें</text>
+      </g>
+    </g>
+    <g id="row-1">
+      <rect x="700" y="300" width="1080" height="260" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="776" cy="378" r="34" fill="#9e1b1b"/>
+      <text x="776" y="392" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#fff">1</text>
+      <text x="838" y="396" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="720" fill="#2b2622">लेने वाले को Postman न जानता हो</text>
+      <text id="may-ask" x="838" y="492" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">→ पहचान माँग सकता है</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  shots: [[0, "#id"], [2.68, "#reg54"]],
+  on: [
+    [0.80, "type", "#enquiry", {cps: 23}],
+    [4.20, "pop", "#two-points", {from: .91, spring: "snap"}],
+    [5.20, "pop", "#row-1", {from: .97, spring: "snap"}],
+    [8.54, "fade", "#may-ask", {dur: .29}],
+    [9.56, "highlight", "#may-ask", {words: "सकता है", color: "#ffd54a", opacity: .60, dur: .32, pad: 6}],
+  ],
+}
+</script>
+</section>
