@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s049" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="small" fill="#2b2622" font-family="Inter, sans-serif">
+      <use href="piece:post-office-building" transform="translate(120.4 373.8) scale(1.12)"/>
+      <text id="small-office-label" x="322" y="770" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="650">छोटा office</text>
+      <g id="instruction-letter">
+        <use href="piece:envelope-icon" transform="translate(660 392) scale(2.5)"/>
+        <text x="960" y="860" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="650">निर्देश वाली चिट्ठी</text>
+        <path id="letter-initials" d="M1040 607 L1052 576 Q1078 575 1062 589 L1048 591 M1078 608 L1091 575 L1102 608 M1083 595 L1097 595" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="small-office-postman">
+        <use href="piece:postman-mail-bag-icon" transform="translate(1380 382) scale(1.05)"/>
+        <text x="1590" y="810" text-anchor="middle" font-size="56" font-weight="750">Postman</text>
+      </g>
+      <path id="small-office-arrow" d="M1280 584 Q1334 568 1405 583 M1382 564 L1405 583 L1379 596" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="list" fill="#2b2622" font-family="Inter, sans-serif">
+      <text id="list-heading" x="960" y="250" text-anchor="middle" font-size="56" font-weight="780" fill="#9e1b1b">Town beat list</text>
+      <text id="list-hindi" x="960" y="295" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">नगर बीट सूची</text>
+      <use href="piece:registered-list-sheet" transform="translate(720 330) scale(1.5)"/>
+      <text id="list-band" x="960" y="402" text-anchor="middle" font-size="44" font-weight="750" fill="#fff">Town beat list</text>
+      <g id="assistant-card">
+        <rect x="140" y="480" width="480" height="220" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="380" y="554" text-anchor="middle" font-size="56" font-weight="750">Delivery</text>
+        <text x="380" y="614" text-anchor="middle" font-size="56" font-weight="750">Assistant</text>
+        <text x="380" y="668" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="40" fill="#6f6a63">के काम आती है</text>
+      </g>
+      <g id="copy-list">
+        <use href="piece:registered-list-sheet" transform="translate(1300 420) scale(.9)"/>
+        <text x="1444" y="465" text-anchor="middle" font-size="29" font-weight="750" fill="#fff">Town beat list</text>
+        <rect x="1320" y="754" width="125" height="48" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1382.5" y="787" text-anchor="middle" font-size="34" font-weight="720">copy</text>
+      </g>
+      <g id="list-postman">
+        <use href="piece:postman-mail-bag-icon" transform="translate(1530 609) scale(.7)"/>
+        <text x="1647" y="920" text-anchor="middle" font-size="56" font-weight="750">Postman</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#small'], [2.76, '#list']],
+    on: [
+      [1.08, 'draw', '#letter-initials', {dur: .52}],
+      [2.76, 'type', '#list-heading, #list-band', {cps: 28}],
+      [3.26, 'fade', '#list-hindi', {dur: .26}],
+      [4.10, 'pop', '#assistant-card'],
+      [7.94, 'slide', '#copy-list', {from: 'left', dist: 65}],
+      [8.58, 'pop', '#list-postman'],
+    ],
+  }
+  </script>
+</section>
