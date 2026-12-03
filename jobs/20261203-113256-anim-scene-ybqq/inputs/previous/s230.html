@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s230" data-in="cut" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="returns">
+  <text id="return-title" x="140" y="254" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="780" fill="#9e1b1b">IFS order: पाँच हालात में वापसी</text>
+  <g id="return-list">
+    <rect x="140" y="300" width="1040" height="680" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g fill="#f8f2e5" stroke="#ead9a8" stroke-width="2.5" stroke-dasharray="9 8">
+      <rect x="173" y="321" width="974" height="114" rx="17"/>
+      <rect x="173" y="451" width="974" height="114" rx="17"/>
+      <rect x="173" y="581" width="974" height="114" rx="17"/>
+      <rect x="173" y="711" width="974" height="114" rx="17"/>
+      <rect x="173" y="841" width="974" height="114" rx="17"/>
+    </g>
+    <g id="return-1">
+      <circle cx="238" cy="378" r="30" fill="#9e1b1b"/>
+      <text x="238" y="391" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">1</text>
+      <text x="302" y="394" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">Payee की death</text>
+    </g>
+    <g id="return-2">
+      <circle cx="238" cy="508" r="30" fill="#9e1b1b"/>
+      <text x="238" y="521" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">2</text>
+      <text x="302" y="524" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">मना किया</text>
+    </g>
+    <g id="return-3">
+      <circle cx="238" cy="638" r="30" fill="#9e1b1b"/>
+      <text x="238" y="651" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">3</text>
+      <text x="302" y="654" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">गलत पता</text>
+    </g>
+    <g id="return-4">
+      <circle cx="238" cy="768" r="30" fill="#9e1b1b"/>
+      <text x="238" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#fff">4</text>
+      <text x="302" y="784" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">enabled network से बाहर</text>
+    </g>
+  </g>
+  <use id="return-globe" href="piece:globe-arrow" transform="translate(1260 340) scale(0.87)"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.94, 'reveal', '#return-1', {from: 'left', dur: 0.40}],
+  [3.14, 'reveal', '#return-2', {from: 'left', dur: 0.40}],
+  [5.24, 'reveal', '#return-3', {from: 'left', dur: 0.40}],
+  [7.00, 'reveal', '#return-4', {from: 'left', dur: 0.44}],
+ ],
+ update(t, section, $) {
+   for (const part of $('#arrow-in, #arrow-out')) part.style.display='none';
+ },
+}
+</script>
+</section>
