@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s135" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="window">
+  <g id="counter-scene">
+   <use href="piece:post-office-window" transform="translate(140 380) scale(.85)"/>
+   <text id="window-sign" x="522.5" y="455" font-family="Inter,sans-serif" font-size="38" font-weight="790" text-anchor="middle" fill="#ffffff">Window</text>
+   <use id="insured-envelope" href="piece:envelope-icon" transform="translate(462 655) scale(.5)"/>
+  </g>
+  <g id="window-keyword" text-anchor="middle">
+   <text x="960" y="252" font-family="Inter,sans-serif" font-size="56" font-weight="840" fill="#9e1b1b">Insured above ₹500 → Window</text>
+   <text x="960" y="309" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">₹500 से ऊपर का insured article · window पर</text>
+  </g>
+  <path id="papers-arrow" d="M932 556h111m-21-21 21 21-21 21" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="intimation" text-anchor="middle">
+   <use href="piece:intimation-slip" transform="translate(1100 420) scale(1.5)"/>
+   <text x="1325" y="760" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Intimation</text>
+   <text x="1325" y="805" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">सूचना पर्ची</text>
+  </g>
+  <g id="papers" text-anchor="middle">
+   <use href="piece:receipt-slip" transform="translate(1580 420) scale(.7)"/>
+   <text x="1671" y="760" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#2b2622">साथ के कागज़</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ on: [
+  [1.92,'pop','#window-keyword',{from:.92,spring:'soft'}],
+  [3.98,'draw','#papers-arrow',{dur:.45}],
+  [4.80,'pop','#intimation',{from:.87,spring:'soft'}],
+  [7.28,'pop','#papers',{from:.87,spring:'soft'}]
+ ]
+}
+</script>
+</section>
