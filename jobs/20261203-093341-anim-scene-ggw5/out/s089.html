@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s089" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="report-shot">
+  <g id="left-card"><rect x="160" y="190" width="740" height="230" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="witness" x="530" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">गवाह के सामने</text><text id="delivery" x="530" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" fill="#2b2622">delivery / payment</text></g>
+  <g id="right-card"><rect x="1020" y="190" width="740" height="230" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1390" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">शक से रोका गया</text></g>
+  <path id="bracket" d="M530 440 V465 Q530 480 550 480 H1370 Q1390 480 1390 465 V440 M960 480 V500" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text id="both" x="960" y="527" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">दोनों में</text>
+  <g id="report"><rect x="560" y="550" width="800" height="120" rx="20" fill="#9e1b1b"/><text x="960" y="628" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#fff">तुरंत report</text></g>
+  <path id="arrow-left" d="M850 680 V710 H560 V745 M544 729 L560 745 L576 729" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="assistant-card"><rect x="260" y="760" width="600" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use href="piece:system-screen-icon" transform="translate(290 790) scale(0.35)"/><text x="450" y="876" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">संबंधित Assistant</text></g>
+  <path id="arrow-right" d="M1070 680 V710 H1360 V745 M1344 729 L1360 745 L1376 729" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="postmaster-card"><rect x="1060" y="760" width="600" height="200" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use href="piece:post-office-icon" transform="translate(1090 790) scale(0.5)"/><text x="1270" y="876" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text></g>
+</g>
+<g id="exam">
+  <text id="heading" x="160" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">परीक्षा की नज़र से</text>
+  <g id="p1"><rect x="160" y="290" width="1600" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><circle cx="245" cy="370" r="43" fill="#9e1b1b"/><text x="245" y="388" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">1</text><text id="p1-label" x="330" y="388" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Beat:</text><text id="p1-text" x="490" y="388" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Postmaster तय करता है</text></g>
+  <g id="p2"><rect x="160" y="470" width="1600" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/><circle cx="245" cy="550" r="43" fill="#9e1b1b"/><text x="245" y="568" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">2</text><text id="p2-first" x="330" y="568" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पूरी रकम पहले;</text><text id="p2-second" x="730" y="568" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">छुट्टे देना ज़रूरी नहीं</text></g>
+</g>
+</svg>
+<script type="text/scene">
+({
+ shots: [[0, '#report-shot'], [2.24, '#exam']],
+ on: [
+  [0.57, 'draw', '#arrow-right', {dur: 0.5}], [0.57, 'pop', '#postmaster-card'],
+  [2.24, 'fade', '#heading', {dur: 0.4}],
+  [3.44, 'pop', '#p1'], [4.64, 'words', '#p1-text', {gap: 0.12}],
+  [6.46, 'pop', '#p2'], [6.46, 'words', '#p2-first', {gap: 0.12}],
+  [6.88, 'highlight', '#p2-first', {words: 'पूरी रकम', color: '#f2b705', opacity: 0.4}],
+  [7.72, 'words', '#p2-second', {gap: 0.12}], [7.72, 'color', '#p1-label', {to: '#6f6a63', dur: 0.3}], [7.72, 'color', '#p1-text', {to: '#6f6a63', dur: 0.3}]
+ ]
+})
+</script>
+</section>
