@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s026" data-in="cut" data-section="PART 1 · HEAD POSTMAN" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="book-card">
+      <use href="piece:stamp-term-card" transform="translate(120 170) scale(0.55)"/>
+      <use href="piece:postmans-book" transform="translate(160 236) scale(0.18)"/>
+      <text x="370" y="260" fill="#fff" font-family="Inter, sans-serif" font-size="54" font-weight="700">Postman's book</text>
+      <text x="370" y="325" fill="#fde9a6" font-family="'Noto Sans Devanagari', sans-serif" font-size="44">डाकिए की पुस्तक</text>
+      <g id="form-pill">
+        <rect x="370" y="350" width="365" height="64" rx="32" fill="#7d1414"/>
+        <text x="552" y="397" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="40" font-weight="700">Form MS-27</text>
+      </g>
+    </g>
+    <g id="row-one">
+      <rect x="120" y="540" width="1680" height="120" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="chain" x="150" y="613" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Bank → Head Postman → Treasurer</text>
+    <text id="receipt" x="960" y="613" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">MS-27 में Treasurer की पावती</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.94, 'stamp', '#form-pill'],
+      [4.62, 'pop', '#row-one'],
+      [4.62, 'reveal', '#chain', {from: 'left', dur: 1.2}],
+      [8.82, 'fade', '#receipt'],
+      [9.66, 'highlight', '#receipt', {words: 'पावती', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
