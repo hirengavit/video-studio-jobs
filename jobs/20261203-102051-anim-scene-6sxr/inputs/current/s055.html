@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s055" data-in="cut" data-section="PART 3 · CURRENCY AND REPAYMENT" data-series="POSTAL PRODUCTS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="pay">
+    <text x="140" y="235" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="800">Second commission कैसे दें?</text>
+    <g id="reverse-side">
+      <path d="M172 300H828Q860 300 860 332V720Q860 752 828 752H172Q140 752 140 720V332Q140 300 172 300Z" fill="#fff" stroke="#2b2622" stroke-width="4" stroke-dasharray="3 8" stroke-linecap="round"/>
+      <path d="M175 345H824V707H175Z" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <text x="500" y="422" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750">IPO का पिछला हिस्सा</text>
+      <path d="M399 466H601V694H399Z" fill="#fbf7ee" stroke="#c0b096" stroke-width="3" stroke-dasharray="8 9" stroke-linecap="round"/>
+      <g id="stamp-tile"><use href="piece:postage-stamp-tile" transform="translate(416 482) scale(1.4)"/></g>
+    </g>
+    <text id="back-label" x="500" y="820" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="800">IPO के पीछे</text>
+    <text id="attach-label" x="500" y="882" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700">postage stamp लगाकर</text>
+    <text id="or" x="960" y="568" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800">या</text>
+    <g id="receipt-card">
+      <path d="M1120 330H1720Q1750 330 1750 360V765L1725 785L1700 765L1675 785L1650 765L1625 785L1600 765L1575 785L1550 765L1525 785L1500 765L1475 785L1450 765L1425 785L1400 765L1375 785L1350 765L1325 785L1300 765L1275 785L1250 765L1225 785L1200 765L1175 785L1150 765L1125 785L1090 765V360Q1090 330 1120 330Z" fill="#fff" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="1142" y="387" width="554" height="10" rx="5" fill="#9e1b1b"/>
+      <text x="1420" y="493" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="61" font-weight="800">Cash receipt</text>
+      <text x="1420" y="559" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700">नकद रसीद</text>
+      <path d="M1164 620H1676M1164 680H1562" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="example">
+    <text id="example-heading" x="160" y="235" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="800">उदाहरण: गिनती</text>
+    <path id="track-bed" d="M160 540H1760" fill="none" stroke="#f3ead6" stroke-width="24" stroke-linecap="round"/>
+    <path id="track" d="M160 540H1760" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="1 16" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  shots: [[0, '#pay'], [6.89, '#example']],
+  on: [
+    [1.50,'fade','#back-label',{dur:0.28}],
+    [2.54,'pop','#stamp-tile',{spring:'soft',from:0.82}],
+    [2.54,'fade','#attach-label',{dur:0.35}],
+    [4.98,'pop','#or',{spring:'soft',from:0.9}],
+    [5.50,'slide','#receipt-card',{from:'right',dist:74,spring:'soft'}],
+    [6.89,'reveal','#track',{from:'left',dur:0.8}]
+  ]
+})
+</script>
+</section>
