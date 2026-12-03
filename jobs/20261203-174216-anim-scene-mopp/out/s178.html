@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 7 · DAMAGE AND TAMPERING" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="tamper-steps">
+    <text x="120" y="210" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">छेड़छाड़ का शक: 4 कदम</text>
+    <text x="120" y="260" font-family="Inter, sans-serif" font-size="32" font-weight="600" fill="#6f6a63">Post Office Regulations 2024, Reg. 43</text>
+    <g id="step-1">
+      <rect x="120" y="300" width="1060" height="150" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <circle cx="197" cy="375" r="42" fill="#9e1b1b"/>
+      <text x="197" y="392" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">1</text>
+      <text id="step-1-text" x="270" y="390" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">post office में, Postmaster के सामने खोला जाए</text>
+    </g>
+    <g id="step-2">
+      <rect x="120" y="470" width="1060" height="150" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <circle cx="197" cy="545" r="42" fill="#9e1b1b"/>
+      <text x="197" y="562" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">2</text>
+      <text id="step-2-text" x="270" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">अंदर का सामान inventory में (2 copies)</text>
+    </g>
+    <g id="step-3">
+      <rect x="120" y="640" width="1060" height="150" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <circle cx="197" cy="715" r="42" fill="#9e1b1b"/>
+      <text x="197" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">3</text>
+      <text id="step-3-text" x="270" y="730" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">Addressee inventory पर sign करे</text>
+    </g>
+    <g id="step-4">
+      <rect x="120" y="810" width="1060" height="150" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <circle cx="197" cy="885" r="42" fill="#9e1b1b"/>
+      <text x="197" y="902" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">4</text>
+      <text id="step-4-text" x="270" y="900" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">एक signed copy + बिना signature वाला proof of delivery</text>
+    </g>
+    <g id="inventory">
+      <use href="piece:inventory-sheet" transform="translate(1300 330) scale(1.3)"/>
+      <text x="1344" y="401" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">Inventory</text>
+      <g id="inventory-entries" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round">
+        <path d="M1410 464 H1636 M1410 521 H1610 M1410 578 H1654"/>
+      </g>
+      <path id="inventory-signature" d="M1533 848 C1542 845 1547 828 1550 827 C1553 827 1550 846 1555 846 C1560 846 1565 831 1571 832 C1576 833 1568 843 1573 846 C1577 848 1585 837 1590 839 C1594 841 1591 846 1597 846 C1606 846 1612 840 1627 838" fill="none" stroke="#2b2622" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'color', '#step-2-text', {to:'#6f6a63', dur:0.20}],
+      [0, 'slide', '#step-3', {from:'left', dist:42, spring:'soft'}],
+      [2.56, 'write', '#inventory-signature', {dur:0.68}],
+      [3.92, 'color', '#step-3-text', {to:'#6f6a63', dur:0.20}],
+      [3.92, 'slide', '#step-4', {from:'left', dist:42, spring:'soft'}],
+      [5.22, 'highlight', '#step-4-text', {words:'signed copy', color:'#f2b705', opacity:0.40}],
+      [7.18, 'highlight', '#step-4-text', {words:'बिना signature वाला proof of delivery', color:'#f2b705', opacity:0.40}],
+    ],
+  }
+  </script>
+</section>
