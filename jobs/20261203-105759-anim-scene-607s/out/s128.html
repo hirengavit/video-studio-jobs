@@ -65,8 +65,8 @@
    ],
    update(t,section,$){
      for (const id of ['agreement-phrase','circle-stop-phrase']){
-       const b=$('#'+id).getBBox();
-       const mark=$('#'+id+'-mark');
+       const b=$('#'+id)[0].getBBox();
+       const mark=$('#'+id+'-mark')[0];
        mark.setAttribute('x',b.x-6);
        mark.setAttribute('y',b.y-3);
        mark.setAttribute('height',b.height+6);
