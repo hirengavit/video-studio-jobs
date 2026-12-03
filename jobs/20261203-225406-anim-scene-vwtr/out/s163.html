@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s163" data-in="cut" data-section="DELIVERY RULES · PART 7" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="120" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Letter mail: लौटे articles का हिसाब</text>
+    <use href="piece:post-office-icon" transform="translate(150 300) scale(1)"/>
+    <g id="postmaster-label" text-anchor="middle" fill="#2b2622">
+      <text x="310" y="650" font-family="Inter, sans-serif" font-size="44" font-weight="700">Postmaster</text>
+      <text x="310" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">पोस्टमास्टर</text>
+    </g>
+    <g id="envelopes">
+      <use href="piece:domestic-envelope" transform="translate(1515 315) scale(0.35)"/>
+      <use href="piece:domestic-envelope" transform="translate(1515 445) scale(0.35)"/>
+      <g id="frank-highlights" fill="#fde9a6" fill-opacity="0.75" stroke="#f2b705" stroke-width="3">
+        <rect x="1692" y="323" width="80" height="53" rx="3"/>
+        <rect x="1692" y="453" width="80" height="53" rx="3"/>
+      </g>
+    </g>
+    <text id="returned-label" x="1340" y="350" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">लौटे articles</text>
+    <path id="ret-arrow" d="M1480 390 H1205 M1205 390 l25 -16 M1205 390 l25 16" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="register" href="piece:form-register" transform="translate(640 300) scale(0.95)"/>
+    <text id="postage" x="787" y="383" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Postage</text>
+    <text id="account" x="1024" y="383" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">account</text>
+    <text id="account-hi" x="906" y="725" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डाक शुल्क खाता</text>
+    <path id="entries" d="M744 449 h120 M744 472 h120 M744 495 h120" fill="none" stroke="#2b2622" stroke-opacity="0.6" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.20, 'fade', '#title', {dur: 0.4}],
+      [1.12, 'slide', '#envelopes', {from: 'right', dist: 180}],
+      [1.12, 'fade', '#returned-label', {dur: 0.4}],
+      [1.12, 'draw', '#ret-arrow', {dur: 0.7}],
+      [3.24, 'fade', '#postmaster-label', {dur: 0.4}],
+      [4.40, 'fade', '#frank-highlights', {dur: 0.4}],
+      [6.22, 'draw', '#register', {dur: 0.6}],
+      [6.22, 'type', '#postage', {cps: 24}],
+      [6.92, 'type', '#account', {cps: 24}],
+      [6.22, 'fade', '#account-hi', {dur: 0.5}],
+      [7.56, 'draw', '#entries', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
