@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="DELIVERY OF MAILS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rules">
+      <g id="postmark">
+        <circle cx="380" cy="490" r="224" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="12"/>
+        <circle cx="380" cy="490" r="194" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+        <path d="M218 442 A169 169 0 0 1 542 442" id="date-ring" fill="none"/>
+        <text font-family="Inter" font-weight="750" font-size="25" fill="#9e1b1b" text-anchor="middle"><textPath href="#date-ring" startOffset="50%">RULES &amp; REGULATIONS 2024</textPath></text>
+        <path d="M208 450 H552 M214 582 H546" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="380" y="515" text-anchor="middle" font-family="Inter" font-size="58" font-weight="800" fill="#9e1b1b">16 DEC 2024</text>
+        <text x="380" y="562" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#9e1b1b">से लागू</text>
+        <circle cx="354" cy="629" r="5" fill="#9e1b1b"/><circle cx="380" cy="629" r="5" fill="#9e1b1b"/><circle cx="406" cy="629" r="5" fill="#9e1b1b"/>
+      </g>
+      <g id="rules2024">
+        <rect x="700" y="230" width="1080" height="170" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="745" y="305" font-family="Inter" font-size="60" font-weight="750" fill="#2b2622">Post Office Rules 2024</text>
+        <text x="745" y="366" font-family="Noto Sans Devanagari" font-size="40" font-weight="650" fill="#514940">डाकघर नियम 2024</text>
+      </g>
+      <g id="regulations2024">
+        <rect x="700" y="430" width="1080" height="170" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="745" y="505" font-family="Inter" font-size="60" font-weight="750" fill="#2b2622">Post Office Regulations 2024</text>
+        <text x="745" y="566" font-family="Noto Sans Devanagari" font-size="40" font-weight="650" fill="#514940">डाकघर विनियम 2024</text>
+      </g>
+      <g id="manual">
+        <rect x="700" y="640" width="1080" height="300" rx="22" fill="#f3ead6"/>
+        <text x="745" y="724" font-family="Inter" font-size="56" font-weight="750" fill="#2b2622">Postal Manual</text>
+        <text x="745" y="775" font-family="Noto Sans Devanagari" font-size="36" font-weight="650" fill="#514940">डाक नियमावली</text>
+        <text id="operational" x="745" y="843" font-family="Inter" font-size="44" font-weight="650" fill="#2b2622">operational</text>
+        <text id="rule-lead" x="1010" y="843" font-family="Noto Sans Devanagari" font-size="44" font-weight="650" fill="#2b2622">नियम — उतने ही,</text>
+        <rect x="737" y="854" width="480" height="63" rx="8" fill="#f2b705" opacity=".35"/>
+        <text id="qualification" x="745" y="903" font-family="Noto Sans Devanagari" font-size="44" font-weight="650" fill="#2b2622">जितने इनसे मेल खाते हैं</text>
+      </g>
+      <g id="act-source">
+        <text x="150" y="800" fill="#6f6a63" font-family="Inter" font-size="44" font-weight="650">Post Office Act 2023,</text>
+        <text x="150" y="853" fill="#6f6a63" font-family="Inter" font-size="44" font-weight="650">Section 16(2)</text>
+        <text x="150" y="906" fill="#6f6a63" font-family="Noto Sans Devanagari" font-size="36" font-weight="650">डाकघर अधिनियम 2023</text>
+      </g>
+    </g>
+    <g id="picture">
+      <use id="route" href="piece:beat-route-map" transform="translate(400 330)"/>
+      <g id="bag"><use href="piece:postman-mail-bag-icon" transform="translate(76 512) scale(.87)"/></g>
+      <g id="fixed-beat">
+        <rect x="900" y="210" width="300" height="90" rx="45" fill="#fff" stroke="#9e1b1b" stroke-width="4"/>
+        <text x="1050" y="271" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari" font-size="52" font-weight="750">तय beat</text>
+      </g>
+      <g id="article"><use href="piece:envelope-icon" transform="translate(849 518) scale(.4)"/></g>
+      <g id="receipt"><use href="piece:receipt-slip" transform="translate(965 403) scale(.5)"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#rules'], [3.46, '#picture']],
+    on: [
+      [0, 'fade', '#act-source', {dur:.35}],
+      [5.36, 'pulse', '#bag', {amount:.08}],
+      [5.90, 'pop', '#fixed-beat'],
+      [8.58, 'pop', '#article'],
+      [9.68, 'color', '#stop-3', {to:'#f2b705', dur:.20}],
+      [11.06, 'pop', '#receipt'],
+    ],
+  }
+  </script>
+</section>
