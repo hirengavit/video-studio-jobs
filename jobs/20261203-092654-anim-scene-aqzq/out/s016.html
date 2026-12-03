@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · HEAD POSTMAN" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="card">
+      <rect x="160" y="180" width="1600" height="400" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M182 180 H1738 Q1760 180 1760 202 V210 H160 V202 Q160 180 182 180Z" fill="#9e1b1b"/>
+      <text x="220" y="262" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">एक काम और</text>
+    </g>
+    <text id="rule" x="220" y="345" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#9e1b1b">Rule 86(1)</text>
+    <text id="gist-label" x="220" y="415" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">सार (gist)</text>
+    <text id="gist" x="220" y="485" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">दूसरे Postmen के unclaimed या refused लिखकर लौटाए articles</text>
+    <text id="source" x="160" y="630" font-family="Georgia, serif" font-size="36" fill="#6f6a63">Postal Manual Vol. VI Part III, Rule 86(1)</text>
+    <g id="office"><use href="piece:post-office-icon" transform="translate(180 690) scale(0.73)"/></g>
+    <g id="env1"><use href="piece:envelope-icon" transform="translate(860 700)"/></g>
+    <g id="env2"><use href="piece:envelope-icon" transform="translate(1340 700)"/></g>
+    <g id="tag1" text-anchor="middle">
+      <text x="980" y="914" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">unclaimed</text>
+      <text x="980" y="968" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">किसी ने नहीं लिया</text>
+    </g>
+    <g id="tag2" text-anchor="middle">
+      <text x="1460" y="914" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">refused</text>
+      <text x="1460" y="968" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">लेने से मना</text>
+    </g>
+    <path id="return-arrow" d="M820 770 H460 M460 770 l26 -20 M460 770 l26 20" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.25, 'pop', '#rule'],
+      [1.81, 'fade', '#source'],
+      [2.81, 'fade', '#gist-label'],
+      [2.81, 'reveal', '#gist', {from: 'left', dur: 4.0}],
+      [3.31, 'pop', '#office'],
+      [4.66, 'pop', '#env1'],
+      [4.86, 'pop', '#env2'],
+      [5.28, 'stamp', '#tag1'],
+      [6.82, 'stamp', '#tag2'],
+      [7.72, 'draw', '#return-arrow', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
