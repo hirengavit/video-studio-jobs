@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s048" data-in="cut" data-section="PART 2 · KNOWLEDGE AND STAMPS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sale">
+      <g transform="rotate(-2 490 450)"><use href="piece:stamp-sheet-icon" transform="translate(210 225) scale(2)"/></g>
+      <text x="490" y="742" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">postage stamps</text>
+      <text x="490" y="856" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">delivery करते हुए → जनता को बिक्री</text>
+      <text id="question" x="1385" y="257" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">कितने मूल्य का stock?</text>
+      <g id="answer">
+        <use href="piece:stamp-term-card" transform="translate(1000 320) scale(0.55)"/>
+        <use href="piece:stamp-sheet-icon" transform="translate(1068 393) scale(0.4)"/>
+        <text x="1253" y="430" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#ffffff">Postmaster</text>
+        <text x="1253" y="499" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fde9a6">stock का मूल्य तय करता है</text>
+      </g>
+      <g id="option">
+        <rect x="1000" y="690" width="790" height="140" rx="24" fill="#ecebea" stroke="#4b4f58" stroke-width="3"/>
+        <text id="option-text" x="1395" y="747" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#4b4f58">विकल्प: सबके लिए एक तय</text>
+        <text id="option-text2" x="1395" y="802" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#4b4f58">रुपये की limit</text>
+      </g>
+      <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M1730 708 l32 32 M1762 708 l-32 32"/></g>
+    </g>
+    <g id="cycle">
+      <path id="ar1" d="M1240 250 Q1510 250 1510 400 M1495 385 L1510 400 L1525 385" stroke="#9e1b1b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="ar2" d="M1510 600 Q1510 770 1240 770 M1255 755 L1240 770 L1255 785" stroke="#9e1b1b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="ar3" d="M680 770 Q410 770 410 600 M395 615 L410 600 L425 615" stroke="#9e1b1b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="ar4" d="M410 400 Q410 250 680 250 M665 235 L680 250 L665 265" stroke="#9e1b1b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="centre">
+        <circle cx="960" cy="500" r="150" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <circle cx="960" cy="500" r="145" fill="none" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 22" stroke-linecap="round"/>
+        <text x="960" y="488" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">Stamp stock</text>
+        <text x="960" y="545" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#fde9a6">स्टाम्प स्टॉक</text>
+      </g>
+      <g id="g1">
+        <rect x="700" y="165" width="520" height="160" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <text x="960" y="232" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">1 · Treasurer से stock</text>
+        <text x="960" y="284" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">मूल्य: Postmaster</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#sale'], [5.35, '#cycle']],
+    on: [
+      [0.30, 'pop', '#option', {from: 0.8, spring: 'soft'}],
+      [4.46, 'strike', '#option-text', {color: '#4b4f58'}],
+      [4.46, 'strike', '#option-text2', {color: '#4b4f58'}],
+      [4.46, 'fade', '#cross', {dur: 0.2}],
+      [5.55, 'pop', '#centre', {from: 0.8, spring: 'soft'}],
+      [6.31, 'draw', '#ar1', {dur: 0.5}],
+      [6.51, 'draw', '#ar2', {dur: 0.5}],
+      [6.71, 'draw', '#ar3', {dur: 0.5}],
+      [6.91, 'draw', '#ar4', {dur: 0.5}],
+      [8.67, 'pop', '#g1', {from: 0.8, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
