@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s034" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" font-family="Inter" fill="#2b2622">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="slips">
+      <text id="title" x="120" y="250" font-size="56" font-weight="800">Delivery slip</text>
+      <text id="hindi" x="120" y="295" font-family="Noto Sans Devanagari, sans-serif" font-size="36" fill="#6f6a63">वितरण पर्ची</text>
+      <use id="delivery-sheet" href="piece:delivery-slip" transform="translate(120 360) scale(.8)"/>
+      <text id="band-title" x="149" y="411" font-size="44" font-weight="800" fill="#fff">Delivery slip</text>
+      <g id="slip-rows-highlight" fill="#f2b705" opacity=".28">
+        <rect x="195" y="477" width="316" height="33" rx="7"/>
+        <rect x="195" y="522" width="316" height="33" rx="7"/>
+        <rect x="195" y="567" width="316" height="33" rx="7"/>
+        <rect x="195" y="612" width="316" height="33" rx="7"/>
+        <rect x="195" y="657" width="316" height="33" rx="7"/>
+        <rect x="195" y="702" width="316" height="33" rx="7"/>
+      </g>
+      <use id="ms-book" href="piece:postmans-book" transform="translate(1040 372) scale(.85)"/>
+      <text id="book-tag" x="1170" y="401" text-anchor="middle" font-family="Caveat" font-size="42" font-weight="700">MS-27</text>
+      <path id="transfer-arrow" d="M870 590 Q950 551 1030 590 M1001 563 L1030 590 L991 593" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="no-repeat" x="950" y="900" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="44" font-weight="700" fill="#495668">दोबारा नहीं</text>
+      <g id="no-repeat-cross">
+        <circle cx="950" cy="571" r="29" fill="#fbf7ee" stroke="#495668" stroke-width="4"/>
+        <path d="M939 560 L961 582 M961 560 L939 582" fill="none" stroke="#495668" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+    {
+      on: [
+        [0.48, 'type', '#title', {cps:26}],
+        [0.48, 'fade', '#band-title', {dur:0.25}],
+        [0.98, 'fade', '#hindi', {dur:0.28}],
+        [3.48, 'fade', '#slip-rows-highlight', {dur:0.36}],
+        [4.48, 'type', '#book-tag', {cps:15}],
+        [6.44, 'draw', '#transfer-arrow', {dur:0.5}],
+        [7.18, 'fade', '#no-repeat', {dur:0.28}],
+        [7.76, 'pop', '#no-repeat-cross', {spring:'snap'}]
+      ]
+    }
+  </script>
+</section>
