@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s117" data-in="fade" data-in-dur="0.5" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="title">
+    <rect x="180" y="284" width="10" height="48" rx="5" fill="#f2b705"/>
+    <text x="212" y="322" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">PART 5 · भाग 5</text>
+    <text x="180" y="463" font-family="Inter, sans-serif" font-size="106" font-weight="800" fill="#2b2622">Returns /</text>
+    <text x="180" y="583" font-family="Inter, sans-serif" font-size="106" font-weight="800" fill="#2b2622">and Accounts</text>
+    <text id="hindi-title" x="180" y="710" font-family="'Noto Sans Devanagari', sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">वापसी, और दिन का हिसाब</text>
+    <path id="title-line" d="M185 755 C 360 748, 610 764, 980 752" stroke="#f2b705" stroke-width="11" stroke-linecap="round" fill="none"/>
+    <g id="progress" fill="#9e1b1b">
+      <circle cx="195" cy="882" r="12"/><circle cx="237" cy="882" r="12"/><circle cx="279" cy="882" r="12"/><circle cx="321" cy="882" r="12"/><circle cx="363" cy="882" r="13" fill="#f2b705"/><circle cx="405" cy="882" r="12" fill="#e6dcc4"/><circle cx="447" cy="882" r="12" fill="#e6dcc4"/>
+      <text x="493" y="897" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="38" font-weight="600" fill="#6f6a63">Part 5 of 7 · भाग 5 / 7</text>
+    </g>
+    <g>
+      <rect x="1260" y="265" width="460" height="580" rx="20" fill="#9e1b1b"/>
+      <rect x="1260" y="265" width="460" height="580" rx="20" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="1300" y="305" width="380" height="410" rx="12" fill="#fbf7ee"/>
+      <text x="1302" y="800" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#fff">05</text>
+      <use id="notes" href="piece:rupee-notes-bundle" transform="translate(1325 405) scale(1.25)"/>
+    </g>
+  </g>
+  <g id="beat">
+    <text id="beat-heading" x="960" y="238" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">जो articles deliver नहीं हुए</text>
+    <use href="piece:beat-day-line" transform="translate(160 470) scale(1)"/>
+    <circle id="stage-lit" cx="1340" cy="590" r="34" fill="#f2b705" stroke="#2b2622" stroke-width="3"/>
+    <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63" text-anchor="middle">
+      <text x="580" y="720">तैयारी</text><text x="960" y="720">Beat</text><text x="1340" y="720">हिसाब</text>
+    </g>
+    <use id="envelope" href="piece:envelope-icon" transform="translate(1400 420) scale(0.7)"/>
+    <g id="assistant-pill">
+      <rect x="120" y="820" width="470" height="92" rx="46" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="355" y="879" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">संबंधित Assistant</text>
+    </g>
+    <g id="clock-pill" transform="translate(0 -30)">
+      <rect x="120" y="320" width="690" height="105" rx="52" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="185" cy="372" r="29" fill="none" stroke="#2b2622" stroke-width="4"/>
+      <path d="M185 353 V373 L201 382" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <text id="clock-text" x="237" y="387" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Postmaster का तय घंटा</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#title'], [3.78, '#beat']],
+  on: [
+    [0, 'draw', '#notes', {dur: 0.8}],
+    [0.3, 'fade', '#hindi-title', {dur: 0.5}],
+    [0.3, 'draw', '#title-line', {dur: 0.9}],
+    [1.2, 'fade', '#progress', {dur: 0.5}],
+    [3.78, 'fade', '#beat-heading', {dur: 0.45}],
+    [3.78, 'pop', '#stage-lit'],
+    [5.54, 'pop', '#assistant-pill'],
+    [6.18, 'move', '#envelope', {by: [-1180, 0], spring: 'slow'}],
+    [8.46, 'pop', '#clock-pill'],
+    [9.5, 'underline', '#clock-text', {words: 'तय घंटा', color: '#f2b705', dur: 0.5}]
+  ]
+}
+</script>
+</section>
