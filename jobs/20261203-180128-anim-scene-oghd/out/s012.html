@@ -1,0 +1,25 @@
+<section class="vs-scene" id="s012" data-in="cut" data-section="DELIVERY RULES · PART 1" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">उल्टी स्थिति</text>
+    <use id="envelope" href="piece:domestic-envelope" transform="translate(340 460) scale(0.474)"/>
+    <use id="person" href="piece:person-icon" transform="translate(1333 420) scale(1.46)"/>
+    <g id="due">
+      <use href="piece:rupee-icon" transform="translate(1015 300) scale(0.65)"/>
+      <rect x="1160" y="335" width="160" height="62" rx="31" fill="#f3ead6"/>
+      <text x="1240" y="379" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">due</text>
+    </g>
+    <text id="takeaway" x="960" y="920" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">लिखी पूरी रकम देनी होगी</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.92, 'pulse', '#person'],
+      [2.86, 'move', '#envelope', {by: [580, 0]}],
+      [6.74, 'pop', '#due'],
+      [9.70, 'words', '#takeaway', {gap: 0.1}],
+      [10.06, 'highlight', '#takeaway', {words: 'पूरी रकम', color: '#fde9a6'}],
+    ],
+  }
+  </script>
+</section>
