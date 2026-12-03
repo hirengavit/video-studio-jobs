@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s183" data-in="cut" data-section="PART 7 · DAMAGE AND TAMPERING" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:key-fact-card" transform="translate(140 200)"/>
+    <text x="226" y="297" fill="#9e1b1b" font-family="Inter" font-size="48" font-weight="750">Key fact:</text>
+    <text x="441" y="297" fill="#9e1b1b" font-family="Noto Sans Devanagari" font-size="48" font-weight="700">छेड़छाड़ का शक</text>
+    <g id="point-1">
+      <circle cx="207" cy="387" r="9" fill="#f2b705"/>
+      <text x="230" y="408" font-family="Inter" font-weight="750" font-size="64" fill="#ffffff">post office</text>
+      <text x="586" y="408" font-family="Noto Sans Devanagari" font-weight="500" font-size="64" fill="#ffffff">में</text>
+    </g>
+    <g id="point-2">
+      <circle cx="207" cy="527" r="9" fill="#f2b705"/>
+      <text x="230" y="548" font-family="Inter" font-weight="750" font-size="64" fill="#ffffff">Postmaster</text>
+      <text x="628" y="548" font-family="Noto Sans Devanagari" font-weight="500" font-size="64" fill="#ffffff">के सामने</text>
+    </g>
+    <g id="point-3">
+      <circle cx="207" cy="667" r="9" fill="#f2b705"/>
+      <text id="inventory-word" x="230" y="688" font-family="Inter" font-weight="750" font-size="64" fill="#ffffff">inventory</text>
+      <text x="560" y="688" font-family="Noto Sans Devanagari" font-weight="500" font-size="64" fill="#ffffff">के साथ</text>
+    </g>
+    <g id="inventory-mount">
+      <use href="piece:inventory-sheet" transform="translate(1380 420) scale(.8)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+    {
+      on: [
+        [1.92, 'slide', '#point-1', {from: 'left', dist: 40}],
+        [4.14, 'slide', '#point-2', {from: 'left', dist: 40}],
+        [5.22, 'slide', '#point-3', {from: 'left', dist: 40}],
+        [5.22, 'pop', '#inventory-mount', {spring: 'snap'}],
+        [6.56, 'highlight', '#inventory-word', {words: 'inventory', color: '#f2b705', opacity: .44, dur: .40}]
+      ]
+    }
+  </script>
+</section>
