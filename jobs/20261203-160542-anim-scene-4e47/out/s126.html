@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s126" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="640" y="260" fill="#9e1b1b" font-family="Inter,sans-serif" font-size="56" font-weight="820">Franking machine licensee</text>
+  <text id="licensee-hi" x="640" y="312" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650">फ्रैंकिंग मशीन लाइसेंसधारी</text>
+  <text id="identifies" x="640" y="373" fill="#4b4f58" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700">representative की पहचान</text>
+  <g id="meter">
+    <!-- Sebleouf, Pitney Bowes DM400c in Lyon; original and CC BY-SA 4.0 at Wikimedia Commons, “Machine à affranchir Pitney Bowes DM400c à Lyon, France.jpg”. Background removed in supplied crop. -->
+    <image href="photo:franking-machine-photo-cutout" x="120" y="380" width="440" height="330" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    <path d="M132 738H548" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <text x="340" y="785" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="36" font-weight="780">Franking machine</text>
+    <text x="340" y="823" text-anchor="middle" fill="#6f6a63" font-family="Inter,sans-serif" font-size="25" font-weight="550">Sebleouf / Wikimedia Commons</text>
+    <text x="340" y="853" text-anchor="middle" fill="#6f6a63" font-family="Inter,sans-serif" font-size="25">CC BY-SA 4.0 · cut-out</text>
+  </g>
+  <g id="ticket">
+    <use href="piece:window-ticket" transform="translate(640 400) scale(2)"/>
+  </g>
+  <text id="ticket-en" x="960" y="872" text-anchor="middle" fill="#2b2622" font-family="Inter,sans-serif" font-size="56" font-weight="820">Window delivery ticket</text>
+  <text id="ticket-hi" x="960" y="929" text-anchor="middle" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650">खिड़की वितरण टिकट</text>
+  <g id="separate">
+    <rect x="1340" y="470" width="460" height="120" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1570" y="548" text-anchor="middle" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="760">अलग कागज़</text>
+  </g>
+  <g id="fee">
+    <rect x="1340" y="640" width="460" height="116" rx="58" fill="#2e7d4f"/>
+    <text x="1570" y="715" text-anchor="middle" fill="#ffffff" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="820">Free · निःशुल्क</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.68, 'fade', '#licensee-hi', {dur: 0.32}],
+    [3.82, 'fade', '#identifies', {dur: 0.28}],
+    [4.74, 'pop', '#ticket', {from: 0.91, spring: 'soft'}],
+    [4.74, 'words', '#ticket-en', {gap: 0.42, dist: 0, from: 'none'}],
+    [5.66, 'fade', '#ticket-hi', {dur: 0.28}],
+    [6.98, 'pop', '#separate', {from: 0.86, spring: 'soft'}],
+    [8.88, 'stamp', '#fee', {from: 1.17, rot: -4, spring: 'soft'}]
+  ]
+}
+</script>
+</section>
