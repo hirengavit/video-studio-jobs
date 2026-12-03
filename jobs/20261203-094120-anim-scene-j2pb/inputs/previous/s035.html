@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s035" data-in="cut" data-section="PART 2 · KNOWLEDGE AND STAMPS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="210" fill="#9e1b1b" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="60" font-weight="700">Postman का ज्ञान</text>
+    <text x="120" y="267" fill="#6f6a63" font-family="Inter, sans-serif" font-size="44">Rule 87</text>
+    <g id="card1">
+      <rect x="120" y="300" width="820" height="200" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M134 300H144V500H134Q120 500 120 486V314Q120 300 134 300Z" fill="#9e1b1b"/>
+      <text x="176" y="385" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">Inland postage rates</text>
+      <text x="176" y="455" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="44">देशी डाक दरें</text>
+    </g>
+    <g id="card2">
+      <rect x="1000" y="300" width="820" height="200" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1014 300H1024V500H1014Q1000 500 1000 486V314Q1000 300 1014 300Z" fill="#9e1b1b"/>
+      <text x="1056" y="385" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">eMO commission</text>
+      <text x="1056" y="455" fill="#6f6a63" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="44">eMO कमीशन</text>
+    </g>
+    <g id="card3">
+      <rect x="120" y="530" width="820" height="200" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M134 530H144V730H134Q120 730 120 716V544Q120 530 134 530Z" fill="#9e1b1b"/>
+      <text x="176" y="615" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">Insurance charges</text>
+      <text x="176" y="685" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="44">बीमा शुल्क</text>
+    </g>
+    <g id="card4">
+      <rect x="1000" y="530" width="820" height="200" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1014 530H1024V730H1014Q1000 730 1000 716V544Q1000 530 1014 530Z" fill="#9e1b1b"/>
+      <text x="1056" y="615" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">Registration fees</text>
+      <text x="1056" y="685" fill="#6f6a63" font-family="Noto Sans Devanagari, sans-serif" font-size="44">रजिस्ट्री शुल्क</text>
+    </g>
+    <g id="current-rate">
+      <rect x="120" y="780" width="820" height="170" rx="14" fill="#fde9a6"/>
+      <text x="190" y="884" fill="#2b2622" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="64" font-weight="700">आज लागू rate</text>
+    </g>
+    <path id="tick" d="M780 863 L811 894 L870 829" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#card1'],
+      [1.84, 'pop', '#card2'],
+      [3.74, 'pop', '#card3'],
+      [6.00, 'pop', '#card4'],
+      [8.14, 'reveal', '#current-rate', {from: 'left', dur: 0.5}],
+      [9.86, 'draw', '#tick', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
