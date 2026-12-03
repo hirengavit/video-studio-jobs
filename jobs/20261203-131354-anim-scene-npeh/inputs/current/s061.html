@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s061" data-in="fade" data-in-dur="0.5" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="150" y="264" width="10" height="48" rx="5" fill="#f2b705"/>
+      <text x="180" y="302" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">PART 3 · भाग 3</text>
+      <text x="150" y="445" font-family="Inter, sans-serif" font-size="100" font-weight="800" fill="#2b2622">Correct Delivery</text>
+      <text id="hindi-title" x="150" y="568" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">Beat पर सही delivery:</text>
+      <text id="hindi-title2" x="150" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">रकम, receipt और पहचान</text>
+      <path id="title-underline" d="M155 680 C380 670 630 690 910 677" stroke="#f2b705" stroke-width="10" stroke-linecap="round" fill="none"/>
+      <text id="subtitle" x="150" y="765" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="600" fill="#6f6a63">Beat: Postmaster तय करता है</text>
+      <g id="stamp">
+        <rect x="1270" y="245" width="450" height="570" rx="20" fill="#9e1b1b"/>
+        <rect x="1270" y="245" width="450" height="570" rx="20" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+        <rect x="1310" y="285" width="370" height="380" rx="12" fill="#fbf7ee"/>
+        <use href="piece:envelope-icon" transform="translate(1375 395) scale(1)"/>
+        <text x="1310" y="770" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">03</text>
+        <text x="1680" y="760" text-anchor="end" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#fde9a6">DELIVERY</text>
+      </g>
+      <g fill="#e6dcc4"><circle cx="165" cy="913" r="11"/><circle cx="208" cy="913" r="11"/><circle cx="251" cy="913" r="11"/><circle cx="294" cy="913" r="11"/><circle cx="337" cy="913" r="11"/><circle cx="380" cy="913" r="11"/><circle cx="423" cy="913" r="11"/></g>
+      <circle cx="251" cy="913" r="11" fill="#f2b705"/>
+      <text x="465" y="926" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">Part 3 of 7 · भाग 3 / 7</text>
+    </g>
+    <g id="beat">
+      <text id="line1" x="960" y="260" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Postman beat से हटकर नहीं जाता</text>
+      <text id="line2" x="960" y="355" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">हो सके तो, सारे articles deliver करके ही office वापस</text>
+      <use href="piece:beat-day-line" transform="translate(160 470) scale(1)"/>
+      <circle cx="960" cy="590" r="34" fill="#f2b705"/>
+      <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#6f6a63" text-anchor="middle">
+        <text x="580" y="720">तैयारी</text><text x="960" y="720">Beat</text><text x="1340" y="720">हिसाब</text>
+      </g>
+      <path id="branch" d="M990 607 C1040 650 1080 720 1120 820" fill="none" stroke="#4b4f58" stroke-width="5" stroke-dasharray="12 12" stroke-linecap="round"/>
+      <g id="cross" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"><path d="M1100 820 l40 40 M1140 820 l-40 40"/></g>
+      <use id="envelope" href="piece:envelope-icon" transform="translate(1400 448) scale(0.45)"/>
+      <use id="parcel" href="piece:parcel-icon" transform="translate(1530 432) scale(0.45)"/>
+      <path id="return-arrow" d="M1515 890 C1210 960 720 960 330 890 M330 890 l42 -20 M330 890 l34 29" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [4.42, '#beat']],
+    on: [
+      [0.30, 'reveal', '#hindi-title', {from: 'left', dur: 0.6}],
+      [0.30, 'reveal', '#hindi-title2', {from: 'left', dur: 0.6}],
+      [0.30, 'draw', '#title-underline', {dur: 0.8}],
+      [2.02, 'fade', '#subtitle', {dur: 0.5}],
+      [4.42, 'words', '#line1', {gap: 0.10}],
+      [6.02, 'draw', '#branch', {dur: 0.5}],
+      [6.54, 'pop', '#cross'],
+      [6.54, 'underline', '#line1', {words: 'नहीं', color: '#4b4f58'}],
+      [7.66, 'words', '#line2', {gap: 0.10}],
+      [9.73, 'pop', '#envelope'],
+      [9.88, 'pop', '#parcel'],
+      [12.02, 'draw', '#return-arrow', {dur: 0.9}]
+    ]
+  }
+  </script>
+</section>
