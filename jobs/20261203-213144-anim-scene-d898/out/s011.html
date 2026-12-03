@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s011" data-in="cut" data-section="DELIVERY RULES · PART 1" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <style>#halo-receipt, #halo-rupee { opacity: 0 !important; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-hand">
+      <rect id="envelope-glow" x="662" y="526" width="300" height="222" rx="36" fill="#fde9a6"/>
+      <use href="piece:doorstep-handover" transform="translate(410 320) scale(1)"/>
+      <text id="due-line" x="850" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">due रकम देने के लिए</text>
+      <text x="1260" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">बाध्य नहीं</text>
+      <path id="cross" d="M970 395 L1060 485 M1060 395 L970 485" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+      <text id="refused" x="812" y="635" text-anchor="middle" transform="rotate(-18 812 635)" font-family="Caveat, cursive" font-size="84" font-weight="700" fill="#2b2622">Refused</text>
+    </g>
+    <g id="shot-reg62">
+      <rect x="120" y="180" width="1680" height="800" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="120" y="180" width="1680" height="14" rx="7" fill="#9e1b1b"/>
+      <text x="200" y="258" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#9e1b1b">Post Office Regulations 2024 · Regulation 62(1)</text>
+      <text id="quote1" x="200" y="380" font-family="Georgia, serif" font-size="58" fill="#2b2622">“an addressee who does not want to take delivery</text>
+      <text id="quote2" x="200" y="460" font-family="Georgia, serif" font-size="58" fill="#2b2622">is not bound to pay…</text>
+      <text x="200" y="540" font-family="Georgia, serif" font-size="58" fill="#2b2622">…‘Refused’ across the cover”</text>
+      <g id="postmark">
+        <circle cx="1620" cy="365" r="112" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+        <circle cx="1620" cy="365" r="94" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+        <text x="1620" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#9e1b1b">Reg 62</text>
+      </g>
+      <g id="gist">
+        <rect x="160" y="680" width="1600" height="220" rx="24" fill="#f3ead6"/>
+        <text x="200" y="729" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">सार (gist)</text>
+        <text x="200" y="794" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">लेना नहीं चाहता → रकम देने को बाध्य नहीं;</text>
+        <text x="200" y="860" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">cover पर आर-पार Refused</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#shot-hand'], [6.44, '#shot-reg62']],
+    on: [
+      [0, 'move', '#addressee-hand', {by: [40, 0], spring: 'none'}],
+      [0.54, 'draw', '#cross', {dur: 0.45}],
+      [4.8, 'write', '#refused', {dur: 0.9}],
+      [7.3, 'fade', '#gist', {dur: 0.4}],
+      [8.12, 'highlight', '#quote2', {words: 'not bound to pay', color: '#f2b705', opacity: 0.45}],
+      [10.5, 'stamp', '#postmark', {from: 1.4, rot: -8, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
