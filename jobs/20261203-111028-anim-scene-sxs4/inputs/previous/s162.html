@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s162" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term">
+      <rect x="140" y="260" width="620" height="560" rx="30" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+      <rect x="140" y="260" width="620" height="560" rx="30" fill="none" stroke="#fbf7ee" stroke-width="13" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="177" y="297" width="546" height="486" rx="20" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <g id="stamp-mark" fill="none" stroke="#fde9a6" stroke-width="4" opacity=".62">
+        <circle cx="450" cy="540" r="172"/>
+        <circle cx="450" cy="540" r="155" stroke-dasharray="2 12" stroke-linecap="round"/>
+      </g>
+      <text id="abbreviation" x="450" y="574" text-anchor="middle" font-family="Inter, sans-serif" font-size="98" font-weight="900" fill="#fff">MTSS</text>
+      <rect x="820" y="260" width="960" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <g id="rbi">
+        <rect x="884" y="347" width="477" height="74" rx="37" fill="#fde9a6"/>
+        <text x="1122" y="396" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="750" fill="#714a00">RBI का framework</text>
+      </g>
+      <text id="english" x="884" y="564" font-family="Inter, sans-serif" font-size="50" font-weight="800" fill="#2b2622">Money Transfer Service Scheme</text>
+      <text id="hindi" x="884" y="639" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="650" fill="#6f6a63">धन अंतरण सेवा योजना</text>
+    </g>
+    <g id="chain">
+      <g id="card1">
+        <rect x="140" y="260" width="500" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <circle cx="390" cy="477" r="122" fill="#f3ead6"/>
+        <g fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="390" cy="477" r="73"/>
+          <ellipse cx="390" cy="477" rx="34" ry="73"/>
+          <path d="M318 477 H462 M330 438 Q390 459 450 438 M330 516 Q390 495 450 516"/>
+        </g>
+      </g>
+      <g id="card2">
+        <rect x="710" y="260" width="500" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <circle cx="960" cy="477" r="122" fill="#f3ead6"/>
+        <g fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M884 457 H1036 L1017 417 H903 Z M899 458 V534 H1021 V458 M891 505 H1029 M914 518 H946 M979 477 H1007"/>
+          <path d="M934 420 L927 457 M967 420 L964 457 M997 420 L1004 457"/>
+        </g>
+      </g>
+      <g id="card3">
+        <rect x="1280" y="260" width="500" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <circle cx="1530" cy="477" r="122" fill="#f3ead6"/>
+        <g fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1449" y="428" width="162" height="98" rx="8"/>
+          <path d="M1466 449 H1483 M1578 505 H1595"/>
+          <circle cx="1530" cy="477" r="27"/>
+        </g>
+        <text x="1530" y="491" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="750" fill="#2b2622">₹</text>
+      </g>
+      <path id="arrow-guides" d="M647 477 H700 M686 465 L700 477 L686 489 M1217 477 H1270 M1256 465 L1270 477 L1256 489" fill="none" stroke="#9e1b1b" stroke-opacity=".27" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="card1-text">
+        <text x="390" y="661" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">Money transfer</text>
+        <text x="390" y="716" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">company</text>
+        <text x="390" y="774" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#6f6a63">विदेश की कंपनी</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#term'], [7.46, '#chain']],
+    on: [
+      [0.74, 'pop', '#rbi', {from: 0.82, spring: 'soft'}],
+      [2.64, 'words', '#english', {gap: 0.28, dist: 18, spring: 'soft'}],
+      [3.40, 'fade', '#hindi', {dur: 0.42}],
+      [5.76, 'stamp', '#abbreviation', {from: 1.45, rot: -4, spring: 'soft'}],
+      [9.24, 'reveal', '#card1-text', {from: 'left', dur: 0.46}],
+    ],
+  }
+  </script>
+</section>
