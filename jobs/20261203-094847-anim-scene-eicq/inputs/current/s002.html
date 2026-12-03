@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="TOPIC" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="ipo" transform="translate(120 330) scale(0.8)" font-family="Inter" font-weight="800">
+    <use href="piece:ipo-card"/>
+    <text x="207" y="56" font-size="34" fill="#ffffff">INDIAN POSTAL ORDER</text>
+    <text x="590" y="113" dy=".34em" text-anchor="middle" font-size="45" fill="#2b2622">₹10</text>
+  </g>
+  <g id="easy" font-family="Noto Sans Devanagari" font-weight="600" font-size="40" fill="#2b2622">
+    <text id="easy-first" x="120" y="670" font-family="Noto Sans Devanagari, Inter, sans-serif">छोटी रकम भेजने का</text>
+    <text id="easy-last" x="120" y="720" font-family="Noto Sans Devanagari, Inter, sans-serif">आसान साधन</text>
+  </g>
+  <g id="doc">
+    <rect id="doc-paper-top" x="820" y="200" width="980" height="239" rx="19" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <rect id="doc-paper" x="820" y="200" width="980" height="500" rx="19" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M875 408H1745" stroke="#ead9a8" stroke-width="2"/>
+    <text id="doc-title" x="875" y="315" font-family="Inter" font-weight="800" font-size="52" fill="#9e1b1b">Post Office Regulations 2024</text>
+    <text id="doc-hi" x="875" y="374" font-family="Noto Sans Devanagari" font-weight="500" font-size="36" fill="#6f6a63">डाकघर विनियम 2024</text>
+    <text id="doc-row-one" x="875" y="506" font-family="Inter, Noto Sans Devanagari, sans-serif" font-weight="600" font-size="38" fill="#2b2622">Indian Postal Order के नियम</text>
+  </g>
+  <g id="postmark" transform="translate(1500 640) scale(0.93)" fill="#9e1b1b">
+    <defs><path id="s002-date-arc" d="M58 150 A69 69 0 0 1 196 150" fill="none"/></defs>
+    <use href="piece:source-postmark"/>
+    <text font-family="Inter" font-weight="800" font-size="25" textLength="207" lengthAdjust="spacingAndGlyphs"><textPath href="#s002-date-arc" startOffset="50%" text-anchor="middle">16 DECEMBER 2024</textPath></text>
+    <text x="127" y="196" text-anchor="middle" font-family="Noto Sans Devanagari" font-weight="750" font-size="39">से लागू</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'words', '#easy-first', {gap:0.16, dist:8, spring:'fast'}],
+    [1.12, 'words', '#easy-last', {gap:0.6, dist:8, spring:'fast'}],
+    [3.20, 'reveal', '#doc', {from:'left', dur:0.42}],
+    [3.66, 'type', '#doc-title', {cps:16}],
+    [6.00, 'fade', '#doc-hi', {dur:0.34}],
+    [6.05, 'reveal', '#doc-paper', {from:'up', dur:0.36}],
+    [6.20, 'words', '#doc-row-one', {gap:0.12, dist:8, spring:'fast'}],
+    [7.70, 'stamp', '#postmark', {from:1.13, spring:'fast', rot:-3}]
+  ]
+}
+</script>
+</section>
