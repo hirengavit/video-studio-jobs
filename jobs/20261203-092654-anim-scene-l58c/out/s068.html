@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s068" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g fill="#2b2622" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="52">
+      <text id="line1" x="140" y="310">Addressee article न लेना चाहे</text>
+      <text id="line2" x="140" y="430">तो रकम देने को बाध्य नहीं</text>
+      <text id="line3" x="140" y="570">Postman cover पर आड़ा लिखता है:</text>
+    </g>
+    <use href="piece:envelope-icon" transform="translate(1000 260) scale(3)"/>
+    <text id="refused" x="1360" y="525" text-anchor="middle" transform="rotate(-20 1360 525)" font-family="Caveat, cursive" font-size="142" font-weight="700" fill="#2b2622">Refused</text>
+    <g id="label" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif">
+      <text x="1360" y="830" font-size="64" font-weight="700" fill="#2b2622">Refused</text>
+      <text x="1360" y="890" font-size="36" fill="#6f6a63">अस्वीकृत</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'words', '#line1', {gap: 0.12}],
+      [3.08, 'words', '#line2', {gap: 0.12}],
+      [4.40, 'underline', '#line2', {words: 'बाध्य नहीं', color: '#9e1b1b'}],
+      [5.30, 'words', '#line3', {gap: 0.12}],
+      [6.82, 'reveal', '#refused', {from: 'left', dur: 0.9}],
+      [8.06, 'fade', '#label', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
