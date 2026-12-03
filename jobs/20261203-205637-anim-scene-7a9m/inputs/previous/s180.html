@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="PART 7 · DAMAGE AND TAMPERING" data-series="RULES">
+  <!-- Retry native preview after renderer install timeout. -->
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="def">
+      <use href="piece:inventory-sheet" transform="translate(160 300) scale(1.4)"/>
+      <text x="207" y="376" font-family="Inter, sans-serif" font-size="42" font-weight="750" fill="#9e1b1b">Inventory</text>
+      <path d="M278 444 H522 M278 506 H493 M278 567 H542" fill="none" stroke="#a8a19a" stroke-width="5" stroke-linecap="round"/>
+      <text id="def-title" x="760" y="340" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#9e1b1b">Inventory</text>
+      <text id="def-label" x="760" y="400" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">सामान की सूची</text>
+      <text id="def-line" x="760" y="540" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650" fill="#2b2622">अंदर असल में जो मिला, उसकी लिखित list</text>
+      <text id="def-reason" x="760" y="680" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">ताकि article किस हालत में खुला,</text>
+      <g id="record-pill">
+        <rect x="760" y="745" width="535" height="83" rx="28" fill="#f5e5b7" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1027.5" y="803" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">सहमति वाला record</text>
+      </g>
+    </g>
+    <g id="id">
+      <rect x="140" y="220" width="1640" height="250" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <text x="204" y="280" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">अगर:</text>
+      <text id="id-if-unknown" x="204" y="356" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650" fill="#2b2622"><tspan font-weight="850">Claimant</tspan><tspan> को staff न जानता हो</tspan></text>
+      <text id="id-if-requested" x="204" y="425" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650" fill="#2b2622">और delivery करने वाला official माँगे</text>
+      <text id="id-heading" x="140" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">पहचान:</text>
+      <g id="id-known">
+        <rect x="140" y="600" width="760" height="300" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <text x="520" y="768" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">staff का कोई जाना-पहचाना व्यक्ति</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0,'#def'], [2.70,'#id']],
+    on: [
+      [0,'highlight','#def-line',{words:'लिखित list',color:'#f2b705',opacity:0.40,dur:0.01}],
+      [0.82,'pop','#record-pill'],
+      [2.70,'fade','#id-if-unknown',{dur:0.36}],
+      [5.46,'fade','#id-if-requested',{dur:0.36}],
+      [8.34,'fade','#id-heading',{dur:0.34}],
+      [10.04,'pop','#id-known']
+    ]
+  }
+  </script>
+</section>
