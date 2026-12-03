@@ -6,7 +6,8 @@
       <rect id="table-shell" x="120" y="307" width="1680" height="624" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
       <rect id="row-329" x="151" y="329" width="1618" height="162" rx="18" fill="#f3ead6"/>
       <rect id="row-529" x="151" y="529" width="1618" height="162" rx="18" fill="#fbf7ee"/>
-      <rect id="row-729" x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6"/>
+      <rect id="row-729" x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6" fill-opacity=".34" stroke="#d8cba6" stroke-width="2" stroke-dasharray="9 8"/>
+      <rect id="active-circle-row" x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6" stroke="#f3ead6" stroke-width="2"/>
       <g id="table-copy">
       <path d="M742 353v114m0 86v114m0 86v114" stroke="#e1d2aa" stroke-width="3" stroke-linecap="round"/>
       <g id="central">
@@ -26,8 +27,7 @@
       <g id="director-powers">
         <text id="rules-scope" x="875" y="575" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">Post Office Rules के तहत</text>
         <path id="director-arrow" d="M789 623h50m-17-17l17 17-17 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <text id="director-products" x="875" y="640" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">product शुरू, बदलें, बंद;</text>
-        <text id="director-collaboration" x="1360" y="640" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">collaboration</text>
+        <text id="director-products" x="875" y="640" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">product शुरू, बदलें, बंद;<tspan id="director-collaboration" dx="18">collaboration</tspan></text>
       </g>
       <g id="circle-head">
         <rect x="188" y="761" width="9" height="105" rx="4.5" fill="#9e1b1b"/>
@@ -39,7 +39,7 @@
         <text id="circle-stop-phrase" x="875" y="775" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">office पर money order रोकना</text>
       </g>
       <text id="written-order" x="875" y="830" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">खास हालात में, written order से</text>
-      <text id="office-group" x="875" y="878" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">एक post office या offices के group में</text>
+      <text id="office-group" x="875" y="873" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="630" fill="#6f6a63">एक post office या offices के group में</text>
     </g>
       <g id="difference">
         <path id="authority-bracket" d="M236 410Q220 410 220 429V585Q220 600 212 610Q220 620 220 635V791Q220 810 236 810" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -66,6 +66,9 @@
      const shell=$('#table-shell')[0];
      shell.setAttribute('x',120+dx);
      shell.setAttribute('width',1680-dx);
+     const active=$('#active-circle-row')[0];
+     active.setAttribute('x',151+dx);
+     active.setAttribute('width',1618-dx);
      for (const y of [329,529,729]){
        const row=$('#row-'+y)[0];
        row.setAttribute('x',151+dx);
