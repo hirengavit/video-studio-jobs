@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s125" data-in="cut" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Delivery के प्रयास</text>
+    <g id="card1">
+      <rect x="120" y="300" width="520" height="320" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="380" cy="380" r="46" fill="#9e1b1b"/>
+      <text x="380" y="397" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#fff">1</text>
+      <text x="380" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पहला प्रयास</text>
+      <text id="failed" x="380" y="555" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">न हो सका</text>
+    </g>
+    <g id="card2">
+      <rect x="700" y="300" width="520" height="320" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="960" cy="380" r="46" fill="#9e1b1b"/>
+      <text x="960" y="397" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#fff">2</text>
+      <text x="960" y="490" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">accountable item</text>
+      <text id="again" x="960" y="555" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">एक बार और</text>
+    </g>
+    <g id="card3">
+      <rect x="1280" y="300" width="520" height="320" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="1540" cy="380" r="46" fill="#4b4f58"/>
+      <text x="1540" y="397" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#fff">3</text>
+      <text id="third" x="1540" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">तीसरा प्रयास</text>
+      <path id="cross" d="M1518 531 L1562 575 M1562 531 L1518 575" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <path id="attempt-line" d="M160 636 L1180 636" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+    <text id="source" x="120" y="690" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Post Office Regulations 2024, Reg. 42</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.32, 'slide', '#card1', {from: 'left'}],
+      [3.16, 'fade', '#failed'],
+      [4.32, 'slide', '#card2', {from: 'left'}],
+      [5.46, 'fade', '#again'],
+      [7.88, 'draw', '#attempt-line', {dur: 0.5}],
+      [7.88, 'fade', '#source'],
+      [9.92, 'pop', '#card3'],
+      [10.36, 'strike', '#third', {color: '#4b4f58'}],
+      [10.36, 'draw', '#cross', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
