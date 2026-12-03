@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s060" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg viewBox="0 0 1920 1080" font-family="Inter,sans-serif" fill="#2b2622">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="steps">
+  <text id="head-en" x="960" y="240" text-anchor="middle" font-size="64" font-weight="800">Accountable item</text>
+  <text id="head-hi" x="960" y="295" text-anchor="middle" font-size="36" font-weight="600" fill="#6f6a63" font-family="'Noto Sans Devanagari',Inter,sans-serif">जवाबदेह वस्तु</text>
+  <g id="card1">
+    <rect x="160" y="368" width="700" height="380" rx="32" fill="#e6dcc4"/>
+    <rect x="160" y="360" width="700" height="380" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="222" cy="420" r="30" fill="#9e1b1b"/>
+    <text x="222" y="433" text-anchor="middle" font-size="36" font-weight="800" fill="#fff">1</text>
+    <g id="question"><circle cx="380" cy="557" r="84" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="380" y="602" text-anchor="middle" font-size="116" font-weight="800" fill="#9e1b1b">?</text>
+    <text x="500" y="575" font-size="56" font-weight="750" font-family="'Noto Sans Devanagari',Inter,sans-serif">हकदार कौन?</text></g>
+    <g id="recipients">
+      <text id="addr-en" x="278" y="507" font-size="56" font-weight="800">Addressee</text>
+      <text id="addr-hi" x="278" y="553" font-size="36" font-weight="650" font-family="'Noto Sans Devanagari',Inter,sans-serif">पाने वाला</text>
+      <path d="M278 573 H773" stroke="#ead9a8" stroke-width="2.5"/>
+      <text id="auth-en" x="278" y="633" font-size="56" font-weight="800">Authorised person</text>
+      <text id="auth-hi" x="278" y="684" font-size="36" font-weight="650" font-family="'Noto Sans Devanagari',Inter,sans-serif">अधिकृत व्यक्ति</text>
+    </g>
+  </g>
+  <path id="arrow" d="M909 550 H1007 M979 523 L1007 550 L979 577" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="card2">
+    <rect x="1060" y="368" width="700" height="380" rx="32" fill="#e6dcc4"/>
+    <rect x="1060" y="360" width="700" height="380" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <circle cx="1122" cy="420" r="30" fill="#9e1b1b"/>
+    <text x="1122" y="433" text-anchor="middle" font-size="36" font-weight="800" fill="#fff">2</text>
+    <use href="piece:receipt-slip" transform="translate(1164 423) scale(.70)"/>
+    <path id="signature" d="M1192 632 C1204 625 1207 606 1216 609 C1224 611 1211 637 1218 639 C1228 641 1240 624 1244 624 Q1250 623 1247 632 Q1254 624 1263 622 Q1272 622 1267 632 Q1277 627 1288 628" fill="none" stroke="#2b2622" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1345" y="550" font-size="64" font-weight="800">Receipt</text>
+    <text x="1345" y="610" font-size="36" font-weight="600" fill="#6f6a63" font-family="'Noto Sans Devanagari',Inter,sans-serif">रसीद</text>
+  </g>
+  <g id="proof">
+    <rect x="1060" y="760" width="700" height="120" rx="25" fill="#edf3e8" stroke="#c8d6c1" stroke-width="3"/>
+    <text x="1095" y="818" font-size="56" font-weight="800" fill="#2f5135">Proof of delivery</text>
+    <text x="1095" y="860" font-size="36" font-weight="650" fill="#2f5135" font-family="'Noto Sans Devanagari',Inter,sans-serif">वितरण का प्रमाण</text>
+    <text x="1726" y="859" text-anchor="end" font-size="31" font-weight="600" fill="#6f6a63" font-family="'Noto Sans Devanagari',Inter,sans-serif">जहाँ लागू हो</text>
+  </g>
+  <g id="exception">
+    <rect x="160" y="910" width="1600" height="100" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="190" y="935" width="7" height="49" rx="3.5" fill="#9e1b1b"/>
+    <text id="exception-text" x="220" y="977" font-size="44" font-weight="740" font-family="'Noto Sans Devanagari',Inter,sans-serif">अपवाद: छेड़छाड़ के शक वाला cover</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.84, 'swap', '#question', {to: '#recipients', dist: 13, dur: 0.34}],
+    [3.36, 'write', '#signature', {dur: 0.52}],
+    [6.48, 'pop', '#proof', {spring: 'soft', from: 0.96}],
+    [8.96, 'color', '#head-en', {to: '#6f6a63', dur: 0.30}],
+    [8.96, 'color', '#addr-en', {to: '#6f6a63', dur: 0.30}],
+    [8.96, 'color', '#addr-hi', {to: '#6f6a63', dur: 0.30}],
+    [8.96, 'color', '#auth-en', {to: '#6f6a63', dur: 0.30}],
+    [8.96, 'color', '#auth-hi', {to: '#6f6a63', dur: 0.30}],
+    [8.96, 'slide', '#exception', {from: 'down', dist: 36, spring: 'soft'}],
+    [9.90, 'highlight', '#exception-text', {words: 'छेड़छाड़ के शक', color: '#f2b705', opacity: 0.44, dur: 0.46, pad: 5}]
+  ]
+}
+</script>
+</section>
