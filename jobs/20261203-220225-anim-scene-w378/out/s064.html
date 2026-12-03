@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s064" data-in="cut" data-section="DELIVERY RULES · PART 3" data-series="RULES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="remark">
+      <path d="M460 220 L480 200 L500 220 L520 200 L540 220 L560 200 L580 220 L600 200 L620 220 L640 200 L660 220 L680 200 L700 220 L720 200 L740 220 L760 200 L780 220 L800 200 L820 220 L840 200 L860 220 L880 200 L900 220 L920 200 L940 220 L960 200 L980 220 L1000 200 L1020 220 L1040 200 L1060 220 L1080 200 L1100 220 L1120 200 L1140 220 L1160 200 L1180 220 L1200 200 L1220 220 L1240 200 L1260 220 L1280 200 L1300 220 L1320 200 L1340 220 L1360 200 L1380 220 L1400 200 L1420 220 L1440 200 L1460 220 V960 H460 Z" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="462" y="240" width="996" height="120" fill="#f3ead6"/>
+      <text x="960" y="322" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">लौटाने का remark</text>
+      <text id="reason" x="540" y="440" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">असली कारण:</text>
+      <path d="M540 590 H1380 M540 780 H1380" fill="none" stroke="#cfc6b7" stroke-width="3"/>
+
+      <text id="delay" x="540" y="570" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">payment में देर</text>
+      <path id="tick" d="M1320 544 l22 22 l40 -49" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="refused" x="540" y="680" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Refused</text>
+      <text id="meaning" x="540" y="740" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">वस्तु लेने से इनकार</text>
+      <text id="rule" x="540" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Refused तभी: article से ही पूरी तरह मना</text>
+    </g>
+    <g id="modes">
+      <text id="heading" x="140" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Payment के तरीके</text>
+      <g id="source">
+        <rect x="1280" y="170" width="500" height="110" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1530" y="215" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Post Office Rules 2024</text>
+        <text id="source-hi" x="1530" y="260" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">डाकघर नियम 2024</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#remark'], [7.03, '#modes']],
+    on: [
+      [0, 'reveal', '#delay', {from: 'left', dur: 0.6}],
+      [0.91, 'pop', '#tick'],
+      [1.63, 'fade', '#refused', {dur: 0.35}],
+      [2.13, 'fade', '#meaning', {dur: 0.35}],
+      [2.25, 'strike', '#refused', {color: '#4b4f58', width: 5}],
+      [3.12, 'words', '#rule', {gap: 0.16, from: 'none'}],
+      [5.9, 'highlight', '#rule', {words: 'पूरी तरह मना', color: '#fde9a6', opacity: 0.8}],
+      [7.03, 'words', '#heading', {gap: 0.15, from: 'none'}],
+      [9.9, 'pop', '#source'],
+      [10.4, 'fade', '#source-hi', {dur: 0.35}]
+    ],
+    update(t, section, $) {
+      const rule = $('#rule')[0];
+      if (rule) rule.querySelectorAll('tspan').forEach(span => {
+        if (['पूरी', 'तरह', 'मना'].includes(span.textContent.trim()))
+          span.setAttribute('fill', t >= 5.9 ? '#8a5d00' : '#2b2622');
+      });
+    }
+  }
+  </script>
+</section>
