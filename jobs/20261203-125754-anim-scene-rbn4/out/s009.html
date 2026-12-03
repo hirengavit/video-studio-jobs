@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s009" data-in="cut" data-section="PART 1 · HEAD POSTMAN" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="duties">
+      <g>
+        <rect x="120" y="175" width="900" height="210" rx="20" fill="#9e1b1b"/>
+        <rect x="132" y="187" width="876" height="186" rx="16" fill="none" stroke="#ffffff" stroke-width="13" stroke-dasharray="1 23" stroke-linecap="round"/>
+        <rect x="155" y="210" width="830" height="140" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+        <text x="570" y="272" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="64" fill="#fff">Head Postman</text>
+        <text x="570" y="333" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-weight="600" font-size="44" fill="#fde9a6">प्रधान डाकिया</text>
+      </g>
+      <text x="1120" y="300" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">बड़े offices में</text>
+      <g id="chip-cash" class="chip">
+        <rect x="120" y="420" width="480" height="200" rx="28" fill="#f3ead6"/>
+        <text x="360" y="504" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Cash</text>
+        <text x="360" y="570" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="42" fill="#6f6a63">नकद</text>
+      </g>
+      <g id="chip-del" class="chip">
+        <rect x="720" y="420" width="480" height="200" rx="28" fill="#f3ead6"/>
+        <text x="960" y="504" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Delivery</text>
+        <text x="960" y="570" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="42" fill="#6f6a63">वितरण</text>
+      </g>
+      <g id="chip-check" class="chip">
+        <rect x="1320" y="420" width="480" height="200" rx="28" fill="#f3ead6"/>
+        <text x="1560" y="543" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">जाँच</text>
+      </g>
+    </g>
+    <g id="trap">
+      <g id="banner">
+        <rect x="120" y="170" width="1680" height="100" rx="18" fill="#9e1b1b"/>
+        <path d="M160 244 L186 195 L212 244 Z" fill="#f2b705" stroke="#f2b705" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M186 210 V226" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/><circle cx="186" cy="235" r="3" fill="#9e1b1b"/>
+        <text x="245" y="239" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">नाम का trap</text>
+      </g>
+      <g id="c-man">
+        <rect x="120" y="340" width="765" height="306" rx="18" fill="#9e1b1b"/>
+        <rect x="132" y="352" width="741" height="282" rx="12" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="1 22" stroke-linecap="round"/>
+        <rect x="154" y="374" width="697" height="238" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+        <text x="502" y="487" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#fff">Head Postman</text>
+        <text x="502" y="566" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="48" font-weight="600" fill="#fde9a6">प्रधान डाकिया</text>
+      </g>
+      <g id="c-master">
+        <rect x="1035" y="340" width="765" height="306" rx="18" fill="#9e1b1b"/>
+        <rect x="1047" y="352" width="741" height="282" rx="12" fill="none" stroke="#fff" stroke-width="12" stroke-dasharray="1 22" stroke-linecap="round"/>
+        <rect x="1069" y="374" width="697" height="238" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+        <text x="1417" y="487" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#fff">Head Postmaster</text>
+        <text id="master-hi" x="1417" y="566" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="48" font-weight="600" fill="#fde9a6">प्रधान डाकपाल</text>
+      </g>
+      <text id="different" x="960" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#2b2622">≠</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#duties'], [5.91, '#trap']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.44, 'pop', '#chip-cash'],
+      [2.11, 'pop', '#chip-del'],
+      [3.31, 'pop', '#chip-check'],
+      [4.05, 'pulse', '.chip', {stagger: 0.12, amount: 0.04}],
+      [6.29, 'reveal', '#banner', {from: 'left', dur: 0.6}],
+      [7.87, 'pop', '#c-master'],
+      [8.37, 'fade', '#master-hi', {dur: 0.35}],
+      [9.31, 'draw', '#different', {dur: 0.4}],
+    ],
+  }
+  </script>
+</section>
