@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s200" data-in="cut" data-section="PART 8 · FIRMS AND OFFICERS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rlo">
+      <use href="piece:envelope-icon" transform="translate(140 300) scale(1.1)"/>
+      <text id="no-sender" x="140" y="620" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">sender details नहीं</text>
+      <path id="rlo-arrow" d="M560 396 C595 390 637 390 675 396 M657 379 L678 396 L655 410" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="rlo-building" transform="translate(700 250)">
+        <use href="piece:post-office-building" transform="scale(.75)"/>
+        <text x="135" y="69" fill="#9e1b1b" font-family="Inter, sans-serif" text-anchor="middle" font-size="34" font-weight="800">RLO</text>
+      </g>
+      <g id="rlo-term">
+        <text x="700" y="600" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="800">RLO</text>
+        <text x="700" y="650" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">Returned Letter Office</text>
+      </g>
+      <g id="rlo-photo">
+        <g transform="rotate(1.5 1480 470)">
+          <rect x="1180" y="240" width="600" height="460" rx="4" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+          <image href="photo:dead-letter-office-racks" x="1192" y="252" width="576" height="436" preserveAspectRatio="xMidYMid slice"/>
+        </g>
+        <text x="1184" y="740" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">RLO racks</text>
+        <text x="1184" y="781" fill="#6f6a63" font-family="Inter, sans-serif" font-size="27">Historic U.S. photo · Library of Congress</text>
+      </g>
+      <text id="undeliverable" x="140" y="780" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">न बँट सकने वाली डाक संभालता है</text>
+      <g id="incomplete">
+        <rect x="140" y="878" width="324" height="78" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <text x="302" y="932" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">अधूरा पता</text>
+      </g>
+      <g id="missing">
+        <rect x="494" y="878" width="324" height="78" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <text x="656" y="932" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">गायब पता</text>
+      </g>
+      <g id="unreadable">
+        <rect x="848" y="878" width="460" height="78" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <text x="1078" y="932" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">न पढ़ा जाने वाला पता</text>
+      </g>
+    </g>
+    <g id="back">
+      <g id="sender">
+        <rect x="140" y="300" width="560" height="320" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="420" y="459" fill="#2b2622" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800">Sender</text>
+        <text x="420" y="521" fill="#6f6a63" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600">भेजने वाला</text>
+      </g>
+      <path id="send-back" d="M1070 460 H752 L782 439 L752 460 L782 481" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <use id="back-envelope" href="piece:envelope-icon" transform="translate(1100 300) scale(1.2)"/>
+      <g id="proof-slip">
+        <rect x="1260" y="440" width="260" height="170" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M1460 465 v-37 a13 13 0 0 1 26 0 v39 a7 7 0 0 1-14 0 v-34" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+        <text id="proof-label" x="1390" y="515" fill="#2b2622" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="800"><tspan x="1390">Proof of</tspan><tspan x="1390" y="562">delivery</tspan></text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#rlo'], [5.91, '#back']],
+    on: [
+      [0.44, 'pop', '#incomplete', {spring: 'fast', from: 0.88}],
+      [1.34, 'pop', '#missing', {spring: 'fast', from: 0.88}],
+      [3.26, 'pop', '#unreadable', {spring: 'fast', from: 0.88}],
+      [6.39, 'pop', '#sender', {spring: 'fast', from: 0.90}],
+      [7.39, 'draw', '#send-back', {dur: 0.44}]
+    ]
+  }
+  </script>
+</section>
