@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s067" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dues">
+    <text x="160" y="220" font-size="60" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">अब रकम: article पर बाकी</text>
+    <use href="piece:parcel-icon" transform="translate(60 190) scale(1.5)"/>
+    <use id="due-mark" href="piece:postage-due-mark" transform="translate(300 370) scale(0.4)"/>
+    <g id="postage">
+      <rect x="700" y="300" width="470" height="140" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="735" y="350" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Postage</text>
+      <text id="postage-hi" x="735" y="405" font-size="36" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif">डाक शुल्क</text>
+    </g>
+    <g id="customs">
+      <rect x="1230" y="300" width="470" height="140" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="1265" y="350" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Customs duty</text>
+      <text x="1265" y="405" font-size="36" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif">सीमा शुल्क</text>
+    </g>
+    <g id="other">
+      <rect x="700" y="450" width="470" height="120" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="735" y="527" font-size="48" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', sans-serif">कोई और रकम</text>
+    </g>
+    <g id="delivery-chip">
+      <rect x="1230" y="450" width="600" height="120" rx="18" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="1255" y="524" font-size="40" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">Delivery पर वसूली रकम भी</text>
+    </g>
+    <g id="rule-card">
+      <rect x="160" y="680" width="1600" height="220" rx="24" fill="#9e1b1b"/>
+      <g id="rule-words" fill="#fff" font-size="56" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+        <text id="full-amount" x="480" y="815" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif">पूरी रकम</text>
+        <text x="755" y="815" font-family="'Noto Sans Devanagari', Inter, sans-serif">मिलने पर ही article</text>
+      </g>
+    </g>
+    </g>
+    <g id="rules">
+      <g id="left-card">
+        <rect x="140" y="260" width="760" height="640" rx="24" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <use href="piece:rupee-notes-bundle" transform="translate(350 315) scale(1.3)"/>
+        <text id="change" x="520" y="660" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">छुट्टे पैसे देना</text>
+        <text id="not-obliged" x="520" y="770" text-anchor="middle" font-size="52" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">Postman बाध्य नहीं</text>
+      </g>
+      <g id="right-card">
+        <rect x="1020" y="260" width="760" height="640" rx="24" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <use href="piece:post-office-icon" transform="translate(1060 330) scale(0.8)"/>
+        <g transform="translate(1580 365)" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+          <path d="M0 75 L90 0 L180 75 V200 H0 Z"/><path d="M-12 78 L90 -8 L192 78" fill="none" stroke="#9e1b1b" stroke-width="12"/><rect x="67" y="112" width="48" height="88" fill="#fff"/>
+        </g>
+        <use id="return-envelope" href="piece:envelope-icon" transform="translate(1500 445) scale(0.5)"/>
+        <text id="delay" x="1400" y="665" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">Addressee बेवजह देर करे</text>
+        <text id="return" x="1400" y="775" text-anchor="middle" font-size="52" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">article वापस office</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#dues'], [3.96, '#rules']],
+    on: [
+      [0.66, 'pop', '#delivery-chip'],
+      [4.62, 'words', '#change'],
+      [6.62, 'words', '#not-obliged'],
+      [7.12, 'underline', '#not-obliged', {words: 'नहीं', color: '#9e1b1b'}],
+      [7.92, 'pop', '#right-card'],
+      [7.92, 'words', '#delay'],
+      [10.88, 'move', '#return-envelope', {by: [-420, 0]}],
+      [11.3, 'words', '#return'],
+      [11.9, 'highlight', '#return', {words: 'वापस office', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
