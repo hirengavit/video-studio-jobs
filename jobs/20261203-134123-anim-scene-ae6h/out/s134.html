@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s134" data-in="fade" data-in-dur="0.4" data-section="PART 5 · RETURNS AND ACCOUNTS" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="230" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">Postage का हिसाब</text>
+    <use id="envelope" href="piece:envelope-icon" transform="translate(140 320) scale(1.4)"/>
+    <use id="due-mark" href="piece:postage-due-mark" transform="translate(310 400) scale(0.35)"/>
+    <text id="letter-label" x="140" y="610" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">बिना चुकाए postage वाली letter mail</text>
+    <path id="arrow-one" d="M490 440 H592 M576 425 L592 440 L576 455" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="due-chip">
+      <rect x="620" y="400" width="320" height="80" rx="20" fill="#fde9a6"/>
+      <text x="780" y="454" text-anchor="middle" fill="#8a5d00" font-family="Inter, sans-serif" font-size="48" font-weight="700">due postage</text>
+    </g>
+    <path id="arrow-two" d="M966 440 H1140 M1124 425 L1140 440 L1124 455" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <use id="register" href="piece:form-register" transform="translate(1180 300) scale(0.7)"/>
+    <path id="writing" d="M1398 415 q10 -8 20 0 t20 0 t20 0 M1398 429 q9 -6 18 0 t18 0" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    <g id="register-label" text-anchor="middle">
+      <text x="1376" y="620" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Postage account</text>
+      <text x="1376" y="670" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">Postmaster लिखता है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.90, 'slide', '#envelope', {from: 'right', dist: 160}],
+      [2.62, 'stamp', '#due-mark'],
+      [4.12, 'fade', '#letter-label'],
+      [6.30, 'draw', '#arrow-one', {dur: 0.45}],
+      [6.54, 'pop', '#due-chip'],
+      [7.58, 'draw', '#arrow-two', {dur: 0.45}],
+      [7.58, 'pop', '#register'],
+      [8.42, 'fade', '#register-label'],
+      [9.96, 'draw', '#writing', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
