@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s169" data-in="cut" data-section="PART 7 · DAMAGE AND TAMPERING" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <path d="M165 789H759" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+  <use id="parcel" href="piece:parcel-damaged-icon" transform="translate(160 360) scale(1.6)"/>
+  <g id="inspect-glass">
+    <use href="piece:magnifier-icon" transform="translate(238.5 227.6) scale(1.1)"/>
+  </g>
+  <text id="inspect-caption" x="453" y="880" text-anchor="middle" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720"><tspan font-weight="860">Postman:</tspan> हर article की जाँच</text>
+
+  <g id="report-pill">
+    <rect x="1000" y="230" width="780" height="110" rx="55" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1390" y="301" text-anchor="middle" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="800">शक दिखे → Report</text>
+  </g>
+  <g id="chip-open">
+    <rect x="1000" y="400" width="780" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1052" y="468" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="51" font-weight="800">खुला</text>
+  </g>
+  <g id="chip-damaged">
+    <rect x="1000" y="530" width="780" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1052" y="599" fill="#2b2622" font-family="Inter,sans-serif" font-size="53" font-weight="840">Damaged</text>
+    <text x="1387" y="599" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650">खराब</text>
+  </g>
+  <g id="chip-tampered">
+    <rect x="1000" y="660" width="780" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1052" y="728" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="51" font-weight="800">छेड़ा हुआ</text>
+  </g>
+  <path id="report-arrow" d="M1390 772v16m-9-8 9 8 9-8" fill="none" stroke="#2b2622" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="postmaster-card">
+    <rect x="1000" y="793" width="780" height="167" rx="26" fill="#9e1b1b"/>
+    <text x="1390" y="865" text-anchor="middle" fill="#ffffff" font-family="Inter,sans-serif" font-size="60" font-weight="830">Postmaster</text>
+    <text x="1390" y="923" text-anchor="middle" fill="#fde9a6" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720">तुरंत बताए</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [2.32, 'pop', '#report-pill', {from: 0.92, spring: 'soft'}],
+    [3.44, 'fade', '#inspect-caption', {dur: 0.27}],
+    [5.33, 'move', '#inspect-glass', {by: [120,-40], spring: 'soft'}],
+    [6.97, 'pop', '#chip-open', {from: 0.94, spring: 'soft'}],
+    [7.55, 'pop', '#chip-damaged', {from: 0.94, spring: 'soft'}],
+    [8.55, 'pop', '#chip-tampered', {from: 0.94, spring: 'soft'}],
+    [10.29, 'draw', '#report-arrow', {dur: 0.26}],
+    [10.75, 'pop', '#postmaster-card', {from: 0.93, spring: 'soft'}]
+  ]
+}
+</script>
+</section>
