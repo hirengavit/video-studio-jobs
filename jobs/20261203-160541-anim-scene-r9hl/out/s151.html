@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s151" data-in="cut" data-section="PART 6 · DUES AND REFUSAL" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cod">
+  <g id="cod-parcel" transform="translate(140 400) scale(.5)">
+    <use href="piece:cod-parcel-face"/>
+    <text x="230" y="151" text-anchor="middle" fill="#9e1b1b" font-family="Inter,sans-serif" font-size="88" font-weight="850">COD</text>
+  </g>
+  <rect id="cod-card" x="720" y="260" width="1080" height="660" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="cod-question" x="790" y="342" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">कितनी रकम तक · पैसा कैसे भेजा जाएगा</text>
+  <g id="cod-administration">
+    <rect x="790" y="387" width="940" height="116" rx="24" fill="#9e1b1b"/>
+    <text x="835" y="437" font-family="Inter,sans-serif" font-size="48" font-weight="800" fill="#fff">Administrative instructions</text>
+    <text x="835" y="481" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#fff">प्रशासनिक निर्देश</text>
+  </g>
+  <g id="cod-prohibited">
+    <circle cx="815" cy="565" r="25" fill="#f0efed"/>
+    <path d="M806 556l18 18m0-18-18 18" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+    <text x="859" y="581" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#4b4f58">मना किया सामान</text>
+  </g>
+  <text id="cod-exclusion" x="859" y="646" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#2b2622">item में नहीं होना चाहिए</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0.52,'words','#cod-question',{gap:.32,dist:10}],
+  [4.20,'pop','#cod-administration',{from:.96,spring:'soft'}],
+  [8.00,'pop','#cod-prohibited',{from:.94,spring:'soft'}],
+  [9.14,'fade','#cod-exclusion',{dur:.24}]
+ ]
+}
+</script>
+</section>
