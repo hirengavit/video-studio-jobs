@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s074" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="210" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">एक बारीक फ़र्क</text>
+    <text id="suppose" x="960" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">मान लीजिए…</text>
+    <g id="left-card">
+      <rect x="140" y="290" width="760" height="560" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M168 290 H872 Q900 290 900 318 V405 H140 V318 Q140 290 168 290 Z" fill="#9e1b1b"/>
+      <text x="520" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#ffffff">Delivery receipt</text>
+      <text x="520" y="466" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">वितरण रसीद</text>
+      <use href="piece:receipt-slip" transform="translate(442 485) scale(0.6)"/>
+      <g id="signature" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M468 653 C481 632 478 674 494 651 S505 665 517 648 S526 663 548 650" stroke="#2b2622" stroke-width="4"/>
+        <path d="M610 626 l17 18 34 -43" stroke="#2e7d4f" stroke-width="8"/>
+      </g>
+      <text id="left-case" x="520" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">receipt पर signature</text>
+    </g>
+    <g id="right-card">
+      <rect x="1020" y="290" width="760" height="560" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1048 290 H1752 Q1780 290 1780 318 V405 H1020 V318 Q1020 290 1048 290 Z" fill="#f2b705"/>
+      <text x="1400" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">Acknowledgement</text>
+      <text x="1400" y="466" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">पावती</text>
+      <use href="piece:receipt-slip" transform="translate(1322 485) scale(0.6)"/>
+      <rect x="1443" y="505" width="54" height="58" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="1470" y="548" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#2b2622">A</text>
+      <text id="refusal-note" x="1530" y="560" font-family="'Noto Sans Devanagari', Caveat, sans-serif" font-size="52" fill="#2b2622">मना किया</text>
+      <text id="right-case" x="1400" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Acknowledgement पर मना</text>
+    </g>
+    <g id="different">
+      <circle cx="960" cy="560" r="57" fill="#6f6a63" stroke="#fbf7ee" stroke-width="7"/>
+      <text x="960" y="576" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#ffffff">अलग</text>
+    </g>
+    <g id="takeaway-band"><rect x="140" y="860" width="1640" height="140" rx="20" fill="#f3ead6"/></g>
+    <text id="left-takeaway" x="175" y="946" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">→ article दिया जाता है</text>
+    <path id="takeaway-tick" d="M620 938 l13 14 27 -32" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="right-takeaway" x="1000" y="916" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">→ मनाही acknowledgement</text>
+    <text id="right-takeaway-2" x="1000" y="976" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पर लिखी जाती है</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.32, 'words', '#right-case', {gap: 0.12, dist: 15}],
+      [2.58, 'fade', '#takeaway-band', {dur: 0.35}],
+      [2.58, 'words', '#left-takeaway', {gap: 0.12, dist: 15}],
+      [3.34, 'pop', '#takeaway-tick', {from: 0.5, spring: 'soft'}],
+      [3.34, 'highlight', '#left-takeaway', {words: 'दिया जाता है', color: '#f2b705', opacity: 0.35}],
+      [4.92, 'words', '#right-takeaway', {gap: 0.12, dist: 15}],
+      [5.40, 'words', '#right-takeaway-2', {gap: 0.12, dist: 15}],
+      [6.5, 'write', '#refusal-note', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
