@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s137" data-in="cut" data-section="PART 7 · CHANGES AND RETURNS" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="inward">
+   <text id="inward-term" x="160" y="270" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#9e1b1b">Inward foreign money order</text>
+   <text id="inward-hi" x="160" y="337" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">आवक विदेशी मनीऑर्डर</text>
+   <text id="payment" x="1055" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">का payment</text>
+   <rect x="160" y="440" width="1600" height="460" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+   <text id="condition" x="960" y="546" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2b2622">खास foreign-service instruction न हो</text>
+   <g id="down-arrow" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+     <path id="arrow-shaft" d="M960 610V690"/>
+     <path id="arrow-left" d="M960 690L938 667"/>
+     <path id="arrow-right" d="M960 690L982 667"/>
+   </g>
+   <g id="domestic-box">
+     <rect id="domestic-border" x="275" y="720" width="1370" height="158" rx="23" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+     <text id="domestic-term" x="960" y="786" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">domestic electronic money order</text>
+     <text id="domestic-hi" x="960" y="847" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">घरेलू इलेक्ट्रॉनिक मनीऑर्डर</text>
+   </g>
+   <text id="domestic-rules-suffix" x="1661" y="854" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">के नियम</text>
+ </g>
+ <g id="address">
+   <use id="payee-house" href="piece:payee-house-icon" transform="translate(1160 129) scale(1.9)"/>
+   <rect id="address-bg" x="160" y="221" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="address-line" x="226" y="303" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="750" fill="#2b2622">आम तौर पर: payee के पते पर</text>
+   <rect id="recipient-bg" x="160" y="415" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="recipient-line" x="226" y="497" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="750" fill="#2b2622">Payee, या उसका authorised व्यक्ति</text>
+   <rect id="identity-bg" x="160" y="610" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="identity-line" x="226" y="692" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="750" fill="#2b2622">पहचान + acquittance के साथ</text>
+   <circle id="address-coin-bg" cx="1255" cy="640" r="34" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+   <text id="address-rupee" x="1255" y="655" font-family="Inter, Noto Sans Devanagari, sans-serif" text-anchor="middle" font-size="48" font-weight="850" fill="#9e1b1b">₹</text>
+   <path id="address-arrow" d="M1300 640H1470 M1448 622L1470 640L1448 658" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</svg>
+<script type="text/scene">
+{ shots:[[0,"#inward"],[1.34,"#address"]],on:[
+ [0,"fade","#domestic-rules-suffix",{dur:0.28}],
+ [2.20,"fade","#address-bg",{dur:0.22}],
+ [2.25,"fade","#address-line",{dur:0.28}],
+ [3.86,"fade","#address-coin-bg,#address-rupee",{dur:0.26}],
+ [3.88,"draw","#address-arrow",{dur:0.65}],
+ [5.58,"fade","#recipient-bg",{dur:0.24}],
+ [5.63,"words","#recipient-line",{gap:0.62,dist:11}],
+ [9.06,"fade","#identity-bg",{dur:0.23}],
+ [9.10,"words","#identity-line",{gap:0.52,dist:11} ]
+], update(t,section,$) { if (t >= 1.34) return; const title=$("#inward-term")[0], tail=$("#payment")[0]; if(title && tail) {const b=title.getBBox(); tail.setAttribute("x",b.x+b.width+16);} }}
+</script>
+</section>
