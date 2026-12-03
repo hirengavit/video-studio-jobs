@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s044" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES" data-in="cut" data-dur="9.230">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Inter, 'Noto Sans Devanagari', sans-serif" fill="#2b2622">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="two">
+  <use href="piece:parcel-damaged-icon" transform="translate(780 200)"/>
+  <g id="record-card">
+    <rect x="1020" y="540" width="740" height="420" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:postmans-book" transform="translate(1050 650) scale(.5)"/>
+    <rect x="1518" y="608" width="211" height="80" rx="40" fill="#9e1b1b"/>
+    <text x="1623.5" y="666" text-anchor="middle" font-size="56" font-weight="750" fill="#fff">MS-27</text>
+    <text id="remark" x="1530" y="780" font-size="56" font-weight="750">remark</text>
+    <text id="remark-hi" x="1530" y="825" class="hi" font-family="'Noto Sans Devanagari', sans-serif" font-size="36" fill="#6f6a63">टिप्पणी</text>
+    <path id="remark-ink" d="M1303 779 Q1310 772 1314 778 T1324 777 Q1331 773 1336 778 T1348 776 Q1358 774 1364 778 T1377 776 Q1387 774 1392 776" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="record-heading" x="1390" y="600" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#9e1b1b">दर्ज करना</text>
+    <g id="duty-2">
+      <circle cx="1060" cy="580" r="40" fill="#9e1b1b"/>
+      <text x="1060" y="595" text-anchor="middle" font-size="44" font-weight="750" fill="#fff">2</text>
+    </g>
+  </g>
+  <g id="report-card">
+    <rect x="160" y="540" width="740" height="420" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="530" y="760" text-anchor="middle" font-size="56" font-weight="750">Postmaster</text>
+    <text x="530" y="805" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari', sans-serif" font-size="36" fill="#6f6a63">पोस्टमास्टर</text>
+    <text id="report-heading" x="530" y="600" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#9e1b1b">बताना</text>
+    <g id="duty-1">
+      <circle cx="200" cy="580" r="40" fill="#9e1b1b"/>
+      <text x="200" y="595" text-anchor="middle" font-size="44" font-weight="750" fill="#fff">1</text>
+    </g>
+  </g>
+</g>
+<g id="noopen">
+  <use href="piece:parcel-damaged-icon" transform="translate(200 330) scale(1.5)"/>
+  <text id="damage-show" x="880" y="420" text-anchor="start" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="750" fill="#2b2622">damage दिखा</text>
+  <text id="open-article" x="880" y="560" text-anchor="start" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="750" fill="#2b2622">article खुद खोलना</text>
+  <text id="no-right" x="880" y="680" text-anchor="start" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#4b4f58">अधिकार नहीं</text>
+  <path id="no-cross" d="M1655 495l90 90m0 -90l-90 90" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#two'], [2.78, '#noopen']],
+  on: [
+    [0, 'fade', '#report-heading', {dur:.20}],
+    [1.60, 'fade', '#record-heading', {dur:.22}],
+    [3.06, 'fade', '#damage-show', {dur:.22}],
+    [6.76, 'fade', '#open-article', {dur:.22}],
+    [8.10, 'strike', '#open-article', {color:'#4b4f58',width:8,dur:.26,dim:.76}],
+    [8.10, 'pop', '#no-cross', {from:.86,dur:.26}],
+    [8.10, 'fade', '#no-right', {dur:.22}]
+  ]
+}
+</script>
+</section>
