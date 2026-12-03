@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s034" data-in="cut" data-section="DELIVERY RULES · PART 2" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="h" x="960" y="220" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">एक बड़ा फ़र्क</text>
+    <g id="cardL">
+      <rect x="100" y="290" width="840" height="590" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path id="bandL" d="M128 290 H912 Q940 290 940 318 V410 H100 V318 Q100 290 128 290Z" fill="#9e1b1b"/>
+      <text x="520" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#ffffff">Refused</text>
+      <text x="520" y="393" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="500" fill="#fde9a6">वस्तु लेने से इनकार</text>
+      <text id="l1" x="520" y="505" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">holding period नहीं</text>
+      <text id="l2" x="520" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2e7d4f">← तुरंत वापसी</text>
+    </g>
+    <g id="cardR">
+      <rect x="980" y="290" width="840" height="590" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path id="bandR" d="M1008 290 H1792 Q1820 290 1820 318 V410 H980 V318 Q980 290 1008 290Z" fill="#f2b705"/>
+      <text x="1400" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#2b2622">Deposit</text>
+      <text x="1400" y="393" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="500" fill="#2b2622">डाकघर में रखना</text>
+      <text id="r1" x="1400" y="478" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">सारी enquiries नाकाम होने के बाद</text>
+      <use id="cal" href="piece:calendar-page-icon" transform="translate(959 436) scale(0.9)"/>
+      <text id="seven" x="1139" y="699" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#2b2622">7</text>
+      <text id="r2" x="1290" y="640" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">7 दिन</text>
+      <text id="period" x="1290" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">आम deposit period</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pulse', '#bandR', {amount: 0.03}],
+      [5.02, 'reveal', '#r1', {from: 'left', dur: 0.5}],
+      [8.46, 'pop', '#cal', {from: 0.8, spring: 'soft'}],
+      [8.46, 'fade', '#period', {dur: 0.4}],
+      [9.46, 'pop', '#seven', {from: 0.8, spring: 'soft'}],
+      [9.46, 'pop', '#r2', {from: 0.8, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
