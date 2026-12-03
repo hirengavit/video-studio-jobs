@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s138" data-in="cut" data-section="PART 7 · CHANGES AND RETURNS" data-series="REMITTANCES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="address">
+   <use id="payee-house" href="piece:payee-house-icon" transform="translate(1160 129) scale(1.9)"/>
+   <rect id="address-bg" x="160" y="221" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="address-line" x="226" y="303" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="56" font-weight="750" fill="#2b2622">आम तौर पर: payee के पते पर</text>
+   <rect id="recipient-bg" x="160" y="415" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="recipient-line" x="226" y="497" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="55" font-weight="750" fill="#2b2622">Payee, या उसका authorised व्यक्ति</text>
+   <rect id="identity-bg" x="160" y="610" width="1030" height="125" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="identity-line" x="226" y="692" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="55" font-weight="750" fill="#2b2622">पहचान + acquittance के साथ</text>
+   <circle id="address-coin-bg" cx="1134" cy="579" r="34" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+   <text id="address-rupee" x="1134" y="594" text-anchor="middle" font-size="48" font-weight="850" fill="#9e1b1b">₹</text>
+   <path id="address-arrow" d="M1186 579C1300 579 1400 599 1493 626M1463 633l30-7-20-23" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+   <g id="definition">
+     <rect x="160" y="804" width="1030" height="157" rx="25" fill="#faeabc" stroke="#c99f3d" stroke-width="2"/>
+     <rect x="164" y="808" width="1022" height="149" rx="22" fill="none" stroke="#fff3cb" stroke-width="7" stroke-dasharray="1 12" stroke-linecap="round"/>
+     <text id="definition-en" x="226" y="868" font-family="Inter, sans-serif" font-size="50" font-weight="830" fill="#8a5d00">Acquittance</text>
+     <text id="definition-hi" x="226" y="929" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="720" fill="#271f1a">पैसा पाने की लिखित पावती</text>
+   </g>
+ </g>
+ <g id="retain">
+   <use id="retain-house" href="piece:payee-house-icon" transform="translate(1160 129) scale(1.9)"/>
+   <rect id="absent-door" x="1502" y="577.4" width="83.6" height="140.6" rx="6" fill="#f3ead6" stroke="#4b4f58" stroke-width="6" stroke-dasharray="12 10" stroke-linecap="round"/>
+   <rect id="retain-card" x="160" y="220" width="1080" height="200" rx="25" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+   <text id="retain-first" x="226" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="760" fill="#271f1a">Payee पते पर न मिले</text>
+   <text id="retain-second" x="226" y="367" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="690" fill="#615b53">या कहे: अभी पैसा नहीं ले सकता</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#address'],[4.38,'#retain']],
+ on:[
+  [0,'highlight','#identity-line',{words:'acquittance',color:'#edc759',opacity:.46,pad:7,dur:.28}],
+  [0,'fade','#definition',{dur:.20}],
+  [0,'type','#definition-en',{cps:23}],
+  [1.10,'words','#definition-hi',{gap:.45,dist:7,from:'none',spring:'soft'}],
+  [4.38,'words','#retain-first',{gap:.25,dist:6,from:'none',spring:'soft'}],
+  [6.52,'words','#retain-second',{gap:.26,dist:6,from:'none',spring:'soft'}],
+ ]
+}
+</script>
+</section>
