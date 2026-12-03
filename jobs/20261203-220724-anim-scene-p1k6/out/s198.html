@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s198" data-in="cut" data-section="PART 8 · FIRMS AND OFFICERS" data-series="RULES">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="deceased">
+    <text x="140" y="230" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#9e1b1b">Deceased addressee</text>
+    <text id="deceased-hi" x="140" y="290" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">मृत addressee की डाक</text>
+    <g id="effective-date" fill="#9e1b1b">
+      <circle cx="1600" cy="260" r="65" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="1600" cy="260" r="57" fill="none" stroke="#9e1b1b" stroke-width="1.7" stroke-dasharray="3 4"/>
+      <text x="1600" y="256" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800">17 Aug</text>
+      <text x="1600" y="289" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800">2026</text>
+    </g>
+  </g>
+  <g id="card">
+    <rect x="140" y="330" width="1640" height="390" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M168 330 H1752 A28 28 0 0 1 1775 342 H145 A28 28 0 0 1 168 330 Z" fill="#9e1b1b"/>
+    <text x="214" y="432" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#9e1b1b">Regulation 51</text>
+    <g id="quote">
+      <text id="q1" x="214" y="533" font-family="Georgia, serif" font-size="60" fill="#2b2622">return to the sender when the sender's</text>
+      <text id="q2" x="214" y="613" font-family="Georgia, serif" font-size="60" fill="#2b2622">particulars are available on the item</text>
+      <text x="214" y="690" font-family="Inter, sans-serif" font-size="30" font-weight="650" fill="#6f6a63">Post Office Regulations 2024, Reg. 51 · effective 17 August 2026</text>
+    </g>
+  </g>
+  <g id="gist">
+    <rect x="140" y="770" width="1640" height="180" rx="28" fill="#f3ead6"/>
+    <text x="214" y="834" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">सार (gist)</text>
+    <text x="214" y="909" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">sender की details हों, तो item sender को लौटता है</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'slide', '#card', {from: 'down', dist: 38, spring: 'soft'}],
+    [2.26, 'fade', '#quote', {dur: 0.3}],
+    [5.20, 'highlight', '#q1', {words: "sender's", color: '#f2b705', opacity: 0.45}],
+    [5.20, 'highlight', '#q2', {words: 'particulars are available', color: '#f2b705', opacity: 0.45}],
+    [6.36, 'reveal', '#gist', {from: 'up', dur: 0.38}],
+    [8.74, 'highlight', '#q1', {words: 'return to the sender', color: '#f2b705', opacity: 0.45}]
+  ]
+}
+</script>
+</section>
