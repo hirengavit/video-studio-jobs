@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s023" data-in="cut" data-section="DELIVERY RULES · PART 1" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">दो कागज़, अलग-अलग</text>
+    <rect x="120" y="310" width="780" height="550" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M148 310 H872 Q900 310 900 338 V510 H120 V338 Q120 310 148 310Z" fill="#9e1b1b"/>
+    <rect x="1020" y="310" width="780" height="550" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M1048 310 H1772 Q1800 310 1800 338 V510 H1020 V338 Q1020 310 1048 310Z" fill="#f3ead6"/>
+    <g id="receipt"><use href="piece:receipt-slip" transform="translate(459 334) scale(0.4)"/></g>
+    <g id="pod-icon"><use href="piece:pod-card" transform="translate(1301 359) scale(0.34)"/></g>
+    <text id="left-term" x="510" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="800" fill="#2b2622">Delivery receipt</text>
+    <text id="left-hi" x="510" y="651" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">वितरण रसीद</text>
+    <path d="M220 688 H800" stroke="#ead9a8" stroke-width="3"/>
+    <text id="left-line" x="510" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">दर्ज: article स्वीकार हुआ</text>
+    <g id="right-term" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622"><text x="1515" y="590" text-anchor="end">Acknowledgement /</text><text id="pod" x="1530" y="590">POD</text></g>
+    <text id="right-hi" x="1410" y="651" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">पावती · वितरण का प्रमाण</text>
+    <path d="M1120 688 H1700" stroke="#ead9a8" stroke-width="3"/>
+    <text id="right-line" x="1410" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">sender के लिए · delivery का सबूत</text>
+    <path id="link" d="M900 580 H1020" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <g id="chip"><rect x="895" y="548" width="130" height="64" rx="32" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="960" y="592" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">जुड़ा काम</text></g>
+    <g id="note"><rect x="300" y="900" width="900" height="80" rx="20" fill="#f3ead6"/><text x="340" y="953" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">दूसरे कागज़ पर मना →</text></g>
+    <g id="vs"><circle cx="960" cy="580" r="52" fill="#2b2622" stroke="#fbf7ee" stroke-width="8"/><text x="960" y="595" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#ffffff">VS</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'words', '#right-line', {gap: 0.12}],
+      [4.12, 'highlight', '#right-line', {words: 'सबूत', color: '#f2b705'}],
+      [5.52, 'out', '#vs'],
+      [5.52, 'draw', '#link', {dur: 0.7}],
+      [6.58, 'pop', '#chip'],
+      [7.92, 'fade', '#note', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
