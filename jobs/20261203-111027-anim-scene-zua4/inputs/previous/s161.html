@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s161" data-section="PART 8 · MTSS" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="flow">
+      <use id="inbound" href="piece:globe-arrow" transform="translate(700 200) scale(0.87)"/>
+      <g id="sender">
+        <rect x="120" y="340" width="500" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M145 369V471" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+        <text x="383" y="433" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="720" fill="#2b2622">विदेश में बैठा व्यक्ति</text>
+      </g>
+      <g id="beneficiary">
+        <rect x="1300" y="340" width="500" height="160" rx="22" fill="#9e1b1b"/>
+        <text x="1550" y="409" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="830" fill="#ffffff">Beneficiary</text>
+        <text x="1550" y="466" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#ffffff">भारत में</text>
+      </g>
+      <g id="authorised-pill">
+        <rect x="610" y="740" width="700" height="80" rx="21" fill="#9e1b1b"/>
+        <rect id="auth-highlight" x="714" y="751" width="298" height="58" rx="11" fill="#fde9a6"/>
+        <text id="auth-word" x="865" y="795" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="800" fill="#ffffff">authorised</text>
+        <text x="1034" y="795" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="690" fill="#ffffff">व्यवस्था</text>
+      </g>
+      <g id="former-services">
+        <rect x="260" y="860" width="1400" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="300" y="934" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="680" fill="#6f6a63">Post office की पहले की व्यवस्थाएँ:</text>
+        <g id="western">
+          <rect x="959" y="884" width="341" height="72" rx="15" fill="#ffffff" stroke="#ead9a8" stroke-width="2"/>
+          <text x="1129.5" y="934" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="800" fill="#2b2622">Western Union</text>
+        </g>
+        <g id="moneygram">
+          <rect x="1314" y="884" width="305" height="72" rx="15" fill="#ffffff" stroke="#ead9a8" stroke-width="2"/>
+          <text x="1466.5" y="934" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="800" fill="#2b2622">MoneyGram</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.48,'pop','#authorised-pill',{from:0.98,spring:'soft'}],
+      [1.24,'fade','#auth-highlight',{dur:0.20}],
+      [1.24,'color','#auth-word',{to:'#8a5d00',dur:0.20}],
+      [4.42,'fade','#former-services',{dur:0.28}],
+      [6.84,'pop','#western',{from:0.98,spring:'soft'}],
+      [8.18,'pop','#moneygram',{from:0.98,spring:'soft'}],
+    ],
+    update(t, section, $) {
+      for (const arrow of $('#arrow-out')) arrow.style.display = 'none';
+    },
+  }
+  </script>
+</section>
