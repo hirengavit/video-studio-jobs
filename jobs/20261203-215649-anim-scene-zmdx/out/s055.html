@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s055" data-in="cut" data-section="RECAP · PARTS 1–2" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="envelope">
+      <rect x="140" y="175" width="1640" height="825" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M158 177 L960 350 L1762 177 Z" fill="#f3ead6"/>
+      <path d="M158 177 L960 350 L1762 177" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+      <text x="960" y="220" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">दोहराव</text>
+      <text x="960" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">भाग 2: Postman</text>
+      <circle cx="960" cy="350" r="42" fill="#9e1b1b"/>
+      <circle cx="960" cy="350" r="32" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="4 7"/>
+      <text x="960" y="364" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fde9a6">3</text>
+    </g>
+    <path d="M250 572 H1670 M250 776 H1670" stroke="#ead9a8" stroke-width="3"/>
+    <g id="row1">
+      <text x="355" y="447" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Postman</text>
+      <text x="355" y="504" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डाकिया</text>
+    </g>
+    <g id="pill1">
+      <rect x="740" y="403" width="960" height="130" rx="30" fill="#fde9a6"/>
+      <use href="piece:clock-icon" transform="translate(730 374) scale(0.45)"/>
+      <text x="905" y="459" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">24 घंटे से ज़्यादा नहीं</text>
+      <text x="905" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#8a5d00">ऊपरी सीमा</text>
+    </g>
+    <path id="tick1" d="M1723 468 L1737 482 L1760 454" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="row2">
+      <text x="355" y="648" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Remark</text>
+      <text x="355" y="705" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">टिप्पणी</text>
+    </g>
+    <g id="pill2">
+      <rect x="740" y="614" width="960" height="100" rx="30" fill="#fde9a6"/>
+      <text id="pill2words" x="800" y="679" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">initials + beat number</text>
+    </g>
+    <path id="tick2" d="M1723 664 L1737 678 L1760 650" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="row3">
+      <text x="355" y="851" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">Postman's book</text>
+      <text x="355" y="909" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">डाकिया की book</text>
+    </g>
+    <g id="pill3">
+      <rect x="740" y="817" width="960" height="100" rx="30" fill="#fde9a6"/>
+      <text x="800" y="882" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">वही entry</text>
+    </g>
+    <path id="tick3" d="M1723 867 L1737 881 L1760 853" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#row1', {from: 0.9}],
+      [1, 'fade', '#pill1', {dur: 0.35}],
+      [2.88, 'draw', '#tick1', {dur: 0.3}],
+      [3.62, 'pop', '#row2', {from: 0.9}],
+      [4.64, 'fade', '#pill2', {dur: 0.25}],
+      [4.64, 'words', '#pill2words', {gap: 0.6, dist: 0}],
+      [6.22, 'draw', '#tick2', {dur: 0.3}],
+      [7.24, 'pop', '#row3', {from: 0.9}],
+      [7.80, 'fade', '#pill3', {dur: 0.25}],
+      [8.10, 'draw', '#tick3', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
