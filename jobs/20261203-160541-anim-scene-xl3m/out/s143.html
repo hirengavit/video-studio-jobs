@@ -4,7 +4,7 @@
   <g id="beat">
     <text x="120" y="232" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">सिर्फ पैसे के लिए</text>
     <use id="route-map" href="piece:beat-route-map" transform="translate(120 290) scale(1.2)"/>
-    <path id="back-arrow" d="M242 738 C333 888 727 876 913 801 C1018 759 1066 695 1090 616 M1069 638 L1090 616 L1100 644" fill="none" stroke="#4b4f58" stroke-width="6" stroke-dasharray="16 12" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="back-arrow" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M242 738 C333 888 727 876 913 801 C1018 759 1066 695 1090 616" stroke-dasharray="16 12"/><path d="M1069 638 L1090 616 L1100 644"/></g>
     <text id="back-label" x="650" y="931" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#4b4f58">दोबारा आना</text>
     <g id="back-cross">
       <circle cx="665" cy="844" r="44" fill="#fbf7ee" stroke="#4b4f58" stroke-width="4"/>
@@ -26,7 +26,7 @@
  shots:[[0,'#beat'],[5.70,'#note']],
  on:[
  [2.20,'color','#stop-5',{to:'#f2b705',dur:.24}],
- [3.17,'draw','#back-arrow',{dur:.83}],
+ [3.17,'reveal','#back-arrow',{from:'left',dur:.83}],
  [3.17,'fade','#back-label',{dur:.24}],
  [4.12,'pop','#back-cross',{from:.76,spring:'soft'}],
  [7.20,'pop','#question-bubble',{from:.9,spring:'soft'}],
