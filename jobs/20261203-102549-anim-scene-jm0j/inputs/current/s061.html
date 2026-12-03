@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s061" data-in="cut" data-section="PART 3 · CURRENCY AND REPAYMENT" data-series="POSTAL PRODUCTS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="need">
+      <text x="140" y="241" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">Repayment के लिए</text>
+      <g id="repay-order" transform="translate(140 330)">
+        <use href="piece:ipo-card"/>
+        <text x="208" y="55" font-family="Inter, sans-serif" font-size="32" font-weight="820" fill="#fff">INDIAN POSTAL ORDER</text>
+        <text x="590" y="129" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="820" fill="#2b2622">₹10</text>
+      </g>
+      <text id="ipo-label" x="574" y="765" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="820" fill="#2b2622">IPO</text>
+      <g id="counterfoil-label" text-anchor="middle">
+        <text x="225" y="753" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#2b2622">Counterfoil</text>
+        <text x="225" y="808" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#625b53">प्रतिपर्ण</text>
+      </g>
+      <path id="both-marker" d="M108 830Q225 818 342 830M504 803Q577 791 649 803" fill="none" stroke="#dca400" stroke-width="9" stroke-linecap="round"/>
+      <path id="office-arrow" d="M900 510H1247M1209 477L1247 510L1209 543" fill="none" stroke="#9e1b1b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="office-icon" transform="translate(1320 360)">
+        <use href="piece:post-office-icon"/>
+        <text x="160" y="98" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" font-weight="790" fill="#2b2622">Post Office</text>
+      </g>
+      <text id="office-label" x="1480" y="753" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">उसी post office</text>
+      <text id="purchase-office" x="1480" y="817" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#625b53">(जहाँ से IPO खरीदा था)</text>
+    </g>
+    <g id="repay">
+      <text id="repay-title" x="140" y="241" font-family="Inter, sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">Repayment</text>
+      <text id="repay-count" x="140" y="309" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="690" fill="#625b53">गिनती: जारी होने वाले महीने का आखिरी दिन</text>
+      <rect x="140" y="360" width="1640" height="400" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M168 360H1752Q1780 360 1780 388V432H140V388Q140 360 168 360Z" fill="#9e1b1b"/>
+      <rect id="r1-highlight" x="142" y="433" width="1636" height="162" fill="#fde9a6" opacity=".64"/>
+      <path d="M930 360V432" stroke="#c34c43" stroke-width="3"/>
+      <path d="M930 432V757M142 595H1778" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text x="214" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="770" fill="#fff">समय</text>
+      <text x="1005" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="770" fill="#fff">भुगतान</text>
+      <g id="r1">
+        <text id="r1-period" x="214" y="531" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#2b2622">24 महीने के अंदर</text>
+        <text id="r1-value" x="1005" y="531" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#805800">पूरी value</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}]],
+    shots:[[0,'#need'],[2.61,'#repay']],
+    on:[
+      [.89,'fade','#purchase-office',{dur:.29}],
+      [4.32,'fade','#repay-count',{dur:.39}],
+      [6.44,'highlight','#repay-count',{words:'आखिरी दिन',color:'#f2b705',dur:.46}],
+      [8.40,'fade','#r1-highlight',{dur:.22}],
+      [8.40,'pop','#r1-period',{from:.96,spring:'soft'}],
+      [10.35,'fade','#r1-value',{dur:.29}],
+    ]
+  }
+  </script>
+</section>
