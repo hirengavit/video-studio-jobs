@@ -76,7 +76,17 @@
    }
    $('#system-gloss')[0].setAttribute('x',x);
    box.setAttribute('height',438+146*k);
-   band.setAttribute('width',w0+(1602-w0)*k);
+   let end=label.x+label.width+20;
+   let edge=label.x+label.width+16;
+   for(const [cue,width] of [[2.86,256],[3.86,296],[5.24,222]]) {
+      const q=Math.max(0,Math.min(1,(t-cue)/.18));
+      end+=(edge+width+16-end)*q;
+      edge+=width+20;
+   }
+   const note=$('#system-gloss')[0].getBBox();
+   end+=(Math.min(1761,note.x+note.width+16)-end)*Math.max(0,Math.min(1,(t-8.42)/.28));
+   band.setAttribute('x',159+163*k);
+   band.setAttribute('width',w0+(end-322-w0)*k);
    band.setAttribute('y',576+146*k);
    $('#a4-divider')[0].setAttribute('visibility',p>=.25?'visible':'hidden');
  }}
