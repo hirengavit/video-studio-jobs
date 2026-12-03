@@ -6,7 +6,7 @@
       <rect x="120" y="307" width="1680" height="624" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
       <rect x="151" y="329" width="1618" height="162" rx="18" fill="#f3ead6"/>
       <rect x="151" y="529" width="1618" height="162" rx="18" fill="#fbf7ee"/>
-      <rect x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6"/>
+      <rect id="forthcoming-row" x="151" y="729" width="1618" height="162" rx="18" fill="#f3ead6"/>
       <path d="M742 353v114m0 86v114m0 86v114" stroke="#e1d2aa" stroke-width="3" stroke-linecap="round"/>
       <g id="central">
         <rect x="188" y="361" width="9" height="105" rx="4.5" fill="#9e1b1b"/>
@@ -25,8 +25,7 @@
       <g id="director-powers">
         <text id="rules-scope" x="875" y="575" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">Post Office Rules के तहत</text>
         <path id="director-arrow" d="M789 623h50m-17-17l17 17-17 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
-        <text id="director-products" x="875" y="640" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">product शुरू, बदलें, बंद;</text>
-        <text id="director-collaboration" x="1360" y="640" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">collaboration</text>
+        <text id="director-products" x="875" y="640" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#2b2622">product शुरू, बदलें, बंद;<tspan id="director-collaboration" dx="18"></tspan></text>
       </g>
     </g>
   </svg>
@@ -39,9 +38,24 @@
       [.50,'fade','#director-hi',{dur:.28}],
       [2.20,'write','#rules-scope',{dur:.42}],
       [3.42,'draw','#director-arrow',{dur:.34}],
-      [3.42,'write','#director-products',{dur:.66}],
-      [9.18,'write','#director-collaboration',{dur:.48}]
-    ]
+      [3.42,'write','#director-products',{dur:.66}]
+    ],
+    update(t, section, q) {
+      const word = 'collaboration';
+      const count = Math.ceil(word.length * Math.max(0, Math.min(1, (t - 9.18) / .48)));
+      const tail = q('#director-collaboration')[0];
+      if (tail) tail.textContent = word.slice(0, count);
+      const row = q('#forthcoming-row')[0];
+      if (row) {
+        const k = Math.max(0, Math.min(1, (t - .5) / .5));
+        row.setAttribute('fill-opacity', String(1 - .66 * k));
+        row.setAttribute('stroke', '#d8cba6');
+        row.setAttribute('stroke-width', '2');
+        row.setAttribute('stroke-opacity', String(k));
+        if (k > 0) row.setAttribute('stroke-dasharray', '9 8');
+        else row.removeAttribute('stroke-dasharray');
+      }
+    }
   })
   </script>
 </section>
