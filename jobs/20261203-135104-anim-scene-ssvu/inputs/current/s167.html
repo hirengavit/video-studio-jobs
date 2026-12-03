@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s167" data-in="cut" data-section="PART 6 · OFFICE DUTIES" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="incentive">
+      <use href="piece:stamp-term-card" transform="translate(120 230) scale(0.52)"/>
+      <text x="240" y="390" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="105" font-weight="700">₹</text>
+      <text x="366" y="337" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="62">Incentive</text>
+      <text x="366" y="407" fill="#fde9a6" font-family="'Noto Sans Devanagari', sans-serif" font-size="42">प्रोत्साहन राशि</text>
+    </g>
+    <path id="arrow" d="M 880 375 L 1045 375 M 1017 348 L 1045 375 L 1017 402" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="proposal">
+      <rect x="1100" y="200" width="700" height="220" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1450" y="298" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">PLI और RPLI proposals</text>
+      <text x="1450" y="367" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">भरना</text>
+    </g>
+    <g id="memo">
+      <rect x="1100" y="460" width="700" height="220" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1450" y="555" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">Acceptance memo बनाना</text>
+      <text x="1450" y="625" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', sans-serif" font-size="40">स्वीकृति ज्ञापन</text>
+    </g>
+    <rect id="amount-box" x="120" y="600" width="728" height="220" rx="16" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="14 10"/>
+    <g id="amount-text" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">
+      <text x="165" y="688">तय रकम: इस rule में</text>
+      <text id="no-amount" x="165" y="758">नहीं लिखी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.48, 'draw', '#arrow', {dur: 0.7}],
+      [4.36, 'pop', '#proposal'],
+      [6.40, 'pop', '#memo'],
+      [10.84, 'draw', '#amount-box', {dur: 0.5}],
+      [11.10, 'fade', '#amount-text', {dur: 0.4}],
+      [12.68, 'underline', '#no-amount', {words: 'नहीं', color: '#6f6a63', width: 4, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
