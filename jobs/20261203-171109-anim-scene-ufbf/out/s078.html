@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s078" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="card-shot">
+ <g id="identity-document">
+  <use href="piece:id-card" transform="translate(160 320) scale(2)"/>
+  <text x="460" y="385" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="820" fill="#9e1b1b">Postal identification card</text>
+ </g>
+ <g id="identity-label">
+  <text x="885" y="370" font-family="Inter,sans-serif" font-size="62" font-weight="830" fill="#2b2622">Postal identification card</text>
+  <text x="885" y="428" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="640" fill="#6f6a63">डाक पहचान पत्र</text>
+ </g>
+ <g id="issuing-office">
+  <use href="piece:post-office-building" transform="translate(890 501) scale(.72)"/>
+  <text x="1020" y="555" text-anchor="middle" font-family="Inter,sans-serif" font-size="11.5" font-weight="800" fill="#2b2622">Head Post Office</text>
+  <text x="1181" y="581" font-family="Inter,sans-serif" font-size="57" font-weight="830" fill="#2b2622">Head Post Office</text>
+  <text x="1181" y="637" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="640" fill="#6f6a63">प्रधान डाकघर</text>
+ </g>
+ <path id="issue-arrow" d="M869 648 H784m19-16l-19 16 19 16" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+ <text id="issue-caption" x="896" y="753" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="740" fill="#9e1b1b">जारी करता है</text>
+
+ <g id="doubt-lens"><use href="piece:magnifier-icon" transform="translate(598 537) scale(.45)"/></g>
+ <g id="enquiry-pill">
+  <rect x="160" y="880" width="1600" height="100" rx="50" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text id="enquiry-line" x="230" y="946" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="740" fill="#2b2622">card होने पर भी शक → और पूछताछ हो सकती है</text>
+ </g>
+</g>
+<g id="reg">
+ <g id="reg54-stamp">
+      <rect x="140" y="260" width="460" height="640" rx="30" fill="#9e1b1b"/>
+      <rect x="140" y="260" width="460" height="640" rx="30" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 25" stroke-linecap="round"/>
+      <text x="370" y="404" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#fff">Regulation</text>
+      <text x="370" y="602" text-anchor="middle" font-family="Inter, sans-serif" font-size="180" font-weight="800" fill="#fff">54</text>
+      <text x="370" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">विनियम 54</text>
+      <g id="two-points">
+        <rect x="256" y="749" width="228" height="82" rx="41" fill="#fde9a6"/>
+        <text x="370" y="803" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="800" fill="#9e1b1b">2 बातें</text>
+      </g>
+    </g>
+ <text id="delivery-id" x="700" y="340" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Delivery पर पहचान</text>
+ <text id="rule-connection" x="700" y="460" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">→ इसी नियम से</text>
+ <g id="provision-note">
+  <rect x="700" y="640" width="1080" height="240" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text id="provision-opening" x="760" y="745" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="680" fill="#4b4f58">Regulations में identity card का</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#card-shot'],[6.68,'#reg']],
+ on:[
+  [3.06,'pop','#doubt-lens',{from:.9,spring:'soft'}],
+  [4.70,'slide','#enquiry-pill',{from:'below',dist:46,dur:.30}],
+  [6.86,'fade','#delivery-id',{dur:.3}],
+  [8.26,'fade','#rule-connection',{dur:.28}],
+  [8.50,'highlight','#rule-connection',{words:'इसी नियम',color:'#ffd54a',opacity:.60,dur:.30,pad:6}],
+  [10.26,'fade','#provision-note',{dur:.30}]
+ ]
+}
+</script>
+</section>
