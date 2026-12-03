@@ -1,0 +1,92 @@
+# Storyboard: Head Postman और Postman के कर्तव्य और मनाही (Postal Exams)
+
+No character anywhere: no rig, no person drawn. Every scene is an animated lecture slide on the cream canvas (#fbf7ee), app frame on top (section label top-left, series pill top-right; never drawn by the scene). Content area: x 100–1820, y 150–1000.
+
+## Shared
+
+**Series tag:** DELIVERY DUTIES (every scene).
+
+**Section labels** (English, fixed per part): s001–s007 `OVERVIEW` · s008–s033 `PART 1 · HEAD POSTMAN` · s034–s057 `PART 2 · KNOWLEDGE AND STAMPS` · s058–s060 `RECAP` · s061–s091 `PART 3 · CORRECT DELIVERY` · s092–s112 `PART 4 · PROHIBITIONS` · s113–s116 `RECAP` · s117–s151 `PART 5 · RETURNS AND ACCOUNTS` · s152–s172 `PART 6 · OFFICE DUTIES` · s173–s175 `RECAP` · s176–s201 `PART 7 · PMA AND APT` · s202–s215 `RECAP`.
+
+Places: none (no sets; the canvas is the place). Recurring library items, each made once:
+
+| id | new/reuse | looks like | size | anchors |
+|---|---|---|---|---|
+| `beat-day-line` | new | The lecture's recurring picture: thin grey (#6f6a63) dashed beat line, 1600×300: a small ink post-office icon at left (x 120), the line runs right to a row of three ink houses (x 1250–1550) and loops back under itself to the post office; three sand discs on the line (#dot-1 x 420, #dot-2 x 800, #dot-3 x 1180, r 34) each with a hidden yellow #dot-N-lit disc (#f2b705) to show the current stage; blank space under each dot for the scene's words (तैयारी · Beat · हिसाब). No text. | 1600×300 | base, top, dot-1, dot-2, dot-3 |
+| `stamp-term-card` | new | Blank postal-red (#9e1b1b) card with a white perforated stamp edge and a thin #b8403a inner line; the scene writes the English term (white, bold) and Hindi beneath (pale yellow #fde9a6). | 900×360 (scale 0.6–1.4) | base, top |
+| `postmans-book` | reuse | Postman's Book open from above; cover tag for "MS-27". | 900×520 | base, top, tag, head-1..4 |
+| `form-register` | reuse | Open ledger, two blank header strips: used as Treasurer's cash book A.C.G. 2, and R.P. 53 receipt book. | 560×380 | base, top |
+| `rupee-notes-bundle` | new | Small stack of three flat sand-green notes with an ink ₹ on the top note and a red paper band; 3 px ink. | 260×160 | base, grip, top |
+| `postman-bag-icon` | new | Postal-red canvas satchel with ink outline, strap loop and flap with a small cream envelope peeking out. | 300×300 | base, grip, top |
+| `envelope-icon` | new | White envelope, front, ink outline, flap V, small dashed stamp square top right. | 240×160 | base, top |
+| `parcel-icon` | new | Sand (#f3ead6) box, ink outline, ink string cross, small white label. | 240×200 | base, top |
+| `stamp-sheet-icon` | new | Sheet of 4×3 small perforated stamps (alternating red and sand windows), white margins, ink outline. | 280×220 | base, top |
+| `mobile-phone-icon` | new | Ink smartphone, sand bezel, blank cream screen (anchor screen) for the scene to fill (PMA, Dak Sewa). | 220×400 | base, screen |
+| `post-office-icon` | new | Small ink building with red roof band and a red letter box at its door; blank sign strip. | 260×240 | base, top |
+| `treasury-bank-icon` | new | Ink columned building with a pediment and a blank sign strip, sand fill (treasury / bank). | 260×240 | base, top |
+| `id-card-icon` | new | Generic photo-ID card: white card, ink outline, a grey blank head-and-shoulders silhouette box, three grey rule lines, blank red top band (the scene writes Passport / PAN / DL beneath; never a real document). | 320×200 | base, top |
+| `duty-hours-bar` | new | Long rounded bar 1500×120: cream fill, ink outline, two blank segments at its ends (#seg-start 0–420 and #seg-end 1220–1500, each with a hidden soft-yellow fill) and a plain middle; ticks above. | 1500×160 | base, top, seg-start, seg-end |
+| `insured-envelope-emblem` | reuse | Envelope with three red wax seals and ₹ tag = an insured article. | 520×360 | base, top |
+| `intimation-slip` | reuse | Small sand slip = an intimation / notice. | 300×180 | base |
+| `receipt-slip` | reuse | Booking/delivery receipt slip with barcode band. | 260×380 | base, grip |
+| `registered-list-sheet` | reuse | List sheet with red header band = delivery slip / beat list. | 320×420 | base, top |
+| `system-screen-icon` | reuse | Monitor with blank screen = office system / Postman module / SAP. | 400×400 | base, screen |
+| `postage-due-mark` | reuse | Slate handstamp with blank amount box (postage due on an article). | 400×400 | base |
+
+Real photos already in the library, used where the real thing helps (each scene also works drawn): `photo:postman-delivering-parcel(-cutout)`, `photo:india-post-letter-box(-cutout)`, `photo:return-to-sender-envelope`, `photo:speed-post-barcode-label(-cutout)`, `photo:parcel-sorting-hub`, `photo:india-post-delivery-van(-cutout)`, `photo:dead-letter-office-racks`. New ones requested: `photo:post-office-counter-india`, `photo:postman-mail-bag-india`, `photo:indian-postage-stamps-sheet`.
+
+Components used as starting points: key-term, quote-card, compare-cards, step-list, cycle, timeline, mail-flow, recap-card, chapter-title, exam-trap, glossary-list.
+
+## Continuity
+
+- No character, so continuity is layout: a scene that keeps the previous scene's card(s) on screen says `Continues: sNNN` and cuts; the same card keeps the same position, size and colours.
+- Each Part opens with a chapter-title stamp after a `fade` (0.5 s); each Recap opens with a `wipe` from the right. Inside a part: `cut` between screens; `fade` only for a clear change of topic.
+- Screen direction: processes and money flow run left → right (office/bank at left, Treasurer/addressee at right); the return of an article runs right → left.
+- The beat-day line (`beat-day-line`) sits at the same place whenever it appears (centre x 960, y 620, scale 1): dot 1 तैयारी, dot 2 Beat, dot 3 हिसाब; Parts 1–2 light dot 1, Parts 3–4 dot 2, Parts 5–7 dot 3 (except s195–s197, where the voice walks the whole day and the lit dot follows it 1 → 2 → 3, ending on 3).
+- Key-term stamp cards always sit top-left of the content area (x 120–1020, y 170–530) when beside an explanation, or centred when alone.
+- `state.json` is `{}`: nothing physical changes across scenes.
+
+## s037
+Continues: no
+Section label: PART 2 · KNOWLEDGE AND STAMPS
+Idea: Speed Post documents and parcels, delivered addressee-specific; so the registration fee = this service's fee. In: cut. Framing: wide.
+Layout: red heading "Speed Post" (y 200) with grey "Registration = value added service" beneath (y 255). Left: envelope-icon x 180–420, y 310–470, label "documents / दस्तावेज़" beneath; parcel-icon x 180–420, y 560–760, label "parcels / पार्सल". Two ink arrows x 470–780. Right sand card x 820–1800, y 320–700: "Addressee-specific delivery" (64 px, two lines) / "सिर्फ़ पाने वाले को ही delivery" (40 px). Bottom soft-yellow band x 120–1800, y 800–940.
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | wide | — | heading + grey line on screen |
+| 1.56 | — | — | `pop` envelope + label on "documents" |
+| 2.88 | — | — | `pop` parcel + label on "parcels" |
+| 4.42 | — | — | `draw` both arrows (0.6) then `pop` right card on "addressee-specific" |
+| 6.70 | — | — | `reveal` band "registration fee जानना = इसी service की fee जानना" (44 px) on "registration" |
+| 9.42 | — | — | `highlight` "इसी service की fee" on "service"; hold |
+
+## s038
+Continues: no
+Section label: PART 2 · KNOWLEDGE AND STAMPS
+Idea: the Postman must know how to fill the public's common forms, especially eMO and VP forms. In: cut. Framing: wide.
+Layout: left: a drawn blank form (white sheet, ink outline, grey field lines, red header band) x 160–740, y 190–960, tilted −2°. Right x 820–1800: heading (y 230, 48 px ink) "जनता के आम forms भरना आना चाहिए"; white card y 330–560: "eMO form" (64 px) / "इलेक्ट्रॉनिक मनीऑर्डर फ़ॉर्म" (40 px); stamp-term-card scale 1.05 (945×378 → use x 840–1785, y 600–960): "Value Payable (VP)" / "मूल्य देय डाक".
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | wide | — | blank form on screen |
+| 1.00 | — | — | `words` heading on "जनता" (gap 0.25) |
+| 3.02 | — | — | `write` ink handwriting strokes into the form's fields on "भरना" (dur 1.2) |
+| 5.36 | — | — | `pop` eMO form card on "eMO" |
+| 7.94 | — | — | `pop` stamp-term-card with "Value Payable (VP) / मूल्य देय डाक" on "Value" |
+| 9.74 | — | — | `highlight` "VP" on "VP"; hold |
+
+## s039
+Continues: no
+Section label: PART 2 · KNOWLEDGE AND STAMPS
+Idea: he must explain services' main points and benefits: four examples. In: cut. Framing: wide.
+Layout: red kicker "Postman का ज्ञान" (y 190); line (48 px, y 260) "services की मुख्य बातें और फ़ायदे समझाना". 2×2 white cards x 120–940 / 1000–1820, y 330–600 and 640–910; each: perforated red icon tile at left (180×180), English term 60 px, Hindi 40 px in red beneath.
+Component: glossary-list — four cards, drop the meaning lines; icons from Shared.
+| time | camera | character pose / face | actions |
+|---|---|---|---|
+| 0.00 | wide | — | kicker on screen |
+| 0.40 | — | — | `words` the line on "services" (gap 0.3) |
+| 2.82 | — | — | `highlight` "फ़ायदे" on "फ़ायदे" |
+| 5.84 | — | — | `pop` card "Savings Bank / बचत बैंक" (treasury-bank-icon) |
+| 7.14 | — | — | `pop` card "Post Office certificates / डाकघर प्रमाणपत्र" (drawn ink certificate, two-line term) |
+| 9.40 | — | — | `pop` card "Money order / मनीऑर्डर" (rupee-notes-bundle) |
+| 10.84 | — | — | `pop` card "Registration / रजिस्ट्री" (envelope-icon); hold |
+
