@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s092" data-in="cut" data-section="DELIVERY RULES · PART 4" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="heading" x="120" y="222" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">एक अपवाद</text>
+  <g id="env">
+    <use href="piece:airmail-envelope" transform="translate(120 250) scale(1.15)"/>
+  </g>
+  <circle id="origin-halo" cx="260" cy="360" r="82" fill="#fde9a6" opacity="0.8"/>
+  <g id="origin-mark" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round">
+    <circle cx="260" cy="360" r="70"/><circle cx="260" cy="360" r="60"/>
+    <path d="M320 330 C345 320 355 340 380 330 S415 320 440 330 M320 350 C345 340 355 360 380 350 S415 340 440 350 M320 370 C345 360 355 380 380 370 S415 360 440 370"/>
+  </g>
+  <g id="tax-stamp"><rect x="160" y="520" width="300" height="80" fill="#fff" stroke="#2b2622" stroke-width="3"/><text x="310" y="572" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Tax persue</text></g>
+  <g id="port-stamp"><rect x="480" y="520" width="300" height="80" fill="#fff" stroke="#2b2622" stroke-width="3"/><text x="630" y="572" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Port paye</text></g>
+  <g id="cond"><rect x="870" y="250" width="930" height="600" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><path d="M890 455 H1780 M890 645 H1780" fill="none" stroke="#ead9a8" stroke-width="3"/></g>
+  <g id="badge1"><circle cx="920" cy="323" r="27" fill="#9e1b1b"/><text x="920" y="339" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">1</text></g>
+  <text id="r1a" x="970" y="330" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">origin देश या territory का</text>
+  <text id="r1b" x="970" y="400" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">छपा हुआ निशान</text>
+  <g id="badge2"><circle cx="920" cy="515" r="27" fill="#9e1b1b"/><text x="920" y="531" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">2</text></g>
+  <text id="r2a" x="970" y="525" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">“Tax persue” या “Port paye”</text>
+  <text id="r2b" x="970" y="595" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">जैसा कोई शब्द</text>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.68, 'words', '#heading'],
+    [1.60, 'pulse', '#env'],
+    [2.82, 'draw', '#origin-mark'],
+    [2.82, 'pop', '#badge1'],
+    [2.82, 'words', '#r1a'],
+    [5.60, 'words', '#r1b'],
+    [6.26, 'fade', '#origin-halo'],
+    [7.38, 'pop', '#badge2'],
+    [8.22, 'stamp', '#tax-stamp'],
+    [8.22, 'words', '#r2a', {gap: 0.45}],
+    [9.56, 'stamp', '#port-stamp'],
+    [10.50, 'fade', '#r2b']
+  ]
+}
+</script>
+</section>
