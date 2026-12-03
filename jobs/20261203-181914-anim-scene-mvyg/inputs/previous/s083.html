@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s083" data-in="cut" data-section="DELIVERY RULES · PART 4" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="220" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Regulation 71 · Schedule I · Table VIII</text>
+    <text x="140" y="275" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">विनियम 71 · अनुसूची I · तालिका VIII</text>
+    <g id="table">
+      <rect x="140" y="320" width="1640" height="480" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M158 320 H1762 Q1780 320 1780 338 V400 H140 V338 Q140 320 158 320Z" fill="#9e1b1b"/>
+      <text x="180" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">स्थिति</text>
+      <text x="1000" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">वसूली</text>
+      <path d="M960 400 V800 M140 530 H1780 M140 660 H1780" stroke="#ead9a8" stroke-width="3"/>
+      <text id="row1left" x="180" y="482" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">Postage या airmail fee unpaid</text>
+      <text id="row1right" x="1000" y="482" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">prepaid rate का दोगुना</text>
+      <g id="remaining">
+        <text x="180" y="612" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">कम prepaid</text>
+        <text x="1000" y="612" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">कमी का दोगुना</text>
+        <text x="180" y="742" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">कम से कम</text>
+        <text x="1000" y="742" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">₹1</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.4, 'pulse', '#table', {amount: 0.02}],
+      [1.4, 'fade', '#remaining', {dur: 0.3}],
+      [3.14, 'words', '#row1left', {gap: 0.12}],
+      [6.78, 'words', '#row1right', {gap: 0.12}],
+      [7.98, 'highlight', '#row1right', {words: 'दोगुना', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
