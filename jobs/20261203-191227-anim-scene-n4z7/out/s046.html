@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="DELIVERY RULES · PART 2" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="route">
+      <text x="120" y="220" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Undelivered unregistered letter mail</text>
+      <text id="routehi" x="120" y="275" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">न बँटी, बिना registration वाली डाक</text>
+      <use id="env" href="piece:domestic-envelope" transform="translate(1300 400) scale(0.55)"/>
+      <use id="po" href="piece:post-office-icon" transform="translate(140 330) scale(1)"/>
+      <path id="ar" d="M1270 500 H540 M540 500 l36 -24 M540 500 l36 24" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="postmaster" x="320" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Postmaster</text>
+      <text id="dakpal" x="320" y="735" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">डाकपाल</text>
+      <text id="off" x="320" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">या सौंपा गया official</text>
+      <g id="bA"><rect x="140" y="820" width="480" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="380" y="906" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">जाँच के बाद</text></g>
+      <path id="ab" d="M630 890 H670 M656 878 L670 890 L656 902" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="bB"><rect x="680" y="820" width="620" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="bB1" x="990" y="877" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">अगली delivery में</text><text id="bB2" x="990" y="932" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">बँटने की ठीक उम्मीद</text></g>
+      <path id="bc-arrow" d="M1308 890 H1350 M1336 878 L1350 890 L1336 902" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="bC"><rect x="1360" y="820" width="440" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1580" y="906" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2e7d4f">फिर issue</text></g>
+      <g id="lim"><rect x="960" y="660" width="840" height="130" rx="20" fill="#f3ead6"/><text x="990" y="710" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">प्रयासों की limit +</text><text id="return-rule" x="990" y="765" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">तुरंत वापसी के नियम: लागू</text></g>
+    </g>
+    <g id="vp">
+      <text x="120" y="220" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">VP article</text>
+      <text id="vp-hi" x="120" y="272" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">मूल्य देय article</text>
+      <use id="slip" href="piece:intimation-slip" transform="translate(380 300) scale(3)"/>
+      <text x="430" y="385" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Intimation</text>
+      <g id="vp-box"><rect x="1080" y="320" width="160" height="86" rx="10" fill="#9e1b1b"/><text x="1160" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">VP</text></g>
+      <text id="intimation-label" x="380" y="905" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Intimation</text>
+      <text id="intimation-hi" x="380" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">सूचना पत्र</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#route'], [8.69, '#vp']],
+    on: [
+      [0.65, 'draw', '#bc-arrow', {dur: 0.35}],
+      [1.33, 'pop', '#bC'],
+      [3.12, 'fade', '#lim', {dur: 0.3}],
+      [5.11, 'fade', '#return-rule', {dur: 0.3}],
+      [8.69, 'pop', '#vp-box'],
+      [9.19, 'fade', '#vp-hi', {dur: 0.3}],
+      [11.07, 'fade', '#intimation-label', {dur: 0.3}],
+      [11.57, 'fade', '#intimation-hi', {dur: 0.3}],
+    ],
+  }
+  </script>
+</section>
