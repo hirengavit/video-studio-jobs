@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s223" data-in="cut" data-section="PART 9 · RETURN AND RECORDS" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="lost-list">
+    <rect id="list-card" x="140" y="250" width="980" height="600" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    
+    <text id="a1" x="196" y="316" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">eMO</text>
+    <text id="h1" x="198" y="369" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">ई-मनीऑर्डर</text>
+    <path id="line2" d="M180 400H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a2" x="196" y="466" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Insured article</text>
+    <text id="h2" x="198" y="519" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">बीमाकृत वस्तु</text>
+    <path id="line3" d="M180 550H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a3" x="196" y="616" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Registered letter mail article</text>
+    <text id="h3" x="198" y="669" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पंजीकृत पत्र डाक वस्तु</text>
+    <path id="line4" d="M180 700H1080" stroke="#ead9a8" stroke-width="2"/>
+    <text id="a4" x="196" y="766" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Parcel mail article</text>
+    <text id="h4" x="198" y="819" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पार्सल डाक वस्तु</text>
+    <g id="now">
+      <rect x="1200" y="250" width="580" height="80" rx="40" fill="#9e1b1b"/>
+      <text x="1490" y="305" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">तुरंत office लौटे</text>
+    </g>
+    <use id="po-building" href="piece:post-office-building" transform="translate(1328 420) scale(.9)"/>
+    <text id="report" x="1490" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster को report</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'words', '#a1', {gap: .10}],
+    [.12, 'fade', '#h1', {dur: .28}],
+    [.76, 'fade', '#line2', {dur: .22}],
+    [.76, 'words', '#a2', {gap: .20}],
+    [1.46, 'fade', '#h2', {dur: .32}],
+    [2.76, 'fade', '#line3', {dur: .22}],
+    [2.76, 'words', '#a3', {gap: .29}],
+    [3.96, 'fade', '#h3', {dur: .32}],
+    [5.94, 'fade', '#line4', {dur: .22}],
+    [5.94, 'words', '#a4', {gap: .29}],
+    [6.74, 'fade', '#h4', {dur: .32}],
+    [9.36, 'pop', '#now', {spring: 'snap'}],
+    [10.06, 'draw', '#po-building', {dur: .75}],
+    [11.98, 'words', '#report', {gap: .38}]
+  ],
+  update(t, section, $) {
+    const progress = start => Math.max(0, Math.min(1, (t - start) / .25));
+    const height = 150 * (1 + progress(.62) + progress(2.62) + progress(5.80));
+    for (const node of $('#list-card')) node.setAttribute('height', height);
+  }
+}
+</script>
+</section>
