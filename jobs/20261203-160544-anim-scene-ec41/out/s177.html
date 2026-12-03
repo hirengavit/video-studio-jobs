@@ -16,7 +16,13 @@
       <text x="197" y="562" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">2</text>
       <text id="step-2-text" x="270" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">अंदर का सामान inventory में (2 copies)</text>
     </g>
-    <g id="inventory"><use href="piece:inventory-sheet" transform="translate(1300 330) scale(1.3)"/></g>
+    <g id="inventory">
+      <use href="piece:inventory-sheet" transform="translate(1300 330) scale(1.3)"/>
+      <text x="1344" y="401" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">Inventory</text>
+      <g id="inventory-entries" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round">
+        <path d="M1410 464 H1636 M1410 521 H1610 M1410 578 H1654"/>
+      </g>
+    </g>
     </g>
   </svg>
   <script type="text/scene">
@@ -27,6 +33,7 @@
       [8.12, 'color', '#step-1-text', {to:'#6f6a63', dur:0.20}],
       [8.12, 'slide', '#step-2', {from:'left', dist:45, spring:'soft'}],
       [10.22, 'pop', '#inventory', {from:0.90, spring:'soft'}],
+      [11.48, 'fade', '#inventory-entries', {dur:0.25}],
       [11.48, 'highlight', '#step-2-text', {words:'inventory', color:'#f2b705', opacity:0.40}],
     ],
   }
