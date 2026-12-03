@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 8 · MTSS" data-series="REMITTANCES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="myth-strip">
+      <rect x="160" y="200" width="1600" height="200" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <rect x="221" y="234" width="6" height="31" rx="3" fill="#f2b705"/>
+      <text x="247" y="260" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">एक अलग बात</text>
+      <text id="remittance" x="222" y="336" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="780" fill="#2b2622">Remittance USD 2,500 के अंदर</text>
+      <text id="equals" x="1080" y="336" font-family="Inter, sans-serif" font-size="56" font-weight="750" fill="#2b2622">=</text>
+      <text id="cash" x="1140" y="336" textLength="284" lengthAdjust="spacing" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="780" fill="#2b2622">पूरी cash में</text>
+      <path id="cash-strike" d="M1134 312 Q1277 316 1420 310" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <g id="reject"><circle cx="1478" cy="312" r="30" fill="#ececef"/></g>
+      <path id="cross" d="M1467 301 L1489 323 M1489 301 L1467 323" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" fill="none"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.18, 'words', '#remittance', {gap: 0.32, dist: 17, spring: 'soft'}],
+      [6.60, 'fade', '#equals', {dur: 0.24}],
+      [6.60, 'fade', '#cash', {dur: 0.34}],
+      [7.72, 'color', '#remittance', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'color', '#equals', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'color', '#cash', {to: '#4b4f58', dur: 0.22}],
+      [7.72, 'draw', '#cash-strike', {dur: 0.35}],
+      [7.72, 'fade', '#reject', {dur: 0.22}],
+      [7.76, 'draw', '#cross', {dur: 0.32}],
+    ],
+  }
+  </script>
+</section>
