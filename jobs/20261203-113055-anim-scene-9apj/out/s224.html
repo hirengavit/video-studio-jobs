@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s224" data-section="PART 10 · IFS MONEY ORDER" data-series="REMITTANCES" data-in="cut">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <g id="flag">
+        <rect x="140" y="180" width="1640" height="150" rx="28" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <path d="M204 290 L242 220 L280 290Z" fill="#f2b705" stroke="#f2b705" stroke-width="9" stroke-linejoin="round"/>
+        <rect x="238" y="241" width="8" height="28" rx="4" fill="#9e1b1b"/><circle cx="242" cy="279" r="5" fill="#9e1b1b"/>
+        <text id="trap-title" x="330" y="274" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="830" fill="#fff">परीक्षा का जाल<tspan id="trap-subtitle" x="980" font-size="40" fill="#ffffff"></tspan></text>
+      </g>
+      <g id="left">
+        <rect x="140" y="370" width="780" height="390" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <path d="M168 370H892" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round"/>
+        <text id="trap-doorstep" x="202" y="550" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="820" fill="#20613d">Doorstep: ₹20,000 तक</text>
+        <g id="where-question">
+          <rect id="where-band" x="396" y="579" width="99" height="57" rx="9" fill="#fde9a6"/>
+          <text x="202" y="622" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;line-height:1.3" font-size="44" font-weight="740" fill="#2b2622" xml:space="preserve"><tspan textLength="190" lengthAdjust="spacingAndGlyphs">payment</tspan><tspan id="where-focus" x="404" textLength="83" lengthAdjust="spacingAndGlyphs">कहाँ</tspan><tspan x="500">होगा?</tspan></text>
+        </g>
+      </g>
+      <g id="right">
+        <rect x="1000" y="370" width="780" height="390" rx="28" fill="#fff" stroke="#f2b705" stroke-width="4" filter="url(#vs-shadow)"/>
+        <text id="trap-cash" x="1062" y="550" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="820" fill="#8a5d00">Cash: ₹50,000 तक</text>
+        <g id="form-question">
+          <rect id="form-band" x="1256" y="579" width="212" height="57" rx="9" fill="#fde9a6"/>
+          <text x="1062" y="622" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;line-height:1.3" font-size="44" font-weight="740" fill="#2b2622" xml:space="preserve"><tspan textLength="190" lengthAdjust="spacingAndGlyphs">payment</tspan><tspan id="form-focus" x="1264" textLength="196" lengthAdjust="spacingAndGlyphs">किस रूप में</tspan><tspan x="1473">होगा?</tspan></text>
+        </g>
+      </g>
+    </g>
+  </svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.04,'pop','#right',{from:.96,spring:'soft'}],
+  [6.02,'fade','#where-question',{dur:.20}],
+  [6.42,'reveal','#where-band',{from:'left',dur:.24}],
+  [6.42,'color','#where-focus',{to:'#8a5d00',dur:.24}],
+  [8.50,'fade','#form-question',{dur:.20}],
+  [9.46,'reveal','#form-band',{from:'left',dur:.24}],
+  [9.46,'color','#form-focus',{to:'#8a5d00',dur:.24}]
+ ],
+ update(t,section,$) {
+  const parts=Array.from(new Intl.Segmenter('hi',{granularity:'grapheme'}).segment('दो सीमाएँ, अलग सवाल'),x=>x.segment);
+  for(const el of $('#trap-subtitle')) el.textContent=parts.slice(0,Math.max(0,Math.floor((t-2.78)*24))).join('');
+ }
+}
+</script>
+</section>
