@@ -12,10 +12,10 @@
         <rect id="counter-face" x="706" y="593" width="508" height="207" rx="24" fill="#9e1b1b"/>
         <text id="number" x="960" y="750" text-anchor="middle" font-family="Inter, sans-serif" font-size="150" font-weight="830" fill="#ffffff">0</text>
         <text id="number-next" x="960" y="750" text-anchor="middle" font-family="Inter, sans-serif" font-size="150" font-weight="830" fill="#ffffff">31</text>
-        <path id="limit-strike" d="M896 707Q965 718 1027 705" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+        <path id="limit-strike" d="M904 699Q965 708 1019 697" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
         <g id="limit-x">
-          <circle cx="1150" cy="709" r="31" fill="#dedfe3"/>
-          <path d="M1138 697l24 24m0-24l-24 24" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="1150" cy="701" r="31" fill="#dedfe3"/>
+          <path d="M1138 689l24 24m0-24l-24 24" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
         </g>
       </g>
       <text id="arrived" x="960" y="814" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#6f6a63">MTSS remittances मिल चुके</text>
@@ -26,15 +26,15 @@
       </g>
     </g>
     <g id="envelope">
-      <g transform="translate(160 620) scale(1.4) translate(-160 -620)">
+      <g transform="translate(146 620) scale(1.4) translate(-160 -620)">
       <rect x="160" y="440" width="280" height="180" rx="19" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
       <path d="M164 444L300 542L436 444Z" fill="#f3ead6"/>
       <path d="M164 444L300 542L436 444M165 614L257 528M435 614L343 528" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
       <circle cx="300" cy="542" r="19" fill="#9e1b1b"/>
       </g>
     </g>
-    <text id="small-transfer" x="356" y="686" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="660" fill="#6f6a63">छोटी सी remittance</text>
-    <path id="transfer-arrow" d="M568 602 C607 602 608 705 695 705 M687 697L696 705L686 713" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="small-transfer" x="342" y="686" text-anchor="middle" class="hi" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="660" fill="#6f6a63">छोटी सी remittance</text>
+    <path id="transfer-arrow" d="M553 602 C607 602 608 705 695 705 M687 697L696 705L686 713" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   </svg>
   <script type="text/scene">
   {
@@ -59,11 +59,11 @@
       }
       for(const face of $('#counter-face')) {
         face.setAttribute('y',593+59*p);
-        face.setAttribute('height',207-86*p);
+        face.setAttribute('height',207-107*p);
       }
       for(const number of $('#number, #number-next')) {
-        number.setAttribute('y',750-10*p);
-        number.setAttribute('font-size',150-53*p);
+        number.setAttribute('y',750-20*p);
+        number.setAttribute('font-size',150-61*p);
       }
       for(const number of $('#number-next')) number.style.fill = t < 7.43 ? '#ffffff' : '#4b4f58';
     },
