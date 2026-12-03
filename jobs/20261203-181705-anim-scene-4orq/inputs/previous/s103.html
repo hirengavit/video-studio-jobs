@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s103" data-section="DELIVERY RULES · PART 5" data-series="RULES" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="215" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Accountable item पर,</text>
+    <g id="who">
+      <rect x="120" y="240" width="640" height="60" rx="18" fill="#f3ead6"/>
+      <text x="145" y="283" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">addressee या authorised person</text>
+    </g>
+    <rect id="receipt-halo" x="924" y="616" width="182" height="232" rx="34" fill="#fde9a6"/>
+    <use id="handover" href="piece:doorstep-handover" transform="translate(410 320)"/>
+    <g id="receipt-label">
+      <text x="120" y="640" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">receipt पर</text>
+    </g>
+    <text id="sign-label" x="120" y="700" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">sign</text>
+    <path id="leader" d="M 300 720 C 350 850, 650 880, 925 820" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-dasharray="3 12"/>
+    <g id="pod">
+      <use href="piece:pod-card" transform="translate(1520 360) scale(0.58)"/>
+      <text x="1671" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">POD</text>
+      <text x="1671" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Proof of delivery</text>
+      <path id="pod-sign" d="M1712 518 C1721 505 1724 526 1732 514 S1740 505 1741 516 S1751 519 1757 509 S1764 523 1776 514" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="pod-hi" x="1671" y="655" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">वितरण का प्रमाण</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.34, 'fade', '#who'],
+      [4.02, 'fade', '#receipt-halo'],
+      [4.02, 'fade', '#receipt-label'],
+      [4.02, 'fade', '#leader', {dur: 0.6}],
+      [4.96, 'fade', '#sign-label'],
+      [4.96, 'pulse', '#receipt', {amount: 0.08}],
+      [7.60, 'slide', '#pod', {from: 'right', dist: 160}],
+      [8.10, 'fade', '#pod-hi'],
+      [9.04, 'draw', '#pod-sign', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
