@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s020" data-in="cut" data-section="PART 1 · IPO BASICS" data-series="POSTAL PRODUCTS">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <style>.ipo-paper rect[id$="stamp-area"]{stroke-opacity:0}</style>
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g font-family="Inter, 'Noto Sans Devanagari', sans-serif">
+  <g id="term-stamp">
+   <rect x="120" y="230" width="780" height="290" rx="24" fill="#9e1b1b"/>
+   <rect x="143" y="253" width="734" height="244" rx="13" fill="none" stroke="#d68279" stroke-width="3" stroke-dasharray="4 10"/>
+   <text x="510" y="353" text-anchor="middle" font-size="72" font-weight="750" fill="#ffffff">Broken amount</text>
+   <text id="translation" x="510" y="437" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fde9a6">बीच की रकम</text>
+  </g>
+  <g id="meaning" fill="#2b2622" font-weight="600" font-size="44">
+   <text id="meaning-top" x="120" y="620" font-family="'Noto Sans Devanagari', Inter, sans-serif">छपे मूल्यवर्गों के बीच की</text>
+   <text id="meaning-bottom" x="120" y="677.2" font-family="'Noto Sans Devanagari', Inter, sans-serif">कोई रकम</text>
+  </g>
+  <g id="example">
+   <rect x="120" y="740" width="388" height="80" rx="40" fill="#fde9a6"/>
+   <text x="314" y="797" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#664700">जैसे ₹18</text>
+  </g>
+  <g id="postal-order">
+   <use href="piece:ipo-card" class="ipo-paper" transform="translate(1000 300) scale(1.1)"/>
+   <text x="1488" y="365" text-anchor="middle" fill="#ffffff" font-size="37" font-weight="750">INDIAN POSTAL ORDER</text>
+   <text x="1649" y="441" text-anchor="middle" fill="#2b2622" font-size="53" font-weight="750">₹10</text>
+   <rect id="wide-stamp-area" x="1228" y="458" width="278" height="151" rx="10" fill="#ffffff" stroke="#6f6a63" stroke-width="3" stroke-dasharray="8 8"/>
+   <g id="tile-one"><use href="piece:postage-stamp-tile" transform="translate(1248 425.6) scale(0.9)"/></g>
+   <g id="tile-two"><use href="piece:postage-stamp-tile" transform="translate(1379 425.6) scale(0.9)"/></g>
+  </g>
+  <text id="stamp-caption" x="1396" y="805" fill="#2b2622" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="650">unused postage stamps लगाकर</text>
+  <path id="stamp-arrow" d="M1373 757 Q1418 702 1432 617 M1418 630 L1432 617 L1440 635" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+</svg>
+<script type="text/scene">
+({
+ on: [
+  [0.50, "fade", "#translation", {dur: 0.42}],
+  [1.52, "words", "#meaning-top", {gap: 0.70, from: "none"}],
+  [4.62, "words", "#meaning-bottom", {gap: 0.42, from: "none"}],
+  [6.40, "fade", "#example", {dur: 0.26}],
+  [11.70, "fade", "#tile-one", {dur: 0.08}],
+  [11.70, "fall", "#tile-one", {by: 45, gravity: 1562.5, bounce: 0}],
+  [11.94, "place", "#tile-one", {on: "#wide-stamp-area", x: 1302, dy: 90}],
+  [12.00, "fade", "#tile-two", {dur: 0.08}],
+  [12.00, "fall", "#tile-two", {by: 45, gravity: 1562.5, bounce: 0}],
+  [12.24, "place", "#tile-two", {on: "#wide-stamp-area", x: 1433, dy: 90}],
+  [12.42, "words", "#stamp-caption", {gap: 0.61, from: "none"}],
+  [13.20, "draw", "#stamp-arrow", {dur: 0.32}]
+ ]
+})
+</script>
+</section>
