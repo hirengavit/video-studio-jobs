@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s100" data-in="cut" data-section="PART 5 · eIPO" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="myth">
+ <g id="fact-card">
+  <rect x="140" y="190" width="1640" height="260" rx="28" fill="#f3ead6" stroke="#e8d7a7" stroke-width="4"/>
+  <rect x="194" y="222" width="242" height="62" rx="31" fill="#dcebdc" stroke="#67936d" stroke-width="3"/>
+  <text x="315" y="264" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="830" fill="#2b6e3b">FACT · सही</text>
+  <text id="fee-fact" x="205" y="381" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">eIPO खरीदना = fee भरना</text>
+  <g id="fee-only">
+   <rect x="864" y="321" width="112" height="78" rx="9" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+   <text x="920" y="378" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="850" fill="#6e4700">बस</text>
+  </g>
+ </g>
+ <g id="myth-card">
+  <rect x="140" y="480" width="1640" height="240" rx="28" fill="#fffdfa" stroke="#dedad1" stroke-width="4"/>
+  <rect x="194" y="512" width="242" height="62" rx="31" fill="#ececef" stroke="#b6b6be" stroke-width="3"/>
+  <text x="315" y="554" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="830" fill="#4b4f58">MYTH · भ्रम</text>
+  <text id="false-filing" opacity=".45" x="205" y="652" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="780" fill="#2b2622">पूरी RTI application अपने-आप दाखिल</text>
+  <path d="M199 643H1016" fill="none" stroke="#4b4f58" stroke-width="4.5" stroke-linecap="round"/>
+  <g id="myth-cross" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round">
+   <circle cx="1700" cy="635" r="39"/>
+   <path d="m1686 621 28 28m0-28-28 28"/>
+  </g>
+ </g>
+
+ <g id="conditions">
+  <rect x="140" y="750" width="1640" height="230" rx="28" fill="#f3ead6" stroke="#e8d7a7" stroke-width="4"/>
+  <text x="197" y="854" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="800" fill="#2b2622">RTI Act की शर्तें</text>
+  <g font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="41" font-weight="800" fill="#2b2622" text-anchor="middle">
+   <g id="eligibility"><rect x="640" y="791" width="335" height="96" rx="48" fill="#fffdfa" stroke="#ded0a9" stroke-width="3"/><text font-family="Noto Sans Devanagari, Inter, sans-serif" x="807.5" y="854">पात्रता</text></g>
+   <g id="exemption"><rect x="1014" y="791" width="335" height="96" rx="48" fill="#fffdfa" stroke="#ded0a9" stroke-width="3"/><text font-family="Noto Sans Devanagari, Inter, sans-serif" x="1181.5" y="854">छूट</text></g>
+   <g id="time-limit"><rect x="1388" y="791" width="335" height="96" rx="48" fill="#fffdfa" stroke="#ded0a9" stroke-width="3"/><text font-family="Noto Sans Devanagari, Inter, sans-serif" x="1555.5" y="854">समय सीमा</text></g>
+   <g id="unchanged"><rect x="640" y="902" width="1083" height="58" rx="10" fill="#fde9a6"/><text font-family="Noto Sans Devanagari, Inter, sans-serif" x="1181.5" y="945" font-size="39" fill="#6e4700">वैसी ही</text></g>
+  </g>
+ </g>
+</g>
+<g id="cpio">
+ <use id="cpio-monitor" href="piece:system-screen-icon" transform="translate(62 240) scale(1.80)"/>
+ <g id="cpio-eipo">
+  <rect x="296" y="472" width="252" height="104" rx="52" fill="#fde9a6" stroke="#e0b74a" stroke-width="3"/>
+  <text x="422" y="543" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="830" fill="#9e1b1b">eIPO</text>
+ </g>
+ <g fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="830">
+  <text id="cpio-title-a" x="780" y="290">Central Public</text>
+  <text id="cpio-title-b" x="780" y="357">Information Officer</text>
+ </g>
+ <text id="cpio-hindi" x="780" y="421" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="740" fill="#5d554d">केंद्रीय जन सूचना अधिकारी</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#myth'],[7.28,'#cpio']],
+ on:[
+  [0,'slide','#conditions',{from:'down',dist:25}],
+  [1.32,'pop','#eligibility',{from:.94,spring:'soft'}],
+  [2.54,'pop','#exemption',{from:.94,spring:'soft'}],
+  [3.60,'pop','#time-limit',{from:.94,spring:'soft'}],
+  [5.56,'fade','#unchanged',{dur:.26}],
+  [7.28,'slide','#cpio-eipo',{from:'left',dist:32,spring:'soft'}],
+  [8.94,'words','#cpio-title-a',{gap:.25,dist:5,from:'none'}],
+  [9.70,'words','#cpio-title-b',{gap:.70,dist:5,from:'none'}],
+  [9.50,'fade','#cpio-hindi',{dur:.3}]
+ ]
+}
+</script>
+</section>
