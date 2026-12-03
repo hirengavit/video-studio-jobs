@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s155" data-in="cut" data-section="PART 6 · OFFICE DUTIES" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="banner">
+      <rect x="120" y="170" width="1680" height="160" rx="26" fill="#9e1b1b"/>
+      <path d="M190 286 L225 219 L260 286 Z" fill="#f2b705" stroke="#f2b705" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M225 240 V263 M225 276 V277" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+      <text x="300" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">परीक्षा का जाल</text>
+      <text id="confusion" x="300" y="293" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">यहीं confusion होता है</text>
+    </g>
+    <g id="option-card">
+      <rect x="220" y="390" width="1480" height="230" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="option" x="280" y="485" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Option: 80 minute, duty hours के बाहर जोड़े जाते हैं</text>
+    <g id="wrong-symbol" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round">
+      <circle cx="1570" cy="533" r="42"/><path d="M1554 517 L1586 549 M1586 517 L1554 549"/>
+    </g>
+    <text id="wrong" x="1495" y="550" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">गलत</text>
+    <g id="remember">
+      <rect x="120" y="700" width="1680" height="260" rx="28" fill="#f3ead6"/>
+      <text x="180" y="770" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#8a5d00">याद रखिए</text>
+    </g>
+    <g id="chip1">
+      <rect x="180" y="804" width="380" height="108" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="370" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">60 · पहले</text>
+    </g>
+    <g id="chip2">
+      <rect x="590" y="804" width="380" height="108" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="780" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">20 · बाद</text>
+    </g>
+    <g id="chip3">
+      <rect x="1000" y="804" width="740" height="108" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1350" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">दोनों duty के अंदर</text>
+    </g>
+    <path id="tick" d="M1640 857 l14 14 l27 -31" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.02, 'fade', '#confusion', {dur: 0.4}],
+      [2.62, 'fade', '#option-card', {dur: 0.15}],
+      [2.62, 'words', '#option', {gap: 0.15}],
+      [6.86, 'strike', '#option', {color: '#4b4f58', width: 5, dim: 0.8}],
+      [6.86, 'draw', '#wrong-symbol', {dur: 0.5}],
+      [6.86, 'fade', '#wrong', {dur: 0.4}],
+      [7.52, 'slide', '#remember', {from: 'down', dist: 40, spring: 'soft'}],
+      [8.90, 'pop', '#chip1'],
+      [10.44, 'pop', '#chip2'],
+      [12.02, 'pop', '#chip3'],
+      [13.02, 'draw', '#tick', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
