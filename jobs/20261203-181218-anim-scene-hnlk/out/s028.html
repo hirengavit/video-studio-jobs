@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s028" data-in="cut" data-section="DELIVERY RULES · PART 2" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="shot-route">
+    <text x="150" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Refused article की वापसी</text>
+    <g id="delivery">
+      <use href="piece:post-office-icon" transform="translate(1388 350) scale(0.7)"/>
+      <text x="1500" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Delivery office</text>
+      <text x="1500" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">वितरण डाकघर</text>
+    </g>
+    <path id="arrow1" d="M1330 470 H1110 M1133 450 L1110 470 L1133 490" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="posting">
+      <use href="piece:post-office-icon" transform="translate(848 350) scale(0.7)"/>
+      <text x="960" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Office of posting</text>
+      <text x="960" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">जहाँ article बुक हुआ</text>
+    </g>
+    <path id="arrow2" d="M790 470 H570 M593 450 L570 470 L593 490" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="sender">
+      <use href="piece:person-icon" transform="translate(360 350) scale(0.75)"/>
+      <text x="420" y="640" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Sender</text>
+      <text x="420" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">प्रेषक</text>
+    </g>
+    <text id="condition" x="1045" y="758" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">sender न मिले</text>
+    <path id="branch" d="M960 724 V782 M942 764 L960 782 L978 764" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="10 8"/>
+    <g id="rlo">
+      <use href="piece:post-office-icon" transform="translate(861 790) scale(0.55)"/>
+      <g id="rlo-sign"><rect x="911" y="821" width="100" height="35" rx="3" fill="#fff"/><text x="961" y="848" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#9e1b1b">RLO</text></g>
+      <text x="1090" y="862" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Returned Letter Office</text>
+    </g>
+    <text id="rlo-hindi" x="1090" y="920" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">वापसी पत्र कार्यालय</text>
+    <g id="photo">
+      <g transform="rotate(-1 300 855)">
+        <rect x="120" y="710" width="360" height="282" fill="#fff" filter="url(#vs-shadow)"/>
+        <image href="photo:dead-letter-office-racks" x="130" y="720" width="340" height="262" preserveAspectRatio="xMidYMid meet"/>
+      </g>
+      <text x="505" y="976" font-family="Inter, sans-serif" font-size="24" fill="#6f6a63">Dead Letter Office · Library of Congress</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.46, 'fade', '#condition', {dur: 0.3}],
+    [1.70, 'draw', '#branch', {dur: 0.45}],
+    [2.48, 'fade', '#rlo', {dur: 0.3}],
+    [3.30, 'fade', '#rlo-hindi', {dur: 0.3}],
+    [5.44, 'pulse', '#rlo-sign', {amount: 0.1}],
+    [5.44, 'fade', '#photo', {dur: 0.4}],
+    [8.22, 'pulse', '#delivery', {amount: 0.05}]
+  ]
+}
+</script>
+</section>
