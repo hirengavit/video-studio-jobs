@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s062" data-in="cut" data-section="PART 3 · CURRENCY AND REPAYMENT" data-series="POSTAL PRODUCTS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="repay">
+      <text id="repay-title" x="140" y="241" font-family="Inter, sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">Repayment</text>
+      <rect id="month-end-marker" x="657" y="284" width="216" height="61" rx="4" fill="#f2b705" opacity=".35"/>
+      <text id="repay-count" x="140" y="309" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="690" fill="#625b53">गिनती: जारी होने वाले महीने का आखिरी दिन</text>
+      <rect x="140" y="360" width="1640" height="400" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M168 360H1752Q1780 360 1780 388V432H140V388Q140 360 168 360Z" fill="#9e1b1b"/>
+      <defs><clipPath id="repay-row-clip"><rect x="142" y="362" width="1636" height="396" rx="26"/></clipPath></defs>
+      <g clip-path="url(#repay-row-clip)"><rect id="r1-highlight" x="142" y="433" width="1636" height="162" fill="#fde9a6" opacity=".64"/></g>
+      <path d="M930 360V432" stroke="#c34c43" stroke-width="3"/>
+      <path d="M930 432V757M142 595H1778" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text x="214" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="770" fill="#fff">समय</text>
+      <text x="1005" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="770" fill="#fff">भुगतान</text>
+      <g id="r1">
+        <text id="r1-period" x="214" y="531" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#2b2622">24 महीने के अंदर</text>
+        <text id="r1-value" x="1005" y="531" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#805800">पूरी value</text>
+        <text id="r1-no-fee" x="1250" y="531" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="740" fill="#805800">· बिना second commission</text>
+      </g>
+      <g id="r2">
+        <text id="r2-period" x="214" y="694" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#2b2622">24 से 36 महीने</text>
+        <text id="r2-pay" x="1005" y="694" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="810" fill="#805800">second commission देकर</text>
+      </g>
+      <g id="original-fee">
+        <rect x="140" y="800" width="1640" height="160" rx="26" fill="#ebebee" stroke="#d6d7dc" stroke-width="3"/>
+        <text x="214" y="863" font-family="Inter, sans-serif" font-size="49" font-weight="830" fill="#4b4f58">Original commission</text>
+        <text x="214" y="920" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="690" fill="#4b4f58">पहली बार दिया गया commission</text>
+      </g>
+      <text id="no-original-return" x="1050" y="897" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="810" fill="#4b4f58">→ कभी वापस नहीं</text>
+      <g id="no-original-cross">
+        <circle cx="1696" cy="881" r="34" fill="#d9dbe0"/>
+        <path d="M1684 869l24 24m0-24l-24 24" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'fade','#r1-no-fee',{dur:.30}],
+  [2.12,'pop','#r2-period',{from:.96,spring:'soft'}],
+  [2.12,'move','#r1-highlight',{by:[0,162],spring:'soft'}],
+  [5.54,'fade','#r2-pay',{dur:.26}],
+  [7.49,'pop','#original-fee',{from:.96,spring:'soft'}],
+  [9.50,'fade','#no-original-return',{dur:.24}],
+  [10.57,'draw','#no-original-cross',{dur:.29}],
+ ]
+}
+</script>
+</section>
