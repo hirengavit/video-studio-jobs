@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s132" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="140" y="260" width="780" height="340" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="1000" y="260" width="780" height="340" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="190" y="314" width="8" height="97" rx="4" fill="#9e1b1b"/>
+  <rect x="1050" y="314" width="8" height="97" rx="4" fill="#6f6a63"/>
+  <text x="232" y="368" fill="#9e1b1b" font-family="Inter,sans-serif" font-weight="800" font-size="64">Delivery</text>
+  <text x="234" y="418" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="620" font-size="36">वितरण</text>
+  <text x="1092" y="368" fill="#6f6a63" font-family="Inter,sans-serif" font-weight="800" font-size="64">Booking</text>
+  <text x="1094" y="418" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="620" font-size="36">बुकिंग</text>
+  <path d="M191 451H868M1051 451H1728" stroke="#ead9a8" stroke-width="2"/>
+  <text id="delivery-line" x="232" y="531" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="48">delivery का इंतज़ाम</text>
+  <text id="booking-line" x="1092" y="531" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="48">booking की बात नहीं</text>
+  <text id="myth" x="960" y="720" text-anchor="middle" fill="#4b4f58" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="760" font-size="52">10 kg से भारी parcel book नहीं हो सकता</text>
+  <path id="myth-cross" d="M1500 679l28 28m0-28l-28 28" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+  <g id="rule-pill">
+    <rect x="586" y="807" width="748" height="126" rx="63" fill="#2e7d4f"/>
+    <text x="960" y="887" text-anchor="middle" fill="#fff" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="780" font-size="52">ऐसा कोई नियम नहीं</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0,{zoom:1}]],
+  on: [
+    [0.54,'words','#delivery-line',{gap:0.24,dist:12}],
+    [1.20,'highlight','#delivery-line',{words:'इंतज़ाम',color:'#f2b705',opacity:0.35,dur:0.38}],
+    [2.48,'words','#booking-line',{gap:0.19,dist:12}],
+    [3.46,'words','#myth',{gap:0.36,dist:14}],
+    [7.18,'strike','#myth',{color:'#4b4f58',width:5,dim:0.64,dur:0.35}],
+    [7.18,'draw','#myth-cross',{dur:0.28}],
+    [7.78,'pop','#rule-pill',{from:0.92,spring:'soft'}]
+  ]
+}
+</script>
+</section>
