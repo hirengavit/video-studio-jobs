@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s072" data-in="cut" data-section="PART 3 · CORRECT DELIVERY" data-series="DELIVERY DUTIES">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sign-shot">
+      <g id="addressee"><rect x="140" y="300" width="720" height="200" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="500" y="382" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Addressee</text><text x="500" y="448" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पाने वाला</text></g>
+      <text id="or" x="500" y="548" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">या</text>
+      <g id="authorised"><rect x="140" y="560" width="720" height="200" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="500" y="642" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Authorised person</text><text x="500" y="708" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">अधिकृत व्यक्ति</text></g>
+      <path id="arrow" d="M 900 530 H 1050 M 1025 505 L 1050 530 L 1025 555" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <use id="slip" href="piece:receipt-slip" transform="translate(1100 300) scale(1.4)"/>
+      <text id="receipt-label" x="1250" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">ज़रूरी receipt</text>
+      <path id="signature" d="M 1155 680 C 1175 646, 1186 641, 1176 680 C 1190 659, 1202 648, 1197 676 C 1210 663, 1216 664, 1218 678 C 1228 665, 1239 660, 1245 670 C 1251 681, 1264 668, 1278 662 M 1155 692 Q 1220 685 1290 688" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="applicable" x="1650" y="262" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">जहाँ लागू हो</text>
+    <g id="pod">
+      <rect x="1500" y="300" width="300" height="400" rx="16" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <text x="1650" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">POD</text>
+      <text x="1650" y="433" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Proof of Delivery</text>
+      <text x="1650" y="500" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">वितरण का प्रमाण</text>
+      <path d="M1550 625 H1750" stroke="#6f6a63" stroke-width="3"/>
+      <path id="pod-signature" d="M1570 608 C1583 581 1594 581 1587 608 C1601 585 1609 591 1605 607 C1616 592 1628 590 1631 607 C1644 590 1653 594 1661 605 C1672 610 1680 596 1692 594" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="rule-bar">
+      <rect x="140" y="840" width="1640" height="140" rx="20" fill="#9e1b1b"/>
+      <text id="rule-lead" x="385" y="927" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Signed receipt</text><text id="rule-text" x="785" y="927" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">हाथ में आए बिना, article नहीं छोड़ता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.04, 'fade', '#applicable'],
+      [2.52, 'pop', '#pod'], [3.08, 'write', '#pod-signature', {dur: 0.6}],
+      [3.44, 'slide', '#rule-bar', {from: 'down', dist: 120}],
+      [3.44, 'words', '#rule-lead', {gap: 0.3}],
+      [4.68, 'words', '#rule-text', {gap: 0.3}],
+      [4.34, 'color', '#rule-lead', {to: '#fde9a6'}],
+      [7.34, 'underline', '#rule-text', {words: 'नहीं', color: '#fde9a6', width: 4}]
+    ]
+  }
+  </script>
+</section>
