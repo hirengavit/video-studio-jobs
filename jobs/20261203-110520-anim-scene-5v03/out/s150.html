@@ -14,7 +14,7 @@
 
   <g id="reject-pill">
     <rect x="640" y="440" width="1140" height="100" rx="43" fill="#ebebee" stroke="#d6d7dc" stroke-width="3"/>
-    <text id="reject-line" transform="translate(54.4 0) scale(.92 1)" x="680" y="490" dominant-baseline="central" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#4b4f58" font-size="44" font-weight="730" xml:space="preserve"><tspan id="reject-bina">बिना</tspan><tspan id="reject-sign"> signature</tspan><tspan id="reject-slash"> /</tspan><tspan id="reject-thumb"> अंगूठे का निशान</tspan><tspan id="reject-form"> → form</tspan><tspan id="reject-no"> नहीं</tspan><tspan id="reject-denial"> लिया जाता</tspan></text>
+    <text id="reject-line" lengthAdjust="spacingAndGlyphs" x="680" y="490" dominant-baseline="central" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#4b4f58" font-size="44" font-weight="730" xml:space="preserve"><tspan id="reject-bina">बिना</tspan><tspan id="reject-sign"> signature</tspan><tspan id="reject-slash"> /</tspan><tspan id="reject-thumb"> अंगूठे का निशान</tspan><tspan id="reject-form"> → form</tspan><tspan id="reject-no"> नहीं</tspan><tspan id="reject-denial"> लिया जाता</tspan></text>
     <g id="reject-cross"><circle cx="1740" cy="490" r="24" fill="#d5d7dc"/><path d="M1731 481l18 18m0-18l-18 18" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/></g>
   </g>
   <g id="parties-pill">
@@ -38,6 +38,16 @@
       if(n) {
         n.setAttribute('display',t>=at?'inline':'none');
         n.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-at)/.15))));
+      }
+    }
+    const line=$('#reject-line')[0];
+    if(line) {
+      const state = String(beats.slice(0,7).filter(([,at])=>t>=at).length);
+      if(line.getAttribute('data-layout')!==state) {
+        line.removeAttribute('textLength');
+        const natural=line.getComputedTextLength();
+        if(natural>0) line.setAttribute('textLength',String(natural*.92));
+        line.setAttribute('data-layout',state);
       }
     }
   }
