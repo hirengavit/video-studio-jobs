@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s104" data-in="cut" data-section="PART 5 · eIPO" data-series="POSTAL PRODUCTS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="list">
+ <rect x="140" y="190" width="1640" height="790" rx="28" fill="#fffdfa" stroke="#ead9a8" stroke-width="4"/>
+ <path d="M168 190H1752Q1780 190 1780 218V290H140V218Q140 190 168 190Z" fill="#f3ead6"/>
+ <text x="199" y="257" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="850" fill="#9e1b1b">eIPO में भी</text>
+ <text x="1715" y="254" text-anchor="end" font-family="Inter, sans-serif" font-size="32" font-weight="720" fill="#6f6a63">Regulation 165</text>
+ <path d="M187 460H1733M187 620H1733M187 780H1733" fill="none" stroke="#ead9a8" stroke-width="2.5"/>
+ <g id="value-row">
+  <rect x="191" y="326" width="165" height="105" rx="16" fill="#fde9a6"/>
+  <text x="273.5" y="398" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="54" font-weight="850" fill="#7d1414">₹10</text>
+  <text id="value-label" x="399" y="395" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="760" fill="#2b2622">का मूल्यवर्ग</text>
+ </g>
+ <g id="free-period-row">
+  <rect x="191" y="486" width="349" height="105" rx="16" fill="#f3ead6"/>
+  <text x="223" y="555" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="820" fill="#2b2622">24 महीने तक</text>
+  <path d="M573 539h76m-22-18 22 18-22 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <text id="without-commission" x="713" y="555" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="760" fill="#2b2622">बिना second commission</text>
+
+ <g id="forfeit-period">
+  <rect x="191" y="646" width="349" height="105" rx="16" fill="#f3ead6"/>
+  <text x="211" y="715" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="820" fill="#2b2622">36 महीने के बाद</text>
+  <path d="M573 699h76m-22-18 22 18-22 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+ <text id="forfeit-word" x="713" y="697" font-family="Inter, sans-serif" font-size="46" font-weight="840" fill="#9e1b1b">forfeited</text>
+ <text id="forfeit-hindi" x="713" y="741.2" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="740" fill="#6f6a63">ज़ब्त</text>
+ <text id="count-label" x="191" y="875" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="820" fill="#9e1b1b">गिनती:</text>
+ <text id="count-from" x="369" y="875" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="760" fill="#2b2622">जारी होने वाले महीने के आखिरी दिन से</text>
+</g>
+<g id="notall" fill="#2b2622">
+ <text id="paper-procedure" x="140" y="250" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="810">paper IPO की हर प्रक्रिया</text>
+ <text id="applies-line" x="140" y="320" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="810"><tspan id="applies-prefix" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif">eIPO पर</tspan><tspan id="automatic-claim" dx="14" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif">अपने-आप</tspan><tspan id="applies-word" dx="14" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif">लागू</tspan><tspan id="not-automatic" dx="14" opacity="0" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="850" fill="#4b4f58">नहीं</tspan></text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#list'],[8.42,'#notall']],
+ on:[
+  [1.04,'fade','#forfeit-period',{dur:.25}],
+  [2.98,'fade','#forfeit-word',{dur:.23}],
+  [3.50,'fade','#forfeit-hindi',{dur:.23}],
+  [3.92,'fade','#count-label',{dur:.25}],
+  [4.50,'words','#count-from',{gap:.33,dist:4,from:'none'}],
+  [7.04,'highlight','#count-from',{words:'आखिरी दिन',color:'#f2b705',opacity:.36,pad:7,dur:.36}],
+  [8.42,'words','#paper-procedure',{gap:.34,dist:4,from:'none'}],
+  [9.92,'underline','#paper-procedure',{words:'हर',color:'#f2b705',width:7,dur:.30}]
+ ],
+ update(t, section, $) {
+  for (const [id, start] of [['applies-prefix',10.72],['automatic-claim',12.10],['applies-word',12.64],['not-automatic',13.00]]) {
+   const span = $('#'+id)[0];
+   if (span) span.setAttribute('opacity', Math.max(0, Math.min(1, (t-start)/.12)));
+  }
+ }
+}
+</script>
+</section>
