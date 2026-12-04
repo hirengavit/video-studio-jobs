@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s032" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+  <g id="frame">
+    <rect x="100" y="190" width="420" height="430" rx="18" fill="#9e1b1b"/>
+    <rect x="580" y="190" width="1240" height="430" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="140" y="255" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700">RULE · नियम</text>
+    <text x="140" y="510" fill="#fff" font-family="Inter, sans-serif" font-size="44" font-weight="700">Postal Manual</text>
+    <text x="140" y="566" fill="#fff" font-family="Inter, sans-serif" font-size="40">Vol. VI Part III</text>
+  </g>
+  <text id="num" x="310" y="435" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="170" font-weight="700">105</text>
+  <text id="heading" x="630" y="280" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">सबसे ज़रूरी नियम</text>
+  <text id="rule-line" x="630" y="405" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">हर eMO के सही payment की ज़िम्मेदारी → Postman</text>
+  <text id="source" x="630" y="560" fill="#6f6a63" font-family="Inter, sans-serif" font-size="32">Postal Manual Vol. VI Part III, revised 18 May 2021, Rule 105</text>
+  <g id="doubt">
+    <rect x="100" y="660" width="1720" height="80" rx="16" fill="#f3ead6"/>
+    <text id="doubt-text" x="140" y="714" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">ज़रा भी शक → payment से पहले पूरी पूछताछ</text>
+  </g>
+  <text id="payee-label" x="100" y="860" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">पैसा लेने वाला:</text>
+  <g id="option-one">
+    <rect x="480" y="800" width="600" height="90" rx="45" fill="#2e7d4f"/>
+    <text x="780" y="860" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">eMO में लिखा व्यक्ति</text>
+  </g>
+  <text id="or" x="1130" y="860" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">या</text>
+  <g id="option-two">
+    <rect x="1180" y="800" width="620" height="90" rx="45" fill="#2e7d4f"/>
+    <text x="1490" y="860" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">उसकी ओर से authority वाला</text>
+  </g>
+  <text id="address" x="480" y="970" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">सिर्फ पता जानना</text>
+  <text id="identity" x="900" y="970" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">≠ पहचान</text>
+  <text id="authority" x="1250" y="970" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">≠ authority</text>
+  </g>
+  <g id="claimant">
+    <text id="claimant-title" x="960" y="240" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">अनजान claimant</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ shots: [[0, '#rule'], [9.41, '#claimant']],
+ on: [
+  [0, 'highlight', '#rule-line', {words: 'Postman', color: '#fde9a6', opacity: 0.8, dur: 0.01}],
+  [0, 'underline', '#doubt-text', {words: 'पूरी पूछताछ', color: '#9e1b1b', dur: 0.01}],
+  [0, 'fade', '#or', {dur: 0.3}],
+  [2.61, 'pop', '#option-two', {spring: 'soft'}],
+  [4.81, 'type', '#address'],
+  [6.50, 'pop', '#identity', {spring: 'soft'}],
+  [8.29, 'pop', '#authority', {spring: 'soft'}],
+  [9.59, 'words', '#claimant-title'],
+  [10.27, 'underline', '#claimant-title', {words: 'claimant', color: '#9e1b1b'}]
+ ]
+}
+</script>
+</section>
