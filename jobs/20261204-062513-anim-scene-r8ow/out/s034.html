@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s034" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="claimant">
+    <text id="claimant-title" x="960" y="240" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">अनजान claimant</text>
+    <g id="term-card">
+      <rect x="120" y="290" width="880" height="190" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="term" x="160" y="345" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="700">Claimant</text>
+      <text id="translation" x="160" y="395" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">दावेदार</text>
+      <text id="gist" x="160" y="455" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">जो पैसे का दावा कर रहा है</text>
+    </g>
+    <g id="condition-a">
+      <rect x="1060" y="290" width="740" height="80" rx="16" fill="#f3ead6"/>
+      <text id="condition-a-text" x="1100" y="345" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">स्थायी निवासी नहीं</text>
+    </g>
+    <text id="or" x="1060" y="420" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">या</text>
+    <g id="condition-b">
+      <rect x="1060" y="440" width="740" height="80" rx="16" fill="#f3ead6"/>
+      <text id="condition-b-text" x="1100" y="495" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">Postman नहीं जानता</text>
+    </g>
+    <text id="proof-title" x="120" y="580" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">पक्का सबूत</text>
+    <g id="postman-figure">
+      <use href="piece:person-icon" transform="translate(292 600) scale(0.85)"/>
+      <text x="360" y="870" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Postman</text>
+    </g>
+    <g id="voucher-figure">
+      <use href="piece:person-icon" transform="translate(892 600) scale(0.85)"/>
+      <text x="960" y="870" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">भरोसेमंद व्यक्ति</text>
+    </g>
+    <g id="claimant-figure">
+      <use href="piece:person-icon" transform="translate(1492 600) scale(0.85)"/>
+      <text x="1560" y="870" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">claimant</text>
+    </g>
+    <path id="arrow-2" d="M 1055 710 L 1445 710 M 1425 695 L 1445 710 L 1425 725" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="identify-label" x="1250" y="680" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">पहचान</text>
+    <path id="arrow-1" d="M 455 710 L 845 710 M 825 695 L 845 710 L 825 725" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="knows-label" x="650" y="680" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">जानता है</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.28, 'stamp', '#proof-title', {from: 1.1, rot: 0, spring: 'soft'}],
+    [0.28, 'color', '#term', {to: '#6f6a63', dur: 0.3}],
+    [0.28, 'color', '#condition-a-text', {to: '#6f6a63', dur: 0.3}],
+    [0.28, 'color', '#condition-b-text', {to: '#6f6a63', dur: 0.3}],
+    [1.86, 'pop', '#postman-figure', {spring: 'soft'}],
+    [3.42, 'pop', '#voucher-figure', {spring: 'soft'}],
+    [4.70, 'draw', '#arrow-2', {dur: 0.5}],
+    [4.70, 'fade', '#identify-label', {dur: 0.3}],
+    [4.70, 'pop', '#claimant-figure', {spring: 'soft'}],
+    [7.22, 'draw', '#arrow-1', {dur: 0.5}],
+    [7.22, 'fade', '#knows-label', {dur: 0.3}],
+    [8.06, 'pulse', '#voucher-figure', {amount: 0.08}]
+  ]
+}
+</script>
+</section>
