@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s118" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="street">
+    <g id="building">
+      <rect x="200" y="340" width="520" height="640" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <rect x="185" y="326" width="550" height="25" rx="10" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/>
+      <path d="M201 542H719M201 733H719" fill="none" stroke="#2b2622" stroke-width="3"/>
+      <rect x="255" y="397" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M307.5 397v103M255 448.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/><rect x="405" y="397" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M457.5 397v103M405 448.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/><rect x="555" y="397" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M607.5 397v103M555 448.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/>
+<rect x="255" y="588" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M307.5 588v103M255 639.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/><rect x="405" y="588" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M457.5 588v103M405 639.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/><rect x="555" y="588" width="105" height="103" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/><path d="M607.5 588v103M555 639.5h105" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <rect x="255" y="801" width="105" height="95" rx="8" fill="#fffdf8" stroke="#2b2622" stroke-width="3"/>
+      <path d="M307.5 801v95M255 848h105" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <path d="M398 980V810q0-17 17-17h92q17 0 17 17v170Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/>
+      <rect x="419" y="815" width="84" height="63" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <circle cx="493" cy="916" r="6" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <path d="M163 980H768" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <use id="wall-box" href="piece:letter-delivery-box" transform="translate(541 805) scale(.45)"/>
+    <path id="box-ring" d="M681 818C735 838 745 915 699 950C652 983 586 960 568 917C549 872 578 820 625 811C645 807 665 811 681 818Z" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <g id="row-1">
+      <rect x="860" y="302" width="940" height="120" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="need-label" x="914" y="378" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622" font-size="48" font-weight="720">ज़रूरत के हिसाब से box</text>
+    </g>
+    <g id="row-2">
+      <rect x="860" y="459" width="940" height="120" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="ground-label" x="914" y="514" fill="#2b2622" font-family="Inter,sans-serif" font-size="56" font-weight="790">Ground floor</text>
+      <text id="ground-hi" x="914" y="558" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#6f6a63" font-size="36" font-weight="630">भूतल</text>
+    </g>
+    <g id="row-3">
+      <rect x="860" y="616" width="940" height="120" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="access-label" x="914" y="692" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622" font-size="48" font-weight="720">आसानी से पहुँचने वाली जगह</text>
+    </g>
+    <g id="row-4">
+      <rect x="860" y="778" width="940" height="112" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="floors-label" x="914" y="851" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622" font-size="44" font-weight="730">दो या ज़्यादा मंज़िल</text>
+      <text id="floors-detail" x="1278" y="851" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622" font-size="44" font-weight="730">वाली buildings पर भी</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.70, 'pop', '#row-1', {from: 0.91, spring: 'soft'}],
+    [3.54, 'pop', '#row-2', {from: 0.91, spring: 'soft'}],
+    [3.84, 'draw', '#box-ring', {dur: 0.42}],
+    [4.50, 'pop', '#row-3', {from: 0.91, spring: 'soft'}],
+    [7.60, 'color', '#need-label', {to: '#6f6a63', dur: 0.28}],
+    [7.60, 'color', '#ground-label', {to: '#6f6a63', dur: 0.28}],
+    [7.60, 'color', '#access-label', {to: '#6f6a63', dur: 0.28}],
+    [8.18, 'fade', '#row-4', {dur: 0.24}],
+    [9.64, 'highlight', '#floors-label', {color: '#f2b705', opacity: 0.38, dur: 0.44}]
+  ]
+}
+</script>
+</section>
