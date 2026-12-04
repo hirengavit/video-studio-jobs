@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="emo">
+  <g id="emo-badge"><rect x="140" y="260" width="420" height="320" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <use href="piece:rupee-note" transform="translate(220 204) scale(.65)"/>
+  <text x="350" y="470" text-anchor="middle" fill="#9e1b1b" font-size="72" font-weight="830" style="font-family:Inter,sans-serif">eMO</text><text x="350" y="530" text-anchor="middle" fill="#6f6a63" font-size="36" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">ई-मनी ऑर्डर</text></g>
+  <g id="claimant-card"><rect x="660" y="280" width="480" height="300" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="900" y="369" text-anchor="middle" fill="#6f6a63" font-size="44" font-weight="690" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">अनजान</text><text x="900" y="446" text-anchor="middle" fill="#2b2622" font-size="56" font-weight="820" style="font-family:Inter,sans-serif">Claimant</text><text x="900" y="508" text-anchor="middle" fill="#6f6a63" font-size="36" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">दावेदार</text></g>
+  <g id="identifier-card"><rect x="1300" y="280" width="480" height="300" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1540" y="452" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="800" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहचानने वाला</text></g>
+  <g id="identifier-arrow" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M1284 429H1156"/><path d="M1180 408l-24 21 24 21"/></g>
+  <text id="identifier-question" x="1220" y="241" text-anchor="middle" fill="#9e1b1b" font-size="44" font-weight="790" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">जानता है?</text>
+  <g id="identity-pill"><rect x="140" y="700" width="1640" height="120" rx="60" fill="#fde9a6"/>
+  <rect id="satisfaction-highlight" x="790" y="733" width="250" height="69" rx="4" fill="#f2b705" fill-opacity=".42"/>
+  <text id="identity-text" x="960" y="780" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="770" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहचान संतोषजनक होनी चाहिए</text></g>
+  <g id="check-magnifier"><use href="piece:magnifier-icon" transform="translate(1121 302) scale(.6)"/></g>
+</g>
+<g id="cert">
+  <rect x="360" y="240" width="1200" height="720" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <path d="M420 420H1500" stroke="#ead9a8" stroke-width="4"/>
+  <text x="420" y="336" fill="#9e1b1b" font-size="56" font-weight="830" style="font-family:Inter,sans-serif">Certificate</text>
+  <text x="420" y="391" fill="#6f6a63" font-size="36" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">प्रमाण-पत्र</text>
+  <path d="M420 537H1500M420 647H1500M420 757H1500M420 867H1500" fill="none" stroke="#e8e1d5" stroke-width="3"/>
+  <text id="claimant-address" x="444" y="518" fill="#2b2622" font-size="48" font-weight="740" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">Claimant का पक्का पता</text>
+  <text id="as-given" x="444" y="628" fill="#6f6a63" font-size="44" font-weight="620" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">जैसा पहचानने वाला बताए</text>
+  <text id="identifier-address" x="444" y="738" fill="#2b2622" font-size="48" font-weight="740" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहचानने वाले का अपना पता</text>
+  <g id="signature-line">
+    <text x="444" y="847" fill="#2b2622" font-size="48" font-weight="740" style="font-family:Inter,sans-serif">Signature:</text>
+    <path d="M722 848H1140" fill="none" stroke="#a9a095" stroke-width="2"/>
+  </g>
+  <path id="signature-ink" d="M750 837C786 825 824 776 806 779C788 781 757 820 774 830C791 840 830 803 833 802C839 805 819 829 834 828C850 828 866 808 873 810C882 815 871 824 881 823C909 820 934 806 966 807" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  shots: [[0, '#emo'], [1.80, '#cert']],
+  on: [
+    [0.32, 'pop', '#check-magnifier', {from:0.78,spring:'soft'}],
+    [3.28, 'fade', '#claimant-address', {dur:0.3}],
+    [6.38, 'fade', '#as-given', {dur:0.27}],
+    [9.42, 'fade', '#identifier-address', {dur:0.3}],
+    [12.52, 'fade', '#signature-line', {dur:0.18}],
+    [12.52, 'write', '#signature-ink', {dur:0.68}]
+  ]
+}
+</script>
+</section>
