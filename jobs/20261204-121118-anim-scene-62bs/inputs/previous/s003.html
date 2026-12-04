@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="OVERVIEW" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="beat">
+      <use href="piece:beat-day-line" transform="translate(80 380) scale(1.1)"/>
+      <circle id="first-stage-lit" cx="542" cy="512" r="37.4" fill="#f2b705" stroke="#2b2622" stroke-width="3.3"/>
+      <circle id="second-stage-lit" cx="960" cy="512" r="37.4" fill="#f2b705" stroke="#2b2622" stroke-width="3.3"/>
+      <circle id="third-stage-lit" cx="1378" cy="512" r="37.4" fill="#f2b705" stroke="#2b2622" stroke-width="3.3"/>
+      <text id="postman-label" x="210" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Postman</text>
+      <text id="emos-label" x="542" y="670" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMOs</text>
+      <use id="cash" href="piece:cash-bundle-icon" transform="translate(438 250) scale(0.8)"/>
+      <text id="receipt-label" x="542" y="725" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">receipt देकर निकलता</text>
+      <text id="identity-label" x="960" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">पहचान</text>
+      <text id="signed-label" x="1378" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">पहले signed कागज़</text>
+      <text id="money-label" x="1378" y="730" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2e7d4f">→ फिर पैसा</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [8.86, {zoom: 1.03}]],
+    on: [
+      [0.68, 'words', '#receipt-label'],
+      [1.50, 'pulse', '#line-out'],
+      [3.28, 'fade', '#second-stage-lit'],
+      [3.28, 'color', '#emos-label', {to: '#6f6a63'}],
+      [3.28, 'color', '#receipt-label', {to: '#6f6a63'}],
+      [4.86, 'words', '#identity-label'],
+      [6.38, 'fade', '#third-stage-lit'],
+      [6.38, 'words', '#signed-label'],
+      [8.86, 'words', '#money-label']
+    ]
+  }
+  </script>
+</section>
