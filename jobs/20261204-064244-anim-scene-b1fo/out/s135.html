@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s135" data-in="cut" data-section="PART 9 · PAY ORDER, VP, COD" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dup">
+      <use id="dup-sheet" href="piece:registered-list-sheet" transform="translate(560 200) scale(1.9)"/>
+      <text id="dup-band" x="864" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Duplicate list</text>
+      <g id="dup-rows" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">
+        <text id="row1" x="720" y="430">eMO 1</text>
+        <text id="row2" x="720" y="506">eMO 2</text>
+        <rect x="714" y="542" width="154" height="55" rx="4" fill="#f2b705" fill-opacity="0.35"/>
+        <g id="row3"><text x="720" y="582" opacity="0.45">eMO 3</text><path d="M718 565 H867" fill="none" stroke="#4b4f58" stroke-width="5"/></g>
+        <text id="row4" x="720" y="658">eMO 4</text>
+      </g>
+      <text id="dup-total" x="720" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">कुल: 4 eMOs</text>
+      <text id="total-new" x="720" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">कुल: 3 eMOs</text>
+      <g id="chip-notmine"><rect x="1260" y="420" width="540" height="100" rx="18" fill="#4b4f58"/><text x="1530" y="485" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">इस payee का नहीं</text></g>
+      <g id="chip-refuse"><rect x="1260" y="560" width="540" height="100" rx="18" fill="#4b4f58"/><text x="1530" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">या payment से मना</text></g>
+      <g id="paid-not"><rect x="879" y="535" width="275" height="82" rx="8" fill="#fbf7ee" stroke="#4b4f58" stroke-width="5"/><text x="1016" y="588" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">paid नहीं</text></g>
+    </g>
+    <g id="postman"><use href="piece:person-icon" transform="translate(1530 712) scale(0.82)"/><text x="1596" y="1002" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postman</text></g>
+    <path id="ret" d="M1195 864 H1480 M1450 842 L1480 864 L1450 886" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="ret-label" x="1337" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">pay order + list</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {on: '#row3', zoom: 1.06, x: 160, y: -20}], [0.3, {on: '#row3', zoom: 1.06, x: 160, y: -20}], [1.5, {zoom: 1}]],
+    on: [
+      [0.3, 'swap', '#dup-total', {to: '#total-new'}],
+      [5.2, 'pop', '#postman'],
+      [6.2, 'draw', '#ret'],
+      [6.2, 'fade', '#ret-label'],
+      [8.96, 'pulse', '#row3'],
+      [10.44, 'stamp', '#paid-not']
+    ]
+  }
+  </script>
+</section>
