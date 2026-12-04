@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s086" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="otp">
+ <use id="otp-device" href="piece:otp-phone" transform="translate(300 270) scale(1.6)"/>
+ <text id="otp-title" x="820" y="266" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">OTP delivery</text>
+ <text id="otp-title-hi" x="824" y="320" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="700" fill="#6f6a63">ओटीपी डिलीवरी</text>
+ <text id="otp-condition" x="824" y="520" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622">item तभी मिलता है, जब…</text>
+
+<circle id="otp-mask-1" cx="356" cy="610.8" r="9" fill="#2b2622"/>
+<circle id="otp-mask-2" cx="404" cy="610.8" r="9" fill="#2b2622"/>
+<circle id="otp-mask-3" cx="452" cy="610.8" r="9" fill="#2b2622"/>
+<circle id="otp-mask-4" cx="500" cy="610.8" r="9" fill="#2b2622"/>
+<circle id="otp-mask-5" cx="548" cy="610.8" r="9" fill="#2b2622"/>
+<circle id="otp-mask-6" cx="596" cy="610.8" r="9" fill="#2b2622"/>
+<text id="addressee-label" x="476" y="1003" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">Addressee</text>
+<g id="delivery-staff">
+<rect x="1080" y="649" width="620" height="233" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<text x="1390" y="754" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Delivery staff</text>
+<text x="1390" y="823" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="700" fill="#6f6a63">वितरण कर्मचारी</text>
+</g>
+<path id="otp-arrow" d="M676 771H1050m-29-17 29 17-29 17" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="otp-transfer-label" x="865" y="733" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">OTP</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#otp']],
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0.28,'fade','#addressee-label',{dur:.2}],
+ [1.20,'pop','#delivery-staff'],
+ [2.04,'pop','#otp-mask-1'],
+ [2.10,'pop','#otp-mask-2'],
+ [2.16,'pop','#otp-mask-3'],
+ [2.22,'pop','#otp-mask-4'],
+ [2.28,'pop','#otp-mask-5'],
+ [2.34,'pop','#otp-mask-6'],
+ [2.04,'draw','#otp-arrow',{dur:.3}],
+ [2.04,'fade','#otp-transfer-label',{dur:.18}]
+ ]
+}
+</script>
+</section>
