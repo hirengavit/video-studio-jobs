@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s019" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="book-shot">
+      <text id="title" x="120" y="250" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="60" font-weight="700">Postman's book</text>
+      <text id="subtitle" x="120" y="305" fill="#6f6a63" font-family="Noto Sans Devanagari" font-size="44">डाकिया पुस्तिका</text>
+      <use id="book" href="piece:postmans-book" transform="translate(100 330) scale(1.1)"/>
+      <text id="tag" x="259.5" y="366" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="36" font-weight="700">MS-27</text>
+      <g fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700" text-anchor="middle">
+        <text id="num1" x="212.2" y="462">1</text><text id="num2" x="312.3" y="462">2</text><text id="num3" x="417.9" y="462">3</text><text id="num4" x="516.9" y="462">4</text>
+      </g>
+      <g fill="#2b2622" font-size="44" font-family="Noto Sans Devanagari">
+        <text id="detail1" x="1160" y="420" font-family="Noto Sans Devanagari">1  Payee का नाम</text>
+        <text id="detail2" x="1160" y="520" font-family="Noto Sans Devanagari">2  रकम</text>
+        <text id="detail3" x="1160" y="620" font-family="Noto Sans Devanagari">3  जारी करने वाला office</text>
+        <text id="detail4" x="1160" y="720" font-family="Noto Sans Devanagari">4  जारी होने की तारीख</text>
+      </g>
+    </g>
+    <g id="slip-shot">
+      <use id="small-book" href="piece:postmans-book" transform="translate(140 420) scale(0.6)"/>
+      <use id="slip" href="piece:delivery-slip" transform="translate(880 300)"/>
+      <path id="cross" d="M165 445 L650 710 M650 445 L165 710" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+      <text id="no-entry" x="140" y="820" fill="#4b4f58" font-family="Noto Sans Devanagari" font-size="44">book में दोबारा entry नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.04}]],
+    shots: [[0, '#book-shot'], [6.32, '#slip-shot']],
+    on: [
+      [0, 'words', '#detail1'], [0, 'pulse', '#num1'],
+      [1.14, 'words', '#detail2'], [1.14, 'pulse', '#num2'],
+      [2.16, 'words', '#detail3'], [2.16, 'pulse', '#num3'],
+      [4.42, 'words', '#detail4'], [4.42, 'pulse', '#num4'],
+      [8.14, 'pulse', '#slip'],
+      [10.50, 'draw', '#cross', {dur: 0.5}],
+      [10.50, 'color', '#small-book', {to: '#6f6a63'}],
+      [11.12, 'fade', '#no-entry']
+    ]
+  }
+  </script>
+</section>
