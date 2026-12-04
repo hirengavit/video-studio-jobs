@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s060" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<style>#s060 [data-piece="doorstep-handover"] [id$="-rupee"] { opacity: 0 !important; }</style>
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="steps">
+<text id="steps-title" x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Payment का क्रम</text>
+<g id="five"><rect x="1320" y="174" width="190" height="72" rx="36" fill="#f3ead6"/><text x="1415" y="224" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">5 कदम</text></g>
+<g id="card1"><rect x="210" y="290" width="1500" height="128" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="286" cy="354" r="40" fill="#9e1b1b"/><text x="286" y="372" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">1</text><text id="row1" x="365" y="371" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Signed receipt और acknowledgement जाँचें</text></g>
+<g id="card2"><rect x="210" y="432" width="1500" height="128" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="286" cy="496" r="40" fill="#9e1b1b"/><text x="286" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">2</text><text id="row2" x="365" y="513" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">रकम दें</text></g>
+<g id="card3"><rect x="210" y="574" width="1500" height="128" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="286" cy="638" r="40" fill="#9e1b1b"/><text x="286" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">3</text><text id="row3" x="365" y="655" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">Coupon अलग करके payee को</text></g>
+<g id="card4"><rect x="210" y="716" width="1500" height="128" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="286" cy="780" r="40" fill="#9e1b1b"/><text x="286" y="798" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">4</text><text id="row4" x="365" y="797" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">eMO पर Postman का signature</text></g>
+<g id="card5"><rect x="210" y="858" width="1500" height="128" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><circle cx="286" cy="922" r="40" fill="#9e1b1b"/><text x="286" y="940" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">5</text><text id="row5" x="365" y="939" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">Payment की तारीख</text></g>
+</g>
+<g id="hand">
+  <rect id="receipt-glow" x="917" y="585" width="218" height="278" rx="41" fill="#fde9a6"/>
+  <use id="handover" href="piece:doorstep-handover" transform="translate(300 230) scale(1.2)"/>
+  <text id="short" x="120" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">छोटे में:</text>
+  <g id="first"><rect x="350" y="270" width="210" height="72" rx="36" fill="#9e1b1b"/><text x="455" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">1 · पहले</text></g>
+  <text id="signed" x="1030" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">signed कागज़</text>
+  <text id="to-postman" x="480" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Postman ←</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1.03}]],
+ shots: [[0, '#steps'], [6.10, '#hand']],
+ on: [
+  [0, 'highlight', '#row1', {words: 'Signed receipt', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'highlight', '#row1', {words: 'जाँचें', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'highlight', '#row2', {words: 'रकम दें', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'highlight', '#row3', {words: 'Coupon', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'highlight', '#row3', {words: 'payee को', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'highlight', '#row4', {words: 'Postman', color: '#f2b705', opacity: 0.35, dur: 0.01}],
+  [0, 'color', '#row1', {to: '#6f6a63', dur: 0.01}],
+  [0, 'color', '#row2, #row3, #row4', {to: '#2b2622', dur: 0.01}],
+  [0.80, 'highlight', '#row4', {words: 'signature', color: '#f2b705', opacity: 0.35}],
+  [1.70, 'color', '#row2, #row3', {to: '#6f6a63', dur: 0.3}],
+  [1.70, 'color', '#row5', {to: '#2b2622', dur: 0.3}],
+  [5.04, 'highlight', '#row5', {words: 'तारीख', color: '#f2b705', opacity: 0.35}],
+  [6.10, 'draw', '#handover', {dur: 0.8}],
+  [6.10, 'fade', '#short', {dur: 0.4}],
+  [7.14, 'pop', '#first'],
+  [8.02, 'fade', '#receipt-glow', {dur: 0.4}],
+  [8.02, 'pop', '#signed'],
+  [8.94, 'pop', '#to-postman'],
+  [9.80, 'pulse', '#postman-hand']
+ ]
+}
+</script>
+</section>
