@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s079" data-in="cut" data-section="PART 5 · ILLITERATE, BLIND, VILLAGE" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="blind">
+      <text id="blind-title" x="960" y="260" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="60">Payee दृष्टिहीन हो तो?</text>
+      <use id="blind-person" href="piece:person-icon" transform="translate(200 380)"/>
+      <g id="blind-pill"><rect x="470" y="430" width="450" height="120" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="695" y="505" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">दृष्टिहीन payee</text></g>
+      <text id="equals" x="970" y="512" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="70" font-weight="700">=</text>
+      <g id="method-pill"><rect x="1020" y="430" width="780" height="120" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="method-text" x="1410" y="505" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">अनपढ़ payee वाला पूरा तरीका</text></g>
+      <g id="mark-pill"><rect x="470" y="630" width="450" height="100" rx="24" fill="#2e7d4f"/><text x="695" y="696" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">निशान ✓</text></g>
+      <g id="attest-pill"><rect x="1020" y="630" width="780" height="100" rx="24" fill="#2e7d4f"/><text x="1410" y="696" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">गवाह का attestation ✓</text></g>
+      <defs>
+        <mask id="known-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><rect id="known-reveal" x="0" y="0" width="1920" height="1080" fill="white"/></mask>
+        <mask id="exemption-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="1920" height="1080"><rect id="exemption-reveal" x="0" y="0" width="1920" height="1080" fill="white"/></mask>
+      </defs>
+      <g id="note"><rect x="685" y="825" width="900" height="90" rx="20" fill="#f3ead6"/><text id="note-text" x="1135" y="887" text-anchor="middle" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44"><tspan>बात कर सके</tspan><tspan mask="url(#known-mask)"> / Postman जाने</tspan><tspan mask="url(#exemption-mask)"> → </tspan><tspan mask="url(#exemption-mask)" font-size="52" font-weight="700">छूट</tspan></text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'underline', '#method-text', {words: 'पूरा तरीका', color: '#9e1b1b', dur: 0}],
+      [2.40, 'pop', '#mark-pill'],
+      [4.08, 'pop', '#attest-pill'],
+      [6.90, 'fade', '#note', {dur: 0.4}],
+      [8.80, 'fade', '#known-reveal', {dur: 0.2}],
+      [10.06, 'fade', '#exemption-reveal', {dur: 0.2}],
+      [10.68, 'strike', '#note-text', {words: 'छूट', color: '#4b4f58', width: 5, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
