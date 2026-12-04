@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="emo">
+  <g id="emo-badge"><rect x="140" y="260" width="420" height="320" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <use href="piece:rupee-note" transform="translate(220 213) scale(.65)"/>
+  <text x="350" y="470" text-anchor="middle" fill="#9e1b1b" font-size="72" font-weight="830" style="font-family:Inter,sans-serif">eMO</text><text x="350" y="530" text-anchor="middle" fill="#6f6a63" font-size="36" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">ई-मनी ऑर्डर</text></g>
+  <g id="claimant-card"><rect x="660" y="280" width="480" height="300" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="900" y="369" text-anchor="middle" fill="#6f6a63" font-size="44" font-weight="690" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">अनजान</text><text x="900" y="446" text-anchor="middle" fill="#2b2622" font-size="56" font-weight="820" style="font-family:Inter,sans-serif">Claimant</text><text x="900" y="508" text-anchor="middle" fill="#6f6a63" font-size="36" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">दावेदार</text></g>
+  <g id="identifier-card"><rect x="1300" y="280" width="480" height="300" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1540" y="452" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="800" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहचानने वाला</text></g>
+  <path id="identifier-arrow" d="M1284 429H1156" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="identifier-arrowhead" d="M1180 408l-24 21 24 21" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="identifier-question" x="1220" y="241" text-anchor="middle" fill="#9e1b1b" font-size="44" font-weight="790" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">जानता है?</text>
+  <g id="identity-pill"><rect x="140" y="700" width="1640" height="120" rx="60" fill="#fde9a6"/>
+  <text id="identity-text" x="960" y="780" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="770" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">पहचान संतोषजनक होनी चाहिए</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [1.46,'pop','#claimant-card',{from:0.94,spring:'soft'}],
+    [3.20,'reveal','#identity-pill',{from:'left',dur:0.36}],
+    [3.20,'highlight','#identity-text',{words:'संतोषजनक',color:'#f2b705',opacity:0.42,dur:0.46}],
+    [5.26,'pop','#identifier-card',{from:0.94,spring:'soft'}],
+    [7.38,'draw','#identifier-arrow',{dur:0.46}],
+    [7.84,'fade','#identifier-arrowhead',{dur:0.12}],
+    [8.02,'fade','#identifier-question',{dur:0.26}]
+  ]
+}
+</script>
+</section>
