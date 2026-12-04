@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s159" data-in="cut" data-section="PART 10 · UNPAID AND ACCOUNTS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="lost">
+      <text id="lost-head" x="960" y="290" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#8a5d00">eMO खो जाए, तो?</text>
+      <g id="postman"><use href="piece:person-icon" transform="translate(260 480)"/><text x="340" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postman</text></g>
+      <path id="arrow" d="M480 610 H1150 M1150 610 l-32 -23 M1150 610 l-32 23" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="now" x="830" y="557" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2e7d4f">तुरंत</text>
+      <g id="po"><use href="piece:icon-village-post-office" transform="translate(1180 450) scale(0.65)"/><text x="1310" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Post office</text></g>
+      <g id="postmaster"><use href="piece:person-icon" transform="translate(1600 470)"/><text x="1680" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text><rect x="1610" y="815" width="140" height="54" rx="27" fill="#2e7d4f"/><text x="1680" y="854" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="white">बताता</text></g>
+      <g id="wait-card"><rect x="300" y="840" width="1300" height="120" rx="16" fill="#e5e4e2" stroke="#4b4f58" stroke-width="3"/><text x="950" y="918" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">Beat खत्म होने तक रुकना</text></g>
+    </g>
+    <g id="diff">
+      <text id="diff-head" x="960" y="260" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">एक फर्क</text>
+      <g id="halves">
+        <rect x="100" y="330" width="820" height="530" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M101 860 L510 650 L919 860" fill="none" stroke="#dfcda9" stroke-width="3"/>
+        <rect x="1000" y="330" width="820" height="530" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M1001 860 L1410 650 L1819 860" fill="none" stroke="#dfcda9" stroke-width="3"/>
+      </g>
+      <text id="left-head" x="510" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Unpaid eMO</text>
+      <text id="left-line" x="510" y="525" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">Postman → office लौटाता</text>
+      <g id="left-po"><use href="piece:icon-village-post-office" transform="translate(350 540) scale(0.8)"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#lost'], [7.36, '#diff']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.57, 'pop', '#postmaster'],
+      [3.64, 'pop', '#wait-card'],
+      [6.27, 'strike', '#wait-card', {color: '#4b4f58'}],
+      [7.70, 'words', '#diff-head'], [7.70, 'fade', '#halves'],
+      [9.34, 'type', '#left-head'],
+      [10.86, 'words', '#left-line'], [10.86, 'pop', '#left-po']
+    ]
+  }
+  </script>
+</section>
