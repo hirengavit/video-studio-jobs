@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s177" data-in="cut" data-section="PART 11 · RETURN AND CURRENCY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="190" width="1680" height="820" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M160 550 H1760 M160 790 H1760" stroke="#f3ead6" stroke-width="3"/>
+  <g id="sender">
+    <use href="piece:person-icon" transform="translate(176 270) scale(0.58)"/>
+    <text x="222" y="485" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Remitter</text>
+  </g>
+  <g id="slip">
+    <rect x="340" y="260" width="480" height="196" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <path d="M370 347 H790 M370 420 H790" stroke="#c9bda9" stroke-width="2"/>
+  </g>
+  <text id="name" x="375" y="327" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">नाम: ……</text>
+  <text id="address" x="375" y="400" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">पता: ……</text>
+  <text id="wrong" x="470" y="518" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">गलत</text>
+  <text id="incomplete" x="570" y="518" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">/ अधूरा</text>
+  <path id="arrow" d="M855 366 H1027 M1005 345 L1027 366 L1005 387" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="recipient" fill="#bfc1c4" stroke="#4b4f58" stroke-width="3">
+    <circle cx="1120" cy="305" r="35"/>
+    <path d="M1067 415 V380 C1067 352 1090 340 1120 340 C1150 340 1173 352 1173 380 V415 Z"/>
+  </g>
+  <text id="wrong-payment" x="1120" y="484" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">गलत payment</text>
+  <g id="verdict">
+    <rect x="1300" y="300" width="450" height="150" rx="26" fill="#9e1b1b"/>
+    <text x="1525" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Post office</text>
+    <text x="1525" y="416" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">ज़िम्मेदार नहीं</text>
+  </g>
+
+  <rect id="recede" x="120" y="210" width="1680" height="325" fill="#ffffff" opacity="0.58"/>
+  <g id="right-person" transform="translate(0 -18)">
+    <circle cx="220" cy="618" r="30" fill="#2e7d4f"/>
+    <path d="M175 728 V694 Q175 648 220 648 Q265 648 265 694 V728 Z" fill="#2e7d4f"/>
+  </g>
+  <text id="right-label" x="220" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2e7d4f">सही व्यक्ति</text>
+  <text id="payment" x="545" y="689" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2e7d4f">payment ✓</text>
+  <text id="claim" x="900" y="689" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">और claim</text>
+  <g id="check-band">
+    <rect x="1150" y="590" width="590" height="165" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text id="identity" x="1445" y="653" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पहचान की पूरी जाँच</text>
+    <text id="still" x="1445" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">फिर भी ज़रूरी</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'fade', '#recede', {dur: 0.5}],
+    [0, 'pop', '#right-person'],
+    [0.68, 'fade', '#right-label', {dur: 0.3}],
+    [1.32, 'pop', '#payment'],
+    [2.61, 'fade', '#claim', {dur: 0.35}],
+    [3.76, 'strike', '#claim', {color: '#4b4f58', dim: 0.7}],
+    [5.42, 'reveal', '#check-band', {dur: 0.55}],
+    [6.28, 'highlight', '#identity', {words: 'पूरी जाँच', color: '#f2b705', opacity: 0.35}],
+    [8.42, 'pulse', '#still', {amount: 0.08}]
+  ]
+}
+</script>
+</section>
