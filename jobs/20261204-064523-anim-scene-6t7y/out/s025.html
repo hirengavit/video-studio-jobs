@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s025" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="form-shot">
+      <use id="emo-form" href="piece:emo-form-three-part" transform="translate(360 200)"/>
+      <text x="570" y="280" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Receipt</text>
+      <text x="990" y="280" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="38" font-weight="700">Acknowledgement</text>
+      <text x="1380" y="280" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Coupon</text>
+      <text id="form-amount" x="570" y="458" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">₹10,000</text>
+      <g id="allowed"><rect x="560" y="880" width="800" height="90" rx="45" fill="#2e7d4f"/><text x="960" y="941" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">₹10,000 ✓ भेजा जा सकता है</text></g>
+    </g>
+    <g id="village">
+      <use id="office" href="piece:icon-village-post-office" transform="translate(200 300)"/>
+      <text id="official" x="400" y="760" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">गाँव का delivery official</text>
+      <use id="cash" href="piece:cash-bundle-icon" transform="translate(760 420) scale(1.6)"/>
+      <g id="right-text" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">
+        <text x="1240" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif">उतना cash ले जाने</text>
+        <text x="1240" y="610" font-family="'Noto Sans Devanagari', Inter, sans-serif">का हक</text>
+      </g>
+      <path id="cross" d="M800 450 L1130 680 M1130 450 L800 680" fill="none" stroke="#4b4f58" stroke-width="16" stroke-linecap="round"/>
+      <g id="limits"><rect x="300" y="830" width="600" height="80" rx="40" fill="#2e7d4f"/><text x="600" y="885" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">authorised limits</text></g>
+      <g id="payment"><rect x="1000" y="830" width="620" height="80" rx="40" fill="#2e7d4f"/><text x="1310" y="885" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">तय payment व्यवस्था</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#form-shot'], [1.22, '#village']],
+    on: [
+      [1.76, 'words', '#official'],
+      [4.06, 'pop', '#cash'],
+      [5.82, 'fade', '#right-text', {dur: 0.2}],
+      [6.02, 'draw', '#cross', {dur: 0.45}],
+      [7.44, 'pop', '#limits'],
+      [9.28, 'pop', '#payment']
+    ]
+  }
+  </script>
+</section>
