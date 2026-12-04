@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s103" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="count">
+  <rect x="100" y="190" width="1720" height="280" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="rule-line-one" x="960" y="313" text-anchor="middle" style="font-family:Georgia,serif;font-size:56px" font-size="56" fill="#2b2622">7 days after all enquiries to find the addressee</text>
+  <text x="960" y="389" text-anchor="middle" style="font-family:Georgia,serif;font-size:56px" font-size="56" fill="#2b2622">have proved unsuccessful</text>
+  <text x="960" y="513" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:30px" font-size="30" font-weight="600" fill="#6f6a63">Post Office Regulations 2024 · Reg. 64(1)</text>
+  <text id="gist" x="960" y="585" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;font-size:40px" font-size="40" font-weight="700" fill="#2b2622">सार (gist): पूछताछ असफल होने के बाद 7 दिन deposit</text>
+  <path d="M360 760H1560" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="360" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <circle cx="960" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <circle cx="1560" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <g id="p1">
+   <circle cx="360" cy="760" r="19" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+   <text id="booking-date" x="360" y="850" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Booking की तारीख</text>
+  </g>
+  <path d="M157 835H563" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  <path id="booking-cross" d="M562 823l26 26m0-26-26 26" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  <g id="p2">
+   <circle cx="960" cy="760" r="19" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+   <text id="first-visit" x="960" y="850" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">पहली असफल visit</text>
+  </g>
+  <path id="visit-cross" d="M1173 823l26 26m0-26-26 26" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+  <g id="p3">
+   <circle cx="1560" cy="760" r="19" fill="#ddf0e2" stroke="#206546" stroke-width="4"/>
+   <text x="1560" y="850" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">पूछताछ असफल होने के बाद</text>
+  </g>
+  <g id="start-marker">
+   <rect x="1380" y="641" width="360" height="73" rx="28" fill="#ddf0e2" stroke="#206546" stroke-width="3"/>
+   <text x="1560" y="689" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#206546">यहीं से 7 दिन</text>
+  </g>
+  <g id="parcel-note">
+   <rect x="100" y="890" width="1720" height="100" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="152" y="956" style="font-family:Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">Parcel · VP article</text>
+   <text id="own-rule" x="725" y="954" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;font-size:44px" font-size="44" font-weight="750" fill="#6f6a63">अपना नियम</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ shots: [[0,'#count']],
+ on: [
+  [.10,'pop','#p2',{from:.94,spring:'soft'}],
+  [2.10,'strike','#first-visit',{color:'#4b4f58',width:5,dur:.28,dim:1}],
+  [2.10,'draw','#visit-cross',{dur:.24}],
+  [2.54,'pop','#p3',{from:.94,spring:'soft'}],
+  [2.54,'highlight','#rule-line-one',{words:'after all enquiries',color:'#f2b705',opacity:.35,dur:.32}],
+  [4.30,'pop','#start-marker',{from:.94,spring:'soft'}],
+  [5.36,'color','#booking-date',{to:'#6f6a63',dur:.25}],
+  [5.36,'color','#first-visit',{to:'#6f6a63',dur:.25}],
+  [5.36,'slide','#parcel-note',{from:'down',dist:45,spring:'soft'}],
+  [9.98,'fade','#own-rule',{dur:.25}]
+ ]
+}
+</script>
+</section>
