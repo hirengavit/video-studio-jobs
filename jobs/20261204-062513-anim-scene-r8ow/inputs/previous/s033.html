@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s033" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="claimant">
+    <text id="claimant-title" x="960" y="240" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">अनजान claimant</text>
+    <g id="term-card">
+      <rect x="120" y="290" width="880" height="190" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="term" x="160" y="345" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="700">Claimant</text>
+      <text id="translation" x="160" y="395" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">दावेदार</text>
+      <text id="gist" x="160" y="455" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">जो पैसे का दावा कर रहा है</text>
+    </g>
+    <g id="condition-a">
+      <rect x="1060" y="290" width="740" height="80" rx="16" fill="#f3ead6"/>
+      <text x="1100" y="345" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">स्थायी निवासी नहीं</text>
+    </g>
+    <text id="or" x="1060" y="420" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">या</text>
+    <g id="condition-b">
+      <rect x="1060" y="440" width="740" height="80" rx="16" fill="#f3ead6"/>
+      <text x="1100" y="495" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">Postman नहीं जानता</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'pop', '#term', {spring: 'soft'}],
+    [0.74, 'fade', '#translation', {dur: 0.3}],
+    [1.64, 'type', '#gist'],
+    [5.32, 'slide', '#condition-a', {from: 'right', dist: 120, spring: 'soft'}],
+    [7.00, 'fade', '#or', {dur: 0.3}],
+    [8.88, 'slide', '#condition-b', {from: 'right', dist: 120, spring: 'soft'}]
+  ]
+}
+</script>
+</section>
