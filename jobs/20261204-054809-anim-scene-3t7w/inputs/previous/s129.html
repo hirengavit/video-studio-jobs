@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s129" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 9 · PAY ORDER, VP, COD" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect id="panel" x="100" y="190" width="1720" height="810" rx="24" fill="#f3ead6"/>
+    <text id="title" x="960" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Pay order</text>
+    <text id="title-hi" x="960" y="335" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">कई eMOs का एक साथ payment</text>
+    <g id="payee">
+      <use href="piece:person-icon" transform="translate(180 430) scale(0.8)"/>
+      <text x="244" y="711" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Payee</text>
+      <text x="244" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">आदाता</text>
+    </g>
+    <g id="form1"><use href="piece:emo-form-three-part" transform="translate(395 420) scale(0.4)"/></g>
+    <g id="form2"><use href="piece:emo-form-three-part" transform="translate(445 540) scale(0.4)"/></g>
+    <g id="form3"><use href="piece:emo-form-three-part" transform="translate(495 660) scale(0.4)"/></g>
+    <path id="arrow" d="M 1010 650 H 1160 M 1135 625 L 1160 650 L 1135 675" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="list">
+      <use href="piece:registered-list-sheet" transform="translate(1240 380) scale(1.4)"/>
+      <text id="band-mo" x="1274" y="451" font-family="Georgia, serif" font-size="56" fill="#ffffff">M.O.</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.26, {zoom: 1.03}]],
+    on: [
+      [0, 'fade', '#panel', {dur: 0.3}],
+      [0, 'pop', '#payee'],
+      [1.78, 'pop', '#form1'],
+      [1.90, 'pop', '#form2'],
+      [2.02, 'pop', '#form3'],
+      [2.88, 'type', '#title'],
+      [3.60, 'fade', '#title-hi', {dur: 0.4}],
+      [5.34, 'draw', '#arrow', {dur: 0.6}],
+      [5.34, 'slide', '#list', {from: 'right', dist: 200}],
+      [7.26, 'type', '#band-mo']
+    ]
+  }
+  </script>
+</section>
