@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s142" data-in="cut" data-section="PART 9 · PAY ORDER, VP, COD" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+    <g id="banner">
+      <rect x="80" y="190" width="1760" height="100" rx="16" fill="#9e1b1b"/>
+      <text x="960" y="256" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#f2b705">Exam trap · परीक्षा का जाल</text>
+    </g>
+    <g id="card-left">
+      <rect x="100" y="340" width="820" height="620" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:person-icon" transform="translate(260 430) scale(1.05)"/>
+      <use href="piece:vp-parcel-icon" transform="translate(505 450) scale(1.05)"/>
+      <text id="left-title" x="510" y="797" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सामान लेने वाला</text>
+      <text id="left-sub" x="510" y="865" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">पैसा दिया</text>
+      <g id="pill-1">
+        <rect x="665" y="370" width="210" height="72" rx="36" fill="#f3ead6"/>
+        <text x="770" y="421" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">व्यक्ति 1</text>
+      </g>
+    </g>
+    <g id="card-right">
+      <rect x="1000" y="340" width="820" height="620" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:person-icon" transform="translate(1160 430) scale(1.05)"/>
+      <use href="piece:cash-bundle-icon" transform="translate(1410 490) scale(1.05)"/>
+      <text id="right-title" x="1410" y="797" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Payee = sender</text>
+      <text id="right-sub" x="1410" y="865" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">पैसा पाता</text>
+      <g id="pill-2">
+        <rect x="1565" y="370" width="210" height="72" rx="36" fill="#f3ead6"/>
+        <text x="1670" y="421" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">व्यक्ति 2</text>
+      </g>
+    </g>
+    </g>
+    <g id="slips">
+      <g id="slip-left">
+        <use href="piece:intimation-slip" transform="translate(160 380) scale(2)"/>
+        <text id="strip-int" x="460" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Intimation</text>
+        <text id="cap-int" x="460" y="820" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">payment पर मिलता</text>
+      </g>
+      <g id="slip-right">
+        <use href="piece:intimation-slip" transform="translate(1160 380) scale(2)"/>
+        <text id="strip-notice" x="1460" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Notice</text>
+        <text id="cap-notice" x="1460" y="820" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">article इंतज़ार में</text>
+      </g>
+      <text id="neq" x="960" y="620" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="700" fill="#4b4f58">≠</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap'], [1.16, '#slips']],
+    camera: [[0, {zoom: 1}], [8.88, {zoom: 1}], [10.5, {zoom: 1.03}]],
+    on: [
+      [0, 'stamp', '#pill-2'],
+      [1.16, 'fade', '#slip-left'],
+      [3.38, 'type', '#strip-int', {cps: 30}],
+      [3.38, 'words', '#cap-int'],
+      [5.10, 'pop', '#slip-right'],
+      [5.10, 'type', '#strip-notice', {cps: 30}],
+      [5.82, 'pop', '#neq'],
+      [8.88, 'words', '#cap-notice']
+    ]
+  }
+  </script>
+</section>
