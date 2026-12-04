@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s102" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="deposit">
+  <text id="deposit-title" x="100" y="280" style="font-family:Inter,sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">Deposit</text>
+  <text id="deposit-subtitle" x="100" y="350" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">post office में रखने की अवधि</text>
+  <g id="deposit-office" transform="translate(160 450) scale(1.4)">
+   <use href="piece:post-office-building"/>
+   <text x="180" y="88" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="23" font-weight="800" fill="#2b2622">Post Office</text>
+  </g>
+  <g id="enquiry-chip">
+   <rect x="900" y="470" width="800" height="110" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1300" y="540" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;font-size:48px" font-size="48" font-weight="750" fill="#2b2622"><tspan>सारी पूछताछ</tspan><tspan id="enquiry-failed"> असफल</tspan></text>
+  </g>
+  <g id="seven-calendar">
+   <use href="piece:calendar-days-icon" transform="translate(1370 579)"/>
+   <text id="days-number" x="1570" y="816" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="120" font-weight="800" fill="#2b2622">7</text>
+   <text x="1570" y="884" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">दिन</text>
+  </g>
+ </g>
+ <g id="count">
+  <rect x="100" y="190" width="1720" height="280" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="rule-line-one" x="960" y="313" text-anchor="middle" style="font-family:Georgia,serif;font-size:56px" font-size="56" fill="#2b2622">7 days after all enquiries to find the addressee</text>
+  <text x="960" y="388.6" text-anchor="middle" style="font-family:Georgia,serif;font-size:56px" font-size="56" fill="#2b2622">have proved unsuccessful</text>
+  <text x="960" y="513" text-anchor="middle" style="font-family:Inter,sans-serif;font-size:30px" font-size="30" font-weight="600" fill="#6f6a63">Post Office Regulations 2024 · Reg. 64(1)</text>
+  <text id="gist" x="960" y="585" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif;font-size:40px" font-size="40" font-weight="700" fill="#2b2622">सार (gist): पूछताछ असफल होने के बाद 7 दिन deposit</text>
+  <path d="M360 760H1560" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="360" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <circle cx="960" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <circle cx="1560" cy="760" r="16" fill="#fbf7ee" stroke="#d4c39d" stroke-width="4"/>
+  <g id="p1">
+   <circle cx="360" cy="760" r="19" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+   <text id="booking-date" x="360" y="850" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Booking की तारीख</text>
+  </g>
+  <path id="booking-cross" d="M562 823l26 26m0-26-26 26" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ shots: [[0,'#deposit'],[7.26,'#count']],
+ on: [
+  [4.94,'pop','#seven-calendar',{from:.94,spring:'soft'}],
+  [4.94,'count','#days-number',{from:0,to:7,dur:.36}],
+  [7.50,'fade','#gist',{dur:.24}],
+  [8.42,'pop','#p1',{from:.94,spring:'soft'}],
+  [10.10,'strike','#booking-date',{color:'#4b4f58',width:5,dur:.28,dim:.78}],
+  [10.10,'draw','#booking-cross',{dur:.24}]
+ ]
+}
+</script>
+</section>
