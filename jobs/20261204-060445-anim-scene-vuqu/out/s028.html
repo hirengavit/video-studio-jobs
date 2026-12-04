@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s028" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="signs">
+    <rect x="120" y="190" width="1680" height="770" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="180" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Escort के तीन sign</text>
+    <g id="row1"><circle cx="230" cy="410" r="48" fill="#6f6a63"/><text x="230" y="427" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">1</text><text x="320" y="392" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">Register of eMOs received</text><text x="320" y="457" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">Postmaster के order के नीचे</text></g>
+    <g id="row2"><circle cx="230" cy="610" r="48" fill="#6f6a63"/><text x="230" y="627" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">2</text><text x="320" y="592" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">वही register · Treasurer के सामने</text><text x="320" y="657" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">Postman की acquittance के नीचे</text></g>
+    <g id="row3"><rect x="300" y="735" width="810" height="150" rx="12" fill="#fde9a6"/><circle id="stamp3" cx="230" cy="810" r="48" fill="#9e1b1b"/><text x="230" y="827" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">3</text><text x="320" y="792" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">MS-27 remarks column</text><text id="paid-phrase" x="320" y="857" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">हर paid eMO के आगे</text></g>
+  </g>
+  <g id="bar-shot">
+    <text id="unpaid-label" x="200" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Unpaid रकम</text>
+    <text id="includes" x="520" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">(VP + customs वसूली समेत)</text>
+    <rect id="bar" x="200" y="480" width="1500" height="120" fill="#9e1b1b"/>
+  </g>
+</svg>
+<script type="text/scene">
+({shots: [[0, '#signs'], [7.66, '#bar-shot']], on: [
+  [2.84, 'underline', '#paid-phrase', {color:'#9e1b1b', dur:0.5}],
+  [5.28, 'pulse', '#stamp3', {amount:0.14}],
+  [7.66, 'fade', '#unpaid-label', {dur:0.25}],
+  [9.00, 'fade', '#includes', {dur:0.3}]
+], update(t, section, $) {
+  const bar = $('#bar')[0];
+  if (bar) bar.setAttribute('width', 1500 * (1 - 0.15 * Math.max(0, Math.min(1, (t - 10.36) / 0.6))));
+}})
+</script>
+</section>
