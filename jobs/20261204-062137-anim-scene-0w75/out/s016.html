@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="special">
+      <text id="special-title" x="160" y="250" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">पहचान का खास तरीका</text>
+      <circle cx="280" cy="500" r="110" fill="none" stroke="#6f6a63" stroke-width="3" stroke-dasharray="12 12"/>
+      <circle cx="660" cy="500" r="110" fill="none" stroke="#6f6a63" stroke-width="3" stroke-dasharray="12 12"/>
+      <circle cx="1060" cy="500" r="110" fill="none" stroke="#6f6a63" stroke-width="3" stroke-dasharray="12 12"/>
+      <use id="child" href="piece:person-icon" transform="translate(216 432) scale(0.8)"/>
+      <use id="adult-one" href="piece:person-icon" transform="translate(580 380) scale(1)"/>
+      <use id="adult-two" href="piece:person-icon" transform="translate(980 380) scale(1)"/>
+      <g id="minor-label"><text x="280" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Minor</text><text x="280" y="775" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">नाबालिग</text></g>
+      <text id="illiterate" x="660" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">अनपढ़</text>
+      <text id="condition" x="1060" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">शरीर या मन की हालत</text>
+      <text id="acquittance" x="1060" y="780" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">→ acquittance न दे सके</text>
+    </g>
+    <path id="arrow" d="M1310 500 H1370 M1352 482 L1370 500 L1352 518" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="document">
+      <rect x="1380" y="270" width="420" height="460" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1392 272 H1788 Q1798 272 1798 282 V304 H1382 V282 Q1382 272 1392 272 Z" fill="#9e1b1b"/>
+      <text id="director" x="1590" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Director General</text>
+      <text id="ke" x="1590" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">के</text>
+      <text id="administrative" x="1590" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">administrative</text>
+      <text id="instructions" x="1590" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">instructions</text>
+    </g>
+    <text id="later" x="180" y="935" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">आगे, एक-एक करके:</text>
+    <g id="part5"><rect x="700" y="880" width="240" height="80" rx="12" fill="#7d1414"/><text x="820" y="936" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Part 5</text></g>
+    <g id="part6"><rect x="980" y="880" width="240" height="80" rx="12" fill="#7d1414"/><text x="1100" y="936" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Part 6</text></g>
+    <g id="part8"><rect x="1260" y="880" width="240" height="80" rx="12" fill="#7d1414"/><text x="1380" y="936" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Part 8</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.30, 'draw', '#arrow', {dur: 0.5}],
+      [1.30, 'slide', '#document', {from: 'right', dist: 120}],
+      [1.30, 'type', '#director', {cps: 24}],
+      [2.46, 'fade', '#ke', {dur: 0.35}],
+      [3.02, 'words', '#administrative'],
+      [3.68, 'words', '#instructions'],
+      [5.20, 'color', '#child', {to: '#6f6a63'}],
+      [5.20, 'color', '#adult-one', {to: '#6f6a63'}],
+      [5.20, 'color', '#adult-two', {to: '#6f6a63'}],
+      [8.38, 'fade', '#later', {dur: 0.4}],
+      [9.54, 'pop', '#part5'], [9.84, 'pop', '#part6'], [10.14, 'pop', '#part8']
+    ]
+  }
+  </script>
+</section>
