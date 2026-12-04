@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s081" data-in="cut" data-section="PART 5 · ILLITERATE, BLIND, VILLAGE" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+      <rect id="rule-card" x="160" y="220" width="1600" height="780" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="rule-title" x="220" y="300" fill="#9e1b1b" font-family="Inter, sans-serif" font-weight="700" font-size="64">Rule 100(5)</text>
+      <text id="source" x="220" y="350" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">Postal Manual Vol. VI Part III, revised 18 May 2021, Rule 100(5)</text>
+      <text id="line1" x="220" y="460" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="56">Post town से बाहर</text>
+      <text id="line2" x="220" y="550" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">हर eMO payment पर attestation ज़रूरी</text>
+      <use id="village" href="piece:icon-village-post-office" transform="translate(1500 240) scale(0.45)"/>
+      <g id="person1"><use href="piece:person-icon" transform="translate(304 575) scale(0.7)"/><text x="360" y="800" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">मुखिया</text></g>
+      <g id="person2"><use href="piece:person-icon" transform="translate(804 575) scale(0.7)"/><text x="860" y="800" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="48">Village accountant</text></g>
+      <g id="person3"><use href="piece:person-icon" transform="translate(1304 575) scale(0.7)"/><text x="1360" y="800" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">सम्मानित निवासी</text></g>
+      <text id="signature" x="960" y="870" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">→ eMO पर signature</text>
+      <text id="literate" x="960" y="940" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">payee पढ़ा-लिखा हो तब भी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'highlight', '#line2', {words: 'attestation ज़रूरी', color: '#fde9a6', dur: 0}],
+      [0.66, 'pop', '#person1'],
+      [1.78, 'pop', '#person2'],
+      [5.68, 'pop', '#person3'],
+      [7.16, 'type', '#signature', {cps: 22}],
+      [9.18, 'words', '#literate'],
+      [10.76, 'highlight', '#literate', {words: 'तब भी', color: '#fde9a6'}]
+    ]
+  }
+  </script>
+</section>
