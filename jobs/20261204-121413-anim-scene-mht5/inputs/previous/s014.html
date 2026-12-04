@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s014" data-in="cut" data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="160" y="180" width="1600" height="820" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="220" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">रकम की सीमाएँ</text>
+    <text x="220" y="315" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Post Office Regulations 2024, Reg. 145(2)</text>
+    <rect x="1040" y="360" width="640" height="280" rx="8" fill="#9e1b1b"/>
+    <g id="stamp">
+      <path d="M240 360 H880 V640 H240 Z" fill="#9e1b1b"/>
+      <rect x="252" y="372" width="616" height="256" fill="none" stroke="#ffffff" stroke-width="12" stroke-dasharray="2 20" stroke-linecap="round"/>
+      <rect x="276" y="396" width="568" height="208" fill="none" stroke="#b8403a" stroke-width="3"/>
+    </g>
+    <text id="amount" x="560" y="538" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">₹10,000</text>
+    <text id="order" x="560" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">एक money order</text>
+    <text id="rupees" x="560" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">पूरे रुपये</text>
+    <text id="retail" x="1360" y="710" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Retail</text>
+    <text id="person" x="1343" y="765" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">एक व्यक्ति</text>
+    <text id="month" x="1354" y="765" text-anchor="start" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">· एक महीना</text>
+    <text id="monthly-amount" x="1360" y="538" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">₹25,000</text>
+    <path id="bracket" d="M240 800 V815 H1680 V800" fill="none" stroke="#8a5d00" stroke-width="4"/>
+    <text id="sending" x="960" y="870" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#8a5d00">पैसा भेजने की सीमाएँ</text>
+    <g id="identity">
+      <rect x="240" y="900" width="660" height="80" rx="10" fill="#f3ead6"/>
+      <text x="570" y="953" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">पहचान ज़रूरी, हटती नहीं</text>
+    </g>
+    <text id="cash-limit" x="1360" y="953" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" fill="#4b4f58">≠ cash limit</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.10, 'stamp', '#monthly-amount'],
+      [2.72, 'draw', '#bracket', {dur: 0.6}],
+      [2.72, 'fade', '#sending'],
+      [5.47, 'slide', '#identity', {from: 'left', dist: 120}],
+      [9.83, 'fade', '#cash-limit'],
+      [11.50, 'strike', '#cash-limit', {color: '#4b4f58'}]
+    ]
+  }
+  </script>
+</section>
