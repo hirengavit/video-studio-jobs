@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s017" data-in="cut" data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="banner">
+    <rect x="120" y="180" width="1680" height="150" rx="24" fill="#9e1b1b"/>
+    <text x="165" y="224" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+    <text id="trap-line" x="165" y="291" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">₹10,000 ≠ Postman का cash</text>
+    <text id="confusion" x="1745" y="291" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#fde9a6">Exam में यहीं confusion</text>
+  </g>
+  <g id="left-card">
+    <rect x="120" y="370" width="820" height="420" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="170" y="438" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">ONE MONEY ORDER · एक MO</text>
+    <g id="amount">
+      <rect x="170" y="486" width="430" height="120" rx="16" fill="#9e1b1b"/>
+      <text x="385" y="568" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">₹10,000</text>
+    </g>
+    <text id="left-meaning" x="170" y="694" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">एक money order की सीमा</text>
+  </g>
+  <g id="right-card">
+    <rect x="980" y="370" width="820" height="420" rx="26" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+    <text id="right-question" x="1030" y="450" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Postman कितना cash ले जाए</text>
+    <g id="rule">
+      <rect x="1030" y="500" width="300" height="120" rx="16" fill="#9e1b1b"/>
+      <text x="1180" y="581" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#ffffff">92(3)</text>
+    </g>
+    <text id="different" x="1030" y="694" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#8a5d00">बिलकुल अलग नियम</text>
+  </g>
+  <g id="remember">
+    <rect x="120" y="830" width="1680" height="160" rx="24" fill="#f3ead6"/>
+    <text x="960" y="897" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">MO limit ≠ cash limit (Rule 92(3))</text>
+    <text x="960" y="958" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#8a5d00">दोनों अलग नियम</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.91, 'fade', '#trap-line', {dur: 0.35}],
+    [0.91, 'fade', '#confusion', {dur: 0.35}],
+    [2.82, 'slide', '#left-card', {from: 'left', dist: 80, spring: 'soft'}],
+    [2.82, 'stamp', '#amount', {spring: 'soft'}],
+    [4.47, 'fade', '#left-meaning', {dur: 0.35}],
+    [5.70, 'slide', '#right-card', {from: 'right', dist: 80, spring: 'soft'}],
+    [5.70, 'fade', '#right-question', {dur: 0.35}],
+    [7.48, 'stamp', '#rule', {spring: 'soft'}],
+    [8.62, 'fade', '#different', {dur: 0.35}],
+    [9.22, 'underline', '#different', {words: 'अलग', color: '#f2b705', width: 6, dur: 0.35}],
+    [9.59, 'reveal', '#remember', {from: 'left', dur: 0.4}]
+  ]
+}
+</script>
+</section>
