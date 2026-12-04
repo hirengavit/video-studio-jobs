@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s009" data-in="cut" data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1680" height="690" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M146 190 H1774 Q1800 190 1800 216 V220 H120 V216 Q120 190 146 190Z" fill="#9e1b1b"/>
+    <text x="180" y="270" font-family="Inter, sans-serif" font-weight="700" font-size="36" fill="#9e1b1b">POST OFFICE REGULATIONS 2024 · REG. 150(1)</text>
+    <rect x="445" y="318" width="530" height="64" fill="#f2b705" opacity="0.5"/>
+    <rect x="180" y="408" width="290" height="64" fill="#f2b705" opacity="0.5"/>
+    <rect x="180" y="498" width="570" height="64" fill="#f2b705" opacity="0.5"/>
+    <text id="q1" x="180" y="370" font-family="Georgia, serif" font-size="60" fill="#2b2622">ordinarily at the payee's address,</text>
+    <text id="q2" x="180" y="460" font-family="Georgia, serif" font-size="60" fill="#2b2622">to the payee or a person</text>
+    <text id="q3" x="180" y="550" font-family="Georgia, serif" font-size="60" fill="#2b2622">authorised by the payee</text>
+    <use id="house" href="piece:payee-house-icon" transform="translate(1520 260) scale(0.6)"/>
+    <g id="gist">
+      <rect x="160" y="640" width="1300" height="210" rx="20" fill="#f3ead6"/>
+      <text x="200" y="710" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="36" fill="#6f6a63">HINDI GIST · सार (आधिकारिक पाठ नहीं)</text>
+      <text x="200" y="800" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="44" fill="#2b2622">पैसा payee को, या जिसे payee ने authority दी</text>
+    </g>
+    <g id="postmark">
+      <circle cx="1640" cy="650" r="90" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1640" cy="650" r="79" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1640" y="666" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="36" fill="#9e1b1b">Reg. 150</text>
+    </g>
+    <g id="chip">
+      <rect x="120" y="905" width="680" height="80" rx="16" fill="#fde9a6"/>
+      <text x="150" y="961" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="44" fill="#805600">पते पर payment = सामान्य व्यवस्था</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.80, 'stamp', '#postmark'],
+      [2.80, 'highlight', '#q1', {words: 'ordinarily', color: '#f2b705', opacity: 0.5}],
+      [4.44, 'underline', '#q1', {words: 'ordinarily', color: '#9e1b1b'}],
+      [5.60, 'pulse', '#house'],
+      [6.96, 'slide', '#chip', {from: 'down', dist: 80, spring: 'soft'}],
+    ],
+  }
+  </script>
+</section>
