@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s144" data-in="cut" data-section="PART 6 · DUES AND REFUSAL" data-series="RULES">
+<!-- Exact video preview retry; visual layout unchanged. -->
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="note">
+    <use id="large-note" href="piece:rupee-note" transform="translate(160 480) scale(1.6)"/>
+    <use id="question-bubble" href="piece:speech-bubble" transform="translate(900 260) scale(1.6)"/>
+    <text id="quote-top" x="1316" y="405" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="710" fill="#2b2622">बड़ा note है,</text>
+    <text id="quote-bottom" x="1316" y="484" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="710" fill="#2b2622">छुट्टे लाइए।</text>
+    <text id="change-question" x="1000" y="820" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="800" fill="#4b4f58" opacity=".67">छुट्टे?</text>
+    <path d="M998 798L1121 798" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+    <path id="change-cross" d="M1238 785l35 35m0-35l-35 35" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    <g id="answer"><rect x="1100" y="920" width="628" height="76" rx="38" fill="#2e7d4f"/><text x="1414" y="970" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="750" font-size="48" fill="white">Postman का काम नहीं</text></g>
+  </g>
+  <g id="due">
+    <use href="piece:envelope-icon" transform="translate(200 380) scale(1.5)"/>
+    <g id="unpaid-tag" transform="rotate(-5 369 561)">
+      <rect x="269" y="523" width="200" height="76" rx="10" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="369" y="574" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">Unpaid</text>
+    </g>
+    <g id="due-heading">
+      <text x="900" y="300" font-family="Inter, sans-serif" font-weight="800" font-size="56" fill="#9e1b1b">Unpaid · Underpaid</text>
+      <text x="900" y="360" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="630" fill="#6f6a63">बिना या कम डाक शुल्क</text>
+    </g>
+    <g id="before-card">
+      <rect x="880" y="454" width="900" height="131" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="880" y="475" width="8" height="89" rx="4" fill="#9e1b1b"/>
+      <text id="before-copy" x="920" y="540" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postage: delivery से पहले वसूली</text>
+    </g>
+    <g id="pay-card">
+      <rect x="880" y="654" width="900" height="131" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="880" y="675" width="8" height="89" rx="4" fill="#2e7d4f"/>
+      <text id="pay-copy" x="920" y="740" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">delivery ली → marked due रकम देनी होगी</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#note'],[2.23,'#due']],
+ on:[
+ [.98,'pop','#answer',{from:.91,spring:'soft'}],
+ [2.23,'pop','#due-heading',{from:.96,spring:'soft'}],
+ [4.57,'fade','#before-card',{dur:.16}],
+ [4.57,'words','#before-copy',{gap:.12,dist:0}],
+ [8.91,'fade','#pay-card',{dur:.16}],
+ [8.91,'words','#pay-copy',{gap:.13,dist:0}],
+ [10.63,'highlight','#pay-copy',{words:'marked due रकम',color:'#f2b705',opacity:.48,dur:.42,pad:6}]
+ ]
+}
+</script>
+</section>

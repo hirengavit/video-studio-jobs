@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s143" data-in="cut" data-section="PART 6 · DUES AND REFUSAL" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="beat">
+    <text x="120" y="232" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">सिर्फ पैसे के लिए</text>
+    <use id="route-map" href="piece:beat-route-map" transform="translate(120 290) scale(1.2)"/>
+    <g id="back-arrow" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M242 738 C333 888 727 876 913 801 C1018 759 1066 695 1090 616" stroke-dasharray="16 12"/><path d="M1069 638 L1090 616 L1100 644"/></g>
+    <text id="back-label" x="650" y="931" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#4b4f58">दोबारा आना</text>
+    <g id="back-cross">
+      <circle cx="665" cy="844" r="44" fill="#fbf7ee" stroke="#4b4f58" stroke-width="4"/>
+      <path d="M648 827l34 34m0-34l-34 34" stroke="#4b4f58" stroke-width="6" fill="none" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="note">
+    <use id="large-note" href="piece:rupee-note" transform="translate(160 480) scale(1.6)"/>
+    <use id="question-bubble" href="piece:speech-bubble" transform="translate(900 260) scale(1.6)"/>
+    <text id="quote-top" x="1316" y="405" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="710" fill="#2b2622">बड़ा note है,</text>
+    <text id="quote-bottom" x="1316" y="484" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="710" fill="#2b2622">छुट्टे लाइए।</text>
+    <text id="change-question" x="1000" y="820" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="800" fill="#4b4f58">छुट्टे?</text>
+    <path id="change-cross" d="M1238 785l35 35m0-35l-35 35" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#beat'],[5.70,'#note']],
+ on:[
+ [2.20,'color','#stop-5',{to:'#f2b705',dur:.24}],
+ [3.17,'reveal','#back-arrow',{from:'left',dur:.83}],
+ [3.17,'fade','#back-label',{dur:.24}],
+ [4.12,'pop','#back-cross',{from:.76,spring:'soft'}],
+ [7.20,'pop','#question-bubble',{from:.9,spring:'soft'}],
+ [7.20,'words','#quote-top',{gap:.46,dist:0}],
+ [8.65,'words','#quote-bottom',{gap:.41,dist:0}],
+ [9.98,'pop','#change-question',{from:.88,spring:'soft'}],
+ [10.36,'strike','#change-question',{color:'#4b4f58',dim:.67,dur:.24}],
+ [10.36,'draw','#change-cross',{dur:.25}]
+ ]
+}
+</script>
+</section>
