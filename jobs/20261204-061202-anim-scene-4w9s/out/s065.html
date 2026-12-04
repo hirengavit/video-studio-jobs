@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s065" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="exempt">
+  <text id="exempt-title" x="960" y="230" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">सीमित छूट</text>
+  <use id="office" href="piece:icon-circle-office" transform="translate(200 380) scale(1)"/>
+  <text id="officers" x="400" y="760" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">सरकारी officers</text>
+  <text id="or" x="760" y="420" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">या</text>
+  <text id="district" x="840" y="420" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">District</text>
+  <text id="local" x="840" y="490" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Local</text>
+  <text id="municipal" x="840" y="560" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Municipal Boards</text>
+  <g id="special"><rect x="1300" y="610" width="380" height="90" rx="20" fill="#fde9a6"/><text x="1490" y="670" text-anchor="middle" fill="#8a5d00" font-family="Inter, sans-serif" font-size="48" font-weight="700">special rules</text></g>
+  <g id="ack"><rect x="1300" y="820" width="420" height="110" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1510" y="889" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Acknowledgement</text></g>
+  <text id="own" x="560" y="985" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">अपने पास</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'pop', '#or'],
+  [0.38, 'pop', '#district'],
+  [1.28, 'pop', '#local'],
+  [2.22, 'pop', '#municipal'],
+  [5.88, 'pop', '#special'],
+  [7.72, 'slide', '#ack', {from:'right', dist:180}],
+  [9.32, 'move', '#ack', {by:[-760,0], spring:'soft'}],
+  [9.32, 'fade', '#own', {dur:0.4}]
+ ]
+}
+</script>
+</section>
