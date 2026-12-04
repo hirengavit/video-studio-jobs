@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s064" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="q">
+  <rect x="160" y="195" width="1600" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text id="question" x="960" y="295" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">Remitter को payment का सबूत?</text>
+<g id="pill1">
+  <rect id="pill1-bg" x="160" y="380" width="1600" height="180" rx="32" fill="#2e7d4f"/>
+  <text x="220" y="450" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">Electronic सूचना</text>
+  <text id="sms" x="220" y="520" fill="#fff" font-family="Inter, sans-serif" font-size="44">SMS</text>
+  <text id="digital" x="325" y="520" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">/ digital तरीका</text>
+  <g id="free1"><rect x="1460" y="420" width="220" height="92" rx="18" fill="none" stroke="#fff" stroke-width="3"/><text x="1570" y="482" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">free</text></g>
+</g>
+<g id="pill2">
+  <rect id="pill2-bg" x="160" y="600" width="1600" height="180" rx="32" fill="#2e7d4f"/>
+  <text x="220" y="670" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Certificate of payment</text>
+  <text id="booking" x="220" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">booking से</text>
+  <text id="months" x="450" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">3 महीने</text>
+  <text id="inside" x="610" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">के अंदर</text>
+  <g id="free2"><rect x="1460" y="640" width="220" height="92" rx="18" fill="none" stroke="#fff" stroke-width="3"/><text x="1570" y="702" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">free</text></g>
+</g>
+
+<g id="duty-bar">
+  <rect x="160" y="820" width="1600" height="170" rx="24" fill="#f3ead6"/>
+  <text id="duty" x="215" y="882" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">Postman की duty:</text>
+  <text id="receipt" x="215" y="951" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">Receipt + acknowledgement लेना</text>
+  <text id="not-ended" x="1390" y="932" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">खत्म नहीं</text>
+</g>
+</g>
+<g id="exempt">
+  <text id="exempt-title" x="960" y="230" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">सीमित छूट</text>
+  <use id="office" href="piece:icon-circle-office" transform="translate(200 380) scale(1)"/>
+  <text id="officers" x="400" y="760" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">सरकारी officers</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#q'], [7.48, '#exempt']],
+ on: [
+  [0, 'highlight', '#question', {words:'सबूत', color:'#f2b705'}],
+  [0, 'highlight', '#months', {color:'#f2b705'}],
+  [1.52, 'color', '#pill1-bg', {to:'#6f6a63', dur:0.35}],
+  [1.52, 'color', '#pill2-bg', {to:'#6f6a63', dur:0.35}],
+  [1.52, 'reveal', '#duty-bar', {dur:0.35}],
+  [2.76, 'type', '#receipt', {cps:30}],
+  [5.68, 'pop', '#not-ended'],
+  [5.68, 'highlight', '#not-ended', {color:'#f2b705'}],
+  [7.48, 'fade', '#exempt-title', {dur:0.4}],
+  [10.08, 'pop', '#office'],
+  [10.58, 'fade', '#officers', {dur:0.35}]
+ ]
+}
+</script>
+</section>
