@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s008" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1680" height="690" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M146 190 H1774 Q1800 190 1800 216 V220 H120 V216 Q120 190 146 190Z" fill="#9e1b1b"/>
+    <text x="180" y="270" font-family="Inter, sans-serif" font-weight="700" font-size="36" fill="#9e1b1b">POST OFFICE REGULATIONS 2024 · REG. 150(1)</text>
+    <text id="q1" x="180" y="370" font-family="Georgia, serif" font-size="60" fill="#2b2622">ordinarily at the payee's address,</text>
+    <text id="q2" x="180" y="460" font-family="Georgia, serif" font-size="60" fill="#2b2622">to the payee or a person</text>
+    <text id="q3" x="180" y="550" font-family="Georgia, serif" font-size="60" fill="#2b2622">authorised by the payee</text>
+    <use id="house" href="piece:payee-house-icon" transform="translate(1520 260) scale(0.6)"/>
+    <g id="gist">
+      <rect x="160" y="640" width="1300" height="210" rx="20" fill="#f3ead6"/>
+      <text x="200" y="710" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="36" fill="#6f6a63">HINDI GIST · सार (आधिकारिक पाठ नहीं)</text>
+      <text x="200" y="800" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="44" fill="#2b2622">पैसा payee को, या जिसे payee ने authority दी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.66, 'highlight', '#q1', {words: "at the payee's address", color: '#f2b705', opacity: 0.5}],
+      [3.50, 'pop', '#house', {spring: 'soft'}],
+      [5.68, 'highlight', '#q2', {words: 'to the payee', color: '#f2b705', opacity: 0.5}],
+      [7.38, 'fade', '#gist', {dur: 0.5}],
+      [9.92, 'highlight', '#q3', {words: 'authorised by the payee', color: '#f2b705', opacity: 0.5}],
+    ],
+  }
+  </script>
+</section>
