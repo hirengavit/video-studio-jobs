@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s038" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Identifier के तीन काम</text>
+    <g id="cards">
+      <rect x="120" y="300" width="1680" height="180" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="120" y="510" width="1680" height="180" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="120" y="720" width="1680" height="180" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <circle id="badge1" cx="200" cy="390" r="42" fill="#9e1b1b"/>
+      <circle id="badge2" cx="200" cy="600" r="42" fill="#9e1b1b"/>
+      <circle id="badge3" cx="200" cy="810" r="42" fill="#6f6a63"/>
+      <text x="200" y="407" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">1</text>
+      <text x="200" y="617" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">2</text>
+      <text x="200" y="827" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">3</text>
+      <text id="step1" x="290" y="378" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">eMO पर payee का स्थायी पता लिखना</text>
+      <text id="guarantee" x="290" y="445" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">(वो गारंटी देता है)</text>
+      <text id="step2" x="290" y="618" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">Identifier's Certificate पर sign</text>
+      <text id="step3" x="290" y="828" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">signature के नीचे अपना पता</text>
+    </g>
+    <g id="note">
+      <rect x="120" y="930" width="1680" height="70" rx="12" fill="#fde9a6"/>
+      <text id="note-text" x="150" y="978" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#8a5d00">Identifier मना करे → Postman और ज़्यादा सावधान</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.26, 'color', '#step3', {to: '#2b2622', dur: 0.3}],
+      [0.26, 'color', '#badge3', {to: '#9e1b1b', dur: 0.2}],
+      [0.26, 'pulse', '#badge3', {amount: 0.12}],
+      [1.08, 'color', '#step1', {to: '#6f6a63', dur: 0.3}],
+      [1.08, 'color', '#step2', {to: '#6f6a63', dur: 0.3}],
+      [3.68, 'reveal', '#note', {from: 'left', dur: 0.6}],
+      [5.94, 'underline', '#note-text', {words: 'मना करे', color: '#8a5d00', width: 4}],
+      [8.80, 'highlight', '#note-text', {words: 'ज़्यादा सावधान', color: '#f2b705', opacity: 0.45}]
+    ]
+  }
+  </script>
+</section>
