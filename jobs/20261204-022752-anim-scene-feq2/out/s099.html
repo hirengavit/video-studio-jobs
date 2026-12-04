@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s099" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="record">
+    <use href="piece:delivery-slip" transform="translate(115 280) scale(.85)"/>
+    <text x="153" y="330" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#fff">Delivery slip</text>
+    <rect x="136" y="397" width="721" height="51" rx="5" fill="#fff8e1"/>
+    <rect id="reason-paper" x="136" y="397" width="721" height="51" rx="5" fill="#fde9a6"/>
+    <text id="record-reason" x="152" y="436" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Parcel · असली कारण: मकान बंद</text>
+    <g id="phone">
+      <use href="piece:mobile-phone-icon" transform="translate(1300 260) scale(1.4)"/>
+      <text x="1454" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="830" fill="#9e1b1b">app</text>
+      <text id="phone-reason" x="1454" y="570" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">मकान बंद</text>
+    </g>
+    <text id="app-condition" x="1454" y="890" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">जहाँ सुविधा हो</text>
+  </g>
+  <g id="route">
+    <use href="piece:beat-route-map" transform="translate(260 230)"/>
+    <circle id="active-three" cx="757" cy="531" r="22" fill="#f2b705" stroke="#2b2622" stroke-width="3"/>
+    <circle id="active-four" cx="920" cy="620" r="22" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+    <use id="bag" href="piece:postman-mail-bag-icon" transform="translate(65 514) scale(.7)"/>
+    <g id="secured"><use href="piece:parcel-icon" transform="translate(205 634) rotate(-8) scale(.5) translate(-200 -289)"/></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  shots: [[0, '#record'], [6.26, '#route']],
+  on: [
+    [1.80, 'pop', '#phone', {from: 0.85, spring: 'soft'}],
+    [2.40, 'fade', '#app-condition', {dur: 0.26}],
+    [3.70, 'type', '#record-reason', {cps: 60}],
+    [4.30, 'type', '#phone-reason', {cps: 15}],
+    [4.60, 'reveal', '#reason-paper', {from: 'left', dur: 0.35}],
+    [6.48, 'pulse', '#secured', {amount: 0.12}],
+    [8.42, 'color', '#active-three', {to: '#fbf7ee', dur: 0.28}],
+    [8.42, 'color', '#active-four', {to: '#f2b705', dur: 0.28}]
+  ]
+}
+</script>
+</section>
