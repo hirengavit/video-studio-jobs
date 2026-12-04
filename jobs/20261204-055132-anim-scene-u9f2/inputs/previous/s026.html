@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s026" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="300" y="680" width="220" height="200" rx="4" fill="#9e1b1b" id="emo"/>
+  <rect x="300" y="520" width="220" height="160" fill="#8a5d00" id="vp"/>
+  <rect x="300" y="360" width="220" height="160" rx="4" fill="#4b4f58" id="customs"/>
+  <text id="emo-label" x="560" y="793" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">eMOs</text>
+  <text id="vp-label" x="560" y="615" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">VP</text>
+  <text id="customs-label" x="560" y="430" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">customs duty articles</text>
+  <path id="limit" d="M220 480 H1000" fill="none" stroke="#2b2622" stroke-width="4" stroke-dasharray="14 10"/>
+  <text id="limit-label" x="1020" y="490" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">तय maximum</text>
+  <g id="master"><use href="piece:post-office-icon" transform="translate(1130 630) scale(0.7)"/><text x="1242" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Postmaster</text></g>
+  <g id="postman"><use href="piece:postman-bag-icon" transform="translate(1435 660) scale(0.58)"/><text x="1522" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Postman</text></g>
+  <g id="escort"><use href="piece:escort-shield" transform="translate(1578 605) scale(0.62)"/><text x="1702" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Escort</text></g>
+  <path id="arrow" d="M1354 745 H1420 M1405 730 L1420 745 L1405 760" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+({on: [
+  [0, 'grow', '#emo', {axis:'y', origin:'bottom'}],
+  [0, 'fade', '#emo-label'],
+  [1.16, 'grow', '#vp', {axis:'y', origin:'bottom'}],
+  [1.16, 'fade', '#vp-label'],
+  [2.46, 'grow', '#customs', {axis:'y', origin:'bottom'}],
+  [2.46, 'fade', '#customs-label'],
+  [5.76, 'fade', '#limit'],
+  [5.76, 'fade', '#limit-label'],
+  [6.70, 'pulse', '#customs'],
+  [7.94, 'pop', '#master'],
+  [7.94, 'pop', '#postman'],
+  [9.34, 'slide', '#escort', {from:'right', dist:180}],
+  [9.68, 'draw', '#arrow']
+]})
+</script>
+</section>
