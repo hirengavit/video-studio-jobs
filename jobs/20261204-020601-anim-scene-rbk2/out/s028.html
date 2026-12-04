@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s028" data-in="wipe" data-in-dur="0.45" data-in-opts='{"from":"right"}' data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <text x="160" y="300" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#9e1b1b">PART 2 · भाग 2</text>
+      <text x="160" y="420" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#2b2622">Receiving</text>
+      <text x="160" y="530" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#2b2622">and Records</text>
+      <text x="160" y="620" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Articles लेना और records</text>
+      <path id="part-line" d="M164 644 C 310 637 518 650 824 641" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      <text id="subtitle" x="160" y="712" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#6f6a63">Part 2 of 9 · भाग 2 / 9</text>
+      <g>
+        <rect x="1240" y="240" width="480" height="640" rx="22" fill="#9e1b1b"/>
+        <rect x="1240" y="240" width="480" height="640" rx="22" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 24" stroke-linecap="round"/>
+        <rect x="1280" y="280" width="400" height="420" rx="14" fill="#fbf7ee"/>
+        <text x="1280" y="821" font-family="Inter, sans-serif" font-size="88" font-weight="800" fill="#fff">02</text>
+        <text x="1680" y="805" text-anchor="end" font-family="Inter, sans-serif" font-size="34" font-weight="750" letter-spacing="4" fill="#fde9a6">RECORDS</text>
+      </g>
+      <g id="bag-art">
+        <use href="piece:postman-mail-bag-icon" transform="translate(1300 310) scale(.9)"/>
+      </g>
+    </g>
+    <g id="rule">
+      <text id="rule-title" x="160" y="260" style="font-size:64px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="750" fill="#9e1b1b">पता पढ़ने का नियम</text>
+      <use href="piece:envelope-icon" transform="translate(160 340) scale(3)"/>
+      <g id="address-field">
+        <rect x="244" y="624" width="414" height="134" rx="10" fill="#fff" stroke="#dedbd6" stroke-width="2"/>
+        <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+          <path id="addr-1" d="M260 650q14 -12 30 0t30 0q15 -7 28 0t29 0q18 -11 34 0t31 0q18 -8 31 0t30 0q16 -10 29 0t25 0"/>
+          <path id="addr-2" d="M260 690q16 -6 32 0t31 0q17 -12 34 0t30 0q16 -7 31 0t26 0q16 -10 29 0t29 0q16 -7 28 0t27 0"/>
+          <path id="addr-3" d="M260 730q15 -9 28 0t25 0q16 -6 33 0t29 0q17 -10 33 0t31 0q15 -6 30 0t30 0q16 -12 31 0t25 0"/>
+        </g>
+        <text id="address-question" x="610" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="750" fill="#4b4f58">?</text>
+      </g>
+      <text id="unread" x="1000" y="560" style="font-size:60px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Postman पता न पढ़ सके</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [4.42, '#rule']],
+    on: [
+      [0.30, 'reveal', '#bag-art', {from: 'left', dur: .65}],
+      [1.18, 'draw', '#part-line', {dur: .46}],
+      [1.76, 'fade', '#subtitle', {dur: .30}],
+      [5.24, 'type', '#rule-title', {cps: 30}],
+      [7.60, 'draw', '#addr-1', {dur: .45}],
+      [7.75, 'draw', '#addr-2', {dur: .45}],
+      [7.90, 'draw', '#addr-3', {dur: .45}],
+      [8.20, 'pop', '#address-question'],
+      [9.14, 'fade', '#unread', {dur: .25}],
+    ],
+  }
+  </script>
+</section>
