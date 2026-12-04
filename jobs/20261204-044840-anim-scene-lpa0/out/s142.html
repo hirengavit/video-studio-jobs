@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s142" data-in="cut" data-section="PART 6 · DUES AND REFUSAL" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="rule">
+    <rect x="160" y="367" width="1600" height="390" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="full-amount" x="160" y="288" fill="#9e1b1b" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="68" font-weight="820">पूरी रकम पहले, फिर article</text>
+    <path d="M325 313Q382 306 431 313" fill="none" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+    <use href="piece:rupee-note" transform="translate(260 380)"/>
+    <path id="handoff" d="M725 575H1174m-45-32 45 32-45 32" fill="none" stroke="#2b2622" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <use href="piece:envelope-icon" transform="translate(1260 456) scale(1.45)"/>
+    <g id="postage">
+      <rect x="160" y="820" width="500" height="152" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="196" y="890" fill="#2b2622" font-family="Inter,sans-serif" font-size="54" font-weight="810">Postage</text>
+      <text x="196" y="943" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="650">डाक शुल्क</text>
+    </g>
+    <g id="customs">
+      <rect x="710" y="820" width="500" height="152" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="746" y="890" fill="#2b2622" font-family="Inter,sans-serif" font-size="54" font-weight="810">Customs duty</text>
+      <text x="746" y="943" fill="#6f6a63" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="650">सीमा शुल्क</text>
+    </g>
+    <g id="delivery">
+      <rect x="1260" y="820" width="500" height="152" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1510" y="915" text-anchor="middle" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760">delivery पर वसूली रकम</text>
+    </g>
+  </g>
+
+<g id="change">
+<use href="piece:rupee-note" transform="translate(582 210) scale(1.8)"/>
+<text id="change-line" x="960" y="820" text-anchor="middle" fill="#9e1b1b" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750">Postman छुट्टे देने के लिए बाध्य नहीं</text>
+</g>
+<g id="delay">
+<text id="delay-line" x="160" y="250" text-anchor="start" fill="#9e1b1b" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750">Addressee बेवजह देर करे</text>
+<path d="M120 880H1800" fill="none" stroke="#2b2622" stroke-width="3"/>
+<!-- The 360-wide source is normalized to a 522-wide master, then placed at the planned 0.8 scale. -->
+<g transform="translate(160 534.32) scale(.8)">
+<g transform="scale(1.45)">
+<use href="piece:post-office-building"/>
+<text id="office-sign" x="180" y="90" text-anchor="middle" fill="#9e1b1b" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="31" font-weight="750">Post Office</text>
+</g>
+</g>
+<use href="piece:doorstep-house" transform="translate(1400 466) scale(.9)"/>
+<g id="delay-clock"><use href="piece:clock-icon" transform="translate(1450 220) scale(.7)"/></g>
+<g id="return-envelope"><use href="piece:envelope-icon" transform="translate(1529 802.25) scale(.50)"/></g>
+<text id="return-line" x="960" y="960" text-anchor="middle" fill="#235b40" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750">वापस ले जा सकता है</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+camera:[[0,{zoom:1}]],
+shots:[[0,'#rule'],[1.60,'#change'],[5.88,'#delay']],
+on:[
+[0.78,'pulse','#postage',{amount:.055}],
+[0.93,'pulse','#customs',{amount:.055}],
+[1.08,'pulse','#delivery',{amount:.055}],
+[2.39,'words','#change-line',{gap:.28,dist:0}],
+[4.50,'underline','#change-line',{words:'बाध्य नहीं',color:'#f2b705',width:8,dur:.44}],
+[5.88,'words','#delay-line',{gap:.53,dist:0}],
+[7.72,'pop','#delay-clock',{from:.88,spring:'soft'}],
+[10.58,'move','#return-envelope',{by:[-1219,0],spring:'soft'}],
+[11.10,'words','#return-line',{gap:.22,dist:0}]
+]
+}
+</script>
+</section>
