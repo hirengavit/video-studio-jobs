@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s134" data-in="cut" data-section="PART 9 · PAY ORDER, VP, COD" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dup">
+      <use id="dup-sheet" href="piece:registered-list-sheet" transform="translate(560 200) scale(1.9)"/>
+      <text id="dup-band" x="864" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Duplicate list</text>
+      <g id="dup-rows" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">
+        <text id="row1" x="720" y="430">eMO 1</text>
+        <text id="row2" x="720" y="506">eMO 2</text>
+        <rect x="714" y="542" width="154" height="55" rx="4" fill="#f2b705" fill-opacity="0.35"/>
+        <text id="row3" x="720" y="582">eMO 3</text>
+        <text id="row4" x="720" y="658">eMO 4</text>
+      </g>
+      <text id="dup-total" x="720" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">कुल: 4 eMOs</text>
+      <g id="chip-notmine"><rect x="1260" y="420" width="540" height="100" rx="18" fill="#4b4f58"/><text x="1530" y="485" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">इस payee का नहीं</text></g>
+      <g id="chip-refuse"><rect x="1260" y="560" width="540" height="100" rx="18" fill="#4b4f58"/><text x="1530" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">या payment से मना</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.52, {zoom: 1}], [8.34, {on: '#row3', zoom: 1.06, x: 160, y: -20}]],
+    on: [
+      [4.64, 'pop', '#chip-refuse'],
+      [6.16, 'pulse', '#dup-band'],
+      [8.34, 'strike', '#row3', {color: '#4b4f58'}]
+    ]
+  }
+  </script>
+</section>
