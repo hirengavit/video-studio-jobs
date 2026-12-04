@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="q">
+  <rect x="160" y="195" width="1600" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text id="question" x="960" y="295" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">Remitter को payment का सबूत?</text>
+  <g id="remitter"><use id="person" href="piece:person-icon" transform="translate(160 390) scale(0.8)"/>
+  <text x="300" y="795" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">Remitter</text>
+  <text x="300" y="850" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">प्रेषक</text></g>
+</g>
+<g id="pill1">
+  <rect x="160" y="380" width="1600" height="180" rx="32" fill="#2e7d4f"/>
+  <text x="220" y="450" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">Electronic सूचना</text>
+  <text id="sms" x="220" y="520" fill="#fff" font-family="Inter, sans-serif" font-size="44">SMS</text>
+  <text id="digital" x="325" y="520" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">/ digital तरीका</text>
+  <g id="free1"><rect x="1460" y="420" width="220" height="92" rx="18" fill="none" stroke="#fff" stroke-width="3"/><text x="1570" y="482" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">free</text></g>
+</g>
+<g id="pill2">
+  <rect x="160" y="600" width="1600" height="180" rx="32" fill="#2e7d4f"/>
+  <text x="220" y="670" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Certificate of payment</text>
+  <text id="booking" x="220" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">booking से</text>
+  <text id="months" x="450" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">3 महीने</text>
+  <text id="inside" x="610" y="740" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">के अंदर</text>
+  <g id="free2"><rect x="1460" y="640" width="220" height="92" rx="18" fill="none" stroke="#fff" stroke-width="3"/><text x="1570" y="702" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">free</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{ on: [
+ [0, 'highlight', '#question', {words:'सबूत', color:'#f2b705'}],
+ [0.98, 'out', '#remitter', {dur:0.2}],
+ [0.98, 'slide', '#pill1', {from:'left', dist:80, spring:'fast'}],
+ [2.60, 'type', '#sms', {cps:12}],
+ [3.94, 'type', '#digital', {cps:24}],
+ [5.52, 'stamp', '#free1'],
+ [6.74, 'slide', '#pill2', {from:'left', dist:80, spring:'fast'}],
+ [8.32, 'stamp', '#free2'],
+ [9.36, 'type', '#booking', {cps:24}],
+ [10.04, 'fade', '#months', {dur:0.15}],
+ [10.26, 'highlight', '#months', {color:'#f2b705'}],
+ [10.80, 'type', '#inside', {cps:24}]
+] }
+</script>
+</section>
