@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s029" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="bar-shot">
+    <text id="unpaid-label" x="200" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Unpaid रकम</text>
+    <text id="includes" x="520" y="420" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">(VP + customs वसूली समेत)</text>
+    <rect id="bar" x="200" y="480" width="1275" height="120" fill="#9e1b1b"/>
+    <path id="limit-line" d="M1100 440 V700" fill="none" stroke="#2b2622" stroke-width="4" stroke-dasharray="14 12"/>
+    <text id="limit-label" x="1100" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">एक Postman की limit</text>
+  </g>
+  <g id="part">
+    <line x1="610" y1="640" x2="1510" y2="640" stroke="#ead9a8" stroke-width="4"/>
+    <g id="postman"><use href="piece:person-icon" transform="translate(712 484) scale(0.6)"/><text x="760" y="700" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#6f6a63">Postman</text></g>
+    <g id="escort"><use href="piece:person-icon" transform="translate(892 484) scale(0.6)"/><text x="940" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">साथी</text></g>
+    <text id="separates" x="1300" y="440" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">अलग होता है</text>
+    <g id="row-strip">
+      <rect x="200" y="760" width="1520" height="200" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M570 760 V960 M980 760 V960" fill="none" stroke="#ead9a8" stroke-width="4"/>
+      <rect id="paid-cell" x="580" y="770" width="390" height="180" rx="8" fill="#fde9a6"/>
+      <text x="385" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMO</text>
+      <text id="paid" x="775" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">paid ✓</text>
+      <text x="1020" y="812" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">MS-27 · remarks</text>
+      <text id="remark" x="1020" y="887" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">अलग होने का समय और जगह</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+({shots: [[0, '#bar-shot'], [3.16, '#part']], on: [
+  [0, 'fade', '#limit-line', {dur:0.6}],
+  [0.98, 'words', '#limit-label', {gap:0.12}],
+  [2.62, 'color', '#bar', {to:'#2e7d4f', dur:0.3}],
+  [4.00, 'move', '#escort', {by:[360,0], spring:'soft'}],
+  [4.00, 'words', '#separates', {gap:0.12}],
+  [5.52, 'slide', '#row-strip', {from:'down', dist:180, spring:'soft'}],
+  [6.40, 'fade', '#paid-cell', {dur:0.35}],
+  [8.30, 'type', '#remark', {cps:18}]
+], update(t, section, $) {
+  const bar = $('#bar')[0];
+  if (bar) bar.setAttribute('width', 1275 - 405 * Math.max(0, Math.min(1, (t - 1.94) / 0.6)));
+}})
+</script>
+</section>
