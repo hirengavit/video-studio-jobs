@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s014" data-in="cut" data-section="PART 1 · DELIVERY AND BEAT" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sign">
+      <text x="140" y="260" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">लेने वाले का signature</text>
+      <g id="sign-ink">
+        <rect x="140" y="340" width="780" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:signature-slip" transform="translate(330 388)"/>
+        <text x="530" y="829" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650">स्याही से</text>
+      </g>
+      <g id="sign-digital">
+        <rect x="1000" y="340" width="780" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:mobile-phone-icon" transform="translate(1280 370)"/>
+        <path id="digital-signature" d="M1321 579 C1347 538 1370 527 1354 559 C1346 581 1344 592 1361 579 C1375 568 1380 548 1384 560 C1389 571 1376 588 1395 582 C1411 577 1417 558 1425 566 C1431 572 1430 580 1456 572" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1390" y="812" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="700">digital</text>
+        <text x="1390" y="858" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">डिजिटल</text>
+      </g>
+    </g>
+    <g id="examples">
+      <g id="parcel-photo" transform="rotate(-1.5 460 510)">
+        <rect x="125" y="294" width="670" height="450" rx="12" fill="#2b2622" opacity=".07"/>
+        <rect x="124" y="284" width="670" height="450" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+        <image href="photo:india-post-parcel-cutout" x="140" y="300" width="640" height="420" preserveAspectRatio="xMidYMid meet"/>
+      </g>
+      <text x="140" y="784" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650">डाक पार्सल की तस्वीर</text>
+      <text x="140" y="828" fill="#6f6a63" font-family="Inter, sans-serif" font-size="26">Kristoferb · Wikimedia Commons · CC BY-SA 3.0</text>
+      <text x="900" y="250" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">उदाहरण</text>
+      <g id="example-one">
+        <path d="M900 312 H928" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+        <text x="952" y="330" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Speed Post</text>
+        <text x="952" y="378" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">स्पीड पोस्ट</text>
+        <path d="M900 403 H1750" stroke="#ead9a8" stroke-width="2"/>
+      </g>
+      <g id="example-two">
+        <path d="M900 440 H928" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+        <text x="952" y="458" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">India Post Parcel</text>
+        <text x="952" y="506" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">इंडिया पोस्ट पार्सल</text>
+        <path d="M900 531 H1750" stroke="#ead9a8" stroke-width="2"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0,"#sign"],[5.46,"#examples"]],
+    on: [
+      [1.64,"pop","#sign-ink"],
+      [3.90,"pop","#sign-digital"],
+      [3.90,"draw","#digital-signature",{dur:0.8}],
+      [6.40,"slide","#example-one",{from:"right",dist:95}],
+      [7.92,"slide","#example-two",{from:"right",dist:95}]
+    ]
+  }
+  </script>
+</section>
