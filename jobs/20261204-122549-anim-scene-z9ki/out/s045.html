@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s045" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="messenger-shot">
+      <text id="messenger-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">खास मामला: messenger</text>
+      <use id="office" href="piece:icon-village-post-office" transform="translate(120 480) scale(0.75)"/>
+      <use id="house" href="piece:payee-house-icon" transform="translate(1480 500) scale(0.8)"/>
+      <path id="beat" d="M600 760 H1200" fill="none" stroke="#6f6a63" stroke-width="6" stroke-dasharray="16 14" stroke-linecap="round"/>
+      <text id="beat-label" x="820" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">Postman रोज़ नहीं जाते</text>
+      <g id="messenger">
+        <use href="piece:person-icon" transform="translate(1380 560) scale(0.7)"/>
+        <text x="1436" y="815" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">messenger</text>
+      </g>
+      <g id="postmaster">
+        <use href="piece:person-icon" transform="translate(424 598) scale(0.7)"/>
+        <text x="480" y="840" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text>
+      </g>
+      <use id="letter" href="piece:authority-letter" transform="translate(880 280) scale(0.6)"/>
+      <path id="letter-arrow" d="M880 520 C750 500 625 515 542 588 M542 588 l20 -5 M542 588 l8 -19" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="instruction" x="1110" y="380" text-anchor="start" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">money orders →</text>
+      <text id="named-messenger" x="1110" y="440" text-anchor="start" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">नामित messenger</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.27, 'move', '#messenger', {by: [-620, 0], spring: 'soft'}],
+      [3.42, 'pop', '#postmaster'],
+      [4.31, 'draw', '#letter', {dur: 0.7}],
+      [4.8, 'draw', '#letter-arrow', {dur: 0.6}],
+      [6.21, 'words', '#instruction', {gap: 0.15}],
+      [7.71, 'words', '#named-messenger', {gap: 0.15}],
+      [7.71, 'highlight', '#named-messenger', {words: 'नामित messenger', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
