@@ -1,0 +1,26 @@
+<section class="vs-scene" id="s062" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="trap">
+  <rect x="120" y="180" width="1680" height="190" rx="25" fill="#9e1b1b"/>
+  <text x="180" y="260" fill="#fff" font-family="Inter, sans-serif" font-size="58" font-weight="700">Coupon ≠ Acknowledgement</text>
+  <text x="180" y="330" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">इन्हीं दोनों को मिलाकर trap</text>
+  <g id="stamp"><rect x="1330" y="216" width="410" height="96" rx="12" fill="none" stroke="#fde9a6" stroke-width="3"/><text x="1535" y="258" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="33" font-weight="700">EXAM TRAP</text><text x="1535" y="296" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">परीक्षा का जाल</text></g>
+  <g id="left"><rect x="120" y="400" width="810" height="370" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="175" y="480" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="55" font-weight="700">COUPON</text><text x="175" y="540" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">कूपन</text><text x="175" y="665" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700">payee के पास रहता है</text><use href="piece:payee-house-icon" transform="translate(685 470) scale(0.45)"/></g>
+  <g id="right"><rect x="990" y="400" width="810" height="370" rx="24" fill="#fff" stroke="#f2b705" stroke-width="5"/><text x="1045" y="480" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">ACKNOWLEDGEMENT</text><text x="1045" y="540" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">पावती</text><text id="return" x="1045" y="665" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700">signed होकर office लौटता है</text><use href="piece:icon-village-post-office" transform="translate(1580 475) scale(0.4)"/></g>
+  <g id="remember"><rect x="120" y="815" width="1680" height="135" rx="24" fill="#f3ead6"/><text x="960" y="900" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="47" font-weight="700">Coupon → payee  ·  Acknowledgement → office</text></g>
+</g>
+<g id="q"><rect x="160" y="195" width="1600" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text id="question" x="960" y="295" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">Remitter को payment का सबूत?</text><use id="person" href="piece:person-icon" transform="translate(160 390) scale(0.8)"/><text x="300" y="795" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">Remitter</text><text x="300" y="850" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">प्रेषक</text></g>
+</svg>
+<script type="text/scene">
+{ shots: [[0, '#trap'], [4.20, '#q']], on: [
+ [0.62, 'stamp', '#stamp'],
+ [1.50, 'slide', '#left', {from:'left', dist:80, spring:'fast'}],
+ [1.70, 'slide', '#right', {from:'right', dist:80, spring:'fast'}],
+ [2.42, 'underline', '#return', {words:'लौटता है', color:'#f2b705', width:6}],
+ [3.08, 'fade', '#remember', {dur:0.3}],
+ [4.20, 'pop', '#person'],
+ [5.48, 'highlight', '#question', {words:'सबूत', color:'#f2b705'}]
+] }
+</script>
+</section>

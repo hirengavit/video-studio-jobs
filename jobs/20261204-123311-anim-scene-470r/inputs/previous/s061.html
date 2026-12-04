@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s061" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="hand">
+  <rect id="receipt-glow" x="917" y="585" width="218" height="278" rx="41" fill="#fde9a6"/>
+  <use id="handover" href="piece:doorstep-handover" transform="translate(300 230) scale(1.2)"/>
+  <text id="short" x="120" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">छोटे में:</text>
+  <g id="first"><rect x="350" y="270" width="210" height="72" rx="36" fill="#9e1b1b"/><text x="455" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">1 · पहले</text></g>
+  <text id="signed" x="1030" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">signed कागज़</text>
+  <text id="to-postman" x="630" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">→ Postman</text>
+  <g id="second"><rect x="1330" y="270" width="210" height="72" rx="36" fill="#9e1b1b"/><text x="1435" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">2 · फिर</text></g>
+  <text id="money" x="1020" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पैसा</text>
+  <text id="to-payee" x="1460" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">→ payee</text>
+</g>
+<g id="form-shot">
+  <g id="form2"><use href="piece:emo-form-three-part" transform="translate(160 250) scale(0.8)"/></g>
+  <g id="coupon-label" transform="translate(160 250) scale(0.8)"><text x="1020" y="83" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#fff">Coupon</text><text x="1020" y="132" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#fff">कूपन</text></g>
+  <g id="ack-label" transform="translate(160 250) scale(0.8)"><text x="630" y="82" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#fff">Acknowledgement</text><text x="630" y="132" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#fff">पावती</text></g>
+  <g id="two"><rect x="750" y="166" width="420" height="66" rx="33" fill="#9e1b1b"/><text x="960" y="214" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">दो अलग कागज़</text></g>
+  <use id="house" href="piece:payee-house-icon" transform="translate(1560 520) scale(0.7)"/>
+  <text id="near-payee" x="1700" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">payee के पास</text>
+  <path id="signature" d="M575 694 C590 673 591 722 608 692 S620 709 630 694 S644 708 659 691 S678 706 697 694" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+  <use id="office" href="piece:icon-village-post-office" transform="translate(160 800) scale(0.5)"/>
+  <path id="arrow" d="M555 773 C510 835 445 864 375 875 M396 855 L375 875 L403 883" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="return" x="400" y="960" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">signed होकर office</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1.03}]],
+ shots: [[0, '#hand'], [3.39, '#form-shot']],
+ on: [
+  [0, 'pop', '#second'],
+  [0.52, 'fade', '#halo-rupee', {dur: 0.4}],
+  [0.52, 'pop', '#money'],
+  [1.24, 'pop', '#to-payee'],
+  [2.38, 'pulse', '#addressee-hand'],
+  [3.39, 'draw', '#form2', {dur: 0.6}],
+  [3.39, 'write', '#coupon-label', {dur: 0.5}],
+  [4.73, 'write', '#ack-label', {dur: 0.5}],
+  [6.49, 'pop', '#two'],
+  [7.99, 'move', '#coupon', {by: [420, 0], spring: 'soft'}],
+  [7.99, 'move', '#coupon-label', {by: [336, 0], spring: 'soft'}],
+  [8.77, 'pop', '#house'],
+  [9.39, 'fade', '#near-payee', {dur: 0.4}],
+  [11.91, 'write', '#signature', {dur: 0.7}],
+  [12.77, 'pop', '#office'],
+  [12.77, 'draw', '#arrow', {dur: 0.4}],
+  [13.15, 'type', '#return', {cps: 30}]
+ ]
+}
+</script>
+</section>
