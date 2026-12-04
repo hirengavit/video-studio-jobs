@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s185" data-in="cut" data-section="PART 8 · FIRMS AND OFFICERS" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="delivery-office" transform="translate(120 300) scale(1.35)">
+    <use href="piece:post-office-building"/>
+    <text x="180" y="90" font-family="Inter" font-size="27" font-weight="800" text-anchor="middle" fill="#2b2622">Delivery PO</text>
+  </g>
+  <g id="firm" transform="translate(1330 300) scale(1.55)">
+    <use href="piece:icon-firm"/>
+    <text x="180" y="34" font-family="Inter" font-size="30" font-weight="800" text-anchor="middle" fill="#2b2622">FIRM</text>
+  </g>
+  <g id="authority" transform="translate(745 260)">
+    <path d="M24 0H374L430 56V496Q430 520 406 520H24Q0 520 0 496V24Q0 0 24 0Z" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M374 2V44Q374 56 386 56H428" fill="#f3ead6" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+    <text x="215" y="125" font-family="Inter" font-size="52" font-weight="800" text-anchor="middle" fill="#2b2622">Authority</text>
+    <text x="215" y="185" font-family="Inter" font-size="52" font-weight="800" text-anchor="middle" fill="#2b2622">letter</text>
+    <path d="M60 248h310 M60 290h310 M60 332h246" fill="none" stroke="#6f6a63" stroke-opacity=".65" stroke-width="5" stroke-linecap="round"/>
+    <path d="M230 456h140" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+    <path d="M237 437q25-42 43-27t-16 30q-10 0 11-14t22-2q2 6 18 1t27 0" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text id="hindi-letter" x="960" y="828" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="500" text-anchor="middle" fill="#2b2622">अधिकार पत्र</text>
+  <path id="letter-route" d="M737 520H558m22-18-22 18 22 18" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="postmaster">
+    <text x="363" y="770" font-family="Inter" font-size="56" font-weight="800" text-anchor="middle" fill="#2b2622">Postmaster</text>
+    <text x="363" y="821" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="500" text-anchor="middle" fill="#2b2622">डाकपाल</text>
+  </g>
+  <g id="premises-route" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M363 960H1604" stroke-dasharray="18 16"/>
+    <path d="M1589 944L1609 960L1589 976"/>
+  </g>
+  <text id="premises-label" x="960" y="915" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" text-anchor="middle" fill="#2b2622">premises की delivery</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.44, 'pop', '#authority'],
+    [0.84, 'fade', '#hindi-letter', {dur: 0.32}],
+    [3.70, 'draw', '#letter-route', {dur: 0.55}],
+    [3.70, 'fade', '#postmaster', {dur: 0.40}],
+    [7.32, 'reveal', '#premises-route', {from: 'left', dur: 0.74}],
+    [8.28, 'fade', '#premises-label', {dur: 0.32}],
+  ],
+}
+</script>
+</section>
