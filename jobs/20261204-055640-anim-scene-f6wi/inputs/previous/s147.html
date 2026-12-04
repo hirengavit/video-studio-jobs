@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s147" data-section="PART 10 · UNPAID AND ACCOUNTS" data-series="MONEY ORDER" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="flow">
+      <text id="title" x="120" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Payment नहीं हुआ</text>
+      <g id="emo"><use href="piece:emo-form-three-part" transform="translate(120 380) scale(0.7)"/></g>
+      <g id="tag">
+        <rect x="720" y="350" width="240" height="80" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+        <text x="840" y="404" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">साफ़ कारण</text>
+      </g>
+      <path id="arrow" d="M 1000 600 L 1435 600 M 1408 578 L 1435 600 L 1408 622" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="clock"><use href="piece:clock-icon" transform="translate(1120 390) scale(0.5)"/></g>
+      <text id="time-label" x="1218" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">Postmaster के तय समय पर</text>
+      <g id="assistant">
+        <use href="piece:person-icon" transform="translate(1500 442)"/>
+        <text x="1580" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Assistant</text>
+        <text x="1580" y="812" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">संबंधित</text>
+      </g>
+      <g id="band"><rect x="160" y="860" width="1600" height="130" rx="16" fill="#9e1b1b"/><use href="piece:clock-icon" transform="translate(210 830) scale(0.5)"/></g>
+      <text id="hours" x="390" y="949" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#ffffff">24</text>
+      <text id="band-rest" x="490" y="949" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#ffffff">घंटे से ज़्यादा नहीं</text>
+    </g>
+    <g id="tasks">
+      <text id="tasks-head" x="100" y="250" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Unpaid eMO · Postman के तीन काम</text>
+      <g id="rows">
+        <g class="row"><rect x="100" y="330" width="1100" height="180" rx="18" fill="#f3ead6" stroke="#bdb6aa" stroke-width="3"/><circle cx="175" cy="420" r="42" fill="#9e1b1b"/><text x="175" y="437" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">1</text></g>
+        <g class="row"><rect x="100" y="530" width="1100" height="180" rx="18" fill="#f3ead6" stroke="#bdb6aa" stroke-width="3"/><circle cx="175" cy="620" r="42" fill="#9e1b1b"/><text x="175" y="637" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">2</text></g>
+        <g class="row"><rect x="100" y="730" width="1100" height="180" rx="18" fill="#f3ead6" stroke="#bdb6aa" stroke-width="3"/><circle cx="175" cy="820" r="42" fill="#9e1b1b"/><text x="175" y="837" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">3</text></g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#flow'], [5.83, '#tasks']],
+    on: [
+      [1.22, 'reveal', '#band', {from: 'left', dur: 0.6}],
+      [2.04, 'count', '#hours', {to: 24, dur: 0.3}],
+      [2.38, 'words', '#band-rest', {gap: 0.2}],
+      [4.42, 'underline', '#band-rest', {words: 'नहीं', color: '#ffffff'}],
+      [5.83, 'words', '#tasks-head', {gap: 0.25}],
+      [9.07, 'fade', '.row', {stagger: 0.12}]
+    ]
+  }
+  </script>
+</section>
