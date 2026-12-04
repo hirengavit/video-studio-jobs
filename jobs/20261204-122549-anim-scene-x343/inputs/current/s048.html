@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s048" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1240" height="430" rx="22" fill="#ffffff"/>
+    <rect id="card-frame" x="120" y="190" width="1240" height="430" rx="22" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+    <text id="left-hindi" x="430" y="360" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#2b2622">डाक लेने की</text>
+    <text id="left-authority" x="430" y="440" text-anchor="middle" font-family="Inter" font-size="58" font-weight="700" fill="#9e1b1b">authority</text>
+    <text id="different" x="760" y="445" text-anchor="middle" font-family="Inter" font-size="140" font-weight="700" fill="#4b4f58">≠</text>
+    <text id="right-hindi" x="1080" y="360" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#2b2622">sign करने की</text>
+    <text id="right-authority" x="1080" y="440" text-anchor="middle" font-family="Inter" font-size="58" font-weight="700" fill="#9e1b1b">authority</text>
+    <text id="note" x="120" y="700" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#6f6a63">sign के लिए authorised नहीं → तरीका अलग</text>
+    <path d="M 787 712 Q 885 719 990 712" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <g id="form-group">
+      <use href="piece:emo-form-three-part" transform="translate(120 770) scale(0.25)"/>
+      <text x="270" y="982" text-anchor="middle" font-family="Inter" font-size="36" font-weight="600" fill="#2b2622">receipt +</text>
+      <text x="270" y="1026" text-anchor="middle" font-family="Inter" font-size="36" font-weight="600" fill="#2b2622">acknowledgement</text>
+    </g>
+    <path id="arrow-one" d="M 430 856 H 515 M 502 843 L 515 856 L 502 869" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="messenger"><use href="piece:person-icon" transform="translate(555 770) scale(0.55)"/></g>
+    <text id="carry" x="600" y="982" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="600" fill="#2b2622">receipt लेकर</text>
+    <path id="arrow-two" d="M 680 856 H 895 M 882 843 L 895 856 L 882 869" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="house"><use href="piece:payee-house-icon" transform="translate(920 754) scale(0.45)"/></g>
+    <path id="signature" d="M 1020 878 C 1030 853 1032 903 1043 878 S 1053 866 1052 888 Q 1062 873 1074 882 M 1017 895 Q 1050 891 1084 895" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="return-arrow" d="M 1140 856 H 1280 M 1267 843 L 1280 856 L 1267 869" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="returned" x="1390" y="874" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="600" fill="#2b2622">कागज़ लौटे</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.03}], [1.4, {zoom: 1}]],
+    on: [
+      [0, 'color', '#card-frame', {to: '#6f6a63', prop: 'stroke', dur: 0.5}],
+      [0, 'color', '#left-authority', {to: '#6f6a63', dur: 0.5}],
+      [0, 'color', '#right-authority', {to: '#6f6a63', dur: 0.5}],
+      [0.36, 'pop', '#form-group'],
+      [2.66, 'draw', '#arrow-one', {dur: 0.35}],
+      [2.66, 'pop', '#messenger'],
+      [3.48, 'draw', '#arrow-two', {dur: 0.35}],
+      [3.48, 'pop', '#house'],
+      [5.02, 'fade', '#carry', {dur: 0.35}],
+      [6.68, 'write', '#signature', {dur: 0.6}],
+      [7.86, 'draw', '#return-arrow', {dur: 0.4}],
+      [7.86, 'fade', '#returned', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
