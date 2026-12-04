@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s082" data-in="cut" data-section="PART 3 · RECIPIENT AND IDENTITY" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="ramesh">
+ <g id="ramesh-envelope">
+  <use href="piece:envelope-icon" transform="translate(528 300) scale(3.6)"/>
+  <rect x="689" y="646" width="542" height="180" rx="20" fill="#fff"/>
+  <path d="M750 729H1170 M750 811H1170" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+  <text id="ramesh-name" x="750" y="715" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#2b2622">Ramesh,</text>
+  <text id="suresh-address" x="750" y="798" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#2b2622">c/o Suresh</text>
+ </g>
+
+ <g id="to-ramesh">
+  <rect x="400" y="900" width="540" height="100" rx="50" fill="#2e7d4f"/>
+  <text x="670" y="966" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="800" fill="#fff">article → Ramesh</text>
+ </g>
+ <g id="not-suresh">
+  <rect x="1000" y="900" width="520" height="100" rx="50" fill="#e6e5e8" stroke="#b0b1b8" stroke-width="2"/>
+  <text id="suresh-verdict" x="1260" y="966" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#4b4f58">Suresh को नहीं</text>
+ </g>
+</g>
+<g id="except">
+ <text id="exception-title" x="960" y="230" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">खास अपवाद</text>
+ <g id="agent-card">
+  <rect x="140" y="320" width="760" height="440" rx="36" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <use href="piece:icon-firm" transform="translate(394 342) scale(.7)"/>
+  <rect x="446" y="347" width="148" height="25" rx="4" fill="#9e1b1b"/>
+  <text x="520" y="367" text-anchor="middle" font-family="Inter,sans-serif" font-size="21" font-weight="800" fill="#fff">AGENT</text>
+  <text x="520" y="632" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">General shipping agent</text>
+  <text x="520" y="684" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="700" fill="#2b2622">सामान्य शिपिंग एजेंट</text>
+  <text id="agent-care" x="520" y="734" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">के care of</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#ramesh'],[4.87,'#except']],
+ on:[
+  [0,'highlight','#ramesh-name',{words:'Ramesh,',color:'#ffd54a',opacity:.6,dur:.28,pad:7}],
+  [2.46,'pop','#to-ramesh',{}],
+  [3.20,'pop','#not-suresh',{}],
+  [4.08,'strike','#suresh-verdict',{words:'Suresh',color:'#4b4f58',width:5,dim:0.75}],
+  [6.28,'pop','#exception-title',{}],
+  [8.71,'pop','#agent-card',{}],
+  [10.59,'fade','#agent-care',{dur:.28}]
+ ]
+}
+</script>
+</section>
