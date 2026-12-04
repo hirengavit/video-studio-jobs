@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s122" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="exempt">
+    <g id="building" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+      <rect x="200" y="340" width="520" height="640" rx="5" fill="#f3ead6"/>
+      <path d="M200 541h520M200 749h520" fill="none" stroke="#6f6a63"/>
+      <path d="M189 980h552M206 349h509" fill="none" stroke-linecap="round"/>
+      <rect x="257" y="402" width="130" height="82" rx="7" fill="#ffffff"/>
+      <rect x="533" y="402" width="130" height="82" rx="7" fill="#ffffff"/>
+      <rect x="257" y="610" width="130" height="82" rx="7" fill="#ffffff"/>
+      <rect x="533" y="610" width="130" height="82" rx="7" fill="#ffffff"/>
+      <path d="M257 443h130m146 0h130M257 651h130m146 0h130M322 403v80m276-80v80M322 611v80m276-80v80" fill="none"/>
+      <rect x="387" y="816" width="146" height="164" rx="9" fill="#9e1b1b"/>
+      <path d="M460 817v162m-20-80v17m40-17v17" fill="none" stroke="#f3ead6" stroke-linecap="round"/>
+    </g>
+    <text id="difficulty" x="860" y="340" font-size="48" font-weight="720" fill="#2b2622" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">जहाँ सच में मुश्किल हो</text>
+    <g id="divisional-head">
+      <rect x="860" y="425" width="880" height="222" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="860" y="452" width="10" height="168" rx="5" fill="#9e1b1b"/>
+      <text x="912" y="523" font-size="64" fill="#9e1b1b" font-weight="820" font-family="Inter,sans-serif">Divisional Head</text>
+      <text x="912" y="588" font-size="40" fill="#6f6a63" font-weight="650" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">मंडल प्रमुख</text>
+    </g>
+    <g id="exemption-seal">
+      <circle cx="460" cy="652" r="91" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="6"/>
+      <circle cx="460" cy="652" r="76" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+      <text x="460" y="671" text-anchor="middle" fill="#9e1b1b" font-size="56" font-weight="850" style="font-family:'Noto Sans Devanagari',Inter,sans-serif">छूट</text>
+    </g>
+    <g id="reason-note">
+      <rect x="1320" y="700" width="460" height="240" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1352" y="768" fill="#2b2622" font-size="44" font-weight="720" font-family="'Noto Sans Devanagari',Inter,sans-serif">छूट के कारण:</text>
+      <text id="written" x="1352" y="833" fill="#2b2622" font-size="44" font-weight="760" font-family="'Noto Sans Devanagari',Inter,sans-serif">लिखित में</text>
+      <path d="M1352 876h380m-380 33h302" fill="none" stroke="#746f67" stroke-opacity=".33" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="big">
+    <use href="piece:letter-delivery-box" transform="translate(240 440) scale(1)"/>
+    <g id="large-parcel"><use href="piece:parcel-icon" transform="translate(680 560) scale(1.5)"/></g>
+    <path id="mouth-cross" d="M596 576l58 58m0-58-58 58" fill="none" stroke="#4b4f58" stroke-width="13" stroke-linecap="round"/>
+    <g id="hand-delivery">
+      <rect x="1300" y="520" width="500" height="110" rx="55" fill="#2e7d4f"/>
+      <text x="1550" y="591" text-anchor="middle" fill="#fff" font-size="48" font-weight="730" font-family="'Noto Sans Devanagari',Inter,sans-serif">Postman हाथ से देता है</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  shots: [[0, '#exempt'], [5.44, '#big']],
+  on: [
+    [2.48, 'pop', '#reason-note', {spring:'soft', from:.91}],
+    [3.44, 'underline', '#written', {words:'लिखित', dur:.45, color:'#f2b705', width:6}],
+    [7.04, 'pop', '#large-parcel', {spring:'soft', from:.86}],
+    [7.32, 'draw', '#mouth-cross', {dur:.36}],
+    [9.20, 'pop', '#hand-delivery', {spring:'soft', from:.9}]
+  ]
+}
+</script>
+</section>

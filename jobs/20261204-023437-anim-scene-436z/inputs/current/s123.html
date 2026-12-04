@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s123" data-in="cut" data-section="PART 5 · BOXES AND WINDOW" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="box-slate" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values=".45 .24 .07 0 .130 .38 .24 .07 0 .145 .35 .21 .07 0 .133 0 0 0 1 0"/>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="big">
+    <g id="box-red"><use href="piece:letter-delivery-box" transform="translate(240 440) scale(1)"/></g>
+    <g id="box-muted" filter="url(#box-slate)"><use href="piece:letter-delivery-box" transform="translate(240 440) scale(1)"/></g>
+    <g id="large-parcel"><use href="piece:parcel-icon" transform="translate(680 560) scale(1.5)"/></g>
+    <path id="mouth-cross" d="M596 576l58 58m0-58-58 58" fill="none" stroke="#4b4f58" stroke-width="13" stroke-linecap="round"/>
+    <g id="hand-delivery">
+      <rect x="1300" y="520" width="500" height="110" rx="55" fill="#2e7d4f"/>
+      <text x="1550" y="591" text-anchor="middle" fill="#fff" font-size="48" font-weight="730" font-family="'Noto Sans Devanagari',Inter,sans-serif">Postman हाथ से देता है</text>
+    </g>
+    <g id="unpaid">
+      <rect x="680" y="854" width="540" height="99" rx="49" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="950" y="919" fill="#2b2622" text-anchor="middle" font-size="52" font-weight="750" font-family="'Noto Sans Devanagari',Inter,sans-serif">Unpaid · कम paid</text>
+    </g>
+    <g id="note"><use href="piece:rupee-note" transform="translate(1360 631) scale(.6)"/></g>
+    <g id="first" fill="#2b2622" font-size="44" font-weight="710" font-family="'Noto Sans Devanagari',Inter,sans-serif">
+      <text x="1320" y="880" font-family="'Noto Sans Devanagari',Inter,sans-serif">due postage:</text>
+      <text x="1320" y="939" font-family="'Noto Sans Devanagari',Inter,sans-serif">delivery से पहले</text>
+    </g>
+  </g>
+  <g id="window">
+    <g transform="rotate(-1.5 550 587.5)">
+      <rect x="126" y="266" width="848" height="643" rx="9" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="140" y="280" width="820" height="615" rx="4" fill="#f3ead6"/>
+      <g>
+        <use href="piece:post-office-window" transform="translate(190 400) scale(.8)"/>
+        <text x="550" y="463" text-anchor="middle" font-size="42" font-weight="760" font-family="Inter,sans-serif" fill="#fff">Window</text>
+      </g>
+      <image href="photo:post-office-counter-scale" x="140" y="280" width="820" height="615" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <text x="142" y="945" fill="#2b2622" font-size="36" font-weight="650" font-family="Inter,sans-serif">Sheung Wan Post Office, Hong Kong</text>
+    <text x="142" y="987" fill="#6f6a63" font-size="31" font-family="Inter,sans-serif">Photo: Iemmoyackui · CC BY-SA 3.0 · resized</text>
+    <g id="window-title">
+      <text x="1020" y="320" font-size="64" font-family="Inter,sans-serif" font-weight="800" fill="#9e1b1b">Window delivery</text>
+      <text x="1020" y="387" font-size="40" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="650" fill="#6f6a63">खिड़की वितरण</text>
+    </g>
+    <g id="meaning">
+      <rect x="1018" y="485" width="764" height="211" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1062" y="561" font-size="48" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="700" fill="#2b2622">article post office के</text>
+      <rect id="counter-marker" x="1055" y="587" width="259" height="64" rx="10" fill="#f2b705" opacity=".45"/>
+      <text id="counter" x="1062" y="638" font-size="48" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="700" fill="#2b2622">counter पर लेना</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0,{zoom:1}]],
+  shots: [[0,'#big'],[6.80,'#window']],
+  on: [
+    [0,'move','#large-parcel',{by:[0,-164],spring:'soft'}],
+    [.35,'pop','#unpaid',{from:.9,spring:'soft'}],
+    [3.04,'fade','#box-muted',{dur:.24}],
+    [3.30,'out','#box-red',{dur:.12}],
+    [3.04,'pop','#note',{from:.9,spring:'soft'}],
+    [5.02,'fade','#first',{dur:.2}],
+    [6.96,'pop','#window-title',{from:.96,spring:'soft'}],
+    [9.24,'fade','#meaning',{dur:.24}],
+    [11.26,'reveal','#counter-marker',{from:'left',dur:.38}]
+  ]
+}
+</script>
+</section>
