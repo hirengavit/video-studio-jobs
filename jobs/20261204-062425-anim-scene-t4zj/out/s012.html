@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s012" data-in="cut" data-section="PART 1 · PAYMENT BASICS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="mistake">
+      <text x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#8a5d00">एक आम गलती</text>
+      <use id="person1" href="piece:person-icon" transform="translate(234 448) scale(1.2)"/>
+      <text id="label1" x="330" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पत्नी</text>
+      <use id="person2" href="piece:person-icon" transform="translate(654 448) scale(1.2)"/>
+      <text id="label2" x="750" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पिता</text>
+      <use id="person3" href="piece:person-icon" transform="translate(1074 448) scale(1.2)"/>
+      <text id="label3" x="1170" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पड़ोसी</text>
+      <use id="person4" href="piece:person-icon" transform="translate(1494 448) scale(1.2)"/>
+      <text id="label4" x="1590" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">साथ काम करने वाला</text>
+    </g>
+    <text id="relation" x="960" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#4b4f58">सिर्फ रिश्ता → पैसा</text>
+    <g id="authority">
+      <rect x="300" y="320" width="600" height="80" rx="40" fill="#2e7d4f"/>
+      <text x="600" y="374" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fff">ज़रूरी authority</text>
+    </g>
+    <g id="special-rule">
+      <rect x="1020" y="320" width="660" height="80" rx="40" fill="#2e7d4f"/>
+      <text x="1350" y="374" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fff">खास नियम की इजाज़त</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.06, 'fade', '#relation', {dur: 0.4}],
+      [4.88, 'strike', '#relation', {color: '#4b4f58', dim: 0.8}],
+      [4.88, 'color', '#person1 path, #person1 circle, #person2 path, #person2 circle, #person3 path, #person3 circle, #person4 path, #person4 circle', {to: '#6f6a63', dur: 0.3}],
+      [7.02, 'pop', '#authority'],
+      [9.64, 'pop', '#special-rule'],
+      [12.14, 'pulse', '#authority'],
+      [12.14, 'pulse', '#special-rule'],
+    ],
+  }
+  </script>
+</section>
