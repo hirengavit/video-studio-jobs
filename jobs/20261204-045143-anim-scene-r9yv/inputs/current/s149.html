@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s149" data-in="cut" data-section="PART 6 · DUES AND REFUSAL" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="two">
+<g id="refusal-card"><rect x="140" y="300" width="760" height="460" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="140" y="300" width="760" height="13" rx="6" fill="#9e1b1b"/>
+<text  x="520" y="433" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622" text-anchor="middle">मना करना</text>
+<path d="M225 481 H815" stroke="#ead9a8" stroke-width="3"/>
+<text  x="520" y="599" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b" text-anchor="middle">Refused</text></g>
+<g id="delivery-card"><rect x="1020" y="300" width="760" height="460" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="1020" y="300" width="760" height="13" rx="6" fill="#216044"/>
+<text  x="1400" y="433" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622" text-anchor="middle">delivery ली</text>
+<path d="M1105 481 H1695" stroke="#ead9a8" stroke-width="3"/>
+<g id="marked-due"><text  x="1400" y="565" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b" text-anchor="middle">Marked due</text>
+<text  x="1400" y="621" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#6f6a63" text-anchor="middle">अंकित बकाया</text></g>
+<g id="must-pay"><rect x="1125" y="650" width="550" height="86" rx="43" fill="#e6f2e7" stroke="#b9d5bd" stroke-width="3"/><text  x="1400" y="708" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#216044" text-anchor="middle">रकम देनी ही होगी</text></g>
+</g>
+  <text id="separate-caption" x="960" y="860" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622" text-anchor="middle">दो अलग बातें</text>
+  <g id="not-equal">
+    <circle cx="960" cy="530" r="47" fill="#2b2622"/>
+    <path d="M940 521 H980 M940 539 H980 M971 508 L949 552" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</g>
+<g id="cod">
+  <use href="piece:cod-parcel-face" transform="translate(140 320) scale(0.75)"/>
+  <g id="cod-title">
+    <text x="960" y="300" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">Cash on Delivery</text>
+    <text x="960" y="360" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">डिलीवरी पर भुगतान</text>
+  </g>
+  <text id="cod-stamp" x="312.5" y="455" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="800" letter-spacing="-4" fill="#9e1b1b">COD</text>
+  <g id="reg135-postmark">
+    <circle cx="312.5" cy="680" r="54" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+    <circle cx="312.5" cy="680" r="48" fill="none" stroke="#9e1b1b" stroke-width="1.7" stroke-dasharray="2.5 3.5"/>
+    <text x="312.5" y="674" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="750" fill="#9e1b1b">Regulation</text>
+    <text x="312.5" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#9e1b1b">135</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+camera: [[0,{zoom:1}]],
+shots: [[0,'#two'],[5.29,'#cod']],
+on: [
+ [3.22,'fade','#separate-caption',{dur:0.21}],
+ [3.86,'pop','#not-equal',{from:0.92,spring:'soft'}],
+ [5.47,'pop','#cod-title',{from:0.96,spring:'soft'}],
+ [7.33,'stamp','#cod-stamp',{from:1.08,rot:-4,spring:'soft'}],
+ [9.17,'stamp','#reg135-postmark',{from:1.1,rot:-8,spring:'soft'}]
+]
+}
+</script>
+</section>
