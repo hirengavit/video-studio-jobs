@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s146" data-section="PART 10 · UNPAID AND ACCOUNTS" data-series="MONEY ORDER" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="120" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Payment नहीं हुआ</text>
+    <g id="emo">
+      <use href="piece:emo-form-three-part" transform="translate(120 380) scale(0.7)"/>
+    </g>
+    <g id="tag">
+      <rect x="720" y="350" width="240" height="80" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="840" y="404" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">साफ़ कारण</text>
+    </g>
+    <path id="arrow" d="M 1000 600 L 1435 600 M 1408 578 L 1435 600 L 1408 622" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="clock"><use href="piece:clock-icon" transform="translate(1120 390) scale(0.5)"/></g>
+    <text id="time-label" x="1218" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">Postmaster के तय समय पर</text>
+    <g id="assistant">
+      <use href="piece:person-icon" transform="translate(1500 442)"/>
+      <text x="1580" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Assistant</text>
+      <text x="1580" y="812" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">संबंधित</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'words', '#title'],
+      [1.84, 'slide', '#emo', {from: 'left'}],
+      [2.54, 'stamp', '#tag'],
+      [4.44, 'draw', '#arrow'],
+      [5.76, 'pop', '#clock'],
+      [5.76, 'words', '#time-label'],
+      [9.06, 'pop', '#assistant']
+    ]
+  }
+  </script>
+</section>
