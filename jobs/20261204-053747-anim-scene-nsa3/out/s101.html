@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s101" data-section="PART 7 · PENSION eMO" data-series="MONEY ORDER" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term-panel">
+      <rect x="120" y="200" width="660" height="220" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="kt" x="150" y="285" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Departmental pensioner</text>
+      <text id="kh" x="150" y="367" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">विभागीय pensioner</text>
+    </g>
+    <g id="f">
+      <use href="piece:emo-form-three-part" transform="translate(160 440) scale(0.45)"/>
+      <text id="fl" x="256" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#ffffff">Pension eMO</text>
+    </g>
+    <g id="cert">
+      <rect x="860" y="200" width="940" height="780" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M876 200 H1784 Q1800 200 1800 216 V290 H860 V216 Q860 200 876 200 Z" fill="#9e1b1b"/>
+      <text id="cb" x="900" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Certificate · प्रमाणपत्र</text>
+      <text id="alive" x="900" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">payment की तारीख पर</text>
+      <text id="alive-word" x="1410" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">ज़िंदा</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.20, 'words', '#kt'],
+      [1.04, 'fade', '#kh'],
+      [2.10, 'type', '#fl'],
+      [6.12, 'slide', '#cert', {from: 'right'}],
+      [6.56, 'reveal', '#cb'],
+      [9.04, 'type', '#alive', {cps: 24}],
+      [10.80, 'fade', '#alive-word', {dur: 0.15}],
+      [10.80, 'highlight', '#alive-word', {color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
