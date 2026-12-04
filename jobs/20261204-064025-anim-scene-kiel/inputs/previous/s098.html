@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s098" data-in="cut" data-section="PART 6 · MINORS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="duty">
+      <use id="ip2" href="piece:indemnity-agreement-paper" transform="translate(160 200) scale(1.4)"/>
+      <g id="st">
+        <rect x="566" y="257" width="110" height="110" fill="#9e1b1b" stroke="#7d1414" stroke-width="4"/>
+        <rect x="579" y="270" width="84" height="84" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="5 5"/>
+      </g>
+      <text id="sd" x="900" y="290" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Stamp duty</text>
+      <text id="sdhi" x="900" y="355" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">स्टाम्प शुल्क</text>
+      <text id="law" x="900" y="445" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">लागू stamp-duty कानून के हिसाब से</text>
+      <text id="who" x="900" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Stamp → agreement करने वाला देता है</text>
+      <use id="co" href="piece:icon-circle-office" transform="translate(900 590) scale(0.8)"/>
+      <g id="rate">
+        <rect x="1250" y="590" width="250" height="72" rx="18" fill="#fde9a6"/>
+        <text x="1375" y="640" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#8a5d00">अलग दर?</text>
+      </g>
+      <text id="hoc" x="1250" y="730" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Head of Circle</text>
+      <text id="dir" x="1250" y="800" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">ज़रूरी निर्देश</text>
+      <g id="fix-chip">
+        <rect x="900" y="840" width="700" height="70" rx="16" fill="#e6e7e8"/>
+        <text id="fix" x="1250" y="890" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">तय रुपये की रकम</text>
+      </g>
+    </g>
+    <g id="many">
+      <text id="q" x="960" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">कई eMOs एक साथ?</text>
+      <use id="e1" href="piece:emo-form-three-part" transform="translate(160 340) scale(0.4)"/>
+      <use id="e2" href="piece:emo-form-three-part" transform="translate(720 340) scale(0.4)"/>
+      <use id="e3" href="piece:emo-form-three-part" transform="translate(1280 340) scale(0.4)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#duty'], [3.09, '#many']],
+    on: [
+      [0.94, 'pop', '#fix-chip'],
+      [1.88, 'strike', '#fix', {color: '#4b4f58'}],
+      [3.28, 'words', '#q', {from: 'none'}],
+      [3.62, 'pop', '#e1, #e2, #e3', {stagger: 0.15}]
+    ]
+  }
+  </script>
+</section>
