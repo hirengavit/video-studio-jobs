@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s067" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect id="card" x="210" y="200" width="1500" height="700" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="title" x="960" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">सख़्त नियम</text>
+    <text id="line" x="960" y="375" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Money order payment के बदले</text>
+    <use id="cheque" href="piece:icon-claim-cheque" transform="translate(300 480) scale(1.5)"/>
+    <text id="commission" x="760" y="560" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Commission</text>
+    <text id="gift" x="1135" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#2b2622">या तोहफ़ा</text>
+    <g id="ask"><rect x="760" y="622" width="220" height="90" rx="18" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/><text x="870" y="682" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">माँगे</text></g>
+    <g id="take"><rect x="1000" y="622" width="220" height="90" rx="18" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/><text x="1110" y="682" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">या ले</text></g>
+    <rect x="210" y="920" width="1500" height="80" rx="12" fill="#f3ead6"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'draw', '#card', {dur: 0.3}],
+      [0.36, 'stamp', '#title'],
+      [1.66, 'type', '#line', {cps: 22}],
+      [2.90, 'pop', '#cheque'],
+      [5.68, 'words', '#commission'],
+      [6.60, 'words', '#gift'],
+      [7.08, 'pop', '#ask'],
+      [8.20, 'pop', '#take']
+    ]
+  }
+  </script>
+</section>
