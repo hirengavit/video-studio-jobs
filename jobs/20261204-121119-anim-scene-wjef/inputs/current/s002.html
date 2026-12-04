@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="OVERVIEW" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="flow">
+      <use href="piece:system-screen-icon" transform="translate(120 360)"/>
+      <text id="screen-text" x="320" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMO</text>
+      <path id="data-line" d="M540 560 H740" fill="none" stroke="#6f6a63" stroke-width="5" stroke-dasharray="14 12"/>
+      <text id="electronic" x="640" y="470" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">electronically</text>
+      <use id="office" href="piece:icon-village-post-office" transform="translate(760 360)"/>
+      <use id="handover" href="piece:doorstep-handover" transform="translate(1180 370) scale(0.6)"/>
+    </g>
+    <g id="rules">
+      <g opacity="0.35">
+        <use href="piece:system-screen-icon" transform="translate(120 360)"/>
+        <text x="320" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMO</text>
+        <path d="M540 560 H740" fill="none" stroke="#6f6a63" stroke-width="5" stroke-dasharray="14 12"/>
+        <use href="piece:icon-village-post-office" transform="translate(760 360)"/>
+        <use href="piece:doorstep-handover" transform="translate(1180 370) scale(0.6)"/>
+      </g>
+      <g id="rule-card">
+        <rect x="360" y="380" width="1200" height="320" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="payment-rule" x="960" y="500" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Payment के नियम</text>
+        <text id="postman-rule" x="960" y="620" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">= Postman के नियम</text>
+      </g>
+    </g>
+    <g id="beat">
+      <use href="piece:beat-day-line" transform="translate(80 380) scale(1.1)"/>
+      <circle id="first-stage-lit" cx="542" cy="512" r="37.4" fill="#f2b705" stroke="#2b2622" stroke-width="3.3"/>
+      <text id="postman-label" x="210" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Postman</text>
+      <text id="emos-label" x="542" y="670" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMOs</text>
+      <use id="cash" href="piece:cash-bundle-icon" transform="translate(438 250) scale(0.8)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#flow'], [0.40, '#rules'], [4.22, '#beat']],
+    camera: [[0, {zoom: 1.04}], [0.40, {zoom: 1}]],
+    on: [
+      [0.40, 'pop', '#rule-card'],
+      [0.40, 'type', '#payment-rule', {cps: 22}],
+      [1.78, 'words', '#postman-rule', {gap: 0.12}],
+      [3.20, 'underline', '#postman-rule', {words: 'Postman', color: '#9e1b1b'}],
+      [4.22, 'draw', '#line-out', {dur: 0.8}],
+      [5.08, 'draw', '#line-back', {dur: 0.8}],
+      [5.08, 'draw', '#line-back-arrow', {dur: 0.8}],
+      [6.14, 'pop', '#postman-label'],
+      [7.62, 'fade', '#first-stage-lit'],
+      [7.62, 'words', '#emos-label'],
+      [9.10, 'pop', '#cash']
+    ]
+  }
+  </script>
+</section>
