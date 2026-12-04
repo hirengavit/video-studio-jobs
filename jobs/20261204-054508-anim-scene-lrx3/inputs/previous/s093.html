@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s093" data-in="cut" data-section="PART 6 · MINORS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="custodian">
+      <rect x="100" y="310" width="230" height="190" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="215" y="390" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Custodian</text>
+      <text x="215" y="450" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">देखभालकर्ता</text>
+    </g>
+    <g id="form">
+      <use href="piece:emo-form-three-part" transform="translate(360 300) scale(0.45)"/>
+      <text x="630" y="650" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">eMO</text>
+      <path id="fs" d="M395 548 q14 -32 22 -5 t20 -8 q10 -21 15 -2 t26 -10" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="agreement">
+      <use href="piece:indemnity-agreement-paper" transform="translate(960 230) scale(0.8)"/>
+      <path id="is" d="M1125 646 q13 -30 23 -5 t23 -9 q9 -18 15 -1 t27 -10" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g id="agreement-label" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44" font-weight="700" text-anchor="middle">
+        <text x="1128" y="735">Agreement of</text>
+        <text x="1128" y="790">indemnity</text>
+      </g>
+    </g>
+    <g id="term-panel">
+      <rect x="1350" y="260" width="460" height="310" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="kt" x="1580" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#9e1b1b">Indemnity</text>
+      <text id="kh" x="1580" y="470" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">क्षतिपूर्ति</text>
+    </g>
+    <g id="gist">
+      <rect x="140" y="850" width="1640" height="120" rx="16" fill="#f3ead6"/>
+      <text id="g1" x="180" y="925" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">बाद में कोई और दावा करे →</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [4.04, 'pop', '#form'],
+      [4.04, 'write', '#fs', {dur: 0.7}],
+      [5.52, 'slide', '#agreement', {from: 'right', dist: 180}],
+      [6.58, 'fade', '#agreement-label', {dur: 0.35}],
+      [6.58, 'write', '#is', {dur: 0.7}],
+      [8.02, 'fade', '#term-panel', {dur: 0.2}],
+      [8.02, 'stamp', '#kt'],
+      [8.66, 'fade', '#kh', {dur: 0.4}],
+      [9.36, 'fade', '#gist', {dur: 0.5}],
+      [11.88, 'highlight', '#g1', {words: 'दावा', color: '#f2b705', dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
