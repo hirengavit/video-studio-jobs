@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s056" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="chip-identity"><rect x="90" y="180" width="300" height="60" rx="30" fill="#f3ead6"/><text x="240" y="223" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">पहचान ✓</text></g>
+  <g id="chip-authority"><rect x="410" y="180" width="300" height="60" rx="30" fill="#f3ead6"/><text x="560" y="223" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">authority ✓</text></g>
+  <text id="title" x="1830" y="225" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">कागज़ों की बारी</text>
+  <text id="payee" x="330" y="285" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Payee</text>
+  <text id="authority-person" x="510" y="285" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">या written authority वाला व्यक्ति</text>
+  <use id="emo-form" href="piece:emo-form-three-part" transform="translate(330 300) scale(1.05)"/>
+  <g id="receipt-label" fill="#ffffff" text-anchor="middle"><text x="550" y="379" font-family="Inter, sans-serif" font-size="48" font-weight="700">Receipt</text><text x="550" y="426" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">रसीद</text></g>
+  <g id="ack-label" fill="#ffffff" text-anchor="middle"><text x="991" y="379" font-family="Inter, sans-serif" font-size="38" font-weight="700">Acknowledgement</text><text x="991" y="426" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">पावती</text></g>
+  <path id="receipt-ink" d="M425 872 C445 832 452 910 475 866 S500 850 492 876 S520 844 527 869 S548 865 566 857" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="ack-ink" d="M865 872 C885 832 892 910 915 866 S940 850 932 876 S960 844 967 869 S988 865 1006 857" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <use id="ink-pen" href="piece:ink-pen-icon" transform="translate(85 740) scale(1)"/>
+  <text id="ink-label" x="205" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">स्याही से</text>
+  <path id="date-circle" d="M 785 680 C 783 641 827 626 905 627 C 980 627 1025 638 1027 674 C 1029 711 988 727 908 727 C 833 727 792 716 785 680 Z" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1.03}]],
+ on: [
+  [0.72, 'pop', '#ink-pen'],
+  [0.72, 'fade', '#ink-label', {dur: 0.35}],
+  [1.76, 'color', '#chip-identity text', {to: '#6f6a63', dur: 0.4}],
+  [1.76, 'color', '#chip-authority text', {to: '#6f6a63', dur: 0.4}],
+  [4.94, 'highlight', '#receipt-amount', {color: '#f2b705', opacity: 0.35}],
+  [5.09, 'highlight', '#ack-amount', {color: '#f2b705', opacity: 0.35}],
+  [6.16, 'pulse', '#receipt-amount'],
+  [6.16, 'pulse', '#ack-amount'],
+  [8.82, 'draw', '#date-circle', {dur: 0.65}]
+ ]
+}
+</script>
+</section>
