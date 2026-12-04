@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s021" data-in="cut" data-section="PART 2 · BEFORE THE BEAT" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="slip-shot">
+      <use id="small-book" href="piece:postmans-book" transform="translate(140 420) scale(0.6)"/>
+      <use id="slip" href="piece:delivery-slip" transform="translate(880 300)"/>
+      <path id="cross" d="M165 445 L650 710 M650 445 L165 710" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+      <text id="no-entry" x="140" y="820" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">book में दोबारा entry नहीं</text>
+      <text id="band-title" x="920" y="357" fill="#ffffff" font-family="Inter, sans-serif" font-size="48" font-weight="700">eMO delivery slip</text>
+      <text id="file-start" x="880" y="960" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">दिन के अंत में</text>
+      <text id="file-end" x="1135" y="960" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">→ delivery department में file</text>
+      <path id="signature" transform="translate(0 -33)" d="M1592 858 C1602 835 1601 876 1616 854 C1624 841 1621 872 1638 853 C1650 841 1641 868 1657 856 C1669 846 1665 867 1680 855 C1694 844 1688 866 1703 856 C1717 847 1713 864 1732 856" fill="none" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="total-label" x="1180" y="830" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">कुल cash:</text>
+      <rect id="total-line" x="1383" y="780" width="200" height="76" fill="#ffffff"/>
+      <text id="in-words" x="1390" y="812" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">शब्दों में</text>
+      <text id="in-figures" x="1390" y="858" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">अंकों में</text>
+    </g>
+    <g id="head">
+      <rect id="head-card" x="160" y="380" width="1600" height="320" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="head-title" x="960" y="520" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700">Cash की limits</text>
+      <text id="head-rule" x="960" y="610" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="52">Rule 92(3)</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#slip-shot'], [8.62, '#head']],
+    camera: [[0, {on: '#total-line', zoom: 1.6}], [7.08, {on: '#total-line', zoom: 1.6}], [8.55, {zoom: 1}]],
+    on: [
+      [1.52, 'type', '#total-label'],
+      [4.38, 'words', '#in-words'],
+      [5.70, 'words', '#in-figures'],
+      [8.62, 'pop', '#head-card'],
+      [8.62, 'type', '#head-title'],
+      [9.12, 'fade', '#head-rule']
+    ]
+  }
+  </script>
+</section>
