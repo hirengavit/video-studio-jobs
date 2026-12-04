@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s001" data-in="cut" data-section="OVERVIEW" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <text x="120" y="420" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#2b2622">Payment of eMOs</text>
+      <text id="subtitle" x="120" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" fill="#2b2622">delivery पर eMO का payment</text>
+      <use href="piece:emo-form-three-part" transform="translate(1120 310) rotate(4 330 176) scale(0.55)"/>
+    </g>
+    <g id="flow">
+      <use href="piece:system-screen-icon" transform="translate(120 360)"/>
+      <text id="screen-text" x="320" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">eMO</text>
+      <path id="data-line" d="M540 560 H740" fill="none" stroke="#6f6a63" stroke-width="5" stroke-dasharray="14 12"/>
+      <text id="electronic" x="640" y="470" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">electronically</text>
+      <use id="office" href="piece:icon-village-post-office" transform="translate(760 360)"/>
+      <use id="handover" href="piece:doorstep-handover" transform="translate(1180 370) scale(0.6)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [3.78, '#flow']],
+    camera: [[0, {zoom: 1}], [5.34, {zoom: 1}], [10.52, {zoom: 1.04}]],
+    on: [
+      [1.86, 'highlight', '#subtitle', {words: 'eMO', color: '#fde9a6'}],
+      [4.50, 'pop', '#screen-text'],
+      [5.34, 'draw', '#data-line', {dur: 0.7}],
+      [5.34, 'type', '#electronic', {cps: 24}],
+      [6.78, 'pop', '#office'],
+      [8.56, 'slide', '#handover', {from: 'right', dist: 160}],
+      [8.56, 'fade', '#halo-rupee'],
+      [10.52, 'pulse', '#postman-hand']
+    ]
+  }
+  </script>
+</section>
