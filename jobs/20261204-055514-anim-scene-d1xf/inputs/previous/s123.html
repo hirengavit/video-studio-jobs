@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s123" data-in="cut" data-section="PART 8 · PAYEES WHO CANNOT SIGN" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="mythcard">
+      <rect x="140" y="200" width="1640" height="320" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="200" y="238" width="150" height="60" rx="30" fill="#e4e5e8"/>
+      <text x="275" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#4b4f58">भ्रम</text>
+    </g>
+    <text id="my" x="205" y="382" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">बीमारी या hospital में रहना = काफ़ी</text>
+    <text id="reason" x="205" y="462" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">शर्तें ज़रूरी नहीं</text>
+    <g id="factcard">
+      <rect x="140" y="560" width="1640" height="430" rx="26" fill="#f3ead6"/>
+      <rect x="200" y="600" width="150" height="60" rx="30" fill="#2e7d4f"/>
+      <text x="275" y="642" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#ffffff">तथ्य</text>
+    </g>
+    <text id="fa" x="205" y="742" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Rule 103 / 104 की शर्तें ही</text>
+    <text id="rel" x="205" y="844" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">रिश्तेदार / hospital कर्मचारी → अपने-आप हक</text>
+    <g id="xr" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round">
+      <path d="M1565 788 l62 62 M1627 788 l-62 62"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.92, 'words', '#my', {gap: 0.12}],
+      [4.02, 'fade', '#reason', {dur: 0.4}],
+      [5.44, 'strike', '#my', {words: 'काफ़ी', color: '#4b4f58', width: 6, dur: 0.4}],
+      [6.84, 'fade', '#factcard', {dur: 0.4}],
+      [6.84, 'type', '#fa', {cps: 35}],
+      [7.38, 'reveal', '#rel', {from: 'left', dur: 2.5}],
+      [10.32, 'highlight', '#rel', {words: 'अपने-आप', color: '#fde9a6', opacity: 0.8}],
+      [12.74, 'draw', '#xr', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
