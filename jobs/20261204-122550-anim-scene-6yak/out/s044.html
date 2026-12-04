@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s044" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="letter">
+      <text id="letter-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">लिखित authority</text>
+      <g id="authority"><use href="piece:authority-letter" transform="translate(760 300)"/><text x="927" y="385" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#ffffff">लिखित authority</text></g>
+      <g id="other-person"><use href="piece:person-icon" transform="translate(1460 400)"/><text x="1540" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">दूसरा व्यक्ति</text></g>
+      <use id="emo" href="piece:emo-form-three-part" transform="translate(1360 780) scale(0.25)"/>
+      <g id="needed"><rect x="640" y="830" width="620" height="80" rx="40" fill="#2e7d4f"/><text x="950" y="885" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">written authority चाहिए</text></g>
+    </g>
+    <g id="messenger-shot">
+      <text id="messenger-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">खास मामला: messenger</text>
+      <use id="office" href="piece:icon-village-post-office" transform="translate(69 464) scale(1)"/>
+      <use id="house" href="piece:payee-house-icon" transform="translate(1396 428) scale(1.2)"/>
+      <path id="beat" d="M440 760 H1250" fill="none" stroke="#6f6a63" stroke-width="6" stroke-dasharray="16 14" stroke-linecap="round"/>
+      <text id="beat-label" x="820" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">Postman रोज़ नहीं जाते</text>
+      <g id="messenger"><use href="piece:person-icon" transform="translate(1300 542)"/><text id="messenger-label" x="1380" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">messenger</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#letter'], [2.75, '#messenger-shot']],
+    on: [
+      [0.80, 'pop', '#needed'],
+      [2.75, 'pop', '#office'],
+      [2.75, 'words', '#messenger-title'],
+      [5.93, 'pop', '#house'],
+      [8.19, 'fade', '#beat', {dur: 0.6}],
+      [8.19, 'fade', '#beat-label', {dur: 0.5}],
+      [10.49, 'pop', '#messenger'],
+      [10.6, 'fade', '#messenger-label', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
