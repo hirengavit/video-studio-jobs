@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="messenger-shot">
+      <text id="messenger-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">खास मामला: messenger</text>
+      <use id="office" href="piece:icon-village-post-office" transform="translate(120 480) scale(0.75)"/>
+      <use id="house" href="piece:payee-house-icon" transform="translate(1480 500) scale(0.8)"/>
+      <path id="beat" d="M440 760 H1200" fill="none" stroke="#6f6a63" stroke-width="6" stroke-dasharray="16 14" stroke-linecap="round"/>
+      <text id="beat-label" x="820" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">Postman रोज़ नहीं जाते</text>
+      <use id="messenger" href="piece:person-icon" transform="translate(760 560) scale(0.7)"/>
+      <g id="postmaster">
+        <use href="piece:person-icon" transform="translate(540 520) scale(0.7)"/>
+        <text id="postmaster-label" x="596" y="740" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text>
+      </g>
+      <use id="letter" href="piece:authority-letter" transform="translate(900 300) scale(0.45)"/>
+      <text id="instruction" x="1110" y="400" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">money orders → नामित messenger</text>
+    </g>
+    <g id="signature-group">
+      <use id="signature-slip" href="piece:signature-slip" transform="translate(620 700) scale(0.8)"/>
+      <path id="tick" d="M840 812 l25 25 55 -57" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="cash-group">
+      <use id="cash" href="piece:cash-bundle-icon" transform="translate(1000 765) scale(1.0)"/>
+    </g>
+    <g id="footer">
+      <rect x="560" y="950" width="800" height="80" rx="14" fill="#f3ead6"/>
+      <text id="footer-text" x="960" y="1000" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">authorised person वाली आम इजाज़त</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.24, 'pulse', '#postmaster', {amount: 0.14}],
+      [2.65, 'out', '#beat-label', {dur: 0.35}],
+      [3.18, 'pop', '#signature-group'],
+      [3.51, 'draw', '#tick', {dur: 0.45}],
+      [4.33, 'pop', '#cash-group'],
+      [6.86, 'color', '#postmaster-label', {to: '#6f6a63', dur: 0.4}],
+      [6.86, 'color', '#instruction', {to: '#6f6a63', dur: 0.4}],
+      [6.86, 'fade', '#footer', {dur: 0.3}],
+      [6.86, 'words', '#footer-text', {gap: 0.15}],
+      [10.19, 'highlight', '#footer-text', {words: 'आम इजाज़त', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
