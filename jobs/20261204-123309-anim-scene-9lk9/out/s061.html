@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s061" data-in="cut" data-section="PART 4 · PAYMENT ORDER" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="hand">
+  <rect id="receipt-glow" x="917" y="585" width="218" height="278" rx="41" fill="#fde9a6"/>
+  <use id="handover" href="piece:doorstep-handover" transform="translate(300 230) scale(1.2)"/>
+  <text id="short" x="120" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">छोटे में:</text>
+  <g id="first"><rect x="350" y="270" width="210" height="72" rx="36" fill="#9e1b1b"/><text x="455" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">1 · पहले</text></g>
+  <text id="signed" x="1030" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">signed कागज़</text>
+  <text id="to-postman" x="630" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">→ Postman</text>
+  <g id="second"><rect x="1330" y="270" width="210" height="72" rx="36" fill="#9e1b1b"/><text x="1435" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">2 · फिर</text></g>
+  <text id="money" x="1020" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पैसा</text>
+  <text id="to-payee" x="1120" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">→ payee</text>
+</g>
+<g id="form-shot">
+  <g id="form2"><use href="piece:emo-form-three-part" transform="translate(120 260) scale(1)"/></g>
+  <g id="receipt-label" transform="translate(120 260)"><text x="210" y="77" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">Receipt</text><text x="210" y="125" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#fff">रसीद</text></g>
+  <g id="coupon-label" transform="translate(120 260) scale(1)"><text x="1020" y="77" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">Coupon</text><text x="1020" y="125" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#fff">कूपन</text></g>
+  <g id="ack-label" transform="translate(120 260) scale(1)"><text x="630" y="77" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" textLength="350" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#fff">Acknowledgement</text><text x="630" y="125" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#fff">पावती</text></g>
+  <g id="two"><rect x="750" y="166" width="420" height="66" rx="33" fill="#9e1b1b"/><text x="960" y="214" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">दो अलग कागज़</text></g>
+  <use id="house" href="piece:payee-house-icon" transform="translate(1500 530) scale(0.9)"/>
+  <text id="near-payee" x="1700" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">payee के पास</text>
+  <path id="signature" d="M620 830 C635 809 636 858 653 828 S665 845 675 830 S689 844 704 827 S723 842 742 830" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+  <use id="office" href="piece:icon-village-post-office" transform="translate(100 810) scale(0.7)"/>
+  <path id="arrow" d="M610 900 C550 940 470 960 390 960 M411 940 L390 960 L418 968" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="return" x="430" y="1010" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">signed होकर office</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1.03}]],
+ shots: [[0, '#hand'], [3.39, '#form-shot']],
+ on: [
+  [0, 'pop', '#second'],
+  [0.52, 'fade', '#halo-rupee', {dur: 0.4}],
+  [0.52, 'pop', '#money'],
+  [1.24, 'pop', '#to-payee'],
+  [2.38, 'pulse', '#addressee-hand'],
+  [3.39, 'draw', '#form2', {dur: 0.6}],
+  [3.39, 'write', '#receipt-label', {dur: 0.5}],
+  [3.39, 'write', '#coupon-label', {dur: 0.5}],
+  [4.73, 'write', '#ack-label', {dur: 0.5}],
+  [6.49, 'pop', '#two'],
+  [7.99, 'move', '#coupon', {by: [200, 0], spring: 'soft'}],
+  [7.99, 'move', '#coupon-label', {by: [200, 0], spring: 'soft'}],
+  [8.77, 'pop', '#house'],
+  [9.39, 'fade', '#near-payee', {dur: 0.4}],
+  [11.91, 'write', '#signature', {dur: 0.7}],
+  [12.77, 'pop', '#office'],
+  [12.77, 'draw', '#arrow', {dur: 0.4}],
+  [13.15, 'type', '#return', {cps: 30}]
+ ]
+}
+</script>
+</section>
