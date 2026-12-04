@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s093" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="attempts">
+<text id="attempts-heading" x="100" y="240" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="760" fill="#9e1b1b">delivery के प्रयास</text>
+  <g id="term-card">
+    <rect x="100" y="300" width="660" height="240" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M144 338H260" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    <text x="145" y="411" font-family="Inter,sans-serif" font-size="64" font-weight="820" fill="#2b2622">Accountable item</text>
+    <text x="145" y="480" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720" fill="#6f6a63">जवाबदेह डाक वस्तु</text>
+  </g>
+  <path id="attempts-track" d="M460 760H1460" fill="none" stroke="#b8aa93" stroke-width="5" stroke-dasharray="13 17" stroke-linecap="round"/>
+  <g id="attempt-1">
+    <circle id="circle-1" cx="460" cy="760" r="100" fill="#6f6a63" stroke="#6f6a63" stroke-width="4"/>
+    <text x="460" y="900" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">पहला</text>
+  </g>
+  <text id="failure-1" x="460" y="775" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="760" fill="#fff">असफल</text>
+  <g id="attempt-2">
+    <circle id="circle-2" cx="960" cy="760" r="100" fill="#f3ead6" stroke="#6f6a63" stroke-width="4"/>
+    <text x="960" y="900" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#2b2622">दूसरा</text>
+  </g>
+  <text id="failure-2" x="960" y="775" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="760" fill="#fff">असफल</text>
+  <circle id="circle-3" cx="1460" cy="760" r="100" fill="#fbf7ee" stroke="#4b4f58" stroke-width="5" stroke-dasharray="14 12"/>
+  <text id="third-label" x="1460" y="900" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#4b4f58">तीसरा?</text>
+  <path id="no-third" d="M1427 727l66 66m0-66l-66 66" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+  <g id="notice-card">
+    <rect x="900" y="300" width="920" height="260" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M930 338h116" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    <use id="notice-slip" href="piece:intimation-slip" transform="translate(1440 330) scale(1.2)"/>
+    <text x="930" y="414" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#2b2622">Notice of arrival</text>
+    <text id="notice-hi" x="930" y="482" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720" fill="#6f6a63">आगमन की सूचना</text>
+  </g>
+  <text id="recipient-line" x="930" y="620" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="720" fill="#2b2622">Addressee या authorised person</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}]],
+  on:[
+    [.40,'pop','#attempt-2',{from:.77,spring:'soft'}],
+    [4.02,'color','#circle-2',{to:'#6f6a63',dur:.17}],
+    [4.02,'fade','#failure-2',{dur:.25}],
+    [5.34,'fade','#circle-3',{dur:.28}],
+    [5.34,'fade','#third-label',{dur:.28}],
+    [6.14,'draw','#no-third',{dur:.38}],
+    [7.42,'slide','#notice-card',{from:'right',dist:56,spring:'soft'}],
+    [7.92,'fade','#notice-hi',{dur:.27}],
+    [9.84,'fade','#recipient-line',{dur:.33}]
+  ]
+}
+</script>
+</section>
