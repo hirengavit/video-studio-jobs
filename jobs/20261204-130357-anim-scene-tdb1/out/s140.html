@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s140" data-in="cut" data-section="PART 9 · PAY ORDER, VP, COD" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="vp">
+      <text id="vp-title" x="960" y="280" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="700">VP money order</text>
+      <g id="parcel"><use href="piece:vp-parcel-icon" transform="translate(115 500) scale(0.8)"/></g>
+      <g id="addressee"><use href="piece:person-icon" transform="translate(350 485) scale(0.9)"/>
+        <text id="addressee-label" x="290" y="815" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">VP article पाने वाला</text></g>
+      <path id="a1" d="M510 610 H570 M555 595 L570 610 L555 625" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="cash"><use href="piece:cash-bundle-icon" transform="translate(580 520) scale(0.72)"/>
+        <text x="674" y="815" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">रकम</text></g>
+      <g id="po"><use href="piece:icon-village-post-office" transform="translate(805 480) scale(0.6)"/>
+        <text x="925" y="815" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Post office</text></g>
+      <path id="a2" d="M1080 610 H1505 M1485 590 L1505 610 L1485 630" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="a2-label" x="1292" y="570" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">VP money order</text>
+      <g id="sender"><use href="piece:person-icon" transform="translate(1600 485) scale(0.9)"/>
+        <text id="sender-label" x="1672" y="815" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">भेजने वाला</text></g>
+      <g id="pill-payee">
+        <rect x="1562" y="860" width="220" height="80" rx="40" fill="#2e7d4f"/>
+        <text x="1672" y="915" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Payee</text>
+      </g>
+      <text id="form-mo" x="960" y="960" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Form: M.O.</text>
+      <text id="form-51" x="1120" y="960" text-anchor="start" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">51</text>
+    </g>
+    <g id="form-shot">
+      <text id="form-title" x="960" y="250" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">Payment के समय</text>
+      <g id="emo">
+        <use href="piece:emo-form-three-part" transform="translate(120 360) scale(0.8)"/>
+        <g id="coupon-labels">
+          <text x="936" y="445" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Intimation</text>
+          <rect x="850" y="505" width="172" height="58" fill="#ffffff"/>
+          <text x="936" y="550" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">VP MO</text>
+        </g>
+      </g>
+      <g id="payee">
+        <use href="piece:person-icon" transform="translate(1600 440)"/>
+        <text x="1690" y="755" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="38" font-weight="700">Payee (sender)</text>
+      </g>
+      <g id="coupon-slip">
+        <use href="piece:intimation-slip" transform="translate(1530 865) scale(0.8)"/>
+        <rect x="1555" y="932" width="182" height="48" fill="#f3ead6"/>
+        <text x="1646" y="970" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">Coupon</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#vp'], [0.72, '#form-shot']],
+    camera: [[0, {zoom: 1.03}], [0.72, {zoom: 1}]],
+    on: [
+      [0, 'type', '#form-51', {cps: 20}],
+      [0.72, 'words', '#form-title'],
+      [0.72, 'fade', '#emo', {dur: 0.4}],
+      [3.04, 'highlight', '#coupon-band', {color: '#fde9a6', opacity: 0.65}],
+      [4.24, 'move', '#coupon', {by: [440, 0]}],
+      [4.24, 'move', '#coupon-labels', {by: [352, 0]}],
+      [5.10, 'pop', '#payee'],
+      [5.70, 'move', '#coupon', {by: [150, 0]}],
+      [5.70, 'move', '#coupon-labels', {by: [120, 0]}],
+      [7.02, 'pop', '#coupon-slip'],
+      [8.02, 'pulse', '#coupon', {amount: 0.05}],
+      [8.02, 'pulse', '#coupon-labels', {amount: 0.05}],
+      [8.02, 'pulse', '#coupon-slip', {amount: 0.05}]
+    ]
+  }
+  </script>
+</section>
