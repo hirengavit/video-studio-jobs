@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s100" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <defs><clipPath id="slot-front-clip" clipPathUnits="userSpaceOnUse"><rect x="313" y="488.7" width="247" height="400"/></clipPath></defs>
+ <g id="relief">
+  <text id="intimation-heading" x="100" y="240" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="800" fill="#2b2622">Addressee न मिले: receipt वाले item की intimation</text>
+  <use id="letter-box" href="piece:letter-delivery-box" transform="translate(170 360) scale(1.3)"/>
+  <g id="paper-slip">
+   <g id="paper-motion" transform="translate(835 411) rotate(8) scale(.9)">
+    <use href="piece:intimation-slip" transform="translate(-150 -90)"/>
+   </g>
+  </g>
+  <g id="box-foreground" clip-path="url(#slot-front-clip)">
+   <use href="piece:letter-delivery-box" transform="translate(170 360) scale(1.3)"/>
+  </g>
+  <g id="box-label">
+   <text x="680" y="804" style="font-family:Inter,sans-serif" font-size="54" font-weight="800" fill="#2b2622">Letter delivery box</text>
+   <text x="680" y="864" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">पत्र वितरण पेटी</text>
+  </g>
+  <g id="or">
+   <circle cx="1060" cy="601" r="55" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1060" y="620" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">या</text>
+  </g>
+  <g id="phone">
+   <use href="piece:mobile-phone-icon" transform="translate(1300 284) scale(1.36)"/>
+   <text id="phone-intimation" x="1450" y="545" text-anchor="middle" style="font-family:Inter,sans-serif" font-size="40" font-weight="800" fill="#2b2622">Intimation</text>
+   <text id="digital-label" x="1450" y="879" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">digital तरीके से</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0,{zoom:1}]],
+ on: [
+  [3.68,'pop','#paper-slip',{from:.8,spring:'soft'}],
+  [4.90,'fade','#box-label',{dur:.38}],
+  [7.78,'pop','#or',{from:.8,spring:'soft'}],
+  [8.08,'slide','#phone',{from:'right',dist:94,spring:'soft'}],
+  [8.60,'fade','#phone-intimation',{dur:.26}]
+ ],
+ update(t, section, $) {
+  const paper = $('#paper-motion')[0];
+  if (!paper) return;
+  const clamp = n => Math.min(1, Math.max(0, n));
+  const k = clamp((t - 4.70) / .50);
+  const slide = k * k * (3 - 2 * k);
+  const drop = clamp((t - 5.20) / .40);
+  const x = 835 + (436.5 - 835) * slide;
+  const y = 411 + (417.1 - 411) * slide + 120 * drop;
+  const angle = 8 * (1 - slide);
+  const scale = .90 - .18 * slide;
+  paper.setAttribute('transform', 'translate(' + x + ' ' + y + ') rotate(' + angle + ') scale(' + scale + ')');
+  paper.setAttribute('opacity', String(1 - drop));
+ }
+}
+</script>
+</section>
