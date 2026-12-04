@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s082" data-in="cut" data-section="PART 5 · ILLITERATE, BLIND, VILLAGE" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+      <rect id="rule-card" x="160" y="220" width="1600" height="780" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="rule-title" x="220" y="300" fill="#9e1b1b" font-family="Inter, sans-serif" font-weight="700" font-size="64">Rule 100(5)</text>
+      <text id="source" x="220" y="350" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">Postal Manual Vol. VI Part III, revised 18 May 2021, Rule 100(5)</text>
+      <text id="line1" x="220" y="460" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="56">Post town से बाहर</text>
+      <text id="line2" x="220" y="550" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">हर eMO payment पर attestation ज़रूरी</text>
+      <use id="village" href="piece:icon-village-post-office" transform="translate(1500 240) scale(0.45)"/>
+      <g id="person1"><use href="piece:person-icon" transform="translate(304 575) scale(0.7)"/><text x="360" y="800" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">मुखिया</text></g>
+      <g id="person2"><use href="piece:person-icon" transform="translate(804 575) scale(0.7)"/><text x="860" y="800" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="48">Village accountant</text></g>
+      <g id="person3"><use href="piece:person-icon" transform="translate(1304 575) scale(0.7)"/><text x="1360" y="800" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">सम्मानित निवासी</text></g>
+      <text id="signature" x="960" y="870" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">→ eMO पर signature</text>
+      <text id="literate" x="960" y="940" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">payee पढ़ा-लिखा हो तब भी</text>
+    </g>
+    <g id="nest">
+      <circle id="outer" cx="760" cy="600" r="380" fill="#fff" stroke="#9e1b1b" stroke-width="6"/>
+      <g id="outer-labels">
+        <text x="760" y="390" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-weight="700" font-size="56">Rule 100(5)</text>
+        <text x="760" y="470" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">Post town से बाहर · सब payees</text>
+      </g>
+      <g id="inner">
+        <circle cx="760" cy="720" r="165" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+        <text x="760" y="710" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="44">अनपढ़ payee</text>
+        <text x="760" y="765" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="44">नियम</text>
+      </g>
+      <g id="banner"><rect x="1220" y="260" width="620" height="200" rx="16" fill="#9e1b1b"/></g>
+      <text id="trap" x="1530" y="360" text-anchor="middle" fill="#fde9a6" font-family="Inter, sans-serif" font-size="48" font-weight="700">EXAM TRAP</text>
+      <text id="trap-text" x="1530" y="400" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">पढ़ा-लिखा गाँव का payee</text>
+      <g id="person"><use href="piece:person-icon" transform="translate(1368 560) scale(0.9)"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#rule'], [0.52, '#nest']],
+    on: [
+      [0, 'highlight', '#literate', {words: 'तब भी', color: '#fde9a6', dur: 0}],
+      [0.52, 'draw', '#outer', {dur: 0.8}],
+      [0.52, 'fade', '#outer-labels', {dur: 0.5}],
+      [1.70, 'pop', '#inner'],
+      [3.52, 'pulse', '#outer', {amount: 0.04}],
+      [5.30, 'reveal', '#banner', {dur: 0.4}],
+      [5.30, 'stamp', '#trap'],
+      [7.60, 'move', '#trap', {by: [0, -60], spring: 'soft'}],
+      [7.60, 'type', '#trap-text', {cps: 35}],
+      [7.80, 'pop', '#person']
+    ]
+  }
+  </script>
+</section>
