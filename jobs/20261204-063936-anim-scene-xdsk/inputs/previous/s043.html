@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s043" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="shot-doubt">
+    <g id="doubt">
+      <text id="doubt-title" x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#6f6a63">शक दूर न हो, तो?</text>
+      <text id="doubt-line" x="960" y="360" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">Postman पूरी तरह संतुष्ट नहीं</text>
+    </g>
+    <g id="no-payment">
+      <rect x="120" y="500" width="400" height="200" rx="18" fill="#4b4f58"/>
+      <text id="no-payment-label" x="320" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">payment नहीं</text>
+    </g>
+    <path id="arrow1" d="M550 600 H710 M687 578 L710 600 L687 622" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office-photo">
+      <image href="photo:india-post-office-front-cutout" x="760" y="460" width="400" height="260" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    </g>
+    <text id="office-label" x="960" y="758" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">eMO वापस office</text>
+    <path id="arrow2" d="M1200 600 H1320 M1297 578 L1320 600 L1297 622" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="claimant">
+      <rect x="1360" y="500" width="440" height="200" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="claimant-label-1" x="1580" y="582" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">claimant office</text>
+      <text id="claimant-label-2" x="1580" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">आकर ले</text>
+    </g>
+    <rect id="report-box" x="120" y="800" width="1060" height="200" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="report-title" x="160" y="856" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">तुरंत report</text>
+    <text id="report-row1" x="160" y="919" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">1 witness के सामने payment</text>
+    <text id="report-row2" x="160" y="979" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">2 शक से eMO वापस</text>
+    <path id="report-arrow" d="M1190 900 H1280 M1257 878 L1280 900 L1257 922" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="assistant"><use href="piece:person-icon" transform="translate(1352 790) scale(0.6)"/><text x="1400" y="995" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Assistant</text></g>
+    <g id="postmaster"><use href="piece:person-icon" transform="translate(1652 790) scale(0.6)"/><text x="1700" y="995" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postmaster</text></g>
+  </g>
+  <g id="letter">
+    <text id="letter-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">लिखित authority</text>
+    <g id="authority"><use href="piece:authority-letter" transform="translate(760 300)"/><text x="927" y="385" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#ffffff">लिखित authority</text></g>
+    <g id="other-person"><use href="piece:person-icon" transform="translate(1460 400)"/><text x="1540" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">दूसरा व्यक्ति</text></g>
+    <use id="emo" href="piece:emo-form-three-part" transform="translate(1360 780) scale(0.25)"/>
+  </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#shot-doubt'], [4.93, '#letter']],
+    on: [
+      [0, 'underline', '#doubt-line', {words: 'नहीं', color: '#4b4f58', dur: 0.01}],
+      [0, 'draw', '#report-arrow', {dur: 0.5}],
+      [1.22, 'pop', '#assistant'],
+      [3.08, 'pop', '#postmaster'],
+      [4.93, 'words', '#letter-title'],
+      [5.53, 'draw', '#authority', {dur: 0.6}],
+      [7.35, 'pop', '#other-person'],
+      [9.39, 'slide', '#emo', {from: 'right', dist: 240}]
+    ]
+  }
+  </script>
+</section>
