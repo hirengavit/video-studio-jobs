@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s047" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="190" width="1240" height="430" rx="22" fill="#ffffff"/>
+    <rect id="card-frame" x="120" y="190" width="1240" height="430" rx="22" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+    <text id="left-hindi" x="430" y="360" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#2b2622">डाक लेने की</text>
+    <text id="left-authority" x="430" y="440" text-anchor="middle" font-family="Inter" font-size="58" font-weight="700" fill="#9e1b1b">authority</text>
+    <text id="different" x="760" y="445" text-anchor="middle" font-family="Inter" font-size="140" font-weight="700" fill="#4b4f58">≠</text>
+    <text id="right-hindi" x="1080" y="360" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#2b2622">sign करने की</text>
+    <text id="right-authority" x="1080" y="440" text-anchor="middle" font-family="Inter" font-size="58" font-weight="700" fill="#9e1b1b">authority</text>
+    <text id="note" x="120" y="700" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#6f6a63">sign के लिए authorised नहीं → तरीका अलग</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [8.7, {zoom: 1.03}]],
+    on: [
+      [0, 'draw', '#card-frame', {dur: 0.6}],
+      [0.2, 'words', '#left-hindi', {gap: 0.22}],
+      [1.26, 'fade', '#left-authority', {dur: 0.35}],
+      [2.28, 'words', '#right-hindi', {gap: 0.25}],
+      [3.48, 'fade', '#right-authority', {dur: 0.3}],
+      [3.78, 'stamp', '#different'],
+      [6.8, 'type', '#note', {cps: 45}],
+      [8.7, 'underline', '#note', {words: 'तरीका अलग', color: '#9e1b1b', width: 4, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
