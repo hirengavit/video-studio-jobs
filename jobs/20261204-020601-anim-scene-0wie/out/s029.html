@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s029" data-in="cut" data-section="PART 2 · RECEIVING AND RECORDS" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+      <text id="rule-title" x="160" y="260" style="font-size:64px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="750" fill="#9e1b1b">पता पढ़ने का नियम</text>
+      <use href="piece:envelope-icon" transform="translate(160 340) scale(3)"/>
+      <g id="address-field">
+        <rect x="244" y="624" width="414" height="134" rx="10" fill="#fff" stroke="#dedbd6" stroke-width="2"/>
+        <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+          <path id="addr-1" d="M260 650q14 -12 30 0t30 0q15 -7 28 0t29 0q18 -11 34 0t31 0q18 -8 31 0t30 0q16 -10 29 0t25 0"/>
+          <path id="addr-2" d="M260 690q16 -6 32 0t31 0q17 -12 34 0t30 0q16 -7 31 0t26 0q16 -10 29 0t29 0q16 -7 28 0t27 0"/>
+          <path id="addr-3" d="M260 730q15 -9 28 0t25 0q16 -6 33 0t29 0q17 -10 33 0t31 0q15 -6 30 0t30 0q16 -12 31 0t25 0"/>
+        </g>
+        <text id="address-question" x="610" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="750" fill="#4b4f58">?</text>
+      </g>
+      <text id="unread" x="1000" y="560" style="font-size:60px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Postman पता न पढ़ सके</text>
+      <rect id="name-strip" x="240" y="709" width="560" height="70" rx="14" fill="#fde9a6"/>
+      <path id="name-ink" transform="translate(0 -24)" d="M278 773 q14 -17 24 -4 q19 21 34 -3 q11 -14 26 1 t31 1 q11 -10 22 0 t29 -1 M469 772 q14 -10 27 0 t34 -3 q14 -12 28 0 t33 -2" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="confirm-pill">
+        <rect x="980" y="613" width="820" height="100" rx="50" fill="#2e7d4f"/>
+        <text x="1390" y="680" style="font-size:48px" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#fff">नाम पता करवाकर article पर लिखें</text>
+      </g>
+      <text id="guess" x="1000" y="801" style="font-size:52px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="720" fill="#4b4f58">अंदाज़े से</text>
+      <text id="hearsay" x="1000" y="922" style="font-size:52px" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="720" fill="#4b4f58">सिर्फ सुनी बात याद रखकर</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#rule']],
+    on: [
+      [1.54, 'out', '#address-field', {dur: .22}],
+      [1.54, 'fade', '#name-strip', {dur: .27}],
+      [2.90, 'pop', '#confirm-pill'],
+      [5.54, 'draw', '#name-ink', {dur: .53}],
+      [7.02, 'fade', '#guess', {dur: .24}],
+      [8.06, 'strike', '#guess', {color:'#4b4f58', width:6, dur:.30, dim:.58}],
+      [9.68, 'fade', '#hearsay', {dur: .24}],
+      [11.68, 'strike', '#hearsay', {color:'#4b4f58', width:6, dur:.30, dim:.58}],
+    ],
+  }
+  </script>
+</section>
