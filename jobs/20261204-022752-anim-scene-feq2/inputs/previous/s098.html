@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s098" data-in="cut" data-section="PART 4 · ABSENCE AND DEPOSIT" data-series="RULES">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="locked">
+<ellipse cx="393" cy="906" rx="258" ry="8" fill="#ead9a8"/>
+<use id="house" href="piece:doorstep-house" transform="translate(120 300) scale(1.3)"/>
+<g id="lock"><use href="piece:padlock-door" transform="translate(308 605) scale(0.62)"/></g>
+<text id="locked-title" x="760" y="280" font-family="Inter,sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">Locked house</text>
+<text id="locked-hi" x="760" y="350" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="650" fill="#6f6a63">बंद मकान</text>
+<g id="known"><rect x="760" y="410" width="1040" height="100" rx="24" fill="#2e7d4f"/>
+<text x="807" y="475" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#ffffff">बस इतना: उस बार delivery नहीं हुई</text></g>
+<text id="not-proved" x="760" y="610" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">इससे साबित नहीं होता:</text>
+<text id="moved-item" x="760" y="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="700" fill="#4b4f58">addressee चला गया</text>
+<path id="moved-strike" d="M758 680 L1193 680" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+<text id="refused-item" x="760" y="800" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="700" fill="#4b4f58">article लेने से मना किया (Refused)</text>
+</g>
+
+<g id="slip">
+  <ellipse cx="423" cy="899" rx="288" ry="8" fill="#ead9a8"/>
+  <use id="slip-house" href="piece:doorstep-house" transform="translate(120 420)"/>
+  <use id="slip-lock" href="piece:padlock-door" transform="translate(265 655) scale(0.477)"/>
+  <use id="parcel" href="piece:parcel-icon" transform="translate(485 662) scale(0.825)"/>
+  <text x="650" y="722" text-anchor="middle" font-family="Inter,sans-serif" fill="#6f6a63" font-size="44" font-weight="750">Parcel</text>
+  <g id="slip-card">
+    <use href="piece:intimation-slip" transform="translate(900 300) scale(2.6)"/>
+    <rect x="957" y="470" width="672" height="237" fill="#f3ead6"/>
+    <path d="M973 540H1607M973 660H1607" fill="none" stroke="#c8b993" stroke-width="4" stroke-linecap="round"/>
+    <text x="969" y="388" fill="#ffffff" font-family="Inter,sans-serif" font-size="48" font-weight="800">Intimation slip</text>
+    <text x="1290" y="831" text-anchor="middle" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#6f6a63" font-size="44" font-weight="650">सूचना पर्ची</text>
+    <text id="tracking" x="973" y="520" fill="#2b2622" font-family="Inter,sans-serif" font-size="48" font-weight="760">Tracking number</text>
+    <text id="office-contact" x="973" y="640" fill="#2b2622" font-family="Inter,sans-serif" font-size="48" font-weight="760">Delivery office · contact</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots:[[0,'#locked'],[3.87,'#slip']],
+  camera:[[0,{zoom:1}]],
+  on:[
+    [0.52,'fade','#refused-item',{dur:0.28}],
+    [1.90,'strike','#refused-item',{color:'#4b4f58',width:5,dur:0.30,dim:0.78}],
+    [6.15,'slide','#slip-card',{from:'right',dist:360,spring:'soft'}],
+    [9.63,'type','#tracking',{cps:36}],
+    [11.29,'type','#office-contact',{cps:36}]
+  ]
+}
+</script>
+</section>
