@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="PART 5 · ILLITERATE, BLIND, VILLAGE" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="village">
+      <use id="village-icon" href="piece:icon-village-post-office" transform="translate(120 200) scale(0.6)"/>
+      <text id="village-title" x="420" y="280" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="60">गाँव</text>
+      <text id="source" x="420" y="330" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">Postal Manual Vol. VI Part III, revised 18 May 2021, Rule 100(4)</text>
+      <g id="witness-chip"><rect x="420" y="365" width="720" height="80" rx="12" fill="#4b4f58"/><text x="445" y="420" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">कोई पढ़ा-लिखा गवाह नहीं</text></g>
+      <g id="table">
+        <rect x="120" y="500" width="1680" height="490" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M120 590 H1800 M120 790 H1800 M520 500 V990" fill="none" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M120 512 Q120 500 132 500 H1788 Q1800 500 1800 512 V590 H120 Z" fill="#f3ead6"/>
+        <text x="150" y="561" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">रकम</text>
+        <text x="550" y="561" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">गवाह / attestation</text>
+        <text id="row1-amount" x="140" y="690" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">₹5 से कम</text>
+        <text id="row1-witness" x="550" y="660" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">अनपढ़ गवाह भी चलेगा</text>
+        <text id="row1-emo" x="550" y="760" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">eMO + acknowledgement</text>
+        <text id="row1-par" x="1127" y="760" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">पर</text>
+        <text id="row1-detail" x="1180" y="760" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">उस गवाह का अँगूठा</text>
+        <use id="row1-thumb" href="piece:thumb-impression" transform="translate(1380 610) scale(0.55)"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'stamp', '#row1-amount'],
+      [2.38, 'words', '#row1-witness'],
+      [2.6, 'highlight', '#row1-witness', {words: 'अनपढ़ गवाह', color: '#f2b705', opacity: 0.35, dur: 0.4}],
+      [4.50, 'type', '#row1-emo', {cps: 24}],
+      [5.50, 'type', '#row1-par', {cps: 8}],
+      [7.66, 'type', '#row1-detail'],
+      [8.40, 'pop', '#row1-thumb']
+    ]
+  }
+  </script>
+</section>
