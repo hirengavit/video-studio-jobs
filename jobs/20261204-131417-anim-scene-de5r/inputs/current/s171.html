@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s171" data-in="cut" data-section="PART 11 · RETURN AND CURRENCY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="death">
+  <g id="death-card"><rect x="120" y="190" width="1680" height="820" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><path d="M960 235 V810" fill="none" stroke="#ead9a8" stroke-width="4"/></g>
+  <text id="death-title" x="550" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Payee की death</text>
+  <g id="remitter"><rect x="320" y="400" width="460" height="100" rx="50" fill="#2e7d4f"/><text x="550" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">→ remitter</text></g>
+  <text id="relatives" x="550" y="620" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">रिश्तेदार अपने-आप</text>
+  <path d="M356 604 H744" stroke="#4b4f58" stroke-width="4"/>
+  <text id="right-title" x="1370" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Remitter की death</text>
+  <g id="heir"><rect x="1140" y="390" width="460" height="100" rx="50" fill="#2e7d4f"/><text x="1370" y="457" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">legal heir</text></g>
+  <text id="heir-hi" x="1370" y="555" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">कानूनी वारिस</text>
+  <text id="instructions" x="1370" y="640" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">administrative instructions के हिसाब से</text>
+  <g id="band"><rect x="160" y="820" width="1600" height="120" rx="12" fill="#f3ead6"/>
+    <text id="undelivered" x="210" y="895" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Undelivered money order</text>
+    <text id="band-remitter" x="835" y="895" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">→ remitter</text>
+    <text id="commission" x="1130" y="895" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">· commission के बिना</text>
+  </g>
+</g>
+<g id="form">
+  <use id="form-piece" href="piece:emo-form-three-part" transform="translate(200 300)"/>
+  <text id="receipt-label" x="410" y="377" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Receipt</text>
+  <text id="ack-label" x="830" y="377" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">Acknowledgement</text>
+  <text id="coupon-label" x="1220" y="377" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Coupon</text>
+  <rect id="receipt-highlight" x="226" y="326" width="368" height="118" rx="2" fill="none" stroke="#f2b705" stroke-width="6"/>
+  <path id="signature" d="M270 854 C285 820 294 820 290 849 C287 869 307 820 315 840 C322 858 331 826 337 838 C343 853 352 847 360 841 M368 848 Q389 831 411 846" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="remitter-card"><rect x="1610" y="545" width="200" height="145" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1710" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Remitter</text><text x="1710" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">प्रेषक</text></g>
+  <text id="to-remitter" x="1700" y="1000" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2e7d4f">remitter को</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#death'], [0.94, '#form']],
+ camera: [[0, {zoom: 1}], [0.94, {zoom: 1}], [10.45, {zoom: 1.04}]],
+ on: [
+  [0.94, 'fade', '#form-piece', {dur: 0.35}],
+  [0.94, 'type', '#receipt-label', {cps: 30}],
+  [0.94, 'type', '#ack-label', {cps: 40}],
+  [0.94, 'type', '#coupon-label', {cps: 30}],
+  [0.94, 'pop', '#remitter-card'],
+  [3.30, 'fade', '#receipt-highlight', {dur: 0.45}],
+  [4.00, 'write', '#signature', {dur: 0.8}],
+  [6.04, 'pulse', '#coupon', {amount: 0.05}],
+  [6.04, 'pulse', '#coupon-label', {amount: 0.05}],
+  [6.78, 'move', '#coupon', {by: [200, 0], spring: 'soft'}],
+  [6.78, 'move', '#coupon-label', {by: [200, 0], spring: 'soft'}],
+  [7.98, 'fade', '#to-remitter', {dur: 0.4}]
+ ]
+}
+</script>
+</section>
