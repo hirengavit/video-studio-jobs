@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="check">
+    <text id="check-title" x="960" y="230" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">Identifier की बात भी → पूछताछ</text>
+    <g id="check-person">
+      <use href="piece:person-icon" transform="translate(220 330) scale(1.65)"/>
+      <text x="352" y="820" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Identifier</text>
+      <text x="352" y="870" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">पहचानकर्ता</text>
+    </g>
+    <g id="q1">
+      <rect x="700" y="340" width="1100" height="90" rx="18" fill="#f3ead6"/>
+      <text id="q1-text" x="750" y="400" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">वो claimant को कैसे जानता है?</text>
+    </g>
+    <g id="q2">
+      <rect x="700" y="470" width="1100" height="90" rx="18" fill="#f3ead6"/>
+      <text id="q2-text" x="750" y="530" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">कितने समय से?</text>
+    </g>
+    <g id="outcome">
+      <rect id="outcome-bg" x="700" y="640" width="1100" height="90" rx="18" fill="#fde9a6"/>
+      <text x="750" y="700" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">जानकारी इतनी हो कि</text>
+      <text id="risk" x="750" y="770" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">गलती या धोखा निकले</text>
+      <text id="result" x="750" y="850" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">→ post office payee को फिर ढूँढ सके</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [2.48, {zoom: 1}], [9.34, {zoom: 1.04, x: -20}]],
+  update(t, section, $) {
+    const h = t < 4.88 ? 90 : t < 7.54 ? 160 : 260;
+    $("#outcome-bg").forEach(el => el.setAttribute("height", h));
+  },
+  on: [
+    [0.46, 'slide', '#q2', {from: 'right', dist: 240, spring: 'soft'}],
+    [3.0, 'fade', '#outcome', {dur: 0.4}],
+    [2.48, 'color', '#q1-text', {to: '#6f6a63', dur: 0.4}],
+    [2.48, 'color', '#q2-text', {to: '#6f6a63', dur: 0.4}],
+    [4.88, 'words', '#risk', {gap: 0.18}],
+    [7.54, 'words', '#result', {gap: 0.18}],
+    [9.34, 'highlight', '#result', {words: 'फिर ढूँढ सके', color: '#f2b705', opacity: 0.35, dur: 0.5}]
+  ]
+}
+</script>
+</section>
