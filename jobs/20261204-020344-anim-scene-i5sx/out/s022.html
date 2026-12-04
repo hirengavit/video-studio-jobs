@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s022" data-in="cut" data-section="PART 1 · DELIVERY AND BEAT" data-series="RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="order">
+      <use id="bag" href="piece:postman-mail-bag-icon" transform="translate(78 280) scale(.85)"/>
+      <use id="beat" href="piece:beat-route-map" transform="translate(420 190) scale(.8)"/>
+      <path d="M420 659H1780" stroke="#ead9a8" stroke-width="3"/>
+      <g id="article-1" class="letter">
+        <rect x="508" y="699" width="64" height="62" rx="17" fill="#9e1b1b"/>
+        <text x="540" y="745" font-family="Inter" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">1</text>
+        <use href="piece:envelope-icon" transform="translate(439 785) scale(0.84)"/>
+      </g>
+      <g id="article-2" class="letter">
+        <rect x="788" y="699" width="64" height="62" rx="17" fill="#9e1b1b"/>
+        <text x="820" y="745" font-family="Inter" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">2</text>
+        <use href="piece:envelope-icon" transform="translate(719 785) scale(0.84)"/>
+      </g>
+      <g id="article-3" class="letter">
+        <rect x="1068" y="699" width="64" height="62" rx="17" fill="#9e1b1b"/>
+        <text x="1100" y="745" font-family="Inter" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">3</text>
+        <use href="piece:envelope-icon" transform="translate(999 785) scale(0.84)"/>
+      </g>
+      <g id="article-4" class="letter">
+        <rect x="1348" y="699" width="64" height="62" rx="17" fill="#9e1b1b"/>
+        <text x="1380" y="745" font-family="Inter" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">4</text>
+        <use href="piece:envelope-icon" transform="translate(1279 785) scale(0.84)"/>
+      </g>
+      <g id="article-5">
+        <rect x="1628" y="699" width="64" height="62" rx="17" fill="#9e1b1b"/>
+        <text x="1660" y="745" font-family="Inter" font-size="48" font-weight="700" text-anchor="middle" fill="#fff">5</text>
+        <use href="piece:parcel-icon" transform="translate(1480 690) scale(0.9)"/>
+      </g>
+
+      <text id="product-note" x="1660" y="992" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650">product कोई भी हो</text>
+    </g>
+    <g id="benefits">
+      <g id="bag-card">
+        <rect x="140" y="240" width="800" height="660" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/><path d="M170 240H910Q940 240 940 270V292H140V270Q140 240 170 240Z" fill="#9e1b1b"/>
+        <use href="piece:postman-mail-bag-icon" transform="translate(330 265) scale(1.1)"/>
+        <text id="bag-line-1" x="540" y="730" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650">बार-बार bag</text>
+        <text id="bag-line-2" x="540" y="803" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650">नहीं टटोलना</text>
+      </g>
+      <g id="route-card">
+        <rect x="980" y="240" width="800" height="660" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/><path d="M1010 240H1750Q1780 240 1780 270V292H980V270Q980 240 1010 240Z" fill="#9e1b1b"/>
+        <use href="piece:beat-route-map" transform="translate(997 280) scale(.55)"/>
+        <path id="back-arrow" d="M1628 528Q1607 535 1587 540 M1567 545Q1545 551 1524 553 M1503 555Q1481 557 1460 557 M1439 559H1396 M1375 559Q1354 558 1332 555 M1311 552Q1290 550 1268 544 M1248 539Q1227 533 1206 527 M1219 551L1190 522L1227 515" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path id="route-cross" d="M1389 531L1445 587 M1445 531L1389 587" fill="none" stroke="#6f6a63" stroke-width="12" stroke-linecap="round"/>
+        <text id="route-line-1" x="1380" y="730" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650">उसी रास्ते पर</text>
+        <text id="route-line-2" x="1380" y="803" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650">दोबारा नहीं लौटना</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#order'], [2.46, '#benefits']],
+    on: [
+      [0, 'color', '#beat #stop-1, #beat #stop-2, #beat #stop-3, #beat #stop-4, #beat #stop-5', {to:'#f2b705', dur:0}],
+      [0.70, 'fade', '#product-note', {dur:.22}],
+      [3.36, 'words', '#bag-line-1', {gap:.33, dist:12, spring:'calm'}],
+      [4.10, 'words', '#bag-line-2', {gap:.42, dist:12, spring:'calm'}],
+      [6.14, 'pop', '#route-card', {from:.98, spring:'calm'}],
+      [6.14, 'reveal', '#route-line-1', {from:'left', dur:1.0}],
+      [7.34, 'reveal', '#route-line-2', {from:'left', dur:1.0}],
+      [7.34, 'draw', '#back-arrow', {dur:.5}],
+      [7.92, 'draw', '#route-cross', {dur:.28}]
+    ]
+  }
+  </script>
+</section>
