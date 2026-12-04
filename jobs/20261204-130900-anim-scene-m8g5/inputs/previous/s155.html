@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s155" data-in="cut" data-section="PART 10 · UNPAID AND ACCOUNTS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="phone">
+      <use href="piece:mobile-phone-icon" transform="translate(160 210) scale(1.6)"/>
+      <text x="336" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">PMA</text>
+    </g>
+    <text id="phone-label" x="336" y="914" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postman Mobile</text>
+    <text id="phone-label2" x="336" y="973" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Application</text>
+    <text id="plus" x="600" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#9e1b1b">+</text>
+    <g id="slip">
+      <use href="piece:delivery-slip" transform="translate(680 220) scale(0.7)"/>
+      <text x="1000" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Delivery slip</text>
+    </g>
+    <path id="ret" d="M1300 720 H700 M700 720 l36 -24 M700 720 l36 24" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="ret-label" x="1000" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Returns</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#phone'],
+      [0.56, 'words', '#phone-label'],
+      [1.10, 'words', '#phone-label2'],
+      [4.58, 'slide', '#slip', {from: 'right'}],
+      [6.20, 'pop', '#plus'],
+      [7.26, 'draw', '#ret', {dur: 0.65}],
+      [8.24, 'type', '#ret-label']
+    ]
+  }
+  </script>
+</section>

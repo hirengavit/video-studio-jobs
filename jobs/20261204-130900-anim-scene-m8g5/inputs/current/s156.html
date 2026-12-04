@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s156" data-in="cut" data-section="PART 10 · UNPAID AND ACCOUNTS" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="phone">
+      <use href="piece:mobile-phone-icon" transform="translate(160 210) scale(1.6)"/>
+      <text x="336" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">PMA</text>
+    </g>
+    <text id="phone-label" x="336" y="914" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postman Mobile</text>
+    <text id="phone-label2" x="336" y="973" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Application</text>
+    <text id="plus" x="600" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#9e1b1b">+</text>
+    <g id="slip">
+      <use href="piece:delivery-slip" transform="translate(680 220) scale(0.7)"/>
+      <text x="1000" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Delivery slip</text>
+    </g>
+    <path id="ret" d="M1300 720 H700 M700 720 l36 -24 M700 720 l36 24" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="ret-label" x="1000" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Returns</text>
+    <g id="pa">
+      <use href="piece:person-icon" transform="translate(1400 560)"/>
+      <text x="1480" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Delivery PA</text>
+    </g>
+    <g id="chip">
+      <rect x="560" y="920" width="840" height="80" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="chip-text" x="980" y="974" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Undelivered items का मिलान + सही remarks</text>
+    </g>
+    <g id="apt">
+      <rect x="1380" y="190" width="460" height="290" rx="8" fill="none" stroke="#9e1b1b" stroke-width="8"/>
+      <rect x="1394" y="204" width="432" height="262" rx="3" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1610" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">APT</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#pa'],
+      [2.22, 'fade', '#chip', {dur: 0.3}],
+      [2.22, 'words', '#chip-text', {gap: 0.3}],
+      [4.84, 'highlight', '#chip-text', {words: 'सही remarks', color: '#f2b705'}],
+      [7.58, 'stamp', '#apt']
+    ]
+  }
+  </script>
+</section>
