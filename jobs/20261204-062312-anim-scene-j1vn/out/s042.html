@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s042" data-in="cut" data-section="PART 3 · IDENTITY AND AUTHORITY" data-series="MONEY ORDER">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="doubt">
+      <text id="doubt-title" x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">शक दूर न हो, तो?</text>
+      <text id="doubt-line" x="960" y="360" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">Postman पूरी तरह संतुष्ट नहीं</text>
+    </g>
+    <g id="no-payment">
+      <rect x="120" y="500" width="400" height="200" rx="18" fill="#4b4f58"/>
+      <text id="no-payment-label" x="320" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">payment नहीं</text>
+    </g>
+    <path id="arrow1" d="M550 600 H710 M687 578 L710 600 L687 622" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office-photo">
+      <image href="photo:india-post-office-front-cutout" x="760" y="460" width="400" height="260" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    </g>
+    <text id="office-label" x="960" y="758" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">eMO वापस office</text>
+    <path id="arrow2" d="M1200 600 H1320 M1297 578 L1320 600 L1297 622" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="claimant">
+      <rect x="1360" y="500" width="440" height="200" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="claimant-label-1" x="1580" y="582" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">claimant office</text>
+      <text id="claimant-label-2" x="1580" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">आकर ले</text>
+    </g>
+    <rect id="report-box" x="120" y="800" width="1060" height="200" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="report-title" x="160" y="856" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">तुरंत report</text>
+    <text id="report-row1" x="160" y="919" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">1 witness के सामने payment</text>
+    <text id="report-row2" x="160" y="979" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">2 शक से eMO वापस</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'underline', '#doubt-line', {words: 'नहीं', color: '#4b4f58', dur: 0.01}],
+      [1.96, 'draw', '#report-box', {dur: 0.5}],
+      [1.96, 'stamp', '#report-title'],
+      [1.96, 'color', '#doubt-title', {to: '#6f6a63', dur: 0.4}],
+      [1.96, 'color', '#doubt-line', {to: '#6f6a63', dur: 0.4}],
+      [1.96, 'color', '#office-label', {to: '#6f6a63', dur: 0.4}],
+      [1.96, 'color', '#claimant-label-1', {to: '#6f6a63', dur: 0.4}],
+      [1.96, 'color', '#claimant-label-2', {to: '#6f6a63', dur: 0.4}],
+      [5.16, 'type', '#report-row1', {cps: 35}],
+      [8.74, 'type', '#report-row2', {cps: 35}]
+    ]
+  }
+  </script>
+</section>
