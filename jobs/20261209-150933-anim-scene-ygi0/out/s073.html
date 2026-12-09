@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s073" data-in="cut" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path d="M190 800 H1030" fill="none" stroke="#ead9a8" stroke-width="7" stroke-linecap="round"/>
+    <use id="date-stamp" href="piece:rms-date-stamp" transform="translate(135 402) scale(1.08)"/>
+    <use id="date-seal" href="piece:rms-date-seal" transform="translate(383 434) scale(1.1)"/>
+    <use id="portfolio" href="piece:portfolio-case" transform="translate(665 514) scale(0.8)"/>
+    <text x="873" y="723" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="18" font-weight="700">RMS · SET 3</text>
+    <g id="magnifier" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round">
+      <circle cx="492" cy="320" r="66"/>
+      <path d="M539 367 L600 428"/>
+    </g>
+    <text id="interval" x="650" y="340" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">समय-समय पर</text>
+    <g id="officer">
+      <rect x="1100" y="245" width="660" height="108" rx="54" fill="#9e1b1b"/>
+      <text x="1430" y="315" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="60">Record Officer</text>
+    </g>
+    <rect id="checklist" x="1100" y="380" width="660" height="400" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="row1">
+      <rect x="1140" y="440" width="580" height="112" rx="14" fill="#fde9a6"/>
+      <text x="1180" y="514" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600">सामान सही?</text>
+    </g>
+    <g id="row2">
+      <rect x="1140" y="610" width="580" height="112" rx="14" fill="#fde9a6"/>
+      <text x="1180" y="684" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600">देखभाल ठीक?</text>
+    </g>
+    <path id="tick1" d="M1620 486 l18 18 36 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="tick2" d="M1620 656 l18 18 36 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="hsa">
+      <rect x="200" y="865" width="230" height="102" rx="51" fill="#9e1b1b"/>
+      <text x="315" y="933" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="52" font-weight="700">HSA</text>
+    </g>
+    <g id="set-a">
+      <rect x="470" y="865" width="240" height="102" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="590" y="933" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Set A</text>
+    </g>
+    <path id="arrow" d="M740 916 H840 M820 896 L840 916 L820 936" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="set-b">
+      <rect x="870" y="865" width="240" height="102" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="990" y="933" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Set B</text>
+    </g>
+    <g id="required">
+      <rect x="1180" y="865" width="580" height="102" rx="51" fill="#2e7d4f"/>
+      <text x="1470" y="933" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">हर बार जाँच</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'draw', '#tick1', {dur: 0.4}],
+      [0.35, 'draw', '#tick2', {dur: 0.4}],
+      [1.76, 'fade', '#hsa', {dur: 0.4}],
+      [2.68, 'pop', '#set-a'],
+      [4.36, 'draw', '#arrow', {dur: 0.4}],
+      [4.36, 'pop', '#set-b'],
+      [6.80, 'pop', '#required']
+    ]
+  }
+  </script>
+</section>
