@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s181" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="van">
+      <text x="960" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="820" fill="#9e1b1b">Van में कौन जा सकता है?</text>
+      <rect x="610" y="280" width="700" height="322" rx="31" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:rail-wagon-icon" transform="translate(660 144) scale(1.5)"/>
+      <path id="left-entry" d="M724 679v-46q0-23 28-23h120q27 0 27-25v-67m-15 17 15-17 15 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <g id="staff-card">
+        <rect x="120" y="680" width="780" height="280" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M145 680H875q25 0 25 25H120q0-25 25-25Z" fill="#9e1b1b"/>
+        <text x="174" y="772" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="820" fill="#9e1b1b">Postmaster-General की इजाज़त</text>
+        <text x="174" y="843" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="730" fill="#6f6a63">mail office staff</text>
+        <rect id="loading-band" x="166" y="871" width="180" height="56" rx="10" fill="#fde9a6"/>
+        <rect id="unloading-band" x="379" y="871" width="226" height="56" rx="10" fill="#fde9a6"/>
+        <text x="174" y="915" font-family="Inter, sans-serif" font-size="48" font-weight="770" fill="#2b2622">loading</text>
+        <text x="351" y="914" font-family="Inter, sans-serif" font-size="41" font-weight="680" fill="#6f6a63">/</text>
+        <text x="387" y="915" font-family="Inter, sans-serif" font-size="48" font-weight="770" fill="#2b2622">unloading</text>
+        <text x="619" y="915" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">में मदद</text>
+      </g>
+      <g id="cage-card">
+        <rect x="1020" y="680" width="780" height="280" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M1045 680H1775q25 0 25 25H1020q0-25 25-25Z" fill="#9e1b1b"/>
+        <text id="cage-term" x="1074" y="793" font-family="Inter, sans-serif" font-size="53" font-weight="820" fill="#9e1b1b">Prescribed cage transit bags</text>
+        <text x="1074" y="886" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="770" fill="#2b2622">खोलना / बंद करना</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.00,'slide','#staff-card',{from:'down',dist:44,spring:'soft'}],
+      [3.22,'reveal','#loading-band',{from:'left',dur:0.32}],
+      [4.04,'reveal','#unloading-band',{from:'left',dur:0.32}],
+      [5.94,'draw','#left-entry',{dur:0.51}],
+      [8.12,'slide','#cage-card',{from:'down',dist:44,spring:'soft'}],
+      [8.78,'highlight','#cage-term',{words:'cage',color:'#f2b705',opacity:0.44}]
+    ]
+  }
+  </script>
+</section>
