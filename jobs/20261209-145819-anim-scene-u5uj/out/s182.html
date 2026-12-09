@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s182" data-in="cut" data-section="SUMMARY" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="envelope">
+      <rect x="160" y="190" width="1600" height="800" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M176 192 L960 393 L1744 192 Z" fill="#f3ead6"/>
+      <path d="M176 192 L960 393 L1744 192" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+      <text x="960" y="252" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">RECAP · दोहराव</text>
+      <text x="960" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">याद रखने वाली बातें</text>
+      <circle cx="960" cy="393" r="43" fill="#9e1b1b"/>
+      <circle cx="960" cy="393" r="33" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="4 7"/>
+      <text x="960" y="407" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fde9a6">2</text>
+    </g>
+    <path d="M260 606 H1660 M260 790 H1660" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <g id="row1">
+      <text x="360" y="493" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Insurance seal</text>
+      <text x="360" y="553" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="600" fill="#6f6a63">सिर्फ Sorting Mail Office</text>
+    </g>
+    <g id="pill1">
+      <rect x="1195" y="466" width="430" height="86" rx="43" fill="#f3ead6"/>
+      <text x="1410" y="522" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">ताला-चाबी box</text>
+    </g>
+    <path id="tick1" d="M264 510 l18 18 34 -40" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="row2">
+      <text x="360" y="678" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Working date</text>
+      <text id="working" x="360" y="741" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="600" fill="#6f6a63">working hours शुरू होने का दिन</text>
+    </g>
+    <g id="postmark">
+      <use href="piece:round-postmark" transform="translate(1270 605) scale(0.35)"/>
+      <text x="1325" y="681" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="800" fill="#9e1b1b">28 OCT</text>
+    </g>
+    <path id="tick2" d="M264 695 l18 18 34 -40" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="row3">
+      <text x="360" y="879" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800" fill="#2b2622">आधी रात</text>
+      <text id="wrong" x="730" y="879" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#4b4f58">तारीख बदली</text>
+    </g>
+    <g id="pill3">
+      <rect x="1195" y="825" width="430" height="86" rx="43" fill="#2e7d4f"/>
+      <text x="1410" y="881" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#ffffff">नहीं बदलती</text>
+    </g>
+    <path id="tick3" d="M264 875 l18 18 34 -40" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#row1', {dur: 0.3}],
+      [1.78, 'pop', '#pill1', {spring: 'soft'}],
+      [2.24, 'draw', '#tick1', {dur: 0.35}],
+      [3.40, 'fade', '#row2', {dur: 0.4}],
+      [6.00, 'highlight', '#working', {words: 'working hours शुरू', color: '#fde9a6', opacity: 0.8, dur: 0.45}],
+      [7.80, 'stamp', '#postmark', {from: 1.4, rot: -5}],
+      [7.80, 'draw', '#tick2', {dur: 0.35}],
+      [8.30, 'fade', '#row3', {dur: 0.35}],
+      [9.94, 'strike', '#wrong', {color: '#4b4f58', dur: 0.3, dim: 0.75}],
+      [10.28, 'pop', '#pill3', {spring: 'soft'}],
+      [10.28, 'draw', '#tick3', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
