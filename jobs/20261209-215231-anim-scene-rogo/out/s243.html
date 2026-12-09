@@ -98,7 +98,7 @@
     const panel=$('#detention-content')[0];
     const clamp=(x)=>Math.max(0,Math.min(1,x));
     const dim=clamp((t-1.96)/0.50);
-    const dissolve=clamp((t-4.58)/0.50);
+    const dissolve=clamp((t-4.25)/0.32);
     if(recap) recap.style.opacity=String((1-0.57*dim)*(1-dissolve));
     const u=clamp((t-4.58)/1.82);
     const pan=u<0.5 ? 4*u*u*u : 1-Math.pow(-2*u+2,3)/2;
