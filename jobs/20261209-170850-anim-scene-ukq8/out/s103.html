@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s103" data-in="cut" data-section="PART 5 · Sorting Assistant का काम" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="kinds">
+      <text x="160" y="218" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="780" fill="#9e1b1b">Station bundles के प्रकार</text>
+      <g id="paid-bundle">
+        <rect x="160" y="260" width="700" height="374" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="510" y="371" text-anchor="middle" font-family="Inter, sans-serif" font-size="77" font-weight="800" fill="#9e1b1b">Paid</text>
+        <use href="piece:mail-bundle" transform="translate(365 409) scale(0.80)"/>
+      </g>
+      <g id="unpaid-bundle">
+        <rect x="1060" y="260" width="700" height="374" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1410" y="371" text-anchor="middle" font-family="Inter, sans-serif" font-size="77" font-weight="800" fill="#9e1b1b">Unpaid</text>
+        <use href="piece:mail-bundle" transform="translate(1265 409) scale(0.80)"/>
+      </g>
+      <path id="divider" d="M960 272v346" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+      <g id="separate-label">
+        <rect x="781" y="624" width="358" height="77" rx="39" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="960" y="677" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="780" fill="#8a5d00">अलग-अलग</text>
+      </g>
+      <text id="prescribed" x="960" y="757" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">जहाँ prescribed हो</text>
+      <g id="express">
+        <rect x="160" y="786" width="700" height="142" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="510" y="846" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="820" fill="#9e1b1b">Express sorting bundle</text>
+        <text x="510" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">एक्सप्रेस</text>
+      </g>
+      <g id="deferred">
+        <rect x="1060" y="786" width="700" height="142" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1410" y="846" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="820" fill="#9e1b1b">Deferred sorting bundle</text>
+        <text x="1410" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">डेफ़र्ड</text>
+      </g>
+      <text id="express-meaning" x="510" y="989" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="800" fill="#2e7d4f">मिलते ही sort</text>
+      <text id="deferred-meaning" x="1410" y="989" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="800" fill="#8a5d00">बाद में निपटाया जा सकता है</text>
+    </g>
+    <g id="tie">
+      <rect x="160" y="244" width="1600" height="746" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M212 293v55" stroke="#f2b705" stroke-width="11" stroke-linecap="round"/>
+      <text x="245" y="343" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="63" font-weight="810" fill="#9e1b1b">हर bundle</text>
+      <ellipse cx="960" cy="816" rx="345" ry="32" fill="#f3ead6"/>
+      <use id="tied-bundle" href="piece:mail-bundle" transform="translate(672 431) scale(1.6)"/>
+      <g id="check-slip">
+        <use href="piece:check-slip" transform="translate(823 224) rotate(-5) scale(1.4)"/>
+      </g>
+      <g id="tie-caption">
+        <rect x="660" y="874" width="600" height="80" rx="32" fill="#e3f1e8"/>
+        <text x="960" y="928" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="820" fill="#2e7d4f">मज़बूती से बँधा</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots:[[0,"#kinds"],[7.08,"#tie"]],
+    on:[
+      [0.00,"pulse","#express",{amount:0.025}],
+      [1.28,"fade","#express-meaning",{dur:0.28}],
+      [3.36,"pulse","#deferred",{amount:0.025}],
+      [4.76,"fade","#deferred-meaning",{dur:0.33}],
+      [7.64,"pulse","#tied-bundle #string",{amount:0.04}],
+      [7.64,"fade","#tie-caption",{dur:0.32}],
+      [9.72,"fade","#check-slip",{dur:0.11}],
+      [9.72,"fall","#check-slip",{by:220,bounce:0.08}]
+    ]
+  }
+  </script>
+</section>
