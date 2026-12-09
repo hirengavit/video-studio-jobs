@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s038" data-in="fade" data-in-dur="0.4" data-section="PART 4 · DETAINED LATE FEE NOT PAID" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="van" href="piece:rms-mail-van" transform="translate(360 300)"/>
+    <g id="envelope">
+      <rect x="846" y="300" width="108" height="60" rx="4" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <path d="M848 303 L900 338 L952 303" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <g id="fee">
+      <rect x="1180" y="204" width="300" height="94" rx="47" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+      <text x="1330" y="266" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#8a5d00">late fee</text>
+    </g>
+    <path id="arrow" d="M1172 265 C1080 270 970 330 900 468" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="arrowhead" d="M900 468 L902 443 M900 468 L923 457" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="chip1">
+      <rect x="110" y="755" width="600" height="120" rx="60" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="410" y="832" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Unregistered letters</text>
+    </g>
+    <g id="chip2">
+      <rect x="740" y="755" width="440" height="120" rx="60" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="832" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">postcards</text>
+    </g>
+    <g id="chip3">
+      <rect x="1210" y="755" width="440" height="120" rx="60" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1430" y="832" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">packets</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.14, 'pulse', '#slot'],
+      [3.66, 'fall', '#envelope', {by: 120, bounce: 0}],
+      [4.12, 'out', '#envelope', {dur: 0.3, scale: 0.8}],
+      [5.06, 'pop', '#fee'],
+      [5.06, 'draw', '#arrow', {dur: 0.5}],
+      [5.46, 'draw', '#arrowhead', {dur: 0.2}],
+      [6.68, 'pop', '#chip1'],
+      [8.44, 'pop', '#chip2'],
+      [9.58, 'pop', '#chip3']
+    ]
+  }
+  </script>
+</section>
