@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s131" data-in="cut" data-section="PART 8 · PORTFOLIO AND CONTENTS" data-series="RMS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="memo">
+    <g id="term-card">
+      <rect x="120" y="280" width="740" height="530" rx="12" fill="#9e1b1b"/>
+      <rect x="120" y="280" width="740" height="530" rx="12" fill="none" stroke="#fbf7ee" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 28"/>
+      <rect x="145" y="305" width="690" height="480" fill="none" stroke="#d5756e" stroke-width="3" stroke-dasharray="9 10"/>
+      <text x="490" y="410" text-anchor="middle" font-family="Inter" font-size="66" font-weight="700" fill="#fff">Memorandum</text>
+      <text x="490" y="495" text-anchor="middle" font-family="Inter" font-size="66" font-weight="700" fill="#fff">of distribution</text>
+      <text x="490" y="580" text-anchor="middle" font-family="Inter" font-size="66" font-weight="700" fill="#fff">of work</text>
+      <text id="term-hindi" x="490" y="690" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#fde9a6">काम के बँटवारे का memorandum</text>
+    </g>
+    <g id="memo-doc">
+      <rect id="paper" x="960" y="220" width="820" height="740" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path id="band" d="M974 222 H1766 Q1778 222 1778 236 V307 H962 V236 Q962 222 974 222Z" fill="#9e1b1b"/>
+      <g id="old-detail">
+        <path d="M1020 410 H1320 M1020 453 H1270" stroke="#e6ded0" stroke-width="5" stroke-linecap="round"/>
+        <path d="M1020 770 H1700 M1020 820 H1650 M1020 870 H1690" stroke="#eee7db" stroke-width="4" stroke-linecap="round"/>
+        <g id="blank-form" fill="none" stroke="#4b4f58" stroke-width="5" opacity="0.65">
+          <rect x="1460" y="350" width="230" height="240" rx="4"/>
+          <path d="M1490 405 H1660 M1490 450 H1660 M1490 495 H1660 M1490 540 H1600"/>
+        </g>
+        <path d="M1460 470 H1690" stroke="#4b4f58" stroke-width="4"/>
+        <g id="pm-official"><rect x="1020" y="620" width="650" height="100" rx="10" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="1345" y="686" text-anchor="middle" font-family="Inter" font-size="47" font-weight="700" fill="#2b2622">OFFICIAL INSTRUCTION</text></g>
+      </g>
+      <g id="cond">
+        <text x="1030" y="430" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#6f6a63">एक से ज़्यादा official</text>
+        <path d="M1690 385 H1860 M1690 408 H1825 M1690 431 H1845" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <text id="issuer" x="1030" y="550" font-family="Noto Sans Devanagari" font-size="56" font-weight="700" fill="#2b2622">Superintendent जारी करता है</text>
+      <g id="row-work"><rect x="1030" y="610" width="860" height="96" rx="8" fill="#fde9a6"/><text x="1060" y="674" font-family="Noto Sans Devanagari" font-size="52" fill="#2b2622">हर official के काम</text></g>
+      <g id="row-hours"><rect x="1030" y="750" width="860" height="96" rx="8" fill="#fde9a6"/><text x="1060" y="814" font-family="Noto Sans Devanagari" font-size="52" fill="#2b2622">sets के attendance hours</text></g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom:1}]],
+  on: [
+    [0, 'move', '#memo-doc', {by:[-500,-30], spring:'fast'}],
+    [0, 'out', '#term-card', {dur:0.6, scale:1}],
+    [1.4, 'out', '#old-detail', {dur:0.18, scale:1}],
+    [1.58, 'fade', '#cond', {dur:0.5}],
+    [3.90, 'words', '#issuer', {gap:0.12}],
+    [6.96, 'reveal', '#row-work', {dur:0.6}],
+    [9.00, 'reveal', '#row-hours', {dur:0.6}]
+  ],
+  update(t, section, $) {
+    const k = Math.min(1, Math.max(0, t / 0.6));
+    const w = 820 + 180 * k, h = 740 + 110 * k, right = 1778 + 180 * k;
+    $('#paper').forEach(el => { el.setAttribute('width', w); el.setAttribute('height', h); });
+    $('#band').forEach(el => el.setAttribute('d', `M974 222 H${right-12} Q${right} 222 ${right} 236 V307 H962 V236 Q962 222 974 222Z`));
+  }
+}
+</script>
+</section>
