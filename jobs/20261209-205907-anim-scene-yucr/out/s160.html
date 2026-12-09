@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s160" data-in="cut" data-section="PART 10 · STATIONERY" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="mailoffice">
+      <rect x="160" y="220" width="740" height="720" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M182 220 H878 Q900 220 900 242 V330 H160 V242 Q160 220 182 220 Z" fill="#9e1b1b"/>
+      <text x="530" y="293" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#fff">Mail office</text>
+      <g stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none">
+        <circle cx="337" cy="454" r="39" fill="#fde9a6"/>
+        <path d="M337 394 v-15 M337 529 v-15 M277 454 h-15 M412 454 h-15 M294 411 l-11 -11 M380 497 l11 11 M380 411 l11 -11 M294 497 l-11 11"/>
+        <rect x="455" y="385" width="155" height="140" rx="8" fill="#fff"/>
+        <path d="M455 425 h155 M490 372 v25 M575 372 v25 M481 449 h24 M526 449 h24 M571 449 h14 M481 483 h24 M526 483 h24 M571 483 h14"/>
+      </g>
+      <use id="office-bundle" href="piece:stationery-bundle" transform="translate(345 610) scale(0.7)"/>
+      <text id="daily" x="690" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="78" font-weight="700" fill="#9e1b1b">रोज़</text>
+      <g id="hsa"><rect x="200" y="555" width="155" height="70" rx="20" fill="#9e1b1b"/><text x="277" y="605" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">HSA</text></g>
+      <path id="arrow" d="M355 590 C 415 590 410 635 365 665 M375 650 L365 665 L383 662" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="quantity" x="195" y="890" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">सिर्फ उस दिन जितनी चाहिए</text>
+      <use id="locked-box" href="piece:insurance-seal-box" transform="translate(660 500) scale(0.5)"/>
+      <text id="locked-label" x="745.5" y="708" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">बाकी ताले में</text>
+    </g>
+    <g id="section-panel">
+      <rect x="1020" y="220" width="740" height="720" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1042 220 H1738 Q1760 220 1760 242 V330 H1020 V242 Q1020 220 1042 220 Z" fill="#9e1b1b"/>
+      <text x="1390" y="293" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#fff">Section का set</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.07, 'pop', '#hsa'],
+      [3.39, 'draw', '#arrow'],
+      [4.47, 'words', '#quantity', {gap: 0.12}],
+      [6.33, 'highlight', '#quantity', {words: 'उस दिन', color: '#f2b705'}],
+      [7.77, 'pop', '#locked-box'],
+      [8.43, 'fade', '#locked-label'],
+      [9.69, 'slide', '#section-panel', {from: 'right'}]
+    ]
+  }
+  </script>
+</section>
