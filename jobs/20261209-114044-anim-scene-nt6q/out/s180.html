@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="wagon-panel">
+      <rect x="120" y="195" width="986" height="750" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M165 241v51" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+      <text x="194" y="285" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="57" font-weight="790" fill="#9e1b1b">ताकि van में जगह बने</text>
+      <use href="piece:rail-wagon-icon" transform="translate(137 219) scale(1.6)"/>
+      <g id="space">
+        <rect x="396" y="510" width="125" height="72" rx="13" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+        <text x="458.5" y="559" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="780" fill="#2b2622">जगह</text>
+      </g>
+      <g id="carrier">
+        <path id="outward-arrow" d="M771 599h67m-17-13 17 13-17 13" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="855" y="546" width="222" height="106" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="966" y="613" text-anchor="middle" font-family="Inter,sans-serif" font-size="47" font-weight="800" fill="#9e1b1b">Carrier</text>
+        <text id="outside" x="966" y="712" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="750" fill="#6f6a63">van के बाहर</text>
+      </g>
+      <path d="M160 812h902" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="office-panel">
+      <rect x="1146" y="195" width="654" height="750" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1182" y="229" width="582" height="470" rx="24" fill="#f3ead6"/>
+      <use href="piece:post-office-icon" transform="translate(1281 303) scale(1.2)"/>
+      <path id="door-highlight" d="M1427.4 635V511.8a39.6 39.6 0 0 1 79.2 0V635Z" fill="none" stroke="#f2b705" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="office-label">
+        <text x="1473" y="783" text-anchor="middle" font-family="Inter,sans-serif" font-size="49" font-weight="780" fill="#9e1b1b">Local Post Office</text>
+        <path d="M1418 818h110m-110 0 13-10m-13 10 13 10m97-10-13-10m13 10-13 10" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1473" y="887" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="700" fill="#2b2622">mail office का दरवाज़ा</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.16, 'pop', '#space', {from:0.88,spring:'soft'}],
+      [2.43, 'pop', '#carrier', {from:0.9,spring:'soft'}],
+      [2.43, 'draw', '#outward-arrow', {dur:0.32}],
+      [4.43, 'fade', '#outside', {dur:0.29}],
+      [5.71, 'slide', '#office-panel', {from:'right',dist:28,spring:'soft'}],
+      [8.75, 'draw', '#door-highlight', {dur:0.32}],
+      [8.75, 'fade', '#office-label', {dur:0.30}]
+    ]
+  }
+  </script>
+</section>
