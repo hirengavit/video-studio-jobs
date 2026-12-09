@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s129" data-in="cut" data-section="PART 8 · PORTFOLIO AND CONTENTS" data-series="RMS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="table">
+<g id="g-cond">
+<rect x="120" y="200" width="960" height="660" rx="12" fill="#fff" stroke="#f2b705" stroke-width="4"/>
+<path d="M132 200 H1068 Q1080 200 1080 212 V272 H120 V212 Q120 200 132 200 Z" fill="#9e1b1b"/>
+<text id="g-cond-title" x="156" y="252" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#fff">शर्त वाला</text>
+<text id="i-typeboxes" x="156" y="382" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="500" fill="#2b2622">type-boxes और type stamps</text>
+<text id="i-cond-line" x="156" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="500" fill="#2b2622">(सिर्फ Record Office</text>
+<text id="i-cond-line2" x="156" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="500" fill="#2b2622">attendance से छूट वाले</text>
+<text x="156" y="680" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="500" fill="#2b2622">sections)</text>
+</g>
+</g>
+<path d="M1240 640 H1700" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+<g id="typebox-piece"><use href="piece:type-box" transform="translate(1020 -42) scale(2.2)"/></g>
+<g id="tag-both"><rect x="1250" y="696" width="420" height="88" rx="44" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/><text x="1460" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">शर्त: दोनों पर</text></g>
+<path id="both-bracket" d="M1250 740 H1050 V430 H930 M930 430 V412 M930 430 H175 V412" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom:1}]],
+ on: [
+  [0.28, 'slide', '#typebox-piece', {from:'right', dist:180}],
+  [2.66, 'highlight', '#i-cond-line', {color:'#f2b705', opacity:0.35}],
+  [2.66, 'highlight', '#i-cond-line2', {color:'#f2b705', opacity:0.35}],
+  [6.50, 'fade', '#tag-both'],
+  [6.50, 'fade', '#both-bracket'],
+  [8.58, 'out', '#both-bracket', {dur:0.2, scale:1}],
+  [8.58, 'underline', '#i-typeboxes', {words:'type-boxes', color:'#9e1b1b', gap:2}],
+  [9.84, 'pulse', '#i-typeboxes']
+ ],
+ update(t, section, $) { for (const el of $('#lid')) el.style.display='none'; }
+}
+</script>
+</section>
