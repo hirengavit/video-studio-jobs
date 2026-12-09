@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s042" data-in="cut" data-section="PART 4 · DETAINED LATE FEE NOT PAID" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="meaning">
+      <rect x="360" y="260" width="1200" height="260" rx="8" fill="none" stroke="#9e1b1b" stroke-width="7"/>
+      <rect x="378" y="278" width="1164" height="224" rx="3" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+      <g id="impression" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="76" font-weight="700" text-anchor="middle">
+        <text x="960" y="379">DETAINED · LATE FEE</text>
+        <text x="960" y="466">NOT PAID</text>
+      </g>
+      <g id="meaning-card">
+        <rect x="360" y="600" width="1200" height="160" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text id="meaning-text" x="960" y="699" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">late fee नहीं दी → इसलिए रोकी गई</text>
+      </g>
+      <g id="postage-tile">
+        <rect x="360" y="820" width="260" height="140" rx="10" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:service-stamp" transform="translate(438 831) scale(0.5)"/>
+      </g>
+      <text id="postage-label" x="658" y="907" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">सिर्फ ordinary postage</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"><path d="M1280 870 l42 42 M1322 870 l-42 42"/></g>
+    </g>
+    <g id="steps">
+      <text id="title" x="140" y="244" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Train चलने के बाद</text>
+      <text id="six" x="614" y="244" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">· 6 कदम</text>
+      <use id="train" href="piece:rms-mail-van" transform="translate(1330 190) scale(0.32)"/>
+      <rect id="slot1" x="140" y="340" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <rect id="slot2" x="140" y="560" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <rect id="slot3" x="140" y="780" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <rect id="slot4" x="980" y="340" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <rect id="slot5" x="980" y="560" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <rect id="slot6" x="980" y="780" width="800" height="180" rx="22" fill="#ffffff" stroke="#b8403a" stroke-width="3" stroke-dasharray="10 8"/>
+      <g id="n1"><circle cx="220" cy="430" r="47" fill="#9e1b1b"/><text x="220" y="448" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">1</text><use href="piece:rms-mail-van" transform="translate(320 376) scale(0.30)"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#meaning'], [3.69, '#steps']],
+    on: [
+      [0, 'highlight', '#meaning-text', {words: 'रोकी गई', color: '#f2b705', opacity: 0.35}],
+      [1.68, 'strike', '#postage-label', {color: '#4b4f58', width: 6}],
+      [1.68, 'fade', '#cross', {dur: 0.3}],
+      [3.89, 'slide', '#train', {from: 'left', dist: 100}],
+      [6.97, 'fade', '#six', {dur: 0.3}],
+      [6.97, 'fade', '#slot1', {dur: 0.5}],
+      [7.07, 'fade', '#slot2', {dur: 0.5}],
+      [7.17, 'fade', '#slot3', {dur: 0.5}],
+      [7.27, 'fade', '#slot4', {dur: 0.5}],
+      [7.37, 'fade', '#slot5', {dur: 0.5}],
+      [7.47, 'fade', '#slot6', {dur: 0.5}],
+      [9.31, 'pop', '#n1']
+    ]
+  }
+  </script>
+</section>
