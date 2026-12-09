@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 3 · चार departments और काम का बँटवारा" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="चलता transit, एक जगह का sorting office और कार्य वितरण ज्ञापन">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="split">
+      <g id="train">
+        <rect x="185" y="302" width="590" height="514" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M233 583h494m-468 17h442" stroke="#d1bd91" stroke-width="5" stroke-linecap="round" fill="none"/>
+        <use id="wagon" href="piece:rail-wagon-icon" transform="translate(214 193) scale(1.33)"/>
+        <rect x="210" y="675" width="540" height="108" rx="23" fill="#f3ead6"/>
+        <text x="480" y="747" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="780" fill="#2b2622">चलता transit</text>
+      </g>
+      <g id="train-emblem">
+        <rect x="1145" y="302" width="590" height="514" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <use href="piece:sorting-case-emblem" transform="translate(1261 342) scale(.69)"/>
+        <rect x="1170" y="675" width="540" height="108" rx="23" fill="#f3ead6"/>
+        <text x="1440" y="746" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="780" fill="#2b2622">एक जगह · sorting office</text>
+      </g>
+      <g id="not-equal">
+        <circle cx="960" cy="550" r="94" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M913 532h94m-94 36h94m-26-65-42 94" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="mdw">
+      <rect x="300" y="300" width="1320" height="500" rx="33" fill="#9e1b1b"/>
+      <rect x="300" y="300" width="1320" height="500" rx="33" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <text id="mdw-full" x="960" y="457" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="790" fill="#fff">Memorandum of Distribution of Work</text>
+      <path d="M566 494h788" stroke="#b8403a" stroke-width="3" stroke-linecap="round"/>
+      <g id="mdw-term">
+        <rect x="754" y="523" width="412" height="147" rx="32" fill="#7d1414" stroke="#b8403a" stroke-width="3"/>
+        <text x="960" y="628" text-anchor="middle" font-family="Inter, sans-serif" font-size="112" font-weight="850" fill="#fff">MDW</text>
+      </g>
+      <text id="mdw-hi" x="960" y="745" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#fde9a6">कार्य वितरण ज्ञापन</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots:[[0,"#split"],[6.35,"#mdw"]],
+    on:[
+      [2.24,"fade","#train-emblem",{dur:0.34}],
+      [4.76,"pop","#not-equal",{from:0.90,spring:"soft"}],
+      [6.49,"words","#mdw-full",{gap:0.56,dist:12,from:"none",spring:"soft"}],
+      [9.81,"stamp","#mdw-term",{from:1.10,rot:-2,spring:"soft"}],
+      [10.30,"fade","#mdw-hi",{dur:0.24}]
+    ]
+  }
+  </script>
+</section>
