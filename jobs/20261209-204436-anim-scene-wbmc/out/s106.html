@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s106" data-section="PART 7 · TOKEN RETURN, LOSS, ROLL" data-series="RMS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect x="160" y="200" width="1600" height="760" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="240" y="307" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">Holder भरता है</text>
+    <path d="M240 345 H1680" stroke="#ead9a8" stroke-width="3"/>
+    <text id="gist1" x="240" y="442" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" fill="#2b2622">सार (gist): token खोने पर holder</text>
+    <text id="gist2" x="240" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" fill="#2b2622">विभाग की तय रकम भरता है</text>
+    <text id="recovery" x="240" y="605" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">recovery formalities पूरी होने के बाद</text>
+    <g id="rule-mark" fill="none" stroke="#9e1b1b">
+      <rect id="mark-mask" x="1328" y="330" width="314" height="60" fill="#ffffff" stroke="none"/>
+      <circle cx="1485" cy="487" r="150" stroke-width="5"/>
+      <circle cx="1485" cy="487" r="133" stroke-width="3"/>
+      <path d="M1368 460 H1602 M1368 515 H1602" stroke-width="3"/>
+      <text x="1485" y="498" text-anchor="middle" font-family="Inter, sans-serif" font-size="51" font-weight="700" fill="#9e1b1b" stroke="none">RULE 121</text>
+    </g>
+    <g id="cost">
+      <rect x="240" y="680" width="690" height="125" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="585" y="759" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">manufacturing cost</text>
+    </g>
+    <text id="plus" x="980" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" fill="#2b2622">+</text>
+    <g id="incidental">
+      <rect x="1030" y="680" width="650" height="125" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1355" y="735" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">incidental charges</text>
+    </g>
+    <text id="conditional" x="1355" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">अगर हों</text>
+    <g id="cash">
+      <rect x="240" y="755" width="310" height="70" rx="32" fill="#fde9a6"/>
+      <text x="395" y="804" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">cash में</text>
+    </g>
+    <g id="pay">
+      <rect x="574" y="755" width="400" height="70" rx="32" fill="#fde9a6"/>
+      <text x="774" y="804" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">pay से कटौती</text>
+    </g>
+    <text x="240" y="935" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Postal Manual Volume VII, RMS</text>
+    <text id="fixed-amount" x="240" y="870" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#4b4f58">एक तय रुपये की रकम</text>
+  </svg>
+  <script type="text/scene">
+  ({ on: [
+    [0, 'pop', '#plus'],
+    [0.52, 'pop', '#incidental'],
+    [1.66, 'fade', '#conditional', {dur: 0.4}],
+    [2.2, 'move', '#recovery', {by: [0, -20], spring: 'fast'}],
+    [2.2, 'fade', '#mark-mask', {dur: 0.1}],
+    [2.2, 'move', '#rule-mark', {by: [0, -20], spring: 'fast'}],
+    [2.2, 'move', '#cost, #plus, #incidental, #conditional', {by: [0, -55], spring: 'fast'}],
+    [2.76, 'slide', '#cash', {from: 'left', dist: 80}],
+    [4.38, 'slide', '#pay', {from: 'left', dist: 80}],
+    [7.04, 'fade', '#fixed-amount', {dur: 0.4}]
+  ] })
+  </script>
+</section>
