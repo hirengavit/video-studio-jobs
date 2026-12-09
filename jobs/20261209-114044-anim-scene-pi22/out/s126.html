@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s126" data-in="fade" data-in-dur="0.4" data-section="PART 6 · Mis-sending, mis-direction और misconnection" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="222" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="67" font-weight="830" fill="#9e1b1b">एक letter, तीन गलतियाँ</text>
+    <rect x="120" y="269" width="1680" height="627" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1190 299V864" stroke="#ead9a8" stroke-width="3"/>
+    <g id="one-letter">
+      <rect x="241" y="390" width="357" height="276" rx="27" fill="#f3ead6"/>
+      <use href="piece:plain-envelope" transform="translate(268 414) scale(1)"/>
+      <g id="address">
+        <rect x="326" y="474" width="171" height="76" rx="6" fill="#fff"/>
+        <text id="address-text" x="336" y="524" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#2b2622">Office A</text>
+      </g>
+      <g id="correct-address">
+        <rect x="269" y="624" width="300" height="73" rx="21" fill="#edf5ee"/>
+        <path d="m291 658 11 10 21-23" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="348" y="673" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="800" fill="#2e7d4f">पता सही</text>
+      </g>
+    </g>
+    <g id="office-a">
+      <rect x="1217" y="299" width="555" height="255" rx="28" fill="#f3ead6"/>
+      <use href="piece:post-office-icon" transform="translate(1232 317) scale(0.66)"/>
+      <text x="1481" y="406" font-family="Inter, sans-serif" font-size="57" font-weight="820" fill="#2b2622">Office A</text>
+      <text x="1481" y="482" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="690" fill="#6f6a63">सही पता</text>
+    </g>
+    <g id="office-b">
+      <rect x="1217" y="611" width="555" height="255" rx="28" fill="#f3ead6"/>
+      <use href="piece:post-office-icon" transform="translate(1232 628) scale(0.66)"/>
+      <text x="1481" y="721" font-family="Inter, sans-serif" font-size="57" font-weight="820" fill="#2b2622">Office B</text>
+      <text x="1481" y="795" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">का dispatch</text>
+    </g>
+    <path id="wrong-route" d="M607 527h110c197 0 201 211 402 211h77m-24-21 24 21-24 21" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="result">
+      <rect x="694" y="921" width="532" height="88" rx="30" fill="#fff" stroke="#4b4f58" stroke-width="5"/>
+      <text x="960" y="983" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="850" fill="#4b4f58">Mis-sent</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.42,'pop','#one-letter',{spring:'soft',from:0.94}],
+      [2.44,'pop','#office-a',{spring:'soft',from:0.94}],
+      [3.54,'fade','#address',{dur:0.30}],
+      [3.54,'type','#address-text',{cps:18}],
+      [3.82,'fade','#correct-address',{dur:0.33}],
+      [5.98,'pop','#office-b',{spring:'soft',from:0.94}],
+      [6.96,'draw','#wrong-route',{dur:0.60}],
+      [8.92,'stamp','#result',{from:1.10,rot:-4,spring:'soft'}]
+    ]
+  }
+  </script>
+</section>
