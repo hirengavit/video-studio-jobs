@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s156" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 10 · STATIONERY" data-series="RMS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="title">
+    <rect x="200" y="292" width="10" height="48" rx="5" fill="#f2b705"/>
+    <text x="230" y="332" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">PART 10 · भाग 10</text>
+    <text x="200" y="493" font-family="Inter, sans-serif" font-size="116" font-weight="800" fill="#2b2622">Stationery</text>
+    <text x="200" y="625" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">supply, issue और custody</text>
+    <path id="uline" d="M205 666 C 410 655, 690 674, 1020 660" fill="none" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+    <g id="stamp-icon">
+      <rect x="1260" y="275" width="460" height="580" rx="20" fill="#9e1b1b"/>
+      <rect x="1260" y="275" width="460" height="580" rx="20" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="1300" y="315" width="380" height="410" rx="12" fill="#fbf7ee"/>
+      <use href="piece:stationery-bundle" transform="translate(1320 325) scale(0.85)"/>
+      <text x="1300" y="816" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#fff">10</text>
+    </g>
+    <g fill="#9e1b1b"><circle cx="212" cy="940" r="10"/><circle cx="246" cy="940" r="10"/><circle cx="280" cy="940" r="10"/><circle cx="314" cy="940" r="10"/><circle cx="348" cy="940" r="10"/><circle cx="382" cy="940" r="10"/><circle cx="416" cy="940" r="10"/><circle cx="450" cy="940" r="10"/><circle cx="484" cy="940" r="10"/></g>
+    <circle cx="518" cy="940" r="11" fill="#f2b705"/>
+    <text x="555" y="953" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">Part 10 of 10 · भाग 10 / 10</text>
+  </g>
+  <g id="rule">
+    <rect x="220" y="200" width="1480" height="740" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="5"/>
+    <text x="260" y="990" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Postal Manual Volume VII, RMS</text>
+    <g id="postmark" fill="none" stroke="#9e1b1b" stroke-width="5">
+      <circle cx="1500" cy="320" r="91"/><circle cx="1500" cy="320" r="77"/>
+      <path d="M1438 320 H1562"/>
+      <text x="1500" y="307" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#9e1b1b" stroke="none">RULE</text>
+      <text x="1500" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b" stroke="none">23</text>
+    </g>
+    <g id="authority">
+      <rect x="310" y="485" width="570" height="165" rx="20" fill="#9e1b1b"/>
+      <text x="595" y="553" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">Superintendent RMS</text>
+      <text id="authority-hi" x="595" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#fde9a6">अधीक्षक RMS</text>
+    </g>
+    <g id="sheet">
+      <rect x="1050" y="440" width="500" height="400" rx="10" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M1052 450 Q1052 440 1062 440 H1538 Q1548 440 1548 450 V548 H1052Z" fill="#9e1b1b"/>
+      <text id="sheet-title" x="1300" y="506" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">Stationery rate list</text>
+      <path d="M1085 620 H1515 M1085 700 H1515 M1085 780 H1515" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="issue-arrow" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M895 570 H1020 M998 550 L1020 570 L998 590"/>
+    </g>
+    <text id="issue-label" x="955" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#9e1b1b">जारी करता है</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#title'], [1.94, '#rule']],
+  camera: [[0, {zoom: 1}], [8.48, {zoom: 1}], [9.66, {zoom: 1.05}]],
+  on: [
+    [0.6, 'draw', '#uline', {dur: 0.6}],
+    [1.12, 'pulse', '#stamp-icon', {amount: 0.06}],
+    [1.94, 'stamp', '#postmark', {rot: -4}],
+    [4.10, 'pop', '#authority'],
+    [4.60, 'fade', '#authority-hi', {dur: 0.4}],
+    [7.06, 'slide', '#sheet', {from: 'right', dist: 120, spring: 'soft'}],
+    [7.06, 'type', '#sheet-title', {cps: 18}],
+    [8.48, 'draw', '#issue-arrow', {dur: 0.5}],
+    [8.48, 'fade', '#issue-label', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
