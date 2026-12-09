@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s080" data-section="PART 6 · METAL TOKEN" data-series="RMS" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="cards">
+
+
+  <rect x="140" y="180" width="1640" height="100" rx="18" fill="#9e1b1b"/>
+  <text x="960" y="245" text-anchor="middle" fill="white" font-size="52" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">किसे token रखना है · Rule 14</text>
+  <rect x="140" y="370" width="780" height="570" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="officials"><rect x="650" y="289" width="620" height="70" rx="35" fill="#7d1414"/><text x="960" y="337" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="40" font-weight="700">RMS officials</text></g>
+  <use id="van" href="piece:rms-mail-van" transform="translate(200 390) scale(0.55)"/>
+  <g id="left-text" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="48" font-weight="600">
+    <text x="200" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">duty पर reserved vehicle</text>
+    <text x="200" y="773" font-family="'Noto Sans Devanagari', Inter, sans-serif">या compartment में सफ़र</text>
+  </g>
+  <g id="right-card"><rect x="1000" y="370" width="780" height="570" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+  <g id="platform" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1080 624 H1700 M1100 644 H1680"/>
+    <path d="M1180 556 H1445 V580 H1180 Z M1205 580 V622 M1420 580 V622 M1205 556 V500 H1420 V556 M1205 527 H1420" fill="#f3ead6"/>
+    <path d="M1500 624 Q1470 590 1482 548 L1498 510 H1557 L1574 548 Q1587 590 1561 624 Z" fill="#f3ead6"/>
+    <path d="M1498 510 L1491 490 H1563 L1557 510 M1498 518 H1559"/>
+    <circle cx="1530" cy="548" r="11" fill="#9e1b1b" stroke="none"/>
+  </g>
+  <g id="right-text" fill="#2b2622" font-size="48" font-weight="600" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+    <text x="1060" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">mails के exchange के लिए</text>
+    <text x="1060" y="773" font-family="'Noto Sans Devanagari', Inter, sans-serif">railway platform पर</text>
+  </g>
+
+    <g id="banner">
+      <rect x="300" y="900" width="1320" height="90" rx="45" fill="#9e1b1b"/>
+      <text x="345" y="957" fill="white" font-size="37" font-weight="700" font-family="Inter, sans-serif">Railway Guard</text>
+      <text id="examiner" x="630" y="957" fill="white" font-size="37" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">/ ticket examiner माँगे →</text>
+      <g id="token"><use href="piece:metal-token" transform="translate(1090 901) scale(0.22)"/></g>
+      <text id="show-token" x="1190" y="957" fill="white" font-size="37" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">दिखाना ज़रूरी</text>
+    </g>
+  </g>
+  <g id="who">
+    <rect x="200" y="200" width="1520" height="760" rx="24" fill="white" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="200" y="200" width="1520" height="110" rx="24" fill="#9e1b1b"/>
+    <text x="960" y="273" text-anchor="middle" fill="white" font-size="54" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">किसे token मिलता है?</text>
+    <g id="row1">
+      <rect x="270" y="350" width="1380" height="120" rx="16" fill="#f3ead6"/>
+      <text x="320" y="427" fill="#2b2622" font-size="56" font-weight="700" font-family="Inter, sans-serif">Record Officers</text>
+      <use href="piece:metal-token" transform="translate(1510 352) scale(0.27)"/>
+    </g>
+    <g id="row2">
+      <rect x="270" y="510" width="1380" height="120" rx="16" fill="#f3ead6"/>
+      <text x="320" y="587" fill="#2b2622" font-size="56" font-weight="700" font-family="Inter, sans-serif">Sorting Assistants</text>
+      <use href="piece:metal-token" transform="translate(1510 512) scale(0.27)"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#cards'], [6.67, '#who']],
+  on: [
+    [1.18, 'slide', '#banner', {from: 'down', dist: 100}],
+    [2.22, 'fade', '#examiner', {dur: 0.35}],
+    [4.32, 'pop', '#token'],
+    [4.32, 'fade', '#show-token', {dur: 0.3}],
+    [5.40, 'highlight', '#show-token', {color: '#fde9a6', opacity: 0.5, dur: 0.4}],
+    [7.89, 'slide', '#row1', {from: 'left', dist: 120}],
+    [9.53, 'slide', '#row2', {from: 'left', dist: 120}]
+  ]
+}
+</script>
+</section>
