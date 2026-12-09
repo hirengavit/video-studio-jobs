@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s142" data-in="cut" data-section="PART 9 · SEALED BAG, SACK BAG" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="three">
+      <path id="shelf" d="M160 720 H1760" stroke="#ead9a8" stroke-width="6" stroke-linecap="round"/>
+      <g id="objects">
+        <use id="portfolio" href="piece:portfolio-case" transform="translate(192 434) scale(0.8)"/>
+        <use id="sealed" href="piece:special-mail-bag" transform="translate(798 320) scale(0.9)"/>
+        <use id="sack" href="piece:sack-bag" transform="translate(1340 371) scale(0.9)"/>
+      </g>
+      <g id="lab-portfolio">
+        <rect x="140" y="760" width="520" height="200" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="400" y="837" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">Portfolio</text>
+        <text x="400" y="914" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">काम का सामान</text>
+      </g>
+      <g id="lab-sealed">
+        <rect x="700" y="760" width="520" height="200" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="960" y="837" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">Sealed bag</text>
+        <text x="960" y="914" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सहायक सामान</text>
+      </g>
+      <g id="lab-sack">
+        <rect x="1260" y="760" width="520" height="200" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1520" y="837" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">Sack bag</text>
+        <text x="1520" y="914" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">खाली bags</text>
+      </g>
+    </g>
+    <text id="lbl-hq" x="300" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">headquarters</text>
+    <text id="lbl-out" x="1620" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">outstations</text>
+    <path id="two-way-arrow" d="M300 690 H1620 M300 690 l38 -25 M300 690 l38 25 M1620 690 l-38 -25 M1620 690 l-38 25" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="chip-mo">
+      <rect x="140" y="810" width="520" height="100" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="400" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">mail office</text>
+    </g>
+    <g id="chip-ro">
+      <rect x="700" y="810" width="520" height="100" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Record Office</text>
+    </g>
+    <g id="chip-po">
+      <rect x="1260" y="810" width="520" height="100" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1520" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">post office</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'out', '#lab-portfolio'], [0, 'out', '#lab-sealed'], [0, 'out', '#lab-sack'],
+      [0, 'out', '#shelf'], [0, 'move', '#objects', {by: [0, -160]}],
+      [1.10, 'fade', '#lbl-hq'], [2.50, 'fade', '#lbl-out'],
+      [5.04, 'draw', '#two-way-arrow'],
+      [6.65, 'pop', '#chip-mo'], [7.65, 'pop', '#chip-ro'], [9.08, 'pop', '#chip-po']
+    ]
+  }
+  </script>
+</section>
