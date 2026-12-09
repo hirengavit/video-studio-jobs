@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · SET, RECORD OFFICE AND HSA" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="220" width="1680" height="740" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="330" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">किस ढाँचे में?</text>
+    <g id="one-line">
+      <rect x="799" y="350" width="322" height="62" rx="31" fill="#f3ead6"/>
+      <text x="960" y="394" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#6f6a63">बस एक line</text>
+    </g>
+    <g id="book1">
+      <use href="piece:regulations-book" transform="translate(570 425) scale(0.72)"/>
+      <text x="678" y="752" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Post Office</text>
+      <text x="678" y="805" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Rules 2024</text>
+    </g>
+    <g id="book2">
+      <use href="piece:regulations-book" transform="translate(1055 425) scale(0.72)"/>
+      <text x="1163" y="752" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Post Office</text>
+      <text x="1163" y="805" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Regulations 2024</text>
+    </g>
+    <g id="date-mark">
+      <use href="piece:round-postmark" transform="translate(1308 160) scale(1.1)"/>
+      <text x="1480" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">16 DEC</text>
+      <text x="1480" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">2024</text>
+    </g>
+    <g id="instructions">
+      <rect x="240" y="535" width="260" height="140" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="370" y="588" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">RMS के</text>
+      <text x="370" y="645" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">अंदरूनी निर्देश</text>
+    </g>
+    <g id="pluses" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b" text-anchor="middle">
+      <text x="535" y="625">+</text><text x="920" y="625">+</text>
+    </g>
+    <text id="plus-orders" x="1385" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">+</text>
+    <g id="orders">
+      <rect x="1420" y="535" width="260" height="140" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1550" y="578" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">बाद के</text>
+      <text x="1550" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">विभागीय</text>
+      <text x="1550" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">orders</text>
+    </g>
+    <g id="act-line" font-family="Inter, sans-serif" font-size="40" fill="#6f6a63" text-anchor="middle">
+      <text x="960" y="875">Post Office Act 2023, section 16(2) · Post Office Rules 2024 and Regulations 2024</text>
+      <text x="960" y="925">in force 16 December 2024</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'stamp', '#date-mark', {from: 1.3, rot: -3}],
+      [1.88, 'reveal', '#act-line', {dur: 0.6}],
+      [3.2, 'slide', '#instructions', {from: 'left', dist: 180}],
+      [6.04, 'pop', '#pluses'],
+      [8.46, 'pop', '#plus-orders'],
+      [8.46, 'pop', '#orders']
+    ]
+  }
+  </script>
+</section>
