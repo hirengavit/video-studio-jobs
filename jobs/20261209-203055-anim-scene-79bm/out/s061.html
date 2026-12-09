@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s061" data-in="cut" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="600" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Insurance seal</text>
+    <use id="seal-box" href="piece:insurance-seal-box" transform="translate(300 345) scale(1.5)"/>
+    <path d="M300 824 H900" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+    <g id="hsa">
+      <rect x="1200" y="375" width="400" height="120" rx="60" fill="#9e1b1b"/>
+      <text x="1400" y="457" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">HSA</text>
+    </g>
+    <g id="arrow" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M905 447 H1140"/><path d="M1115 425 L1140 447 L1115 469"/>
+    </g>
+    <g id="responsibility">
+      <rect x="1050" y="535" width="710" height="190" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1405" y="607" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">safe custody = HSA की</text>
+      <text id="duty" x="1405" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">ज़िम्मेदारी</text>
+    </g>
+    <g id="misuse">
+      <rect x="300" y="850" width="710" height="80" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="misuse-text" x="655" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">गलत इस्तेमाल → जवाब भी HSA</text>
+    </g>
+    <g id="exception">
+      <rect x="1050" y="845" width="215" height="72" rx="36" fill="#f2b705"/>
+      <text x="1157" y="894" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">अपवाद</text>
+    </g>
+    <path d="M1440 1000 H1800" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+    <use id="insured-bag" href="piece:insured-letter-bag" transform="translate(1470 697.5) scale(0.71)"/>
+    <text id="bag-label" x="1050" y="950" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Insured bags बंद करना</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'highlight', '#duty', {color: '#fde9a6', opacity: 0.8, dur: 0.01}],
+      [0.62, 'fade', '#misuse', {dur: 0.4}],
+      [2.50, 'underline', '#misuse-text', {words: 'HSA', color: '#9e1b1b', dur: 0.5}],
+      [4.40, 'pop', '#exception'],
+      [5.71, 'slide', '#insured-bag', {from: 'right', dist: 180}],
+      [7.38, 'fade', '#bag-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
