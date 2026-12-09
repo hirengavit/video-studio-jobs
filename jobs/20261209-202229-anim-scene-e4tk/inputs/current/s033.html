@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s033" data-in="fade" data-in-dur="0.4" data-section="PART 3 · WHICH DATE ON THE STAMP" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path id="track" d="M160 480 H1760" fill="none" stroke="#ead9a8" stroke-width="18" stroke-linecap="round"/>
+    <g id="midnight">
+      <path d="M960 448 V512" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <text x="960" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">00:00</text>
+      <path d="M954 267 A67 67 0 1 0 1021 360 A61 61 0 0 1 954 267 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <rect id="duty" x="240" y="460" width="1440" height="40" rx="20" fill="#9e1b1b"/>
+    <g id="postmark">
+      <use href="piece:round-postmark" transform="translate(311 580) scale(0.7)"/>
+      <text x="420" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">28 OCT</text>
+    </g>
+    <text id="unchanged" x="420" y="942" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="51" font-weight="700" fill="#2b2622">तारीख नहीं बदलती</text>
+    <g id="calendar">
+      <use href="piece:due-date-calendar" transform="translate(1395 600) scale(0.7)"/>
+      <rect x="1422" y="674" width="156" height="134" rx="7" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="day28" x="1500" y="773" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">28</text>
+      <text id="day29" x="1500" y="773" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">29</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'draw', '#track', {dur: 0.7}],
+      [0.92, 'pop', '#midnight'],
+      [1.33, 'grow', '#duty', {axis: 'x', origin: 'left', spring: 'slow'}],
+      [3.21, 'fade', '#unchanged', {dur: 0.5}],
+      [5.27, 'pop', '#calendar'],
+      [6.36, 'swap', '#day28', {to: '#day29', dur: 0.45}],
+      [7.80, 'pulse', '#postmark', {amount: 0.08}],
+      [7.80, 'underline', '#unchanged', {words: 'नहीं बदलती', color: '#9e1b1b', width: 4, dur: 0.5}]
+    ]
+  })
+  </script>
+</section>
