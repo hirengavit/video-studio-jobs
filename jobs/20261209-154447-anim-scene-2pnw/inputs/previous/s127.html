@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s127" data-in="cut" data-section="PART 6 · Mis-sending, mis-direction और misconnection" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="222" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="67" font-weight="830" fill="#9e1b1b">एक letter, तीन गलतियाँ</text>
+    <rect x="120" y="269" width="1680" height="627" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1190 299V864" stroke="#ead9a8" stroke-width="3"/>
+    <g id="one-letter">
+      <rect x="241" y="390" width="357" height="276" rx="27" fill="#f3ead6"/>
+      <use href="piece:plain-envelope" transform="translate(268 414) scale(1)"/>
+      <g id="address">
+        <rect x="326" y="474" width="171" height="76" rx="6" fill="#fff"/>
+        <text id="address-text" x="336" y="524" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#2b2622">Office A</text>
+        <text id="english-address" x="335" y="524" font-family="Caveat, cursive" font-size="33" font-weight="730" fill="#4b4f58">English: ___</text>
+        <path id="wrong-address-mark" d="M335 538h147" stroke="#4b4f58" stroke-width="4" stroke-linecap="round" fill="none"/>
+      </g>
+      <g id="correct-address">
+        <rect x="269" y="624" width="300" height="73" rx="21" fill="#edf5ee"/>
+        <path d="m291 658 11 10 21-23" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="348" y="673" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="800" fill="#2e7d4f">पता सही</text>
+      </g>
+    </g>
+    <g id="office-a">
+      <rect x="1217" y="299" width="555" height="255" rx="28" fill="#f3ead6"/>
+      <use href="piece:post-office-icon" transform="translate(1232 317) scale(0.66)"/>
+      <text x="1481" y="406" font-family="Inter, sans-serif" font-size="57" font-weight="820" fill="#2b2622">Office A</text>
+      <text x="1481" y="482" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="690" fill="#6f6a63">सही पता</text>
+    </g>
+    <g id="office-b">
+      <rect x="1217" y="611" width="555" height="255" rx="28" fill="#f3ead6"/>
+      <use href="piece:post-office-icon" transform="translate(1232 628) scale(0.66)"/>
+      <text x="1481" y="721" font-family="Inter, sans-serif" font-size="57" font-weight="820" fill="#2b2622">Office B</text>
+      <text x="1481" y="795" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">का dispatch</text>
+    </g>
+    <path id="wrong-route" d="M607 527h110c197 0 201 211 402 211h77m-24-21 24 21-24 21" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="result">
+      <rect x="694" y="921" width="532" height="88" rx="30" fill="#fff" stroke="#4b4f58" stroke-width="5"/>
+      <text x="960" y="983" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="850" fill="#4b4f58">Mis-sent</text>
+    </g>
+  
+    <g id="posting-office">
+      <rect x="152" y="298" width="529" height="79" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <use href="piece:post-office-icon" transform="translate(170 302) scale(.22)"/>
+      <text x="261" y="349" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="770" fill="#2b2622">post करने वाला office</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0,'pulse','#one-letter',{amount:0.02}],
+      [0.48,'fade','#posting-office',{dur:0.36}],
+      [2.36,'out','#wrong-route, #correct-address, #result',{dur:0.29,scale:1}],
+      [2.50,'out','#address-text',{dur:0.16,scale:1}],
+      [2.66,'type','#english-address',{cps:23}],
+      [3.24,'draw','#wrong-address-mark',{dur:0.42}]
+    ]
+  }
+  </script>
+</section>
