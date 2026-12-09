@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s160" data-in="cut" data-section="PART 7 · Registration और Parcel Department" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Abstract में Receipts और Issues का हिसाब">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:invoice-sheet" transform="translate(140 230) scale(1.5)"/>
+  <text x="365" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="790" fill="#9e1b1b">Abstract</text>
+  <rect x="179" y="365" width="372" height="359" rx="14" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+  <path d="M365 369V724M179 470H551M179 653H551" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="receipts" x="272" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="760" fill="#2b2622">Receipts</text>
+  <text id="receipts-hi" x="272" y="452" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620" fill="#6f6a63">प्राप्ति</text>
+  <text id="issues" x="458" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="760" fill="#2b2622">Issues</text>
+  <text id="issues-hi" x="458" y="452" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620" fill="#6f6a63">जारी</text>
+  <path d="M206 511h119m-119 53h119m-119 53h119m79-106h119m-119 53h119m-119 53h119" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <g id="balanced">
+    <rect x="226" y="671" width="278" height="61" rx="30" fill="#2e7d4f"/>
+    <text x="365" y="714" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">= balanced</text>
+  </g>
+  <g id="complete">
+    <rect x="248" y="868" width="234" height="83" rx="41" fill="#f3ead6"/>
+    <text x="365" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="730" fill="#2b2622">पूरे</text>
+  </g>
+  <use id="sort-case" href="piece:sorting-case" transform="translate(1000 300) scale(1)"/>
+  <g id="registration">
+    <rect x="1035" y="210" width="353" height="75" rx="32" fill="#9e1b1b"/>
+    <text x="1212" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">Registration</text>
+  </g>
+  <g id="parcel">
+    <rect x="1412" y="210" width="353" height="75" rx="32" fill="#9e1b1b"/>
+    <text x="1588" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">Parcel</text>
+  </g>
+  <text id="idle" x="1400" y="934" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="670" fill="#2b2622">sorting न हो रही हो</text>
+
+
+  <g id="case-lock" transform="translate(1000 300)" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="742" y="241" width="26" height="53" rx="5" fill="#4b4f58"/>
+    <g transform="translate(733 251)">
+      <path d="M10 27V17a14 14 0 0 1 28 0v10" fill="none"/>
+      <rect x="4" y="25" width="40" height="32" rx="5" fill="#4b4f58"/>
+      <circle cx="24" cy="39" r="3" fill="#f3ead6"/><path d="M24 41v7" fill="none"/>
+    </g>
+  </g>
+  <text id="locked-caption" x="1400" y="934" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="690" fill="#2b2622">ताले में</text>
+  <text id="working-caption" x="1400" y="976" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="700" fill="#2b2622">Working hours: चाबी assistant के पास</text>
+  <g id="key">
+    <use href="piece:key-icon" transform="translate(1620 841) scale(0.8)"/>
+    <g id="key-owner">
+      <path d="M1724 904h-112" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+      <rect x="1274" y="868" width="338" height="62" rx="18" fill="#fde9a6"/>
+      <text x="1443" y="911" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="760" fill="#2b2622">Dept. assistant</text>
+    </g>
+  </g>
+  <text id="close-heading" x="365" y="201" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="750" fill="#9e1b1b">दिन बंद होने से पहले</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.34,'fade','#case-lock',{dur:0.24}],
+    [0.34,'out','#idle',{dur:0.16,scale:1}],
+    [0.52,'fade','#locked-caption',{dur:0.22}],
+    [1.88,'out','#case-lock',{dur:0.27,scale:0.98}],
+    [1.88,'out','#locked-caption',{dur:0.16,scale:1}],
+    [2.06,'fade','#working-caption',{dur:0.30}],
+    [3.68,'pop','#key',{from:0.9,spring:'soft'}],
+    [5.50,'fade','#key-owner',{dur:0.32}],
+    [7.80,'fade','#close-heading',{dur:0.34}],
+    [12.72,'color','#complete rect',{to:'#fde9a6',dur:0.28}]
+  ]
+}
+</script>
+</section>
