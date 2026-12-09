@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s170" data-section="PART 10 · STATIONERY" data-series="RMS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="labelcheck">
+      <use href="piece:bag-label-tag" transform="translate(180 0) scale(2.4)"/>
+      <g id="impression">
+        <rect x="600" y="410" width="330" height="130" rx="3" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+        <text x="765" y="463" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">offices /</text>
+        <text x="765" y="515" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">sections</text>
+      </g>
+      <rect x="1100" y="260" width="660" height="640" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1100" y="260" width="660" height="120" rx="18" fill="#9e1b1b"/>
+      <rect x="1100" y="350" width="660" height="30" fill="#9e1b1b"/>
+      <text x="1430" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Record Officer देखता है</text>
+      <path d="M1150 630 H1710" stroke="#ead9a8" stroke-width="3"/>
+      <text id="row1" x="1190" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">काम लायक</text>
+      <path id="tick1" d="M1600 500 l28 28 55 -65" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="row2" x="1150" y="747" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">name stamps लगी</text>
+      <path id="tick2" d="M1650 710 l28 28 55 -65" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="caption" x="675" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">जिनके लिए set bags बंद करता है</text>
+    </g>
+    <g id="papers">
+      <use href="piece:registered-list-sheet" transform="translate(300 220) scale(1.6)"/>
+      <text x="556" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">अगली duty के</text>
+      <text x="556" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">work-papers</text>
+      <g id="postmark"><use href="piece:round-postmark" transform="translate(610 710) scale(0.4)"/></g>
+      <rect x="950" y="260" width="810" height="640" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="950" y="260" width="810" height="120" rx="18" fill="#9e1b1b"/>
+      <rect x="950" y="350" width="810" height="30" fill="#9e1b1b"/>
+      <text id="check-heading" x="1355" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">जाँच</text>
+      <path d="M1000 555 H1710 M1000 720 H1710" stroke="#ead9a8" stroke-width="3"/>
+      <text id="paper-row1" x="1040" y="493" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">ठीक से भरे</text>
+      <path id="paper-tick1" d="M1600 465 l25 25 50 -60" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="paper-row2" x="1040" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">साफ़ भरे</text>
+      <path id="paper-tick2" d="M1600 630 l25 25 50 -60" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="paper-row3" x="1040" y="823" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">सही stamp लगी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#labelcheck'], [3.60, '#papers']],
+    on: [
+      [0, 'words', '#caption', {gap: 0.12}],
+      [6.48, 'underline', '#check-heading', {color: '#fde9a6'}],
+      [7.38, 'words', '#paper-row1'],
+      [7.65, 'draw', '#paper-tick1', {dur: 0.5}],
+      [8.34, 'words', '#paper-row2'],
+      [8.60, 'draw', '#paper-tick2', {dur: 0.5}],
+      [9.88, 'words', '#paper-row3'],
+      [10.30, 'stamp', '#postmark']
+    ]
+  }
+  </script>
+</section>

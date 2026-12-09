@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s171" data-section="PART 10 · STATIONERY" data-series="RMS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="papers">
+      <use href="piece:registered-list-sheet" transform="translate(300 220) scale(1.6)"/>
+      <text x="556" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">अगली duty के</text>
+      <text x="556" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">work-papers</text>
+      <g id="postmark"><use href="piece:round-postmark" transform="translate(610 710) scale(0.4)"/></g>
+      <rect x="950" y="260" width="810" height="640" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="950" y="260" width="810" height="120" rx="18" fill="#9e1b1b"/>
+      <rect x="950" y="350" width="810" height="30" fill="#9e1b1b"/>
+      <text id="check-heading" x="1355" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">जाँच</text>
+      <path d="M1000 555 H1710 M1000 720 H1710" stroke="#ead9a8" stroke-width="3"/>
+      <text id="paper-row1" x="1040" y="493" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">ठीक से भरे</text>
+      <path id="paper-tick1" d="M1600 465 l25 25 50 -60" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="paper-row2" x="1040" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">साफ़ भरे</text>
+      <path id="paper-tick2" d="M1600 630 l25 25 50 -60" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="paper-row3" x="1040" y="823" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">सही stamp लगी</text>
+
+      <g id="mail-label"><use href="piece:bag-label-tag" transform="translate(930 790) scale(0.85)"/><text x="1141" y="968" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#2b2622">Mail bags</text></g>
+      <g id="transit-label"><use href="piece:bag-label-tag" transform="translate(1300 790) scale(0.85)"/><text x="1511" y="951" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">Transit</text><text x="1511" y="980" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">bags</text></g>
+    </g>
+    <g id="report">
+      <text x="960" y="980" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">जाँच का सबूत</text>
+      <g id="report-sheet">
+        <rect x="560" y="220" width="800" height="680" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="report-title" x="960" y="315" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Set की daily report</text>
+        <path d="M620 370 H1300 M620 465 H1300 M620 560 H1300 M620 655 H1300 M620 750 H1300 M620 845 H1300" stroke="#ead9a8" stroke-width="3"/>
+      </g>
+      <g id="report-mark">
+        <use href="piece:round-postmark" transform="translate(800 450) scale(0.9)"/>
+        <text x="940" y="585" text-anchor="middle" font-family="Inter, sans-serif" font-size="21" font-weight="700" fill="#9e1b1b">RECORD OFFICE</text>
+        <text x="940" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">जाँच</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#papers'], [4.36, '#report']],
+    on: [
+      [0, 'pop', '#mail-label'],
+      [1.24, 'pop', '#transit-label'],
+      [6.28, 'slide', '#report-sheet', {from: 'down'}],
+      [8.42, 'highlight', '#report-title', {color: '#fde9a6'}],
+      [9.48, 'stamp', '#report-mark']
+    ]
+  }
+  </script>
+</section>
