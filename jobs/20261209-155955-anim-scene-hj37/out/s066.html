@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s066" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="books">
+      <use id="book-left" href="piece:record-book" transform="translate(560 300)"/>
+      <use id="book-right" href="piece:record-book" transform="translate(960 300)"/>
+      <text id="books-label" x="910" y="785" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">registered-journal books</text>
+      <g id="hsa-pill">
+        <rect x="565" y="840" width="690" height="110" rx="55" fill="#9e1b1b"/>
+        <text x="910" y="911" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">HSA की ज़िम्मेदारी</text>
+      </g>
+      <g id="use-tag">
+        <rect x="560" y="195" width="300" height="74" rx="37" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="710" y="246" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">इस्तेमाल में</text>
+      </g>
+      <g id="stock-tag">
+        <rect x="960" y="195" width="300" height="74" rx="37" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1110" y="246" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">stock में</text>
+      </g>
+    </g>
+    <g id="checklist">
+      <rect x="1000" y="260" width="780" height="520" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1000" y="260" width="780" height="90" rx="20" fill="#9e1b1b"/>
+      <rect x="1000" y="310" width="780" height="40" fill="#9e1b1b"/>
+      <text x="1390" y="321" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#ffffff">हर book की जाँच</text>
+      <g id="row1"><circle cx="1080" cy="430" r="25" fill="#2e7d4f"/><path d="M1068 430 l9 9 17 -20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="1130" y="446" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">receipts पूरी</text></g>
+      <g id="row2"><circle cx="1080" cy="555" r="25" fill="#2e7d4f"/><path d="M1068 555 l9 9 17 -20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="1130" y="571" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">सही numbering</text></g>
+      <g id="row3"><circle cx="1080" cy="680" r="25" fill="#2e7d4f"/><path d="M1068 680 l9 9 17 -20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="1130" y="696" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">press से bound</text></g>
+    </g>
+    <g id="issue-band">
+      <rect x="1000" y="840" width="780" height="110" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="issue-text" x="1390" y="911" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">ज़रूरत के हिसाब से ही जारी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#use-tag', {dur: 0.4}],
+      [2.46, 'fade', '#stock-tag', {dur: 0.4}],
+      [4.60, 'move', '#books', {by: [-380, 0], spring: 'soft'}],
+      [4.60, 'fade', '#checklist', {dur: 0.4}],
+      [5.48, 'fade', '#row1', {dur: 0.35}],
+      [6.94, 'fade', '#row2', {dur: 0.35}],
+      [8.72, 'fade', '#row3', {dur: 0.35}],
+      [10.26, 'reveal', '#issue-band', {dur: 0.5}],
+      [10.84, 'highlight', '#issue-text', {words: 'ज़रूरत', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
