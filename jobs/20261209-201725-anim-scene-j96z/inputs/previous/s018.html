@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s018" data-section="PART 2 · STAMPS AND SEALS OF A SET" data-series="RMS" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="225" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">यहाँ stamp का मतलब</text>
+    <g id="left-card">
+      <rect x="160" y="280" width="720" height="580" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:service-stamp" transform="translate(380 320) scale(1.4)"/>
+      <text id="left-label" x="520" y="738" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">डाक टिकट</text>
+      <text x="520" y="812" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">ग्राहक को बेचा जाने वाला</text>
+    </g>
+    <path id="cross" d="M 774 320 l 52 52 M 826 320 l -52 52" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+    <g id="right-card">
+      <rect x="1040" y="280" width="720" height="580" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="right-label" x="1400" y="812" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">छाप लगाने का औज़ार</text>
+    </g>
+    <use id="date-stamp" href="piece:rms-date-stamp" transform="translate(1165 252) scale(1.2)"/>
+    <use id="impression" href="piece:round-postmark" transform="translate(1540 590) scale(0.42)"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.76, 'pop', '#left-card'],
+      [4.42, 'strike', '#left-label', {color: '#4b4f58', dim: 0.7}],
+      [4.42, 'draw', '#cross', {dur: 0.4}],
+      [5.64, 'pop', '#right-card'],
+      [5.64, 'pop', '#date-stamp'],
+      [6.96, 'stamp', '#impression'],
+      [8.32, 'highlight', '#right-label', {words: 'औज़ार', color: '#fde9a6', opacity: 0.8}]
+    ]
+  }
+  </script>
+</section>
