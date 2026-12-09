@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s183" data-in="cut" data-section="SUMMARY" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="envelope">
+      <rect x="160" y="196" width="1600" height="790" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+      <path d="M176 198 L960 398 L1744 198 Z" fill="#f3ead6"/>
+      <path d="M176 198 L960 398 L1744 198" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+      <text x="960" y="272" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800" fill="#9e1b1b">RECAP · दोहराव</text>
+      <circle cx="960" cy="398" r="45" fill="#9e1b1b"/>
+      <circle cx="960" cy="398" r="33" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="4 7"/>
+      <text x="960" y="412" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fde9a6">3</text>
+      <path d="M260 625 H1660 M260 790 H1660" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="row1"><text x="370" y="535" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#2b2622">Late fee</text></g>
+    <g id="pill1"><rect x="875" y="472" width="760" height="94" rx="47" fill="#fde9a6"/><text x="1255" y="531" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#8a5d00">ordinary postage के ऊपर</text></g>
+    <g id="row2"><text x="370" y="690" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#2b2622">Postcard</text><text x="370" y="743" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="600" fill="#2e7d4f">late fee लगती है</text></g>
+    <g id="pill2"><rect x="875" y="645" width="760" height="94" rx="47" fill="#fde9a6"/><text id="detention" x="1255" y="704" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">सिर्फ detention stamp नहीं</text></g>
+    <g id="row3"><text x="370" y="880" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#2b2622">Rule 65</text></g>
+    <g id="pill3"><rect x="875" y="827" width="760" height="94" rx="47" fill="#fde9a6"/><text x="1190" y="886" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#8a5d00">काम न हो तो ताले में</text></g>
+    <g id="lock" transform="translate(1510 840)"><path d="M15 30 V20 C15 -4 55 -4 55 20 V30" fill="none" stroke="#2b2622" stroke-width="6"/><rect x="5" y="28" width="60" height="48" rx="7" fill="#d8b25a" stroke="#2b2622" stroke-width="4"/><circle cx="35" cy="48" r="5" fill="#2b2622"/><path d="M35 52 V60" stroke="#2b2622" stroke-width="4"/></g>
+    <g fill="#e3f1e8"><circle cx="300" cy="518" r="37"/><circle cx="300" cy="685" r="37"/><circle cx="300" cy="865" r="37"/></g>
+    <path id="tick1" d="M282 518 l13 14 25 -29" stroke="#2e7d4f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="tick2" d="M282 685 l13 14 25 -29" stroke="#2e7d4f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="tick3" d="M282 865 l13 14 25 -29" stroke="#2e7d4f" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'fade', '#row1', {dur: 0.25}],
+      [1.06, 'pop', '#pill1'],
+      [2.84, 'draw', '#tick1', {dur: 0.3}],
+      [3.02, 'fade', '#row2', {dur: 0.3}],
+      [4.58, 'pop', '#pill2'],
+      [5.14, 'highlight', '#detention', {words: 'detention stamp', color: '#f2b705', opacity: 0.35}],
+      [6.54, 'draw', '#tick2', {dur: 0.3}],
+      [6.94, 'fade', '#row3', {dur: 0.3}],
+      [8.54, 'pop', '#pill3'],
+      [10.00, 'pop', '#lock'],
+      [10.05, 'draw', '#tick3', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
