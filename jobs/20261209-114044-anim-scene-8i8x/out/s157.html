@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s157" data-in="fade" data-in-dur="0.4" data-section="PART 7 · Registration और Parcel Department" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="HSA hands over registered bags and parcel articles against receipts in the respective abstracts">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="handover-layout">
+      <g id="hsa">
+        <circle cx="280" cy="560" r="120" fill="#9e1b1b"/>
+        <text x="280" y="558" text-anchor="middle" font-family="Inter, sans-serif" font-size="67" font-weight="850" fill="#fff">HSA</text>
+        <text x="280" y="610" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="650" fill="#fde9a6">प्रमुख सहायक</text>
+      </g>
+      <g id="registered-input">
+        <path d="M394 515C442 511 463 402 532 376m-21-5 21 5-12 20" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="piece:special-mail-bag" transform="translate(568 264) scale(0.4)"/>
+        <text x="750" y="355" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">registered bags</text>
+        <text x="750" y="416" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="710" fill="#6f6a63">आए पंजीकृत थैले</text>
+      </g>
+      <path id="registered-arrow" d="M985 451H1140m-20-16 20 16-20 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="registered-abstract">
+        <rect x="1170" y="263" width="470" height="230" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:invoice-sheet" transform="translate(1190 285) scale(0.45)"/>
+        <text id="registered-tag" x="1348" y="345" font-family="Inter, sans-serif" font-size="39" font-weight="820" fill="#2b2622">Regd. abstract</text>
+        <g id="registered-receipt">
+          <rect x="1348" y="375" width="240" height="76" rx="17" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="1468" y="427" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="810" fill="#9e1b1b">receipt</text>
+        </g>
+      </g>
+      <g id="parcel-input">
+        <path d="M394 605C446 608 470 689 532 713m-20 7 20-7-10-20" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <use href="piece:parcel-box-icon" transform="translate(564 645) scale(0.5)"/>
+        <text x="654" y="830" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="740" fill="#2b2622">पार्सल वस्तुएँ</text>
+      </g>
+      <g id="parcel-list">
+        <use href="piece:registered-list-sheet" transform="translate(824 639) scale(0.35)"/>
+        <text x="880" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="750" fill="#2b2622">parcel list</text>
+      </g>
+      <path id="parcel-arrow" d="M1013 716H1140m-20-16 20 16-20 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="parcel-abstract">
+        <rect x="1170" y="615" width="470" height="230" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:invoice-sheet" transform="translate(1190 637) scale(0.45)"/>
+        <text id="parcel-tag" x="1348" y="697" font-family="Inter, sans-serif" font-size="38" font-weight="820" fill="#2b2622">Parcel abstract</text>
+        <g id="parcel-receipt">
+          <rect x="1348" y="727" width="240" height="76" rx="17" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="1468" y="779" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="810" fill="#9e1b1b">receipt</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.52, "draw", "#registered-arrow", {dur: 0.40}],
+      [0.52, "pop", "#registered-abstract", {from: 0.94, spring: "snap"}],
+      [1.68, "stamp", "#registered-receipt", {from: 1.18, rot: -2, spring: "soft"}],
+      [3.44, "pop", "#parcel-input", {from: 0.94, spring: "snap"}],
+      [5.46, "pop", "#parcel-list", {from: 0.94, spring: "snap"}],
+      [7.12, "draw", "#parcel-arrow", {dur: 0.40}],
+      [7.12, "pop", "#parcel-abstract", {from: 0.94, spring: "snap"}],
+      [8.74, "stamp", "#parcel-receipt", {from: 1.18, rot: -2, spring: "soft"}]
+    ]
+  }
+  </script>
+</section>
