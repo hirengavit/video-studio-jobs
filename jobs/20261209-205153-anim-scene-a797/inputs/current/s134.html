@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s134" data-in="cut" data-section="PART 8 · PORTFOLIO AND CONTENTS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="170" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Portfolio की custody</text>
+    <path d="M180 840 H1000" stroke="#ead9a8" stroke-width="4"/>
+    <g id="portfolio">
+      <use href="piece:portfolio-case" transform="translate(388 395) scale(1.2)"/>
+      <text x="700" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="700" fill="#2b2622">RMS · SET 3</text>
+    </g>
+    <rect id="custody-card" x="1100" y="220" width="680" height="680" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="pills-block">
+      <text id="line-personal" x="1440" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">personal custody</text>
+      <g id="pill-hsa"><rect x="1170" y="370" width="540" height="126" rx="24" fill="#f3ead6"/><text x="1440" y="424" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">HSA</text><text x="1440" y="475" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">set का in-charge</text></g>
+      <text id="or" x="1440" y="548" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">या</text>
+      <g id="pill-guard"><rect x="1170" y="570" width="540" height="126" rx="24" fill="#f3ead6"/><text x="1440" y="624" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Mail Guard</text><text x="1440" y="675" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" fill="#6f6a63">Mail Guard</text></g>
+      <text id="line-safety" x="1440" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#8a5d00">सुरक्षा = उसी की ज़िम्मेदारी</text>
+    </g>
+    <g id="where">
+      <text id="title-lock" x="1440" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#9e1b1b">ताले में रखने का इंतज़ाम</text>
+      <g id="bldg-hq">
+        <path d="M1174 570 V440 L1270 385 L1366 440 V570 Z M1159 570 H1381 M1200 465 H1232 V498 H1200 Z M1308 465 H1340 V498 H1308 Z M1250 570 V515 H1290 V570" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <text x="1270" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">headquarters</text>
+      </g>
+      <g id="bldg-out">
+        <path d="M1514 570 V440 L1610 385 L1706 440 V570 Z M1499 570 H1721 M1540 465 H1572 V498 H1540 Z M1648 465 H1680 V498 H1648 Z M1590 570 V515 H1630 V570" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <text x="1610" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">outstations</text>
+      </g>
+      <path id="dash-route" d="M1388 500 h10 m10 0 h10 m10 0 h10 m10 0 h10 m10 0 h10 m10 0 h10" fill="none" stroke="#2b2622" stroke-width="4"/>
+      <g id="lock-hq" transform="translate(1246 660)"><path d="M9 24 V17 a15 15 0 0 1 30 0 v7" fill="none" stroke="#2b2622" stroke-width="5"/><rect x="2" y="24" width="44" height="38" rx="5" fill="#ead9a8" stroke="#2b2622" stroke-width="4"/><circle cx="24" cy="42" r="4" fill="#2b2622"/></g>
+      <g id="lock-out" transform="translate(1586 660)"><path d="M9 24 V17 a15 15 0 0 1 30 0 v7" fill="none" stroke="#2b2622" stroke-width="5"/><rect x="2" y="24" width="44" height="38" rx="5" fill="#ead9a8" stroke="#2b2622" stroke-width="4"/><circle cx="24" cy="42" r="4" fill="#2b2622"/></g>
+      <text id="line-rule" x="1440" y="820" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">custody का नियम खत्म नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#where']],
+    on: [
+      [0, 'out', '#pills-block', {dur: 0.3}],
+      [0.32, 'fade', '#title-lock'],
+      [2.36, 'draw', '#bldg-hq'],
+      [2.36, 'pop', '#lock-hq'],
+      [4.34, 'draw', '#bldg-out'],
+      [4.34, 'pop', '#lock-out'],
+      [6.12, 'draw', '#dash-route'],
+      [7.84, 'reveal', '#line-rule'],
+      [9.40, 'underline', '#line-rule', {words: 'नहीं'}]
+    ]
+  }
+  </script>
+</section>
