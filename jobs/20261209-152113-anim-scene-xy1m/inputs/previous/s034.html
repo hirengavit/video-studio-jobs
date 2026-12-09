@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s034" data-in="fade" data-in-dur="0.4" data-section="PART 3 · WHICH DATE ON THE STAMP" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="200" y="232" font-family="Inter, sans-serif" font-weight="700" font-size="82" fill="#9e1b1b">Example</text>
+
+    <line x1="200" y1="560" x2="1720" y2="560" stroke="#ead9a8" stroke-width="12" stroke-linecap="round"/>
+    <rect id="duty" x="260" y="522" width="1400" height="22" rx="11" fill="#9e1b1b"/>
+    <g id="start-dot"><circle cx="260" cy="560" r="18" fill="#9e1b1b"/></g>
+    <g id="midnight">
+      <line x1="960" y1="540" x2="960" y2="585" stroke="#6f6a63" stroke-width="5"/>
+      <text x="960" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">00:00</text>
+    </g>
+    <g id="start-card">
+      <rect x="200" y="660" width="560" height="220" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="start-date" x="240" y="741" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">28 OCT</text>
+      <text id="start-time" x="535" y="741" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">22:00</text>
+      <text id="start-label" x="240" y="826" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">काम शुरू</text>
+    </g>
+    <g id="end-card">
+      <rect x="1160" y="660" width="560" height="220" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1200" y="741" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">29 OCT</text>
+      <text id="end-time" x="1495" y="741" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">06:00</text>
+      <text id="end-label" x="1200" y="826" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">काम खत्म</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.04, 'pop', '#start-dot'],
+      [2.04, 'fade', '#start-date'],
+      [4.00, 'fade', '#start-time'],
+      [4.90, 'fade', '#start-label'],
+      [5.20, 'grow', '#duty', {axis: 'x', origin: 'left', spring: 'slow'}],
+      [6.40, 'pop', '#midnight'],
+      [6.62, 'pop', '#end-card'],
+      [8.56, 'fade', '#end-time'],
+      [9.30, 'fade', '#end-label']
+    ]
+  }
+  </script>
+</section>
