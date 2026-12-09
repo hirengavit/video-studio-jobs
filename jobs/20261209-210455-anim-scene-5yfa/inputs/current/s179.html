@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s179" data-in="cut" data-section="PART 10 · STATIONERY" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="safe">
+      <use href="piece:office-safe" transform="translate(450 120) scale(2.2)"/>
+    </g>
+    <!-- The library safe has empty shelves; the two stock boxes sit inside them. -->
+    <g id="outer-box">
+      <rect x="620" y="622" width="270" height="142" rx="8" fill="#d8b25a" stroke="#2b2622" stroke-width="6"/>
+      <path d="M620 650 H890" fill="none" stroke="#2b2622" stroke-width="5"/>
+      <rect x="664" y="674" width="182" height="56" rx="4" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <text id="reserve" x="755" y="710" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#2b2622">Reserve Stock</text>
+    </g>
+    <g id="inner-box">
+      <rect x="630" y="408" width="250" height="174" rx="8" fill="#ead9a8" stroke="#2b2622" stroke-width="6"/>
+      <path d="M630 445 H880" fill="none" stroke="#2b2622" stroke-width="5"/>
+      <rect x="645" y="467" width="220" height="72" rx="4" fill="#fffdf7" stroke="#2b2622" stroke-width="3"/>
+      <text id="daily" x="755" y="516" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Daily Stock</text>
+    </g>
+    <g id="captions">
+      <rect x="1330" y="300" width="470" height="480" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+      <rect x="1330" y="300" width="14" height="480" rx="7" fill="#9e1b1b"/>
+      <text id="caption1" x="1370" y="382" font-family="Noto Sans Devanagari, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">Postage stamps</text>
+      <text id="caption1b" x="1370" y="448" font-family="Noto Sans Devanagari, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">का case</text>
+      <path d="M1370 493 H1755" stroke="#ead9a8" stroke-width="4"/>
+      <text id="caption2" x="1370" y="578" font-family="Noto Sans Devanagari, sans-serif" font-size="44" fill="#2b2622">1 दिन या आधे दिन</text>
+      <text id="caption2b" x="1370" y="646" font-family="Noto Sans Devanagari, sans-serif" font-size="44" fill="#2b2622">की बिक्री</text>
+      <text id="remaining" x="1370" y="720" font-family="Noto Sans Devanagari, sans-serif" font-size="44" fill="#2b2622">बाकी stock</text>
+    </g>
+    <text id="heading" x="900" y="190" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">बिक्री का stock</text>
+    <path id="divider" d="M1420 300 V900" stroke="#2b2622" stroke-width="4"/>
+    <g id="bag-panel">
+      <rect x="1440" y="300" width="360" height="600" rx="18" fill="#f3ead6"/>
+      <use href="piece:special-mail-bag" transform="translate(1476 330) scale(0.8)"/>
+    </g>
+    <g id="bag-label" fill="#2b2622" font-family="Noto Sans Devanagari, sans-serif" font-size="37" font-weight="700" text-anchor="middle">
+      <text x="1620" y="762" font-family="Noto Sans Devanagari, sans-serif">काम वाली stationery</text>
+      <text x="1620" y="820" font-family="Noto Sans Devanagari, sans-serif">का spare bag</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.12}], [2.5, {zoom: 1}]],
+    on: [
+      [0, 'pulse', '#outer-box', {amount: 0.04}],
+      [1.44, 'type', '#reserve', {cps: 18}],
+      [2.76, 'words', '#remaining'],
+      [4.32, 'fade', '#heading'],
+      [6.02, 'out', '#captions'],
+      [6.02, 'draw', '#divider', {dur: 0.5}],
+      [6.02, 'slide', '#bag-panel', {from: 'right', dist: 240}],
+      [8.02, 'fade', '#bag-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
