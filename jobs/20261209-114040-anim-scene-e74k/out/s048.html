@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s048" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 3 · चार departments और काम का बँटवारा" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="open">
+      <rect x="140" y="220" width="974" height="640" rx="34" fill="#9e1b1b"/>
+      <rect x="167" y="247" width="920" height="586" rx="23" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <path d="M212 297v47" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      <text x="242" y="335" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#fde9a6">PART 3 · भाग 3</text>
+      <text x="209" y="470" font-family="Inter, sans-serif" font-size="90" font-weight="850" fill="#fff">Four departments</text>
+      <text x="211" y="575" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="780" fill="#fff">चार departments</text>
+      <path id="title-underline" d="M214 600Q475 592 715 600" stroke="#f2b705" stroke-width="8" fill="none" stroke-linecap="round"/>
+      <text x="211" y="682" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="780" fill="#fff">और काम का बँटवारा</text>
+      <path d="M212 743H1039" stroke="#b8403a" stroke-width="3"/>
+      <text x="211" y="803" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#fde9a6">Part 3 of 13 · भाग 3 / 13</text>
+      <rect x="1200" y="220" width="520" height="640" rx="29" fill="#9e1b1b"/>
+      <rect x="1200" y="220" width="520" height="640" rx="29" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 27" stroke-linecap="round"/>
+      <rect x="1239" y="262" width="442" height="434" rx="19" fill="#fbf7ee"/>
+      <use href="piece:sorting-case-emblem" transform="translate(1250 310) scale(0.81)"/>
+      <text x="1460" y="810" text-anchor="middle" font-family="Inter, sans-serif" font-size="93" font-weight="850" fill="#fff">03</text>
+    </g>
+    <g id="rule">
+      <rect x="160" y="200" width="1600" height="700" rx="32" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M192 200H1728Q1760 200 1760 227H160Q160 200 192 200Z" fill="#9e1b1b"/>
+      <rect id="source-highlight" x="212" y="277" width="902" height="67" rx="13" fill="#fde9a6"/>
+      <text x="237" y="325" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">Postal Manual Volume VII · Rule 1</text>
+      <path d="M231 394H1690" stroke="#ead9a8" stroke-width="3"/>
+      <text x="236" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="760" fill="#2b2622">Sorting Mail Office का हर set → 4 departments</text>
+      <g id="gist">
+        <rect x="228" y="599" width="1100" height="204" rx="25" fill="#f3ead6"/>
+        <text x="279" y="665" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="760" fill="#6f6a63">सार (gist): मकसद</text>
+        <rect id="gist-highlight" x="267" y="711" width="488" height="59" rx="10" fill="#fde9a6"/>
+        <text x="279" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="800" fill="#2b2622">काम और ज़िम्मेदारी साफ़ बाँटना</text>
+      </g>
+      <g id="rule-postmark" fill="#9e1b1b" stroke="#9e1b1b">
+        <circle cx="1518" cy="684" r="125" fill="none" stroke-width="5"/>
+        <circle cx="1518" cy="684" r="111" fill="none" stroke-width="3"/>
+        <path d="M1450 691H1586" fill="none" stroke-width="2"/>
+        <text x="1518" y="666" text-anchor="middle" stroke="none" font-family="Inter, sans-serif" font-size="51" font-weight="850">RULE 1</text>
+        <text x="1518" y="750" text-anchor="middle" stroke="none" font-family="Inter, sans-serif" font-size="38" font-weight="750">VOL VII</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#open'], [4.56, '#rule']],
+    on: [
+      [1.95, 'draw', '#title-underline', {dur:0.50}],
+      [5.38, 'fade', '#gist', {dur:0.36}],
+      [6.25, 'reveal', '#gist-highlight', {from:'left',dur:0.40}],
+      [8.50, 'reveal', '#source-highlight', {from:'left',dur:0.52}],
+      [10.47, 'stamp', '#rule-postmark', {spring:'soft',from:1.15,rot:-6}]
+    ]
+  }
+  </script>
+</section>
