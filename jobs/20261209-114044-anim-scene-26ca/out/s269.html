@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s269" data-in="cut" data-section="PART 12 · Train में extra reserved accommodation" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="अतिरिक्त आरक्षित जगह से जुड़े तीन records">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="120" y="245" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">तीन जुड़े records</text>
+  <g id="requisition">
+    <rect x="120" y="300" width="500" height="530" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="148" y="328" width="444" height="250" rx="14" fill="#f3ead6"/>
+    <use href="piece:requisition-four-part" transform="translate(160 363) scale(.35)"/>
+    <text x="370" y="667" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="810" fill="#9e1b1b">Requisition</text>
+    <text x="370" y="728" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="690" fill="#2b2622">चार हिस्सों वाली</text>
+  </g>
+  <path id="link-1" d="M636 534h76m-17-13 17 13-17 13" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="daily">
+    <rect x="710" y="300" width="500" height="530" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="738" y="328" width="444" height="250" rx="14" fill="#f3ead6"/>
+    <use href="piece:invoice-sheet" transform="translate(876 345) scale(.56)"/>
+    <text x="960" y="667" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="810" fill="#9e1b1b">Daily report</text>
+    <text x="960" y="728" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="690" fill="#2b2622">इसमें वजह दर्ज करें</text>
+  </g>
+  <path id="link-2" d="M1226 534h76m-17-13 17 13-17 13" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="return">
+    <rect x="1300" y="300" width="500" height="530" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="1328" y="328" width="444" height="250" rx="14" fill="#f3ead6"/>
+    <rect x="1456" y="354" width="188" height="204" rx="17" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+    <path d="M1473 354h154q17 0 17 17v43h-188v-43q0-17 17-17Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="4"/>
+    <path d="M1500 344v29m100-29v29" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+    <text id="calendar-date" x="1550" y="517" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="820" fill="#9e1b1b">10</text>
+    <text x="1550" y="667" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="810" fill="#9e1b1b">Return</text>
+    <text x="1550" y="728" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="690" fill="#2b2622">पिछले महीने का</text>
+  </g>
+  <g id="tenth">
+    <rect x="1354" y="862" width="392" height="85" rx="42" fill="#fde9a6"/>
+    <text x="1550" y="918" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="740" fill="#8a5d00">10 तारीख को</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.14, "fade", "#daily", {dur:0.34}],
+    [2.14, "draw", "#link-1", {dur:0.43}],
+    [3.82, "fade", "#return", {dur:0.34}],
+    [3.82, "draw", "#link-2", {dur:0.43}],
+    [5.82, "fade", "#calendar-date", {dur:0.32}],
+    [5.82, "pop", "#tenth", {from:0.9,spring:"soft"}]
+  ]
+}
+</script>
+</section>
