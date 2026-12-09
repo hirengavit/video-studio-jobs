@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s064" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS" data-in="fade" data-in-dur="0.4">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="office-keys" href="piece:key-ring" transform="translate(180 250) scale(1.5)"/>
+    <text id="office-label" x="480" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Office की चाबियाँ</text>
+    <g id="custody-card">
+      <rect x="160" y="730" width="700" height="170" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="510" y="793" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">HSA</text>
+      <text x="510" y="858" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">अपने पास, <tspan id="body-phrase">अपने शरीर पर</tspan></text>
+    </g>
+    <g id="hours-pill">
+      <rect x="1090" y="200" width="580" height="90" rx="45" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1380" y="260" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">working hours में</text>
+    </g>
+    <g id="rack-photo">
+      <text x="1380" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">sorting cases</text>
+      <g transform="rotate(-1 1380 610)">
+        <rect x="990" y="385" width="780" height="520" rx="4" fill="#ffffff" filter="url(#vs-shadow)"/>
+        <image href="photo:letters-pigeonhole-rack" x="1005" y="400" width="750" height="485" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+      <text x="1010" y="950" font-family="Inter, sans-serif" font-size="28" fill="#6f6a63">BR Mk1 POS W80300 · sorting racks</text>
+    </g>
+    <g id="case-key" transform="translate(1510 670)">
+      <circle cx="115" cy="115" r="106" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:key-ring" transform="translate(-5 -5) scale(.6)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.04, 'fade', '#office-label', {dur: 0.4}],
+      [2.40, 'pop', '#custody-card'],
+      [5.74, 'highlight', '#custody-card text:last-child', {words: 'अपने शरीर पर', color: '#fde9a6', opacity: 0.8}],
+      [6.90, 'fade', '#hours-pill', {dur: 0.4}],
+      [8.56, 'slide', '#rack-photo', {from: 'right', dist: 240}],
+      [9.60, 'pop', '#case-key']
+    ]
+  }
+  </script>
+</section>
