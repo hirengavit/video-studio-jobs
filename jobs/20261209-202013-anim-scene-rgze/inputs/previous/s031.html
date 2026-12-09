@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s031" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 3 · WHICH DATE ON THE STAMP" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="150" y="245" width="10" height="48" rx="5" fill="#f2b705"/>
+    <text x="185" y="284" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">PART 3 · भाग 3</text>
+    <text x="150" y="422" font-family="Inter, sans-serif" font-size="82" font-weight="800" fill="#2b2622">Which date on</text>
+    <text x="150" y="522" font-family="Inter, sans-serif" font-size="82" font-weight="800" fill="#2b2622">the stamp?</text>
+    <text x="150" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="65" font-weight="700" fill="#9e1b1b">Stamp पर कौन-सी तारीख</text>
+    <path id="uline" d="M155 688 C370 678 650 697 1000 682" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round"/>
+    <g font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#6f6a63">
+      <text id="stamp-word" x="150" y="800">stamp</text>
+      <text id="seal-word" x="440" y="800">seal</text>
+    </g>
+    <text id="and-word" x="320" y="800" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">और</text>
+    <text x="150" y="930" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">3 / 10</text>
+    <g id="stamp-card">
+      <rect x="1230" y="250" width="520" height="610" rx="20" fill="#9e1b1b"/>
+      <rect x="1230" y="250" width="520" height="610" rx="20" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 27" stroke-linecap="round"/>
+      <rect x="1270" y="290" width="440" height="420" rx="10" fill="#fbf7ee"/>
+      <use href="piece:round-postmark" transform="translate(1280 300) scale(1.05)"/>
+      <text id="question" x="1444" y="540" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="800" fill="#9e1b1b">? ?</text>
+      <text x="1280" y="805" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">03</text>
+      <text x="1695" y="797" text-anchor="end" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#fde9a6">RMS</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.22, 'draw', '#uline', {dur: 0.6}],
+      [1.10, 'fade', '#stamp-word', {dur: 0.35}],
+      [2.28, 'fade', '#seal-word', {dur: 0.35}],
+      [2.28, 'fade', '#and-word', {dur: 0.35}],
+      [2.90, 'pop', '#question'],
+      [4.26, 'pulse', '#question', {amount: 0.12}]
+    ]
+  }
+  </script>
+</section>
