@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s162" data-in="fade" data-in-dur="0.4" data-section="PART 10 · STATIONERY" data-series="RMS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="140" y="180" width="1050" height="815" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M165 180 H1165 Q1190 180 1190 205 V285 H140 V205 Q140 180 165 180Z" fill="#9e1b1b"/>
+  <text x="190" y="250" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Spare bag का क्रम</text>
+  <g id="list">
+    <rect id="band1" x="260" y="308" width="895" height="76" rx="12" fill="#fde9a6"/>
+    <g fill="#9e1b1b">
+      <circle cx="207" cy="346" r="27"/><circle cx="207" cy="462" r="27"/><circle cx="207" cy="578" r="27"/>
+      <circle cx="207" cy="694" r="27"/><circle cx="207" cy="810" r="27"/><circle cx="207" cy="926" r="27"/>
+    </g>
+    <g fill="#ffffff" font-family="Inter, sans-serif" font-size="31" font-weight="700" text-anchor="middle">
+      <text x="207" y="357">1</text><text x="207" y="473">2</text><text x="207" y="589">3</text>
+      <text x="207" y="705">4</text><text x="207" y="821">5</text><text x="207" y="937">6</text>
+    </g>
+    <text id="step1" x="284" y="360" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">महीने का stock spare bag में</text>
+    <text x="284" y="476" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">सिर्फ 1 trip का सामान</text>
+    <text x="284" y="592" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">बाकी bag बंद</text>
+    <text x="284" y="708" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">set की date seal से seal</text>
+    <text x="284" y="824" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">Record Office box में ताले में</text>
+    <text x="284" y="940" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#2b2622">महीने के अंत में बचे सामान की list और जमा</text>
+  </g>
+  <path d="M1270 895 H1790" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <use href="piece:stationery-bundle" transform="translate(1210 662) scale(0.48)"/>
+  <use id="bundle" href="piece:stationery-bundle" transform="translate(1280 626) scale(0.48)"/>
+  <use href="piece:stationery-bundle" transform="translate(1350 590) scale(0.48)"/>
+  <g id="bag"><use href="piece:special-mail-bag" transform="translate(1455 350) scale(1.1)"/></g>
+  <text id="baglabel" x="1655" y="945" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Spare bag</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.76, 'pulse', '#bundle', {amount: 0.1}],
+    [4.14, 'fade', '#list', {dur: 0.45}],
+    [6.34, 'fade', '#band1', {dur: 0.35}],
+    [6.34, 'words', '#step1', {gap: 0.10, dist: 12}],
+    [8.12, 'pop', '#bag', {spring: 'soft'}],
+    [8.46, 'fade', '#baglabel', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
