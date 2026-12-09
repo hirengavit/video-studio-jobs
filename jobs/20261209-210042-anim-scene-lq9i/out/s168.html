@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s168" data-section="PART 10 · STATIONERY" data-series="RMS" data-in="fade" data-in-dur="0.4">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="160" y="220" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">अगली duty के forms और labels</text>
+    <g id="handover">
+      <g id="folder" transform="translate(-22 -30) scale(1.1)">
+        <path d="M175 638 V508 Q175 492 191 492 H351 L381 522 H695 Q710 522 710 538 V798 Q710 817 691 817 H194 Q175 817 175 798 Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/>
+        <path d="M175 638 H710 L685 811 H195 Z" fill="#b8403a" stroke="#2b2622" stroke-width="3"/>
+      </g>
+      <g id="papers">
+        <g transform="translate(-55 -45) scale(1.15)">
+        <rect x="234" y="370" width="355" height="270" rx="5" transform="rotate(-7 411 505)" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+        <rect x="252" y="357" width="355" height="270" rx="5" transform="rotate(4 429 492)" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <rect x="272" y="344" width="355" height="270" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <path d="M307 405 H566 M307 448 H566 M307 491 H540 M307 534 H558" stroke="#b8afa0" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <text x="455" y="325" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पिछले trips के work-papers</text>
+      </g>
+      <path id="tick" d="M620 445 l40 40 78 -93" fill="none" stroke="#2e7d4f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="officer">
+        <rect x="860" y="464" width="360" height="112" rx="20" fill="#9e1b1b"/>
+        <text x="1040" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Record Officer</text>
+      </g>
+      <path id="arrow" d="M1235 520 H1290 M1267 497 L1290 520 L1267 543" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="guard">
+        <rect x="1305" y="464" width="455" height="112" rx="20" fill="#9e1b1b"/>
+        <text x="1532" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">HSA / Mail Guard</text>
+      </g>
+      <g id="forms">
+        <use href="piece:stationery-bundle" transform="translate(795 625) scale(0.91)"/>
+        <text x="977" y="965" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">forms</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.34, 'highlight', '#title', {words: 'forms', color: '#f2b705'}],
+      [2.16, 'highlight', '#title', {words: 'labels', color: '#f2b705'}],
+      [2.98, 'pop', '#papers'],
+      [5.16, 'draw', '#tick', {dur: 0.6}],
+      [6.08, 'slide', '#folder', {from: 'down', dist: 180}],
+      [8.06, 'pop', '#officer'],
+      [9.46, 'draw', '#arrow', {dur: 0.5}],
+      [9.46, 'pop', '#guard'],
+      [12.42, 'pop', '#forms']
+    ]
+  }
+  </script>
+</section>
