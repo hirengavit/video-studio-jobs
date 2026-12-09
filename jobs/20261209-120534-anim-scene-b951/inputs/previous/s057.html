@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s057" data-in="fade" data-in-dur="0.4" data-section="PART 3 · चार departments और काम का बँटवारा" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="Four RMS departments do not require four separate officials">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="department-tiles">
+      <g id="dept-1">
+        <rect x="160" y="240" width="370" height="140" rx="22" fill="#9e1b1b"/>
+        <text x="345" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="800" fill="#fff">Mail</text>
+        <text x="345" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fde9a6">डाक</text>
+      </g>
+      <g id="dept-2">
+        <rect x="570" y="240" width="370" height="140" rx="22" fill="#9e1b1b"/>
+        <text x="755" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="800" fill="#fff">Sorting</text>
+        <text x="755" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fde9a6">छँटाई</text>
+      </g>
+      <g id="dept-3">
+        <rect x="980" y="240" width="370" height="140" rx="22" fill="#9e1b1b"/>
+        <text x="1165" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#fff">Registration</text>
+        <text x="1165" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fde9a6">पंजीकरण</text>
+      </g>
+      <g id="dept-4">
+        <rect x="1390" y="240" width="370" height="140" rx="22" fill="#9e1b1b"/>
+        <text x="1575" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="800" fill="#fff">Parcel</text>
+        <text x="1575" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fde9a6">पार्सल</text>
+      </g>
+    </g>
+    <g id="staff-row">
+      <g class="sa-badge" id="sa-1">
+        <circle cx="345" cy="485" r="55" fill="#eeebe5" stroke="#a19c95" stroke-width="3"/>
+        <text x="345" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="800" fill="#4b4f58">SA</text>
+      </g>
+      <g class="sa-badge" id="sa-2">
+        <circle cx="755" cy="485" r="55" fill="#eeebe5" stroke="#a19c95" stroke-width="3"/>
+        <text x="755" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="800" fill="#4b4f58">SA</text>
+      </g>
+      <g class="sa-badge" id="sa-3">
+        <circle cx="1165" cy="485" r="55" fill="#eeebe5" stroke="#a19c95" stroke-width="3"/>
+        <text x="1165" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="800" fill="#4b4f58">SA</text>
+      </g>
+      <g class="sa-badge" id="sa-4">
+        <circle cx="1575" cy="485" r="55" fill="#eeebe5" stroke="#a19c95" stroke-width="3"/>
+        <text x="1575" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="800" fill="#4b4f58">SA</text>
+      </g>
+      <path id="staff-strike" d="M260 502L1660 466" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      <text id="staff-rule" x="960" y="601" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="800" fill="#4b4f58">4 अलग officials ज़रूरी नहीं</text>
+    </g>
+    <text id="short-staff" x="960" y="672" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">Sorting Assistants कम हों तो…</text>
+    <g id="term-card">
+      <rect x="360" y="721" width="1200" height="235" rx="24" fill="#9e1b1b"/>
+      <rect x="360" y="721" width="1200" height="235" rx="24" fill="none" stroke="#fbf7ee" stroke-width="13" stroke-linecap="round" stroke-dasharray="0 24"/>
+      <text id="term-en" x="960" y="826" text-anchor="middle" font-family="Inter, sans-serif" font-size="74" font-weight="820" fill="#fff">Sanctioned establishment</text>
+      <text id="term-hi" x="960" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fde9a6">स्वीकृत पद-संरचना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.36, "pop", ".sa-badge", {from: 0.85, spring: "snap", stagger: 0.1}],
+      [3.66, "draw", "#staff-strike", {dur: 0.41}],
+      [3.78, "fade", "#staff-rule", {dur: 0.32}],
+      [5.26, "fade", "#short-staff", {dur: 0.32}],
+      [7.72, "fade", "#term-card", {dur: 0.30}],
+      [7.80, "words", "#term-en", {gap: 0.23, dist: 8, from: "down"}],
+      [8.32, "fade", "#term-hi", {dur: 0.28}]
+    ]
+  }
+  </script>
+</section>
