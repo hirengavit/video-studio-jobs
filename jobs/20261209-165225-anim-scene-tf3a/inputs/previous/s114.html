@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s114" data-in="cut" data-section="PART 7 · TOKEN RETURN, LOSS, ROLL" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="keep">
+      <g id="roll-book">
+        <use href="piece:record-book" transform="translate(490 300) scale(1.4)"/>
+        <text x="724" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">Nominal</text>
+        <text x="724" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">roll</text>
+        <g id="lock" transform="translate(790 690)">
+          <path d="M20 36 V22 a22 22 0 0 1 44 0 v14" fill="none" stroke="#2b2622" stroke-width="8"/>
+          <rect x="8" y="34" width="68" height="62" rx="7" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+          <circle cx="42" cy="60" r="6" fill="#2b2622"/><path d="M42 65 v12" stroke="#2b2622" stroke-width="5"/>
+        </g>
+      </g>
+      <g id="order-book">
+        <use href="piece:record-book" transform="translate(260 380) scale(1.2)"/>
+        <text x="460" y="558" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Order</text>
+        <text x="460" y="601" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Book</text>
+        <g id="order-lock" transform="translate(515 700)">
+          <path d="M20 36 V22 a22 22 0 0 1 44 0 v14" fill="none" stroke="#2b2622" stroke-width="8"/>
+          <rect x="8" y="34" width="68" height="62" rx="7" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+          <circle cx="42" cy="60" r="6" fill="#2b2622"/><path d="M42 65 v12" stroke="#2b2622" stroke-width="5"/>
+        </g>
+      </g>
+      <g id="keep-card">
+        <rect x="1050" y="230" width="700" height="380" rx="20" fill="#9e1b1b"/>
+        <rect x="1070" y="250" width="660" height="340" rx="10" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 12"/>
+        <text x="1400" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#fff">Head of the Circle</text>
+        <text id="hindi" x="1400" y="405" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fde9a6">सर्किल प्रमुख</text>
+        <text id="permission" x="1400" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">special permission के बिना</text>
+        <text x="1400" y="558" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">नष्ट नहीं</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#keep-card'],
+      [0.60, 'fade', '#hindi', {dur: 0.4}],
+      [1.28, 'highlight', '#permission', {color: '#ffd54a', opacity: 0.35}],
+      [5.14, 'move', '#roll-book', {by: [150, 0]}],
+      [5.14, 'pop', '#order-book'],
+      [7.74, 'pop', '#order-lock']
+    ]
+  }
+  </script>
+</section>
