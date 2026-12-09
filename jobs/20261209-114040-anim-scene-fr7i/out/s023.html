@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s023" data-in="fade" data-in-dur="0.4" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="200" width="640" height="420" rx="28" fill="#9e1b1b"/>
+    <rect x="120" y="200" width="640" height="420" rx="28" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 27" stroke-linecap="round"/>
+    <path d="M181 265h74" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+    <text x="180" y="362" font-family="Inter, sans-serif" font-size="68" font-weight="850" fill="#fff">Closed forward</text>
+    <text x="180" y="442" font-family="Inter, sans-serif" font-size="68" font-weight="850" fill="#fff">bag</text>
+    <text id="term-hi" x="180" y="543" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fde9a6">बंद अग्रेषित थैला</text>
+
+    <g id="meaning">
+      <rect x="820" y="200" width="980" height="420" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="884" y="354" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="760" fill="#2b2622">किसी दूसरे office के लिए bag</text>
+      <path d="M884 405H1734" stroke="#ead9a8" stroke-width="3"/>
+      <g id="closed-rule">
+        <rect x="884" y="451" width="12" height="66" rx="6" fill="#f2b705"/>
+        <text x="924" y="505" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="800" fill="#2b2622">यहाँ खोला नहीं जाता</text>
+      </g>
+    </g>
+
+    <g id="route">
+      <rect x="120" y="677" width="1680" height="307" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M335 846H1584" stroke="#bfae94" stroke-width="3" stroke-dasharray="8 13" stroke-linecap="round"/>
+      <use href="piece:post-office-icon" transform="translate(359 702) scale(0.5)"/>
+      <use href="piece:post-office-icon" transform="translate(1433 702) scale(0.5)"/>
+      <text x="439" y="908" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#2b2622">Sorting Office</text>
+      <text x="439" y="951" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" fill="#6f6a63">छँटाई कार्यालय</text>
+      <text x="1513" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="760" fill="#2b2622">दूसरा office</text>
+      <path id="out-arrow" d="M1110 787H1390m-21-17 21 17-21 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="bag-route">
+        <use href="piece:special-mail-bag" transform="translate(657 714) scale(0.29)"/>
+        <rect x="632" y="866" width="170" height="90" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+        <text x="717" y="905" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="800" fill="#9e1b1b">Closed</text>
+        <text x="717" y="943" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">बंद</text>
+      </g>
+      <g id="dont-open">
+        <rect x="1081" y="873" width="234" height="74" rx="20" fill="#fff" stroke="#4b4f58" stroke-width="2"/>
+        <text x="1198" y="922" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="730" fill="#4b4f58">खोलना</text>
+        <path d="M1137 907H1259" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.60, 'fade', '#term-hi', {dur: 0.34}],
+      [2.96, 'fade', '#meaning', {dur: 0.35}],
+      [2.96, 'fade', '#route', {dur: 0.45}],
+      [5.82, 'move', '#bag-route', {by: [220, 0], spring: 'soft'}],
+      [7.04, 'fade', '#closed-rule', {dur: 0.32}],
+      [7.04, 'fade', '#dont-open', {dur: 0.32}],
+      [8.28, 'draw', '#out-arrow', {dur: 0.52}]
+    ]
+  }
+  </script>
+</section>
