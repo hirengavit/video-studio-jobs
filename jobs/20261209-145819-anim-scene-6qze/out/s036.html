@@ -1,0 +1,26 @@
+<section class="vs-scene" id="s036" data-in="fade" data-in-dur="0.4" data-section="PART 3 · WHICH DATE ON THE STAMP" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- A perforated key-fact card. -->
+    <path d="M280 260 H1640 Q1660 260 1660 280 V600 Q1660 620 1640 620 H280 Q260 620 260 600 V280 Q260 260 280 260 Z" fill="#9e1b1b"/>
+    <path d="M292 282 H1628 V598 H292 Z" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="5 13"/>
+    <text x="960" y="358" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">याद रखिए</text>
+    <text id="fact" x="960" y="490" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="700">तारीख = duty की शुरुआत</text>
+    <g id="myth">
+      <rect x="260" y="720" width="1400" height="140" rx="18" fill="#f3ead6"/>
+      <text id="myth-text" x="930" y="811" text-anchor="middle" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600">आधी रात बीती → तारीख बदली</text>
+      <path id="cross" d="M1510 774 L1558 822 M1558 774 L1510 822" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.18, 'words', '#fact', {gap: 0.3}],
+      [2.68, 'highlight', '#fact', {words: 'शुरुआत', color: '#f2b705', opacity: 0.4}],
+      [4.26, 'fade', '#myth', {dur: 0.45}],
+      [6.74, 'strike', '#myth-text', {color: '#4b4f58', width: 5, dim: 1}],
+      [6.74, 'draw', '#cross', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
