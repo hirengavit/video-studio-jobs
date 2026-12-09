@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s040" data-in="cut" data-section="PART 4 · DETAINED LATE FEE NOT PAID" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The time-of-day anchor is present from the first frame. -->
+    <g id="time-pill">
+      <rect x="160" y="205" width="805" height="124" rx="62" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <g transform="translate(228 267)" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+        <circle r="21" fill="#fde9a6"/>
+        <path d="M0 -38v-9 M0 38v9 M-38 0h-9 M38 0h9 M-27 -27l-7 -7 M27 -27l7 -7 M-27 27l-7 7 M27 27l7 7"/>
+      </g>
+      <g id="moon" transform="translate(322 267)">
+        <path d="M12 -30 A31 31 0 1 0 27 23 A26 26 0 0 1 12 -30Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      </g>
+      <text x="385" y="282" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">दिन हो या रात · किसी भी समय</text>
+    </g>
+    <!-- The postage and fee form a single stacked construction. -->
+    <g id="postage">
+      <rect x="650" y="592" width="620" height="158" rx="20" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <text x="960" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">ordinary postage</text>
+      <text x="960" y="711" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">साधारण डाक शुल्क</text>
+    </g>
+    <g id="fee">
+      <rect x="650" y="407" width="620" height="166" rx="20" fill="#fde9a6" stroke="#d5a90b" stroke-width="3"/>
+      <text x="960" y="477" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">+ late fee</text>
+      <text x="960" y="535" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#8a5d00">अलग से</text>
+    </g>
+    <!-- A small letter box and its label form the second point. -->
+    <g id="box" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1415 664v-91c0-32 25-57 57-57h12c32 0 57 25 57 57v91" fill="#9e1b1b"/>
+      <path d="M1401 664h154v23h-154z" fill="#7d1414"/>
+      <path d="M1442 563h73v12h-73z" fill="#2b2622"/>
+      <path d="M1458 687v42m41-42v42m-58 0h75"/>
+    </g>
+    <g id="box-label">
+      <rect x="1300" y="757" width="480" height="145" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1540" y="814" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">RMS office letter-box</text>
+      <text id="condition" x="1540" y="873" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">यही शर्त</text>
+      <path d="M1467 889 Q1540 897 1613 889" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="strip">
+      <rect x="300" y="930" width="1320" height="50" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <rect id="period" x="1000" y="930" width="400" height="50" rx="25" fill="#f2b705"/>
+    <text id="period-label" x="800" y="871" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">late fee collection का तय समय</text>
+    <g id="train" transform="translate(1196 945)">
+      <use href="piece:rms-mail-van" transform="scale(0.17)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [4.38, {zoom: 1}], [5.5, {zoom: 1.05, x: 12, y: 24}, 'inOut']],
+    on: [
+      [0.68, 'draw', '#strip', {dur: 0.6}],
+      [1.36, 'grow', '#period', {axis: 'x', origin: 'left', spring: 'soft'}],
+      [2.14, 'fade', '#period-label', {dur: 0.4}],
+      [4.38, 'pop', '#train', {spring: 'soft'}],
+      [6.32, 'pulse', '#period', {amount: 0.06}]
+    ]
+  }
+  </script>
+</section>
