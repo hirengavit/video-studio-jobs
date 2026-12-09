@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s010" data-in="cut" data-section="PART 1 · SET, RECORD OFFICE AND HSA" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="card-motion">
+      <g id="stamp-card">
+        <rect x="360" y="260" width="1200" height="440" rx="12" fill="#9e1b1b"/>
+        <rect x="376" y="276" width="1168" height="408" rx="8" fill="none" stroke="#fbf7ee" stroke-width="18" stroke-dasharray="1 25" stroke-linecap="round"/>
+        <rect x="405" y="305" width="1110" height="350" rx="3" fill="none" stroke="#b8403a" stroke-width="3"/>
+      </g>
+      <text id="hsa" x="960" y="465" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="160" font-weight="700">HSA</text>
+      <text id="full" x="960" y="555" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="64" font-weight="700">Head Sorting Assistant</text>
+      <text id="hindi" x="960" y="631" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">प्रधान छँटाई सहायक</text>
+    </g>
+    <g id="strip">
+      <rect x="360" y="760" width="1200" height="160" rx="8" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="strip-text" x="960" y="860" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60">set का in-charge official</text>
+    </g>
+    <text id="any-post" x="960" y="544" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600">पद कुछ भी हो</text>
+    <g id="post1"><rect x="105" y="580" width="530" height="112" rx="56" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="370" y="649" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="39" font-weight="700">Head Sorting Assistant</text></g>
+    <g id="post2"><rect x="695" y="580" width="530" height="112" rx="56" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="960" y="649" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="46" font-weight="700">Mail Agent</text></g>
+    <g id="post3"><rect x="1285" y="580" width="530" height="112" rx="56" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="1550" y="649" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="46" font-weight="700">Mail Guard</text></g>
+    <g id="arrows" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M370 710 V750 H720 V785 M708 773 L720 785 L732 773"/>
+      <path d="M960 710 V785 M948 773 L960 785 L972 773"/>
+      <path d="M1550 710 V750 H1200 V785 M1188 773 L1200 785 L1212 773"/>
+    </g>
+    <g id="result">
+      <rect x="480" y="800" width="960" height="145" rx="12" fill="#9e1b1b"/>
+      <text id="result-text" x="960" y="892" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="700">नियम में = HSA</text>
+    </g>
+    <g id="tag"><rect x="1260" y="770" width="370" height="64" rx="32" fill="#fde9a6" stroke="#ead9a8" stroke-width="2"/><text x="1445" y="814" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700">एक खास बात</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.05}], [1, {zoom: 1}]],
+    on: [
+      [0, 'out', '#strip', {dur: 0.35}],
+      [0.5, 'fade', '#any-post', {dur: 0.4}],
+      [1.66, 'pop', '#post1'],
+      [3.30, 'pop', '#post2'],
+      [4.56, 'pop', '#post3'],
+      [5.82, 'draw', '#arrows', {dur: 0.8}],
+      [8.44, 'pop', '#result'],
+      [8.7, 'highlight', '#result-text', {words: 'HSA', color: '#f2b705'}],
+      [9.87, 'fade', '#tag']
+    ],
+    update(t, section, $) {
+      const p = Math.min(1, Math.max(0, t / 1));
+      const e = p * p * (3 - 2 * p);
+      const g = $('#card-motion')[0];
+      if (g) g.setAttribute('transform', `translate(${288 * e} ${-2 * e}) scale(${1 - 0.3 * e})`);
+    }
+  }
+  </script>
+</section>
