@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s159" data-in="cut" data-section="PART 7 · Registration और Parcel Department" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Abstract में Receipts और Issues का हिसाब">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:invoice-sheet" transform="translate(140 230) scale(1.5)"/>
+  <text x="365" y="314" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="790" fill="#9e1b1b">Abstract</text>
+  <rect x="179" y="365" width="372" height="359" rx="14" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+  <path d="M365 369V724M179 470H551M179 653H551" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text id="receipts" x="272" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="760" fill="#2b2622">Receipts</text>
+  <text id="receipts-hi" x="272" y="452" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620" fill="#6f6a63">प्राप्ति</text>
+  <text id="issues" x="458" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="760" fill="#2b2622">Issues</text>
+  <text id="issues-hi" x="458" y="452" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620" fill="#6f6a63">जारी</text>
+  <path d="M206 511h119m-119 53h119m-119 53h119m79-106h119m-119 53h119m-119 53h119" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <g id="balanced">
+    <rect x="226" y="671" width="278" height="61" rx="30" fill="#2e7d4f"/>
+    <text x="365" y="714" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">= balanced</text>
+  </g>
+  <g id="complete">
+    <rect x="248" y="868" width="234" height="83" rx="41" fill="#f3ead6"/>
+    <text x="365" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="730" fill="#2b2622">पूरे</text>
+  </g>
+  <use id="sort-case" href="piece:sorting-case" transform="translate(1000 300) scale(1)"/>
+  <g id="registration">
+    <rect x="1035" y="210" width="353" height="75" rx="32" fill="#9e1b1b"/>
+    <text x="1212" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">Registration</text>
+  </g>
+  <g id="parcel">
+    <rect x="1412" y="210" width="353" height="75" rx="32" fill="#9e1b1b"/>
+    <text x="1588" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#fff">Parcel</text>
+  </g>
+  <text id="idle" x="1400" y="934" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="670" fill="#2b2622">sorting न हो रही हो</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.58, "type", "#receipts", {cps:25}],
+    [1.83, "fade", "#receipts-hi", {dur:0.36}],
+    [2.60, "type", "#issues", {cps:25}],
+    [2.83, "fade", "#issues-hi", {dur:0.36}],
+    [5.18, "pop", "#complete", {from:0.90,spring:"soft"}],
+    [6.16, "pop", "#balanced", {from:0.90,spring:"soft"}],
+    [8.08, "slide", "#sort-case", {from:"right",dist:44,spring:"soft"}],
+    [8.08, "pop", "#registration", {from:0.90,spring:"soft"}],
+    [9.22, "pop", "#parcel", {from:0.90,spring:"soft"}],
+    [11.22, "fade", "#idle", {dur:0.40}]
+  ]
+}
+</script>
+</section>
