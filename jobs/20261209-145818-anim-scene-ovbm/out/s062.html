@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s062" data-in="fade" data-in-dur="0.4" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path d="M155 800 H970" stroke="#d3bd8e" stroke-width="5" stroke-linecap="round"/>
+    <use id="bag" href="piece:insured-letter-bag" transform="translate(190 340) scale(1.02)"/>
+    <use id="seal-box-instance" href="piece:insurance-seal-box" transform="translate(530 425) scale(1)"/>
+    <g id="assigned">
+      <rect x="205" y="235" width="315" height="72" rx="20" fill="#fde9a6"/>
+      <text x="362" y="284" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">सौंपा जाए</text>
+    </g>
+    <g id="term">
+      <rect x="1040" y="240" width="720" height="320" rx="14" fill="#9e1b1b"/>
+      <rect x="1063" y="263" width="674" height="274" rx="8" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="7 10"/>
+      <text x="1400" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#fff">LSG</text>
+      <text x="1400" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#fff">Supervisor</text>
+    </g>
+    <text id="expansion" x="1400" y="515" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" fill="#fde9a6">Lower Selection Grade</text>
+    <g id="custody-card">
+      <rect x="1040" y="640" width="720" height="180" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1090" y="711" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="600" fill="#2b2622">तब insurance seal →</text>
+      <text id="custody" x="1090" y="779" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Supervisor की custody</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#term'],
+      [1.67, 'fade', '#assigned', {dur: 0.4}],
+      [3.86, 'fade', '#expansion', {dur: 0.4}],
+      [6.01, 'move', '#seal-box-instance', {by: [120, 0], spring: 'soft'}],
+      [7.27, 'fade', '#custody-card', {dur: 0.4}],
+      [8.63, 'highlight', '#custody', {words: 'custody', color: '#fde9a6', opacity: 0.8}]
+    ]
+  }
+  </script>
+</section>
