@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s059" data-in="cut" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="gather">
+      <path d="M190 840 H1730" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+      <g id="hsa"><rect x="825" y="235" width="270" height="88" rx="44" fill="#9e1b1b"/><text x="960" y="296" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#fff">HSA</text></g>
+      <use id="stamp" href="piece:rms-date-stamp" transform="translate(220 510) scale(0.82)"/>
+      <use id="seal" href="piece:rms-date-seal" transform="translate(1330 510) scale(0.82)"/>
+      <use id="name-stamp" href="piece:signature-stamp" transform="translate(1590 510) scale(0.82)"/>
+      <use href="piece:insurance-seal-box" transform="translate(740 440) scale(1.25)"/>
+      <rect x="915" y="674" width="80" height="105" fill="#4b4f58"/>
+      <rect x="765" y="570" width="370" height="105" fill="#fbf7ee"/>
+      <path d="M780 628 L810 555 L1100 555 L1130 628 Z" fill="#4b4f58" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M790 632 Q950 600 1120 632 L1110 652 L800 652 Z" fill="#2b2622" stroke="#2b2622" stroke-width="4"/>
+      <path id="box-mouth" d="M805 650 H1105" stroke="#6f6a63" stroke-width="5"/>
+      <g id="closed-lid"><rect x="760" y="335" width="390" height="293" fill="#fbf7ee"/><path d="M775 625 L805 590 H1110 L1135 625 L1135 660 H775 Z" fill="#4b4f58" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/><path d="M780 648 H1130" fill="none" stroke="#2b2622" stroke-width="5"/></g>
+      <g id="lock" transform="translate(925 625)" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"><path d="M14 35 V20 a21 21 0 0 1 42 0 v15"/><rect x="5" y="34" width="60" height="55" rx="7" fill="#d8b25a"/><circle cx="35" cy="55" r="4" fill="#2b2622"/><path d="M35 59 v10"/></g>
+    </g>
+    <g id="notcustody">
+      <path d="M200 735 H850 V775 H200 Z M260 775 V870 M790 775 V870" fill="#f3ead6" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <use href="piece:rms-date-seal" transform="translate(325 410) scale(0.95)"/>
+      <g id="pigeonhole">
+        <path d="M1060 405 H1720 V795 H1060 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="6"/>
+        <path d="M1100 445 H1680 V755 H1100 Z" fill="#fff" stroke="#2b2622" stroke-width="5"/>
+        <path d="M1100 755 L1060 795 H1720 L1680 755" fill="#ead9a8" stroke="#2b2622" stroke-width="5"/>
+      </g>
+      <use id="loose-stamp" href="piece:rms-date-stamp" transform="translate(1200 415) scale(0.85)"/>
+      <g id="verdict">
+        <rect x="665" y="880" width="590" height="88" rx="44" fill="#e8e7e5"/>
+        <text x="960" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">custody नहीं</text>
+        <g fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M735 450 l55 55 m0 -55 l-55 55"/><path d="M1580 470 l55 55 m0 -55 l-55 55"/></g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#gather'], [2.50, '#notcustody']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'place', '#stamp', {on: '#box-mouth', x: 880}],
+      [0, 'place', '#seal', {on: '#box-mouth', x: 960}],
+      [0, 'place', '#name-stamp', {on: '#box-mouth', x: 1040}],
+      [0, 'fade', '#closed-lid', {dur: 0.3}],
+      [0.52, 'pop', '#lock', {spring: 'soft'}],
+      [1.02, 'pulse', '#lock', {amount: 0.12}],
+      [4.74, 'draw', '#pigeonhole', {dur: 0.6}],
+      [5.48, 'fade', '#loose-stamp', {dur: 0.4}],
+      [6.66, 'fade', '#verdict', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
