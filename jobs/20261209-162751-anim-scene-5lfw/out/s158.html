@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s158" data-in="cut" data-section="PART 10 · STATIONERY" data-series="RMS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="220" y="200" width="1480" height="740" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="5"/>
+    <text x="260" y="990" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Postal Manual Volume VII, RMS</text>
+    <g id="postmark" fill="none" stroke="#9e1b1b" stroke-width="5">
+      <circle cx="1500" cy="320" r="91"/><circle cx="1500" cy="320" r="77"/>
+      <path d="M1438 320 H1562"/>
+      <text x="1500" y="307" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#9e1b1b" stroke="none">RULE</text>
+      <text x="1500" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b" stroke="none">23</text>
+    </g>
+    <g id="authority">
+      <rect x="310" y="485" width="570" height="165" rx="20" fill="#9e1b1b"/>
+      <text x="595" y="553" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#fff">Superintendent RMS</text>
+      <text id="authority-hi" x="595" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#fde9a6">अधीक्षक RMS</text>
+    </g>
+    <g id="sheet">
+      <rect x="1050" y="440" width="500" height="400" rx="10" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M1052 450 Q1052 440 1062 440 H1538 Q1548 440 1548 450 V548 H1052Z" fill="#9e1b1b"/>
+      <text id="sheet-title" x="1300" y="506" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">Stationery rate list</text>
+      <text id="row1" x="1090" y="596" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">किस set को</text>
+      <text id="row2" x="1090" y="676" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">कौन-सी stationery</text>
+      <text id="row3" x="1090" y="756" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">कितनी मात्रा / संख्या</text>
+      <path d="M1085 620 H1515 M1085 700 H1515 M1085 780 H1515" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="issue-arrow" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M895 570 H1020 M998 550 L1020 570 L998 590"/>
+    </g>
+    <text id="issue-label" x="955" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#9e1b1b">जारी करता है</text>
+  </g>
+  <g id="scope">
+    <rect x="300" y="856" width="1320" height="66" rx="18" fill="#f3ead6"/>
+    <text id="scope-text" x="960" y="901" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Division के हर section और हर mail office के sets</text>
+  </g>
+  <g id="supply-pill">
+    <rect x="310" y="674" width="630" height="70" rx="20" fill="#2e7d4f"/>
+    <text id="supply-text" x="625" y="721" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fff">काम के सामान की authorised supply</text>
+  </g>
+  <g id="public-pill">
+    <rect x="310" y="762" width="630" height="70" rx="20" fill="#e3e4e6" stroke="#4b4f58" stroke-width="3"/>
+    <text id="public-text" x="600" y="809" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#4b4f58">जनता के लिए डाक दरों की list</text>
+    <path id="public-cross" d="M895 781 L920 813 M920 781 L895 813" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'highlight', '#row3', {words: 'कितनी मात्रा', color: '#fde9a6', opacity: 0.8, dur: 0.01}],
+    [0, 'highlight', '#scope-text', {words: 'mail office के sets', color: '#fde9a6', opacity: 0.8}],
+    [2.30, 'underline', '#sheet-title', {color: '#fde9a6', width: 4}],
+    [4.50, 'pop', '#supply-pill'],
+    [4.80, 'fade', '#supply-text', {dur: 0.3}],
+    [6.28, 'slide', '#public-pill', {from: 'right', dist: 100, spring: 'soft'}],
+    [8.60, 'strike', '#public-text', {color: '#4b4f58', width: 6, dim: 0.7}],
+    [8.60, 'draw', '#public-cross', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
