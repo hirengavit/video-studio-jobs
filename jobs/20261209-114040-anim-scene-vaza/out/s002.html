@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="INTRO · Sorting office और set" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="RMS connects mail collection, sorting and forwarding">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="collect">
+      <circle cx="360" cy="470" r="150" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M282 565v-15h13V418c0-38 29-66 65-66s65 28 65 66v132h13v15z" fill="#9e1b1b"/>
+        <path d="M296 431h128m-128 105h128" stroke="#7d1414" fill="none"/>
+        <rect x="315" y="420" width="90" height="17" rx="5" fill="#2b2622"/>
+        <rect x="321" y="465" width="78" height="49" rx="5" fill="#7d1414"/>
+        <circle cx="384" cy="489" r="4" fill="#ead9a8"/>
+      </g>
+    </g>
+    <g id="collect-copy" text-anchor="middle">
+      <text x="360" y="699" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#2b2622">Collect</text>
+      <text x="360" y="757" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">इकट्ठा करना</text>
+    </g>
+    <path id="to-sort" d="M546 470h228m-24-24 24 24-24 24" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="sort" text-anchor="middle">
+      <circle cx="960" cy="470" r="150" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:sorting-case" transform="translate(836 383) scale(0.31)"/>
+      <text x="960" y="699" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#2b2622">Sort</text>
+      <text x="960" y="757" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">sort करना</text>
+    </g>
+    <path id="to-forward" d="M1146 470h228m-24-24 24 24-24 24" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="forward" text-anchor="middle">
+      <circle cx="1560" cy="470" r="150" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:rail-wagon-icon" transform="translate(1426 336) scale(0.67)"/>
+      <text x="1560" y="699" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#2b2622">Forward</text>
+      <text x="1560" y="757" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">आगे भेजना</text>
+    </g>
+    <rect id="rms-chain" x="184" y="806" width="1552" height="86" rx="27" fill="#9e1b1b"/>
+    <text id="chain-copy" x="960" y="865" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#fff">RMS · एक कड़ी</text>
+    <text id="division-copy" x="960" y="966" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="650" fill="#2b2622">हर RMS Division में → mail offices + sections</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.18, "fade", "#collect-copy", {dur: 0.28}],
+      [1.46, "draw", "#to-sort", {dur: 0.32}],
+      [1.46, "pop", "#sort", {from: 0.94, spring: "snap"}],
+      [2.82, "draw", "#to-forward", {dur: 0.32}],
+      [2.82, "pop", "#forward", {from: 0.94, spring: "snap"}],
+      [4.06, "grow", "#rms-chain", {axis: "x", origin: "left"}],
+      [4.36, "fade", "#chain-copy", {dur: 0.25}],
+      [9.90, "words", "#division-copy", {gap: 0.086, from: "none", dist: 0}]
+    ]
+  }
+  </script>
+</section>
