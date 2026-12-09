@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s120" data-in="cut" data-section="PART 5 · Sorting Assistant का काम" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="तैयार bags HSA को सौंपें। कोई तय minutes नहीं।">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="handover">
+    <text x="160" y="250" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="63" font-weight="800" fill="#9e1b1b">तैयार bags</text>
+    <path id="dispatch-line" d="M171 347H1723" fill="none" stroke="#6f6a63" stroke-width="7" stroke-linecap="round"/>
+    <g id="early-span">
+      <rect x="181" y="332" width="910" height="30" rx="15" fill="#f2b705"/>
+      <text x="636" y="412" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="780" fill="#8a5d00">काफ़ी पहले</text>
+    </g>
+    <g id="dispatch-marker">
+      <path d="M1693 322v52" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round"/>
+      <text x="1693" y="419" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="750" fill="#9e1b1b">dispatch का तय समय</text>
+    </g>
+    <g id="bags">
+      <use class="ready-bag" href="piece:special-mail-bag" transform="translate(165 452) scale(0.6)"/>
+      <use class="ready-bag" href="piece:special-mail-bag" transform="translate(398 452) scale(0.6)"/>
+      <use class="ready-bag" href="piece:special-mail-bag" transform="translate(631 452) scale(0.6)"/>
+    </g>
+    <path id="handover-arrow" d="M890 597H1221m-32-25 32 25-32 25" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="hsa-pill">
+      <rect x="1270" y="525" width="445" height="147" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1492" y="624" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="820" fill="#9e1b1b">HSA</text>
+    </g>
+  </g>
+  <g id="fixed-option">
+    <rect x="160" y="766" width="777" height="200" rx="32" fill="#ececef" stroke="#a7a8af" stroke-width="3"/>
+    <text x="210" y="836" font-family="Inter, sans-serif" font-size="52" font-weight="790" fill="#4b4f58">Option: fixed minutes</text>
+    <text id="minute-example" x="210" y="917" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="690" fill="#4b4f58">__ minutes पहले</text>
+    <g id="wrong-cross">
+      <circle cx="851" cy="866" r="36" fill="#f7f7f8" stroke="#4b4f58" stroke-width="4"/>
+      <path d="m838 853 26 26m0-26-26 26" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="minutes-rule">
+    <rect x="983" y="766" width="740" height="200" rx="32" fill="#e3f1e8" stroke="#a8cbb4" stroke-width="3"/>
+    <circle cx="1060" cy="865" r="37" fill="#2e7d4f"/>
+    <path d="m1044 866 11 11 22-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1120" y="836" font-family="Inter, sans-serif" font-size="55" font-weight="790" fill="#225d3d">No fixed minutes</text>
+    <text x="1120" y="917" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="690" fill="#225d3d">कोई तय minutes नहीं</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.00,"draw","#handover-arrow",{dur:0.89}],
+    [1.50,"pulse","#hsa-pill",{dur:0.44,scale:1.04}],
+    [4.10,"pop","#minutes-rule",{from:0.97,spring:"soft"}],
+    [6.94,"fade","#fixed-option",{dur:0.30}],
+    [9.78,"strike","#minute-example",{color:"#4b4f58",width:5,dur:0.27,dim:0.78}],
+    [9.78,"fade","#wrong-cross",{dur:0.25}]
+  ]
+}
+</script>
+</section>
