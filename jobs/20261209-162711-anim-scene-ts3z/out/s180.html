@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="PART 10 · STATIONERY" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="safe">
+      <use href="piece:office-safe" transform="translate(450 120) scale(2.2)"/>
+    </g>
+    <!-- The library safe has empty shelves; the two stock boxes sit inside them. -->
+    <g id="outer-box">
+      <rect x="620" y="622" width="270" height="142" rx="8" fill="#d8b25a" stroke="#2b2622" stroke-width="6"/>
+      <path d="M620 650 H890" fill="none" stroke="#2b2622" stroke-width="5"/>
+      <rect x="664" y="674" width="182" height="56" rx="4" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <text id="reserve" x="755" y="710" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#2b2622">Reserve Stock</text>
+    </g>
+    <g id="inner-box">
+      <rect x="630" y="408" width="250" height="174" rx="8" fill="#ead9a8" stroke="#2b2622" stroke-width="6"/>
+      <path d="M630 445 H880" fill="none" stroke="#2b2622" stroke-width="5"/>
+      <rect x="645" y="467" width="220" height="72" rx="4" fill="#fffdf7" stroke="#2b2622" stroke-width="3"/>
+      <text id="daily" x="755" y="516" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Daily Stock</text>
+    </g>
+    <text id="heading" x="900" y="190" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">बिक्री का stock</text>
+    <path id="divider" d="M1420 300 V900" stroke="#2b2622" stroke-width="4"/>
+    <g id="bag-panel">
+      <rect x="1440" y="300" width="360" height="600" rx="18" fill="#f3ead6"/>
+      <use href="piece:special-mail-bag" transform="translate(1476 330) scale(0.8)"/>
+    </g>
+    <g id="bag-label" fill="#2b2622" font-family="Noto Sans Devanagari, sans-serif" font-size="37" font-weight="700" text-anchor="middle">
+      <text x="1620" y="762" font-family="Noto Sans Devanagari, sans-serif">काम वाली stationery</text>
+      <text x="1620" y="820" font-family="Noto Sans Devanagari, sans-serif">का spare bag</text>
+    </g>
+    <path id="different" d="M1373 535 H1467 M1373 585 H1467 M1446 510 L1394 610" fill="none" stroke="#2b2622" stroke-width="10" stroke-linecap="round"/>
+    <g id="different-pill">
+      <rect x="1250" y="925" width="340" height="70" rx="35" fill="#ead9a8"/>
+      <text x="1420" y="973" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="42" font-weight="700" fill="#2b2622">बिलकुल अलग</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.58, 'draw', '#different', {dur: 0.4}],
+      [1.12, 'pop', '#different-pill']
+    ]
+  }
+  </script>
+</section>
