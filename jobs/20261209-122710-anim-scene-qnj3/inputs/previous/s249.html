@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s249" data-in="cut" data-section="PART 11 · रुकावट और misconnection की reporting" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="report-flow">
+      <text x="120" y="223" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="63" font-weight="780" fill="#9e1b1b">Misconnection की सूचना</text>
+      <g id="junction">
+        <rect x="120" y="300" width="500" height="393" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="370" y="382" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="780" fill="#2b2622">Junction station / airport</text>
+        <text x="370" y="438" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="660" fill="#6f6a63">जंक्शन स्टेशन या हवाई अड्डा</text>
+        <path d="M159 463H581" fill="none" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:rail-wagon-icon" transform="translate(162 501) scale(0.45)"/>
+        <use href="piece:mail-plane-icon" transform="translate(393 509) scale(0.45)"/>
+      </g>
+      <path id="to-record" d="M643 404H737m-19-17 19 17-19 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="record-office">
+        <rect x="760" y="300" width="400" height="199" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="960" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="780" fill="#2b2622">Record Office</text>
+        <text x="960" y="448" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="660" fill="#6f6a63">अभिलेख कार्यालय</text>
+      </g>
+      <path id="to-super" d="M1182 404H1277m-19-17 19 17-19 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="superintendent">
+        <rect x="1300" y="300" width="500" height="199" rx="25" fill="#9e1b1b"/>
+        <text x="1550" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="780" fill="#fff">Superintendent</text>
+        <text x="1550" y="448" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="660" fill="#fff">अधीक्षक</text>
+      </g>
+      <g id="urgency">
+        <rect x="1355" y="532" width="390" height="77" rx="28" fill="#fde9a6"/>
+        <text x="1550" y="585" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="660" fill="#8a5d00">जल्द से जल्द</text>
+      </g>
+    </g>
+    <g id="air-case">
+      <rect x="120" y="760" width="500" height="180" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:mail-plane-icon" transform="translate(165 784) scale(0.24)"/>
+      <use href="piece:mail-plane-icon" transform="translate(281 784) scale(0.24)"/>
+      <path d="M254 811h20" stroke="#4b4f58" stroke-width="4" stroke-dasharray="3 5"/>
+      <text x="370" y="858" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="660" fill="#2b2622">दो air services के बीच</text>
+    </g>
+    <g id="missed-air">
+      <text x="370" y="910" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="780" fill="#4b4f58">Misconnection</text>
+    </g>
+    <path id="to-officer" d="M643 852H737m-19-17 19 17-19 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="record-officer">
+      <rect x="760" y="760" width="400" height="180" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="842" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">Record Officer</text>
+      <text x="960" y="898" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="660" fill="#6f6a63">अभिलेख अधिकारी</text>
+    </g>
+    <path id="air-prefix" d="M1184 852H1245" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.16,"draw","#to-record",{dur:0.33}],
+      [2.16,"fade","#record-office",{dur:0.30}],
+      [3.08,"draw","#to-super",{dur:0.33}],
+      [3.08,"fade","#superintendent",{dur:0.30}],
+      [4.32,"fade","#urgency",{dur:0.28}],
+      [6.36,"fade","#air-case",{dur:0.35}],
+      [8.08,"fade","#missed-air",{dur:0.28}],
+      [9.58,"draw","#to-officer",{dur:0.32}],
+      [9.58,"fade","#record-officer",{dur:0.30}],
+      [10.02,"draw","#air-prefix",{dur:0.35}]
+    ]
+  }
+  </script>
+</section>
