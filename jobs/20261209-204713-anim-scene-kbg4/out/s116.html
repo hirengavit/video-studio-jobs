@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s116" data-in="fade" data-in-dur="0.4" data-section="PART 7 · TOKEN RETURN, LOSS, ROLL" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="steps">
+      <text x="200" y="255" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">नष्ट करने की इजाज़त मिले तो</text>
+      <g id="step1">
+        <rect x="200" y="330" width="1520" height="120" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <circle cx="280" cy="390" r="39" fill="#9e1b1b"/>
+        <text x="280" y="407" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#ffffff">1</text>
+        <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M365 390 Q405 344 445 390 Q405 436 365 390Z"/><circle cx="405" cy="390" r="14"/>
+        </g>
+        <text x="500" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Record Officer की मौजूदगी में</text>
+      </g>
+      <g id="step2">
+        <rect x="200" y="530" width="1520" height="120" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <circle cx="280" cy="590" r="39" fill="#9e1b1b"/>
+        <text x="280" y="607" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#ffffff">2</text>
+        <text x="500" y="609" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">ऐसे फाड़ना कि</text>
+        <text id="no-reuse" x="774" y="609" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">दोबारा काम न आएँ</text>
+      </g>
+      <g id="torn-paper" transform="translate(0 -15)" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M370 560 H400 L394 575 L405 587 L395 601 L401 616 L389 630 L393 648 H370 Z"/>
+        <path d="M414 560 H444 V648 H409 L405 634 L416 620 L410 605 L421 590 L410 576 Z"/>
+        <path d="M378 577 H389 M378 589 H385 M426 577 H436 M426 589 H436"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.74, 'slide', '#step1', {from: 'right', dist: 100, spring: 'soft'}],
+      [5.02, 'slide', '#step2', {from: 'right', dist: 100, spring: 'soft'}],
+      [6.24, 'draw', '#torn-paper', {dur: 0.7}],
+      [7.74, 'highlight', '#no-reuse', {color: '#f2b705', opacity: 0.35, pad: 8, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
