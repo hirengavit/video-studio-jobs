@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s253" data-in="cut" data-section="PART 11 · रुकावट और misconnection की reporting" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="222" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="820" fill="#9e1b1b">Misconnection: दोनों sides को खबर</text>
+    <g fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M898 656C801 669 664 685 561 608m4 21-4-21 22 4"/>
+      <path d="M1022 656c97 13 234 29 337-48m-4 21 4-21-22 4"/>
+    </g>
+    <path d="M804 891H1116" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+    <use href="piece:post-office-icon" transform="translate(832 650) scale(0.80)"/>
+    <text x="960" y="962" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">Misconnected mails खोलने वाला office</text>
+    <g id="side-one">
+      <rect x="120" y="290" width="740" height="310" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <circle cx="193" cy="367" r="39" fill="#9e1b1b"/>
+      <text x="193" y="384" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="850" fill="#fff">1</text>
+      <g id="side-one-body">
+        <text x="265" y="371" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">जिनसे mails मिलनी थीं</text>
+        <text x="245" y="433" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="650" fill="#6f6a63">Sections, mail offices और Post Office</text>
+      </g>
+      <g id="side-one-target">
+        <rect x="157" y="477" width="665" height="91" rx="19" fill="#f3ead6"/>
+        <text x="193" y="536" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="790" fill="#2b2622">→ उनके Record Offices + Post Office</text>
+      </g>
+      <path id="due-underline" d="M548 389q104 -6 205 0" fill="none" stroke="#f2b705" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="side-two">
+      <rect x="1060" y="290" width="740" height="310" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <circle cx="1133" cy="367" r="39" fill="#9e1b1b"/>
+      <text x="1133" y="384" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="850" fill="#fff">2</text>
+    
+      <g id="side-two-body">
+        <text id="closed-bags" x="1205" y="371" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">जिन्होंने bags बंद किए</text>
+        <text x="1185" y="433" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="650" fill="#6f6a63">Sections, mail offices और Post Offices</text>
+      </g>
+      <g id="side-two-target">
+        <rect x="1097" y="477" width="665" height="91" rx="19" fill="#f3ead6"/>
+        <text x="1133" y="536" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="33" font-weight="790" fill="#2b2622">→ उनके Record Offices + Post Offices</text>
+      </g>
+    </g>
+    <g id="receiving-result">
+      <rect x="120" y="640" width="690" height="150" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="122" y="665" width="8" height="100" rx="4" fill="#f2b705"/>
+      <text x="160" y="697" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="790" fill="#9e1b1b">पाने वाली side</text>
+      <g id="receiving-why">
+        <text x="160" y="752" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="750" fill="#2b2622">देर से आई mail ढूँढ पाती है</text>
+        <g transform="translate(732 705)" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round">
+          <circle cx="17" cy="17" r="16"/><path d="M28 28l20 20"/>
+        </g>
+      </g>
+    </g>
+    <g id="sending-result">
+      <rect x="1110" y="640" width="690" height="150" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1112" y="665" width="8" height="100" rx="4" fill="#f2b705"/>
+      <text x="1150" y="697" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="790" fill="#9e1b1b">भेजने वाली side</text>
+      <text id="sending-why" x="1150" y="752" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="750" fill="#2b2622">bags का क्या हुआ, बता पाती है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0,'highlight','#closed-bags',{words:'bags बंद किए',color:'#f2b705',opacity:0.44,dur:0.01}],
+      [0.54,'fade','#receiving-result',{dur:0.32}],
+      [1.52,'fade','#receiving-why',{dur:0.35}],
+      [4.22,'fade','#sending-result',{dur:0.32}],
+      [5.42,'fade','#sending-why',{dur:0.36}]
+    ]
+  }
+  </script>
+</section>
