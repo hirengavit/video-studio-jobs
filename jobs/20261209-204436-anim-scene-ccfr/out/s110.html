@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s110" data-in="cut" data-section="PART 7 · TOKEN RETURN, LOSS, ROLL" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g transform="translate(144 95) scale(0.85)">
+    <use id="register" href="piece:bo-hours-register" transform="translate(256 150) scale(2.2)"/>
+    <g id="page-right"><rect x="1000" y="210" width="610" height="785" fill="none"/></g>
+    <text id="heading" x="585" y="355" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="58" font-weight="700">Nominal roll</text>
+    <text id="form" x="585" y="465" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="650">तय form</text>
+    <text id="manuscript" x="585" y="555" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">manuscript · हाथ से</text>
+    <rect x="1090" y="242" width="415" height="65" fill="#ebdfba"/>
+    <text id="token" x="1297" y="292" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="46" font-weight="700">Token No. 27</text>
+    <text id="separate" x="585" y="665" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">अलग page</text>
+    <text id="holder" x="1145" y="397" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="42" font-weight="700">Holder</text>
+    <text id="details" x="1415" y="397" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="42" font-weight="700">details</text>
+    <g id="ghost" stroke="#6f6a63" stroke-width="3" stroke-linecap="round" opacity="0.5"><path d="M1050 435 H1208"/><path d="M1300 435 H1538"/></g>
+    <g id="more-details" fill="#6f6a63" text-anchor="middle"><text x="1425" y="478" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34">form के बाकी</text><text x="1425" y="520" font-family="Inter, sans-serif" font-size="34">details</text></g>
+    <g id="row1"><text x="1054" y="580" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">1. Holder A</text><text x="1340" y="580" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">details</text></g>
+    <g id="row2"><text x="1054" y="680" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">2. Holder B</text><text x="1340" y="680" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">details</text></g>
+    <g id="row3"><text x="1054" y="780" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">3. Holder C</text><text x="1340" y="780" fill="#2b2622" font-family="Caveat, Inter, sans-serif" font-size="52">details</text></g>
+    <g id="badge"><circle cx="1575" cy="662" r="32" fill="#f2b705"/><text x="1575" y="676" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">3</text></g>
+    </g>
+    <g id="caption" transform="translate(144 95) scale(0.85)">
+      <rect id="caption-bg" x="330" y="720" width="590" height="160" rx="18" fill="#e7e4df"/>
+      <g id="correct"><path d="M350 770 l12 12 20 -26" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="395" y="780" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="700">Record token के हिसाब से</text></g>
+      <text id="wrong" x="395" y="840" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35">official के हिसाब से नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {on: '#page-right', zoom: 1.15, x: -220, y: -55}], [7.4, {on: '#page-right', zoom: 1.15, x: -220, y: -55}], [10, {zoom: 1}]],
+    on: [
+      [1.72, 'write', '#row1', {dur: 0.6}],
+      [2.68, 'write', '#row2', {dur: 0.6}],
+      [3.42, 'write', '#row3', {dur: 0.6}],
+      [3.42, 'pop', '#badge'],
+      [5.32, 'highlight', '#row1', {color: '#f2b705', opacity: 0.3}],
+      [5.32, 'highlight', '#row2', {color: '#f2b705', opacity: 0.3}],
+      [5.32, 'highlight', '#row3', {color: '#f2b705', opacity: 0.3}],
+      [7.4, 'underline', '#token', {color: '#8a5d00'}],
+      [0, 'strike', '#wrong', {color: '#4b4f58', dur: 0.01}]
+    ]
+  }
+  </script>
+</section>
