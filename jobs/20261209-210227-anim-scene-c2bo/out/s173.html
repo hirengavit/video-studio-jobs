@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s173" data-section="PART 10 · STATIONERY" data-series="RMS" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="indent">
+    <rect x="160" y="200" width="1600" height="800" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="240" y="305" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">Stationery indent</text>
+    <g id="half"><rect x="890" y="235" width="280" height="100" rx="50" fill="#f3ead6"/><text x="1030" y="303" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">छमाही</text></g>
+    <g id="twice"><rect x="1200" y="235" width="470" height="100" rx="50" fill="#f3ead6"/><text x="1435" y="303" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">साल में 2 बार</text></g>
+    <path d="M240 375H1680" stroke="#ead9a8" stroke-width="3"/>
+    <g id="feb"><use href="piece:round-postmark" transform="translate(300 430) scale(0.9)"/><text x="440" y="621" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">10 FEB</text></g>
+    <g id="aug"><use href="piece:round-postmark" transform="translate(740 430) scale(0.9)"/><text x="880" y="621" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">10 AUG</text></g>
+    <g id="office">
+      <g fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <path d="M1270 535 L1435 443 L1600 535 Z"/><rect x="1290" y="535" width="290" height="177"/><path d="M1255 712 H1615 V730 H1255 Z"/>
+        <rect x="1320" y="562" width="45" height="100"/><rect x="1412" y="562" width="45" height="150"/><rect x="1505" y="562" width="45" height="100"/>
+      </g>
+      <text x="1490" y="810" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Superintendent के</text>
+      <text id="reach" x="1490" y="872" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">office में पहुँचना</text>
+    </g>
+  </g>
+  <g id="case-row">
+    <text x="240" y="850" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#9e1b1b">Case labels</text>
+  </g>
+  <g id="monthly"><rect x="640" y="784" width="265" height="96" rx="48" fill="#f3ead6"/><text x="772" y="850" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">हर महीने</text></g>
+  <g id="fifteen"><use href="piece:round-postmark" transform="translate(1010 640) scale(0.7)"/><text x="1119" y="795" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">15</text></g>
+  <g id="strip"><rect x="160" y="900" width="1600" height="80" rx="16" fill="#f3ead6"/><text id="arrival" x="250" y="955" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2e7d4f">पहुँचने की आख़िरी तारीख</text><text id="sending" x="1180" y="955" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">भेजने की नहीं</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.38, 'underline', '#reach', {words: 'पहुँचना', color: '#f2b705'}],
+    [1.74, 'slide', '#case-row', {from: 'left', dist: 100}],
+    [3.16, 'pop', '#monthly'],
+    [4.10, 'stamp', '#fifteen'],
+    [5.32, 'fade', '#strip', {dur: 0.3}],
+    [5.32, 'words', '#arrival', {gap: 0.12}],
+    [7.72, 'fade', '#sending', {dur: 0.4}],
+    [8.48, 'strike', '#sending', {color: '#4b4f58', width: 4, dim: 1}]
+  ]
+}
+</script>
+</section>
