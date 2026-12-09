@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s012" data-in="cut" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="regional-head">
+      <rect x="560" y="220" width="800" height="200" rx="28" fill="#9e1b1b"/>
+      <rect x="580" y="240" width="760" height="160" rx="17" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="872" y="308" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="750" fill="#fff">Head of the Circle</text>
+      <text x="872" y="369" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="600" fill="#fff">परिमंडल प्रमुख</text>
+      <g id="region-alternative">
+        <text x="1188" y="308" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="750" fill="#fff">/ Region</text>
+        <text x="1188" y="369" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="600" fill="#fff">जहाँ हो</text>
+      </g>
+    </g>
+    <path id="head-to-superintendent" d="M960 422v12q0 9-9 9h-15q-9 0-9 9v20m-10-11 10 11 10-11" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="superintendent">
+      <rect id="middle-card-bg" x="560" y="480" width="800" height="200" rx="28" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="superintendent-term" x="960" y="548" text-anchor="middle" font-family="Inter,sans-serif" font-size="58" font-weight="780" fill="#2b2622">Superintendent of RMS</text>
+      <text x="960" y="601" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#6f6a63">रेल डाक सेवा अधीक्षक</text>
+      <g id="administrative-charge">
+        <rect x="687" y="614" width="546" height="53" rx="26.5" fill="#f2b705"/>
+        <text x="960" y="651" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="750" fill="#2b2622">पूरा administrative charge</text>
+      </g>
+      <g id="senior-pill">
+        <rect x="521" y="613" width="778" height="54" rx="27" fill="#e3f1e8" stroke="#2e7d4f" stroke-width="2"/>
+        <text x="554" y="650" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="35" font-weight="790" fill="#2e7d4f">= Senior Superintendent भी</text>
+        <text x="1268" y="650" text-anchor="end" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="33" font-weight="660" fill="#2e7d4f">वरिष्ठ अधीक्षक</text>
+      </g>
+    </g>
+    <path id="superintendent-to-officers" d="M960 683v18q0 9 9 9h15q9 0 9 9v32m-10-11 10 11 10-11" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="division-officers">
+      <rect x="560" y="760" width="800" height="200" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="833" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="750" fill="#9e1b1b">Division के सभी officers</text>
+      <g fill="#f3ead6" stroke="#ead9a8" stroke-width="2">
+        <rect x="808" y="867" width="87" height="53" rx="14"/>
+        <rect x="916" y="867" width="88" height="53" rx="14"/>
+        <rect x="1025" y="867" width="87" height="53" rx="14"/>
+      </g>
+      <g fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round">
+        <path d="M832 885h39m-39 13h28m80-13h39m-39 13h27m81-13h39m-39 13h27"/>
+      </g>
+    </g>
+    <g id="single-post-exception">
+      <rect x="1400" y="460" width="400" height="241" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1600" y="527" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="670" fill="#2b2622">जब तक नियम</text>
+      <text x="1600" y="585" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="790" fill="#2b2622">सिर्फ एक पद</text>
+      <path id="one-post-underline" d="M1484 601q118 6 232 0" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round"/>
+      <text x="1600" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="670" fill="#2b2622">न कहे</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.56,'highlight','#superintendent-term',{words:'Superintendent',color:'#f2b705',opacity:0.36,dur:0.48}],
+      [2.00,'out','#administrative-charge',{dur:0.18,scale:1}],
+      [2.18,'pop','#senior-pill',{from:0.98,spring:'soft'}],
+      [4.96,'slide','#single-post-exception',{from:'right',dist:30,spring:'soft'}],
+      [6.62,'draw','#one-post-underline',{dur:0.58}]
+    ],
+    update(t, section, $) {
+      const a = $('#middle-card-bg')[0];
+      if (!a) return;
+      const p = Math.max(0,Math.min(1,(t-2.00)/0.36));
+      const w = 105*p*p*(3-2*p);
+      a.setAttribute('x', 560-w);
+      a.setAttribute('width', 800+w);
+    }
+  }
+  </script>
+</section>
