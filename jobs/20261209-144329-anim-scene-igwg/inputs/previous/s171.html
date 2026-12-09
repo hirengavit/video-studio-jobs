@@ -1,0 +1,74 @@
+<section class="vs-scene" id="s171" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="timeline">
+      <rect x="120" y="260" width="780" height="187" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="169" y="320" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="39" font-weight="750" fill="#6f6a63">ज़िम्मेदारी</text>
+      <text x="169" y="401" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="780" fill="#9e1b1b">शुरू</text>
+      <path d="M316 380h80m-16-14 16 14-16 14" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="endpoint">
+        <rect x="419" y="347" width="437" height="68" rx="20" fill="#fde9a6"/>
+        <text x="637.5" y="394" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="750" fill="#2b2622">deliver / dispatch तक</text>
+      </g>
+    </g>
+    <g id="forward-bag">
+      <use href="piece:special-mail-bag" transform="translate(1138 315) scale(1.2)"/>
+      <g id="bag-tag">
+        <path d="M1491 602l42 29" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M1534 605h214q10 0 10 10v48q0 10-10 10h-214l-28-34Z" fill="#fff" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="1529" cy="639" r="5" fill="#f3ead6" stroke="#2b2622" stroke-width="2"/>
+        <text x="1646" y="650" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="780" fill="#2b2622">closed forward</text>
+      </g>
+      <g id="envelope-outlines" stroke="#4b4f58" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1232 700h72v50h-72Zm1 2 35 24 35-24"/>
+        <path d="M1318 700h72v50h-72Zm1 2 35 24 35-24"/>
+        <path d="M1404 700h72v50h-72Zm1 2 35 24 35-24"/>
+      </g>
+    </g>
+    <text id="unfinished-rule" x="1354" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="750" fill="#6f6a63">उसका कोई…</text>
+  
+    <g id="no-concern">
+      <path d="M1275 659l160 118m0-118-160 118" stroke="#4b4f58" stroke-width="12" stroke-linecap="round" fill="none"/>
+      <text x="1354" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="790" fill="#4b4f58">लेना-देना नहीं</text>
+    </g>
+    <g id="addressed-transit">
+      <path d="M163 900h858" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+      <use href="piece:special-mail-bag" transform="translate(221 332) scale(1.2)"/>
+      <g id="addressed-tag">
+        <rect x="490" y="461" width="408" height="89" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="694" y="521" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="820" fill="#9e1b1b">transit · उसके नाम</text>
+      </g>
+      <g id="open-bag">
+        <ellipse cx="437" cy="395" rx="70" ry="19" fill="#514235" stroke="#2b2622" stroke-width="5"/>
+        <rect x="674" y="359" width="224" height="73" rx="23" fill="#fde9a6"/>
+        <text x="786" y="408" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="780" fill="#8a5d00">खोलता है</text>
+      </g>
+    </g>
+    <g id="inner-one"><use href="piece:special-mail-bag" transform="translate(391 350) scale(.30)"/></g>
+    <g id="inner-two"><use href="piece:special-mail-bag" transform="translate(391 350) scale(.30)"/></g>
+    <g id="inner-three"><use href="piece:special-mail-bag" transform="translate(391 350) scale(.30)"/></g>
+    <g id="forward-arrow">
+      <path d="M744 704h230m-24-19 24 19-24 19" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="854" y="668" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="790" fill="#9e1b1b">आगे</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.28,'out','#unfinished-rule',{dur:0.17,scale:1}],
+      [0.42,'fade','#no-concern',{dur:0.34}],
+      [1.00,'out','#timeline',{dur:0.35,scale:1}],
+      [1.30,'pop','#addressed-transit',{spring:'soft',from:0.94}],
+      [2.64,'fade','#addressed-tag',{dur:0.32}],
+      [4.78,'fade','#open-bag',{dur:0.35}],
+      [6.74,'fade','#inner-one',{dur:0.17}],
+      [6.74,'move','#inner-one',{by:[261,412],spring:'soft'}],
+      [6.94,'fade','#inner-two',{dur:0.17}],
+      [6.94,'move','#inner-two',{by:[382,412],spring:'soft'}],
+      [7.14,'fade','#inner-three',{dur:0.17}],
+      [7.14,'move','#inner-three',{by:[503,412],spring:'soft'}],
+      [7.42,'fade','#forward-arrow',{dur:0.36}]
+    ]
+  }
+  </script>
+</section>
