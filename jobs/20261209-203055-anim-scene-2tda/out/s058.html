@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s058" data-in="cut" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule65">
+      <rect x="200" y="230" width="1520" height="650" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="5"/>
+      <text x="260" y="310" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">सार (gist)</text>
+      <g id="postmark" fill="none" stroke="#9e1b1b" stroke-width="5">
+        <circle cx="1530" cy="380" r="122"/><circle cx="1530" cy="380" r="108"/>
+        <path d="M1431 380 h198"/>
+        <text x="1530" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="800" fill="#9e1b1b" stroke="none">RULE</text>
+        <text x="1530" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="51" font-weight="800" fill="#9e1b1b" stroke="none">65</text>
+      </g>
+      <g id="tools">
+        <use href="piece:rms-date-stamp" transform="translate(225 425) scale(0.67)"/>
+        <use href="piece:rms-date-seal" transform="translate(405 425) scale(0.67)"/>
+        <path d="M260 735 H650" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+        <g transform="translate(375 760)" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 24 V15 a15 15 0 0 1 30 0 v9"/><rect x="5" y="24" width="44" height="36" rx="5"/><circle cx="27" cy="39" r="3"/><path d="M27 42 v7"/>
+        </g>
+      </g>
+      <text id="line1" x="700" y="540" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">mail office के stamps और seals</text>
+      <text id="line2" x="700" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">जब भी काम में न हों → ताले में</text>
+      <text x="700" y="820" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Postal Manual Volume VII, RMS</text>
+      <g id="working-chip">
+        <rect x="220" y="908" width="500" height="74" rx="37" fill="#2e7d4f"/>
+        <text x="470" y="959" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">काम के बीच भी ✓</text>
+      </g>
+      <g id="closing-chip">
+        <rect x="770" y="908" width="820" height="74" rx="37" fill="#e8e7e5"/>
+        <text id="closing-text" x="1180" y="959" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">सिर्फ office बंद होने पर</text>
+      </g>
+    </g>
+    <style>
+      [id$="-box-back"] [id$="-lid"] { transform-box: fill-box; transform-origin: 50% 100%; transform: translateY(-80px) rotate(-10deg); }
+      [id$="-box-front"] [id$="-lid"], [id$="-box-front"] [id$="-key"] { display: none; }
+    </style>
+    <g id="gather">
+      <path d="M190 760 H1730" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+      <g id="hsa"><rect x="1240" y="175" width="270" height="88" rx="44" fill="#9e1b1b"/><text x="1375" y="236" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#fff">HSA</text></g>
+      <use id="box-back" href="piece:insurance-seal-box" transform="translate(703 277) scale(1.5)"/>
+      <ellipse cx="960" cy="507" rx="190" ry="24" fill="#2b2622" stroke="#6f6a63" stroke-width="5"/>
+      <path id="box-mouth" d="M800 620 H1120" stroke="none" fill="none"/>
+      <use id="stamp" href="piece:rms-date-stamp" transform="translate(190 397) scale(0.984)"/>
+      <use id="seal" href="piece:rms-date-seal" transform="translate(1260 432) scale(0.984)"/>
+      <use id="name-stamp" href="piece:signature-stamp" transform="translate(1570 465) scale(0.984)"/>
+      <use id="box-front" href="piece:insurance-seal-box" transform="translate(703 277) scale(1.5)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#rule65'], [5.59, '#gather']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'highlight', '#line2', {words: 'ताले में', color: '#fde9a6', opacity: 0.8, dur: 0.01}],
+      [0.90, 'pop', '#working-chip', {spring: 'soft'}],
+      [3.00, 'fade', '#closing-chip', {dur: 0.4}],
+      [4.68, 'strike', '#closing-text', {color: '#4b4f58', dur: 0.35}],
+      [8.40, 'pop', '#hsa', {spring: 'soft'}],
+      [9.25, 'place', '#stamp', {on: '#box-mouth', x: 880}],
+      [9.75, 'place', '#seal', {on: '#box-mouth', x: 960}],
+      [10.25, 'place', '#name-stamp', {on: '#box-mouth', x: 1040}]
+    ]
+  }
+  </script>
+</section>
