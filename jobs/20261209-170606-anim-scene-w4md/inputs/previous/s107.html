@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s107" data-in="cut" data-section="PART 5 · Sorting Assistant का काम" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="sorting-sheet">
+    <use href="piece:registered-list-sheet" transform="translate(160 220) scale(1.6)"/>
+    <text x="416" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="820" fill="#fff">Sorting list</text>
+    <g id="list-hindi">
+      <rect x="296" y="354" width="330" height="61" rx="12" fill="#f3ead6"/>
+      <text x="461" y="398" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="710" fill="#2b2622">छँटाई सूची</text>
+    </g>
+  </g>
+  <g id="content-card">
+    <rect x="780" y="220" width="1020" height="728" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M830 350h920" stroke="#ead9a8" stroke-width="3" fill="none"/>
+    <text id="list-heading" x="833" y="310" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="790" fill="#9e1b1b">पूरी तरह आनी चाहिए</text>
+    <path id="underline-poori" d="M835 326q37 6 75-1" stroke="#f2b705" stroke-width="7" fill="none" stroke-linecap="round"/>
+    <g id="item-1">
+      <rect x="830" y="373" width="920" height="129" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+      <circle cx="877" cy="437" r="27" fill="#9e1b1b"/>
+      <text x="877" y="451" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">1</text>
+      <text class="list-reading" x="925" y="427" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#2b2622">हर receipt और dispatch पर</text>
+      <text class="list-reading" x="925" y="479" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#2b2622">कौन-सी mails आनी-जानी हैं</text>
+    </g>
+    <g id="item-2">
+      <rect x="830" y="518" width="920" height="129" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+      <circle cx="877" cy="582" r="27" fill="#9e1b1b"/>
+      <text x="877" y="596" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">2</text>
+      <text class="list-reading" x="925" y="599" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#2b2622">भारत के सभी Head Post Offices के नाम</text>
+    </g>
+    <g id="item-3">
+      <rect x="830" y="663" width="920" height="129" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+      <circle cx="877" cy="727" r="27" fill="#9e1b1b"/>
+      <text x="877" y="741" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">3</text>
+      <text class="list-reading" x="925" y="717" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#2b2622">Divisional Superintendent के तय</text>
+      <text class="list-reading" id="ho-groups" x="925" y="769" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#2b2622">Head Office groups के</text>
+      <text id="sub-branch" class="list-reading" x="1400" y="769" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#2b2622">Sub और Branch Offices</text>
+    </g>
+    <g id="item-4">
+      <rect x="830" y="808" width="920" height="129" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+      <circle cx="877" cy="872" r="27" fill="#9e1b1b"/>
+      <text x="877" y="886" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="800" fill="#fff">4</text>
+      <text class="list-reading" x="925" y="889" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">सभी PIN sorting districts के PIN Codes</text>
+    </g>
+  </g>
+  <g id="receipt-slip">
+    <rect x="516" y="774" width="234" height="104" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M545 800h177" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+    <text x="633" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="780" fill="#2b2622">receipt</text>
+  </g>
+  <text id="own-copy" x="416" y="965" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="780" fill="#9e1b1b">अपनी copy</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0,"highlight","#ho-groups",{words:"Head Office groups",color:"#f2b705",opacity:0.37,pad:6,dur:0.09}],
+    [0.01,"fade","#sub-branch",{dur:0.29}],
+    [2.95,"pop","#item-4",{from:0.98,spring:"soft"}],
+    [5.97,"color",".list-reading",{to:"#6f6a63",dur:0.34}],
+    [6.29,"pulse","#sorting-sheet",{amount:0.025,dur:0.43}],
+    [8.59,"slide","#receipt-slip",{from:"right",dist:20,spring:"soft"}],
+    [8.59,"fade","#own-copy",{dur:0.33}]
+  ]
+}
+</script>
+</section>
