@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s285" data-in="cut" data-section="PART 13 · काम पूरा करना, custody सौंपना और records" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="forward">
+      <rect x="145" y="284" width="623" height="616" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <g id="transit-group">
+      <use href="piece:special-mail-bag" transform="translate(372 472) scale(.9)"/>
+      </g>
+      <rect x="878" y="284" width="897" height="616" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="952" y="422" font-family="Inter, sans-serif" font-size="77" font-weight="830" fill="#9e1b1b">Forward bags</text>
+      <g id="loose-chip">
+        <rect x="951" y="482" width="751" height="112" rx="22" fill="#f3ead6"/>
+        <text x="994" y="554" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="740" fill="#2b2622">Loose मिले</text>
+      </g>
+      <g id="transit-chip">
+        <rect x="951" y="631" width="751" height="112" rx="22" fill="#f3ead6"/>
+        <text x="994" y="703" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="740" fill="#2b2622">transit bags से निकाले</text>
+      </g>
+          <g id="loose-forward">
+        <use href="piece:special-mail-bag" transform="translate(194 612) scale(.34)"/>
+      </g>
+      
+        <g id="small-forward" transform="translate(0 -60)" fill="#fde9a6" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M497 453q17-23 26-37l-8-18h35l-8 18q10 16 26 37t-3 36q-30 11-63 0-18-8-5-36Zm23-37h24"/>
+          <path d="M591 462q16-22 25-35l-7-17h33l-8 17q10 14 25 35t-2 33q-27 12-60 0-16-7-6-33Zm23-35h22"/>
+        </g>
+  </g>
+      <g id="dispatch-label">
+      <rect x="145" y="186" width="623" height="68" rx="33" fill="#fde9a6"/>
+      <text x="456.5" y="233" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="780" fill="#5c3f00">Dispatch तक</text>
+    </g>
+    <text id="custody" x="952" y="237" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#2b2622"><tspan fill="#9e1b1b" font-weight="830">in-charge official</tspan> की custody</text>
+    <g id="custody-box">
+      <use href="piece:mail-box-locked" transform="translate(1040 435) scale(1.21)"/>
+    </g>
+    <g id="locked-caption">
+      <rect x="1090" y="791" width="330" height="71" rx="35" fill="#fde9a6"/>
+      <text x="1255" y="841" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="790" fill="#5c3f00">ताले में</text>
+    </g>
+    <g id="own-key">
+      <use href="piece:key-icon" transform="translate(1510 544) scale(.90)"/>
+      <text x="1618" y="723" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="820" fill="#9e1b1b">चाबी:</text>
+      <text x="1618" y="768" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="740" fill="#2b2622">उसी के पास</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.00,'fade','#dispatch-label',{dur:0.25}],
+      [1.72,'fade','#custody',{dur:0.32}],
+      [4.40,'out','#loose-chip',{dur:0.20,scale:1}],
+      [4.40,'out','#transit-chip',{dur:0.20,scale:1}],
+      [4.60,'pop','#custody-box',{from:0.95,spring:'soft'}],
+      [4.60,'move','#small-forward',{by:[700,143],spring:'soft'}],
+      [4.60,'move','#loose-forward',{by:[962,-55],spring:'soft'}],
+      [5.52,'pulse','#padlock',{amount:0.07}],
+      [5.52,'fade','#locked-caption',{dur:0.28}],
+      [6.48,'pop','#own-key',{from:0.93,spring:'soft'}]
+    ]
+  }
+  </script>
+</section>
