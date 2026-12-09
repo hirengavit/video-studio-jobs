@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s067" data-in="fade" data-in-dur="0.4" data-section="PART 5 · CUSTODY, CLEANING, CHECKS" data-series="RMS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="anchor" x="960" y="440" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">अगले trip की तैयारी</text>
+    <g id="term-card">
+      <rect x="460" y="260" width="1000" height="360" rx="18" fill="#9e1b1b"/>
+      <path d="M500 290 H1420 V590 H500 Z" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <g fill="#fbf7ee">
+        <circle cx="460" cy="300" r="13"/><circle cx="460" cy="350" r="13"/><circle cx="460" cy="400" r="13"/><circle cx="460" cy="450" r="13"/><circle cx="460" cy="500" r="13"/><circle cx="460" cy="550" r="13"/><circle cx="460" cy="600" r="13"/>
+        <circle cx="1460" cy="300" r="13"/><circle cx="1460" cy="350" r="13"/><circle cx="1460" cy="400" r="13"/><circle cx="1460" cy="450" r="13"/><circle cx="1460" cy="500" r="13"/><circle cx="1460" cy="550" r="13"/><circle cx="1460" cy="600" r="13"/>
+        <circle cx="520" cy="260" r="13"/><circle cx="600" cy="260" r="13"/><circle cx="680" cy="260" r="13"/><circle cx="760" cy="260" r="13"/><circle cx="840" cy="260" r="13"/><circle cx="920" cy="260" r="13"/><circle cx="1000" cy="260" r="13"/><circle cx="1080" cy="260" r="13"/><circle cx="1160" cy="260" r="13"/><circle cx="1240" cy="260" r="13"/><circle cx="1320" cy="260" r="13"/><circle cx="1400" cy="260" r="13"/>
+        <circle cx="520" cy="620" r="13"/><circle cx="600" cy="620" r="13"/><circle cx="680" cy="620" r="13"/><circle cx="760" cy="620" r="13"/><circle cx="840" cy="620" r="13"/><circle cx="920" cy="620" r="13"/><circle cx="1000" cy="620" r="13"/><circle cx="1080" cy="620" r="13"/><circle cx="1160" cy="620" r="13"/><circle cx="1240" cy="620" r="13"/><circle cx="1320" cy="620" r="13"/><circle cx="1400" cy="620" r="13"/>
+      </g>
+      <text x="960" y="416" text-anchor="middle" font-family="Inter, sans-serif" font-size="94" font-weight="700" fill="#ffffff">Van Attendant</text>
+      <text id="gloss" x="960" y="517" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#fde9a6">set के साथ चलने वाला सहायक</text>
+    </g>
+    <g id="rule" transform="translate(1600 420) scale(1.15) translate(-1605 -420)">
+      <circle cx="1605" cy="420" r="114" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="1605" cy="420" r="98" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+      <text x="1605" y="412" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#9e1b1b">RULE</text>
+      <text x="1605" y="464" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">151</text>
+    </g>
+    <g id="calendar" transform="translate(719 846) scale(1.3) translate(-719 -846)" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M671 790 H767 Q775 790 775 798 V894 Q775 902 767 902 H671 Q663 902 663 894 V798 Q663 790 671 790 Z M663 820 H775 M687 781 V801 M751 781 V801 M686 842 H694 M715 842 H723 M744 842 H752 M686 869 H694 M715 869 H723 M744 869 H752"/>
+    </g>
+    <text id="attendance" x="810" y="864" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">attendance के दिन</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    update(t, section, $) {
+      const k = S.clamp((t - 2.34) / 0.5);
+      const ease = k * k * (3 - 2 * k);
+      for (const el of $('#anchor')) {
+        el.setAttribute('y', 440 + 280 * ease);
+        el.setAttribute('font-size', 64 - 20 * ease);
+      }
+    },
+    on: [
+      [2.34, 'pop', '#term-card'],
+      [2.84, 'fade', '#gloss', {dur: 0.4}],
+      [4.66, 'stamp', '#rule'],
+      [7.54, 'draw', '#calendar', {dur: 0.6}],
+      [8.00, 'fade', '#attendance', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
