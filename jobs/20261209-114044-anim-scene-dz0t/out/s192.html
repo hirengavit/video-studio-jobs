@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s192" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="The Record Office supplies forms, bags and stationery and is headed by the Record Officer">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="660" y="190" width="600" height="110" rx="25" fill="#9e1b1b"/>
+    <text x="960" y="267" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="840" fill="#fff">Record Office</text>
+    <g id="forms">
+      <rect x="180" y="380" width="440" height="340" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:invoice-sheet" transform="translate(310 400) scale(0.6)"/>
+      <text x="400" y="695" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">forms</text>
+    </g>
+    <g id="bags">
+      <rect x="740" y="380" width="440" height="340" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:special-mail-bag" transform="translate(852 380) scale(0.6)"/>
+      <text x="960" y="695" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">bags</text>
+    </g>
+    <g id="stationery">
+      <rect x="1300" y="380" width="440" height="340" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <g stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1450 492h118l-13 101q-4 25-26 25h-41q-23 0-27-25z" fill="#4b4f58"/>
+        <rect x="1441" y="465" width="137" height="42" rx="9" fill="#6f6a63"/>
+        <path d="M1460 482h99m-82 42 9 55" fill="none" stroke="#f3ead6"/>
+        <g transform="rotate(34 1572 535)">
+          <path d="M1559 458h26v143l-13 30-13-30z" fill="#f3ead6"/>
+          <path d="M1559 458h26v126h-26z" fill="#9e1b1b"/>
+          <path d="M1563 610h18l-9 21z" fill="#2b2622"/>
+        </g>
+      </g>
+      <text x="1520" y="695" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="780" fill="#2b2622">stationery</text>
+    </g>
+    <g id="officer">
+      <rect x="560" y="790" width="800" height="140" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="854" text-anchor="middle" font-family="Inter, sans-serif" font-size="61" font-weight="830" fill="#9e1b1b">Record Officer</text>
+      <text id="officer-hi" x="960" y="906" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="730" fill="#6f6a63">रिकॉर्ड अधिकारी</text>
+    </g>
+    <g id="two">
+      <circle cx="1485" cy="857" r="56" fill="#fde9a6" stroke="#8a5d00" stroke-width="3"/>
+      <circle cx="1485" cy="857" r="46" fill="none" stroke="#8a5d00" stroke-width="2" stroke-dasharray="3 6"/>
+      <text x="1485" y="880" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="860" fill="#8a5d00">2</text>
+    </g>
+    <g id="two-copy">
+      <text x="1560" y="836" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="740" fill="#8a5d00">दो खास</text>
+      <text x="1560" y="884" font-family="Inter, sans-serif" font-size="34" font-weight="760" fill="#2b2622">Record Offices</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.40, "pop", "#forms", {from: 0.94, spring: "snap"}],
+      [1.14, "pop", "#bags", {from: 0.94, spring: "snap"}],
+      [2.28, "pop", "#stationery", {from: 0.94, spring: "snap"}],
+      [5.26, "slide", "#officer", {from: "down", dist: 48, spring: "soft"}],
+      [5.76, "fade", "#officer-hi", {dur: 0.32}],
+      [7.27, "stamp", "#two", {from: 1.35, rot: -7, spring: "soft"}],
+      [7.50, "fade", "#two-copy", {dur: 0.32}]
+    ]
+  }
+  </script>
+</section>
