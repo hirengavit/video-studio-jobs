@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s224" data-in="fade" data-in-dur="0.4" data-section="PART 10 · मुहरें, seals, चाबियाँ और set का सामान" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="220" width="780" height="680" rx="33" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="144" y="244" width="732" height="138" rx="26" fill="#9e1b1b"/>
+    <text x="200" y="310" font-family="Inter, sans-serif" font-size="58" font-weight="820" fill="#fff">Custody</text>
+    <text x="200" y="352" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#fde9a6">सुरक्षा</text>
+    <g id="row1">
+      <rect x="157" y="414" width="706" height="143" rx="23" fill="#f3ead6"/>
+      <circle cx="216" cy="484" r="32" fill="#9e1b1b"/>
+      <text x="216" y="499" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#fff">1</text>
+      <text id="locked-rule" x="274" y="503" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="760" fill="#2b2622">इस्तेमाल न हों → ताले में</text>
+    </g>
+    <g id="row2">
+      <rect x="157" y="586" width="706" height="202" rx="23" fill="#f3ead6"/>
+      <circle cx="216" cy="686" r="32" fill="#9e1b1b"/>
+      <text x="216" y="701" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#fff">2</text>
+      <text x="274" y="662" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="740" fill="#2b2622">office बंद करने से पहले:</text>
+      <text x="274" y="729" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="790" fill="#2b2622">HSA इकट्ठा करता है</text>
+    </g>
+    <path d="M943 820H1790" stroke="#ead9a8" stroke-width="6" stroke-linecap="round"/>
+    <g id="desk-tools">
+      <use href="piece:date-stamp-tool" transform="translate(981 609) scale(0.75)"/>
+      <use href="piece:brass-seal" transform="translate(1213 623.5) scale(0.75)"/>
+      <text x="1064" y="881" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="790" fill="#2b2622">Stamp</text>
+      <text x="1288" y="881" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="790" fill="#2b2622">Seal</text>
+    </g>
+    <path id="collect-arrow" d="M1325 576q105-101 214-17m-18 1 18-1-6-18" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g id="drop-stamp"><use href="piece:date-stamp-tool" transform="translate(1542 500) scale(0.63)"/></g>
+    <g id="drop-seal"><use href="piece:brass-seal" transform="translate(1641 519) scale(0.63)"/></g>
+    <g id="lockbox"><use href="piece:seal-lock-box" transform="translate(1460 605) scale(0.90)"/></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [1.38,'fade','#row1',{dur:0.32}],
+      [1.38,'type','#locked-rule',{cps:23}],
+      [3.40,'pop','#lockbox',{spring:'soft',from:0.92}],
+      [3.68,'pulse','#lockbox',{amount:0.04}],
+      [6.66,'fade','#row2',{dur:0.40}],
+      [8.20,'draw','#collect-arrow',{dur:0.48}],
+      [9.15,'out','#desk-tools',{dur:0.20}],
+      [9.16,'fade','#drop-stamp',{dur:0.14}],
+      [9.22,'fall','#drop-stamp',{by:122,bounce:0}],
+      [9.46,'fade','#drop-seal',{dur:0.14}],
+      [9.52,'fall','#drop-seal',{by:122,bounce:0}],
+      [10.21,'out','#drop-stamp, #drop-seal, #collect-arrow',{dur:0.16}]
+    ]
+  }
+  </script>
+</section>
