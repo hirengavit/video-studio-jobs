@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s048" data-in="fade" data-in-dur="0.4" data-section="PART 4 · DETAINED LATE FEE NOT PAID" data-series="RMS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <g id="banner">
+        <rect x="120" y="170" width="1680" height="130" rx="24" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <text x="960" y="253" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#ffffff">Postcard: stamp की छूट, late fee की नहीं</text>
+      </g>
+      <g id="photo" transform="rotate(-2 460 550)">
+        <rect x="156" y="344" width="608" height="414" rx="5" fill="#ffffff" filter="url(#vs-shadow)"/>
+        <image href="photo:india-post-postcard-cutout" x="168" y="356" width="584" height="390" preserveAspectRatio="xMidYMid meet"/>
+      </g>
+      <text x="460" y="800" text-anchor="middle" font-family="Inter, sans-serif" font-size="25" fill="#6f6a63">India Post · Competition Postcard</text>
+      <g id="correct">
+        <rect x="860" y="340" width="900" height="220" rx="24" fill="#ffffff" stroke="#2e7d4f" stroke-width="5" filter="url(#vs-shadow)"/>
+        <text x="910" y="412" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2e7d4f">छूट: सिर्फ</text>
+        <text id="impression" x="910" y="495" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">detention stamp की छाप</text>
+      </g>
+      <g id="fee">
+        <rect x="178" y="845" width="565" height="100" rx="50" fill="#2e7d4f"/>
+        <text x="460" y="910" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">late fee लगती है</text>
+      </g>
+      <g id="option">
+        <rect x="860" y="620" width="900" height="240" rx="24" fill="#ffffff" stroke="#a2a4aa" stroke-width="4" filter="url(#vs-shadow)"/>
+        <text x="910" y="695" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">Option</text>
+        <text x="910" y="767" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">postcards पर late fee</text>
+        <text x="910" y="831" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">नहीं लगती</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.70, 'slide', '#correct', {from: 'right', dist: 100, spring: 'soft'}],
+      [2.96, 'highlight', '#impression', {color: '#fde9a6', opacity: 0.8, dur: 0.45}],
+      [3.94, 'pulse', '#photo', {amount: 0.035}],
+      [5.36, 'pop', '#fee'],
+      [7.44, 'fade', '#option', {dur: 0.4}],
+    ],
+  }
+  </script>
+</section>
