@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s245" data-in="cut" data-section="PART 11 · रुकावट और misconnection की reporting" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="Rapid report only to the Record Office. Do not wait six hours.">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="comparison">
+    <g id="over-six">
+      <rect x="120" y="260" width="820" height="500" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M149 260h762q29 0 29 29v100H120V289q0-29 29-29z" fill="#9e1b1b"/>
+      <text x="530" y="344" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="820" fill="#fff">&gt; 6 घंटे (संभावना)</text>
+      <text x="530" y="493" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="850" fill="#9e1b1b">तुरंत report</text>
+      <rect x="158" y="548" width="354" height="82" rx="23" fill="#f3ead6"/>
+      <rect x="528" y="548" width="374" height="82" rx="23" fill="#f3ead6"/>
+      <text x="335" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="810" fill="#2b2622">Superintendent</text>
+      <text x="715" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="810" fill="#2b2622">Record Office</text>
+      <text x="530" y="701" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="830" fill="#9e1b1b">दोनों को</text>
+    </g>
+    <g id="under-six">
+      <rect x="980" y="260" width="820" height="500" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1009 260h762q29 0 29 29v100H980V289q0-29 29-29z" fill="#f3ead6"/>
+      <text x="1390" y="344" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="820" fill="#2b2622">&lt; 6 घंटे</text>
+      <text id="rapid-report" x="1390" y="493" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="850" fill="#2b2622">rapid report</text>
+    </g>
+  </g>
+    <g id="rapid-recipient">
+      <rect x="1180" y="548" width="420" height="82" rx="23" fill="#f3ead6"/>
+      <text x="1390" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="810" fill="#2b2622">Record Office</text>
+      <text x="1390" y="701" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="830" fill="#8a5d00">सिर्फ</text>
+    </g>
+    <g id="test-band">
+      <rect x="120" y="820" width="1680" height="140" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="161" y="904" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="800" fill="#8a5d00">कसौटी:</text>
+    </g>
+    <text id="likely-mark" x="372" y="904" font-family="Inter, sans-serif" font-size="45" font-weight="820" fill="#2b2622">Likely more than 6 hours</text>
+    <g id="wrong-wait">
+      <path d="M1035 857h49m-49 63h49m-42-63v9q0 14 17 21-17 8-17 21v12m35-63v9q0 14-18 21 18 8 18 21v12" fill="none" stroke="#4b4f58" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="wait-words" x="1112" y="904" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="760" fill="#4b4f58">6 घंटे बीतने का इंतज़ार</text>
+    </g>
+    <path id="no-wait-cross" d="M1707 873l30 30m0-30-30 30" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" fill="none"/>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0.00,'fade','#rapid-recipient',{dur:0.22}],
+    [1.66,'fade','#test-band',{dur:0.30}],
+    [3.00,'fade','#likely-mark',{dur:0.30}],
+    [4.76,'highlight','#likely-mark',{words:'Likely',color:'#f2b705',opacity:0.44,dur:0.40}],
+    [6.68,'fade','#wrong-wait',{dur:0.29}],
+    [8.64,'strike','#wait-words',{words:'इंतज़ार',color:'#4b4f58',width:5,dur:0.26,dim:1}],
+    [8.64,'draw','#no-wait-cross',{dur:0.28}]
+  ]
+}
+</script>
+</section>
