@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="previous">
+      <g id="two"><rect x="120" y="220" width="1680" height="580" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="title" x="960" y="395" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="800" fill="#2b2622">बीच के offices से होकर जाने वाली mail list</text></g>
+      <path id="route" d="M300 600 H1620" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+      <g id="stops">
+        <g class="stop"><circle cx="300" cy="600" r="65" fill="#9e1b1b"/><text x="300" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">शुरू</text></g>
+        <g id="middle1" class="stop"><circle cx="820" cy="600" r="70" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><text x="820" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">बीच 1</text></g>
+        <g class="stop"><circle cx="1300" cy="600" r="70" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><text x="1300" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">बीच 2</text></g>
+        <g class="stop"><circle cx="1620" cy="600" r="65" fill="#9e1b1b"/><text x="1620" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">मंज़िल</text></g>
+      </g>
+      <g id="mail" transform="translate(820 482)"><rect x="-75" y="-35" width="95" height="65" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="4"/><path d="M-73 -32 L-27 2 L18 -32" fill="none" stroke="#2b2622" stroke-width="4"/><path d="M38 -32 Q51 -48 64 -32 L60 -20 Q78 0 72 29 Q51 39 29 29 Q23 0 42 -20 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/><path d="M40 -20 H62" stroke="#9e1b1b" stroke-width="5"/></g>
+      <g id="small-list"><rect x="640" y="750" width="360" height="200" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="820" y="815" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">अपनी mail list</text><path d="M695 851 H945 M695 883 H945 M695 915 H895" stroke="#b7ada0" stroke-width="3" stroke-linecap="round"/></g>
+    </g>
+    <g id="list1">
+      <rect x="500" y="340" width="920" height="540" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M500 465 H1420 M500 590 H1420" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text id="due" x="960" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#9e1b1b">Due Mails</text>
+      <text id="transit" x="960" y="550" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">Transit bags</text>
+      <g id="row"><text id="origin" x="840" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">शुरू वाला</text><text id="destination" x="1110" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">→ मंज़िल वाला</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [0.32, {zoom: 1}], [1.02, {on: '#list1', zoom: 1.4}]],
+    on: [
+      [0.32, 'out', '#previous', {dur: 0.35}],
+      [0.32, 'fade', '#list1', {dur: 0.4}],
+      [1.02, 'type', '#due'],
+      [1.94, 'type', '#transit'],
+      [2.60, 'highlight', '#transit', {color: '#fde9a6', opacity: 0.8}],
+      [5.86, 'fade', '#origin'],
+      [7.08, 'fade', '#destination'],
+      [9.76, 'underline', '#row', {color: '#9e1b1b'}]
+    ]
+  }
+  </script>
+</section>
