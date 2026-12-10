@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s194" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="दो खास Record Offices: Head और Sub-Record Office">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="120" y="247" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="800" fill="#9e1b1b">दो खास Record Offices</text>
+  <text x="1800" y="244" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="620" fill="#6f6a63">अभिलेख कार्यालय</text>
+  <rect x="120" y="282" width="1680" height="588" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M146 282H1774Q1800 282 1800 308V370H120V308Q120 282 146 282Z" fill="#9e1b1b"/>
+  <text x="370" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="780" fill="#fff">Record Office</text>
+  <text x="880" y="340" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">कहाँ</text>
+  <text x="1470" y="340" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">खास काम</text>
+  <path d="M620 370V870M1140 370V870M120 620H1800" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <g id="head-record">
+    <text x="370" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="815" fill="#2b2622">Head Record Office</text>
+    <text x="370" y="539" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="635" fill="#6f6a63">मुख्य रिकॉर्ड कार्यालय</text>
+  </g>
+  <g id="head-location">
+    <text x="880" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="815" fill="#2b2622">RMS Division HQ</text>
+    <text x="880" y="539" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="635" fill="#6f6a63">Division का headquarters</text>
+  </g>
+  <rect id="active-1" x="125" y="375" width="1670" height="240" rx="13" fill="none" stroke="#f2b705" stroke-width="6"/>
+  <text id="salary" x="1205" y="450" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">+ salary bills</text>
+  <text id="contingent" x="1205" y="519" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">+ contingent bills</text>
+
+  <text id="accounts" x="1205" y="563" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">+ accounts</text>
+  <rect id="active-2" x="125" y="625" width="1670" height="240" rx="13" fill="none" stroke="#f2b705" stroke-width="6"/>
+  <g id="sub-record">
+    <text x="370" y="729" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="815" fill="#2b2622">Sub-Record Office</text>
+    <text x="370" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="635" fill="#6f6a63">उप रिकॉर्ड कार्यालय</text>
+  </g>
+  <g id="sub-location">
+    <text x="880" y="729" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="795" fill="#2b2622">mail office वाले</text>
+    <text x="880" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="750" fill="#2b2622">station पर</text>
+  </g>
+  <text id="work-office" x="1205" y="735" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="780" fill="#2b2622">उस office के लिए</text>
+  <text id="work-sections" x="1205" y="787" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">+ attached sections के लिए</text>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0.92,'fade','#accounts',{dur:0.34}],
+    [2.76,'out','#active-1',{dur:0.30,scale:1}],
+    [2.76,'draw','#active-2',{dur:0.53}],
+    [2.76,'pop','#sub-record',{spring:'soft',from:0.96}],
+    [4.58,'fade','#sub-location',{dur:0.34}],
+    [7.36,'fade','#work-office',{dur:0.34}],
+    [9.44,'fade','#work-sections',{dur:0.35}]
+  ],
+  update(t, section, $) {
+    const x = Math.max(0, Math.min(1, (t-.92)/.34));
+    const e = x*x*(3-2*x);
+    const a = $('#salary')[0], b = $('#contingent')[0];
+    if (a) a.setAttribute('y', String(450 + 9*e));
+    if (b) b.setAttribute('y', String(519 - 8*e));
+  }
+}
+</script>
+</section>
