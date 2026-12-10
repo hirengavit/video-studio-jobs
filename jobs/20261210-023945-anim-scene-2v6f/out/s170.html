@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s170" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="timeline">
+      <rect x="120" y="240" width="1680" height="180" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="177" y="310" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#6f6a63">ज़िम्मेदारी</text>
+      <text x="177" y="377" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#9e1b1b">शुरू</text>
+      <path d="M375 345h715m-16-14 16 14-16 14" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="endpoint">
+        <rect x="1125" y="287" width="619" height="86" rx="20" fill="#fde9a6"/>
+        <text x="1434.5" y="348" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622">deliver / dispatch तक</text>
+      </g>
+    </g>
+    <g id="forward-bag">
+      <use href="piece:special-mail-bag" transform="translate(1138 315) scale(1.2)"/>
+      <g id="bag-tag">
+        <path d="M1491 602l42 29" stroke="#2b2622" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <path d="M1534 605h214q10 0 10 10v48q0 10-10 10h-214l-28-34Z" fill="#fff" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+        <circle cx="1529" cy="639" r="5" fill="#f3ead6" stroke="#2b2622" stroke-width="2"/>
+        <text x="1646" y="650" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" textLength="196" lengthAdjust="spacingAndGlyphs" font-weight="780" fill="#2b2622">closed forward</text>
+      </g>
+      <g id="envelope-outlines" stroke="#4b4f58" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1232 700h72v50h-72Zm1 2 35 24 35-24"/>
+        <path d="M1318 700h72v50h-72Zm1 2 35 24 35-24"/>
+        <path d="M1404 700h72v50h-72Zm1 2 35 24 35-24"/>
+      </g>
+    </g>
+    <text id="unfinished-rule" x="1354" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="750" fill="#6f6a63">उसका कोई…</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.32, 'reveal', '#endpoint', {from:'left',dur:0.48}],
+      [4.34, 'pop', '#forward-bag', {from:0.9,spring:'soft'}],
+      [4.74, 'fade', '#bag-tag', {dur:0.26}],
+      [6.44, 'draw', '#envelope-outlines path', {dur:0.34,stagger:0.12}],
+      [8.04, 'fade', '#unfinished-rule', {dur:0.26}]
+    ],
+    update(t, section, $) {
+      const p=Math.max(0,Math.min(1,(t-3.58)/.69));
+      const q=p*p*(3-2*p), L=(a,b)=>a+(b-a)*q;
+      const set=(n,ps)=>{if(n) for(const [k,a,b] of ps) n.setAttribute(k,L(a,b));};
+      const tl=$('#timeline')[0]?.children;
+      if(tl?.length) {
+        set(tl[0],[['y',240,260],['width',1680,780],['height',180,187]]);
+        set(tl[1],[['x',177,169],['y',310,320],['font-size',40,39]]);
+        set(tl[2],[['x',177,169],['y',377,401],['font-size',48,55]]);
+        tl[3]?.setAttribute('d','M'+L(375,316)+' '+L(345,380)+'h'+L(715,80)+'m-16-14 16 14-16 14');
+      }
+      const ep=$('#endpoint')[0]?.children;
+      if(ep?.length) {
+        set(ep[0],[['x',1125,419],['y',287,347],['width',619,437],['height',86,68]]);
+        set(ep[1],[['x',1434.5,637.5],['y',348,394],['font-size',56,46]]);
+      }
+    }
+  }
+  </script>
+</section>
