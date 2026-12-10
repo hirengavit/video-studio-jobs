@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s320" data-in="cut" data-section="Part 12 · Bag-account records" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="regs">
+      <text x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">CBO के 2 और registers</text>
+      <use href="piece:form-register" transform="translate(140 340) scale(1.2)"/>
+      <use href="piece:form-register" transform="translate(1060 340) scale(1.2)"/>
+      <g id="repair-title"><rect x="192" y="390" width="570" height="100" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="477" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="700" fill="#9e1b1b">Repairable-bags</text>
+        <text x="477" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">register</text>
+      </g>
+      <g id="returned"><rect x="215" y="665" width="515" height="88" rx="12" fill="#f3ead6"/><path d="M244 708 l12 12 23 -27" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="300" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">मरम्मत होकर लौटे</text></g>
+      <g id="unserviceable-title"><rect x="1112" y="390" width="570" height="100" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1397" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">Unserviceable-bags</text><text x="1397" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">register</text></g>
+      <g id="cannot-repair"><rect x="1120" y="665" width="540" height="88" rx="12" fill="#f3ead6"/><path d="M1152 694 l26 26 m0 -26 l-26 26" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/><text x="1200" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">मरम्मत नहीं हो सकती</text></g>
+      <g id="due-strip"><rect x="140" y="820" width="1640" height="140" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text id="due-text" x="960" y="909" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">दूसरे Circles से due bags का लेन-देन</text></g>
+    </g>
+    <text id="master" x="185" y="875" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Master schedule</text>
+    <g id="part-b-chip"><rect x="250" y="555" width="320" height="72" rx="16" fill="#fff" stroke="#9e1b1b" stroke-width="3"/><text x="410" y="604" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">MS-74 Part B</text></g>
+    <path id="part-b-arrow" d="M250 590 C150 590 125 625 125 700 L125 790 Q125 810 160 810 L205 810 M185 794 L205 810 L185 826" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect id="veil" x="100" y="170" width="1720" height="800" fill="#fbf7ee" opacity="0.82"/>
+    <g id="verification"><rect x="460" y="300" width="1000" height="400" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="960" y="395" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="700" fill="#9e1b1b">Physical verification</text><text x="960" y="475" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">साल में 2 बार</text></g>
+    <g id="april"><circle cx="710" cy="580" r="104" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/><circle cx="710" cy="580" r="95" fill="none" stroke="#9e1b1b" stroke-width="2"/><text x="710" y="592" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">1 April</text></g>
+    <g id="october"><circle cx="1210" cy="580" r="104" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/><circle cx="1210" cy="580" r="95" fill="none" stroke="#9e1b1b" stroke-width="2"/><text x="1210" y="592" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#9e1b1b">1 October</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.62, 'type', '#master', {cps: 32}],
+      [0.62, 'move', '#due-text', {by: [210, 15], spring: 'soft'}],
+      [2.02, 'fade', '#part-b-chip', {dur: 0.3}],
+      [2.02, 'draw', '#part-b-arrow', {dur: 0.6}],
+      [4.08, 'highlight', '#part-b-chip text', {words: 'Part B', color: '#fde9a6', opacity: 0.8}],
+      [5.54, 'fade', '#veil', {dur: 0.35}],
+      [5.54, 'pop', '#verification'],
+      [8.94, 'stamp', '#april'],
+      [10.58, 'stamp', '#october']
+    ]
+  }
+  </script>
+</section>
