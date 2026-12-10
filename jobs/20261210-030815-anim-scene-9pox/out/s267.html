@@ -7,31 +7,31 @@
     </g>
     <g id="return-flow">
       <g id="sender">
-        <rect x="120" y="380" width="500" height="320" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-        <rect x="151" y="407" width="438" height="8" rx="4" fill="#9e1b1b"/>
-        <text x="370" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Superintendent</text>
-        <text x="370" y="597" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="650" fill="#6f6a63">अधीक्षक</text>
+        <rect x="120" y="416" width="500" height="468" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="151" y="450" width="438" height="10" rx="5" fill="#9e1b1b"/>
+        <text x="370" y="631" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">Superintendent</text>
+        <text x="370" y="718" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650" fill="#6f6a63">अधीक्षक</text>
       </g>
       <g id="calendar">
-        <rect x="760" y="325" width="400" height="399" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-        <path d="M787 325h346a27 27 0 0 1 27 27v75H760v-75a27 27 0 0 1 27-27Z" fill="#9e1b1b"/>
-        <path d="M836 308v42m248-42v42" stroke="#2b2622" stroke-width="9" stroke-linecap="round"/>
-        <text x="960" y="395" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="720" fill="#fff">हर महीने</text>
+        <rect x="750" y="338" width="420" height="602" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M779 338h362a29 29 0 0 1 29 29v94H750v-94a29 29 0 0 1 29-29Z" fill="#9e1b1b"/>
+        <path d="M835 321v48m250-48v48" stroke="#2b2622" stroke-width="9" stroke-linecap="round"/>
+        <text x="960" y="426" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720" fill="#fff">हर महीने</text>
         <g id="tenth">
-          <rect x="806" y="449" width="308" height="202" rx="20" fill="#fde9a6"/>
-          <text x="960" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="168" font-weight="850" fill="#8a5d00">10</text>
-          <text x="960" y="697" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="720" fill="#6f6a63">10th · तारीख</text>
+          <rect x="787" y="496" width="346" height="302" rx="25" fill="#fde9a6"/>
+          <text x="960" y="729" text-anchor="middle" font-family="Inter, sans-serif" font-size="210" font-weight="850" fill="#8a5d00">10</text>
+          <text x="960" y="882" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720" fill="#6f6a63">10th · तारीख</text>
         </g>
       </g>
       <g id="recipient">
-        <rect x="1300" y="380" width="500" height="320" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
-        <rect x="1331" y="407" width="438" height="8" rx="4" fill="#9e1b1b"/>
-        <text x="1550" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">Head of the Circle</text>
-        <text x="1550" y="597" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="650" fill="#6f6a63">सर्कल प्रमुख</text>
+        <rect x="1300" y="416" width="500" height="468" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="1331" y="450" width="438" height="10" rx="5" fill="#9e1b1b"/>
+        <text x="1550" y="631" text-anchor="middle" font-family="Inter, sans-serif" font-size="51" font-weight="800" fill="#2b2622">Head of the Circle</text>
+        <text x="1550" y="718" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="650" fill="#6f6a63">सर्कल प्रमुख</text>
       </g>
-      <g id="delivery-route" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M645 540h89m-17-15 17 15-17 15"/>
-        <path d="M1186 540h89m-17-15 17 15-17 15"/>
+      <g id="delivery-route" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M625 651h120m-20-15 20 15-20 15"/>
+        <path d="M1175 651h120m-20-15 20 15-20 15"/>
       </g>
     </g>
     <g id="preceding-month">
@@ -86,6 +86,24 @@
       if (!row) return;
       const k = 1 - Math.pow(1 - Math.max(0, Math.min(1, (t - 0.28) / 0.36)), 3);
       row.setAttribute("transform", "translate(" + (10 * k) + " " + (-85 * k) + ") scale(" + (1 - 0.20 * k) + ")");
+      const nodes=[row,...row.querySelectorAll('rect,text,path,g')];
+      const tweaks=[[2,"y","416","380"],[2,"height","468","320"],[2,"rx","29","25"],[3,"y","450","407"],[3,"height","10","8"],[3,"rx","5","4"],[4,"y","631","527"],[5,"y","718","597"],[5,"font-size","52","49"],[7,"x","750","760"],[7,"y","338","325"],[7,"width","420","400"],[7,"height","602","399"],[7,"rx","29","27"],[8,"d","M779 338h362a29 29 0 0 1 29 29v94H750v-94a29 29 0 0 1 29-29Z","M787 325h346a27 27 0 0 1 27 27v75H760v-75a27 27 0 0 1 27-27Z"],[9,"d","M835 321v48m250-48v48","M836 308v42m248-42v42"],[10,"y","426","395"],[10,"font-size","48","43"],[12,"x","787","806"],[12,"y","496","449"],[12,"width","346","308"],[12,"height","302","202"],[12,"rx","25","20"],[13,"y","729","603"],[13,"font-size","210","168"],[14,"y","882","697"],[14,"font-size","48","40"],[16,"y","416","380"],[16,"height","468","320"],[16,"rx","29","25"],[17,"y","450","407"],[17,"height","10","8"],[17,"rx","5","4"],[18,"y","631","527"],[18,"font-size","51","49"],[19,"y","718","597"],[19,"font-size","52","49"],[20,"stroke","#2b2622","#9e1b1b"],[20,"stroke-width","3","7"],[21,"d","M625 651h120m-20-15 20 15-20 15","M645 540h89m-17-15 17 15-17 15"],[22,"d","M1175 651h120m-20-15 20 15-20 15","M1186 540h89m-17-15 17 15-17 15"]];
+      const numeric=/-?\d+(?:\.\d+)?/g;
+      for(const [index,attr,from,to] of tweaks) {
+        const el=nodes[index];
+        if(!el) continue;
+        if(k<=0) el.setAttribute(attr,from);
+        else if(k>=1) el.setAttribute(attr,to);
+        else if(attr==='d') {
+          const end=to.match(numeric).map(Number);
+          let i=0;
+          el.setAttribute(attr,from.replace(numeric,m=>{const v=Number(m), w=end[i++];return ' '+(v===w?m:(v+(w-v)*k).toFixed(3))+' ';}));
+        } else if(attr==='stroke') {
+          const a=from.slice(1).match(/../g).map(s=>parseInt(s,16));
+          const b=to.slice(1).match(/../g).map(s=>parseInt(s,16));
+          el.setAttribute(attr,'rgb('+a.map((v,i)=>Math.round(v+(b[i]-v)*k)).join(',')+')');
+        } else el.setAttribute(attr,String(Number(from)+(Number(to)-Number(from))*k));
+      }
     }
   }
   </script>
