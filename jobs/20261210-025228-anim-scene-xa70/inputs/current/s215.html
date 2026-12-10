@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s215" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="A set exempt from Record Office attendance sends its papers in a closed bag">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="attendance">
+      <rect x="120" y="260" width="740" height="240" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="167" y="310" width="10" height="56" rx="5" fill="#9e1b1b"/>
+      <text x="209" y="356" font-family="Inter, sans-serif" font-size="71" font-weight="850" fill="#9e1b1b">Record Office</text>
+      <text x="181" y="442" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="760" fill="#2b2622">attendance से छूट वाला set</text>
+    </g>
+    <g id="end-of-duty">
+      <rect x="120" y="560" width="740" height="140" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="207" cy="630" r="43" fill="#fbf7ee" stroke="#2b2622" stroke-width="5"/>
+      <path d="M207 602v28l20 12M207 588v7m42 35h-7m-35 42v-7m-42-35h7" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+      <text x="286" y="648" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="790" fill="#2b2622">duty hours के अंत में</text>
+    </g>
+    <g id="papers">
+      <g transform="rotate(-10 1103 540)"><use href="piece:invoice-sheet" transform="translate(985 402) scale(0.65)"/></g>
+      <g transform="rotate(7 1112 529)"><use href="piece:invoice-sheet" transform="translate(1016 399) scale(0.65)"/></g>
+      <text x="1114" y="746" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="780" fill="#2b2622">papers</text>
+    </g>
+    <path id="bag-arrow" d="M1261 540h73m-18-17 18 17-18 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="bag">
+      <use href="piece:special-mail-bag" transform="translate(1320 335) scale(1)"/>
+      <text id="closed-label" x="1532" y="964" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="820" fill="#2b2622">closed bag</text>
+      <g id="invoice-tag">
+        <path d="M1615 622q91 68 88 190" fill="none" stroke="#6f6a63" stroke-width="3.5" stroke-linecap="round"/>
+        <rect x="1312" y="810" width="441" height="91" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="1312" y="810" width="11" height="91" rx="5" fill="#9e1b1b"/>
+        <text id="invoice-copy" x="1539" y="870" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="770" fill="#9e1b1b">mail list में invoiced</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [3.68, "pop", "#end-of-duty", {from: 0.94, spring: "snap"}],
+      [6.36, "pop", "#papers", {from: 0.92, spring: "snap"}],
+      [8.46, "pop", "#bag", {from: 0.92, spring: "snap"}],
+      [8.46, "type", "#invoice-copy", {cps: 37}],
+      [9.42, "draw", "#bag-arrow", {dur: 0.35}],
+      [9.42, "fade", "#closed-label", {dur: 0.27}]
+    ]
+  }
+  </script>
+</section>
