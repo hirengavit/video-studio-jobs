@@ -1,0 +1,74 @@
+<section class="vs-scene" id="s081" data-in="cut" data-section="PART 4 · Head Sorting Assistant" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="ins">
+      <rect x="184" y="251" width="648" height="688" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <g id="insured-bag">
+        <use href="piece:insured-letter-bag" transform="translate(299 293) scale(1.28)"/>
+      </g>
+      <path d="M912 248v666" stroke="#ead9a8" stroke-width="3"/>
+      <g id="insured-copy" transform="translate(0 60)">
+      <text id="insured-heading" x="972" y="290" font-family="Inter, sans-serif" font-size="87" font-weight="820" fill="#9e1b1b">Insured bags</text>
+      <text id="must-attend" x="974" y="395" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="790" fill="#2b2622">खुद मौजूद रहना ज़रूरी</text>
+      <text id="every-opening" x="974" y="483" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">हर आए insured bag खुलते समय</text>
+      <g id="hsa-present">
+        <rect x="972" y="536" width="510" height="100" rx="28" fill="#edf5ee" stroke="#2e7d4f" stroke-width="3"/>
+        <circle cx="1030" cy="586" r="24" fill="#2e7d4f"/>
+        <path d="m1019 586 8 8 15-17" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1074" y="606" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="820" fill="#2e7d4f">HSA मौजूद</text>
+      </g>
+      </g>
+      <g id="insured-parcel-in-charge">
+        <rect x="972" y="516" width="805" height="63" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+        <text x="996" y="559" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">या insured parcel branch का in-charge</text>
+      </g>
+      <text id="lsg-expanded" x="974" y="644" textLength="775" lengthAdjust="spacingAndGlyphs" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Lower Selection Grade Supervisor</text>
+      <g id="lsg-abbreviation">
+        <rect x="972" y="670" width="410" height="62" rx="28" fill="#fde9a6"/>
+        <text x="998" y="713" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#5c3f00">= LSG Supervisor</text>
+      </g>
+      <rect id="parcel-baseline" x="974" y="900" width="537" height="3" rx="1.5" fill="#ead9a8"/>
+      <g id="count-parcels">
+        <g id="insured-parcel-one"><use href="piece:parcel-box-icon" transform="translate(974 754) scale(0.55)"/></g>
+        <g id="insured-parcel-two"><use href="piece:parcel-box-icon" transform="translate(1155 754) scale(0.55)"/></g>
+        <g id="insured-parcel-three"><use href="piece:parcel-box-icon" transform="translate(1336 754) scale(0.55)"/></g>
+      </g>
+      <g id="count-correct">
+        <rect x="1535" y="826" width="242" height="74" rx="24" fill="#edf5ee" stroke="#2e7d4f" stroke-width="3"/>
+        <circle cx="1566" cy="863" r="19" fill="#2e7d4f"/>
+        <path d="m1558 863 6 6 11-13" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1595" y="877" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="820" fill="#2e7d4f">गिनती सही</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [2.28,"fade","#insured-parcel-in-charge",{dur:0.27}],
+      [3.02,"fade","#lsg-expanded",{dur:0.30}],
+      [6.10,"fade","#lsg-abbreviation",{dur:0.28}],
+      [9.56,"fade","#parcel-baseline",{dur:0.14}],
+      [9.56,"place","#insured-parcel-one",{on:"#parcel-baseline",x:1073}],
+      [9.76,"place","#insured-parcel-two",{on:"#parcel-baseline",x:1254}],
+      [9.96,"place","#insured-parcel-three",{on:"#parcel-baseline",x:1435}],
+      [9.56,"fade","#count-parcels > g",{dur:0.14,stagger:0.2}],
+      [10.78,"fade","#count-correct",{dur:0.2}]
+    ],
+    update(t,section,$) {
+      const u=Math.max(0,Math.min(1,(t-2.28)/0.36));
+      const w=u*u*(3-2*u);
+      const head=$('#insured-heading')[0];
+      head.setAttribute('y',290-45*w);
+      head.setAttribute('font-size',87-9*w);
+      for (const [id,y0,y1,f0] of [['must-attend',395,287,62],['every-opening',483,326,44]]) {
+        const e=$('#'+id)[0];
+        e.setAttribute('y',y0+(y1-y0)*w);
+        e.setAttribute('font-size',f0+(36-f0)*w);
+        if(w>0) e.style.fill='#6f6a63';
+        e.style.opacity=String(1-.45*w);
+      }
+      $('#hsa-present')[0].setAttribute('transform','translate(972 '+(536-170*w)+') scale('+(1-.26*w)+') translate(-972 -536)');
+    }
+  }
+  </script>
+</section>
