@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s235" data-in="cut" data-section="Part 9 · Record Office के registers और reports" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="pair">
+    <g id="token-card">
+      <rect x="140" y="330" width="760" height="420" rx="18" fill="#9e1b1b"/>
+      <rect x="158" y="348" width="724" height="384" rx="12" fill="none" stroke="#f3ead6" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round"/>
+      <text x="520" y="505" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="70" font-weight="700">1 token</text>
+      <text x="520" y="615" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="70" font-weight="700">→ 1 page</text>
+    </g>
+    <g id="list-card">
+      <rect x="1020" y="330" width="760" height="420" rx="18" fill="#9e1b1b"/>
+      <rect x="1038" y="348" width="724" height="384" rx="12" fill="none" stroke="#f3ead6" stroke-width="5" stroke-dasharray="3 14" stroke-linecap="round"/>
+      <text x="1400" y="505" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="70" font-weight="700">1 sorting list</text>
+      <text x="1400" y="615" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="70" font-weight="700">→ 1 page</text>
+    </g>
+  </g>
+  <g id="att">
+    <use href="piece:bo-hours-register" transform="translate(170 380) scale(1.5)"/>
+    <text x="750" y="485" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="39" font-weight="700">signature</text>
+    <text x="1000" y="485" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">समय</text>
+    <g id="term">
+      <text x="1170" y="310" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="66" font-weight="700">Attendance</text>
+      <text x="1170" y="390" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="66" font-weight="700">register</text>
+      <text x="1170" y="465" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45">उपस्थिति रजिस्टर</text>
+    </g>
+    <g id="clock" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="1420" cy="620" r="90" fill="#ffffff"/>
+      <path d="M1420 560 V620 L1463 646"/>
+      <circle cx="1420" cy="620" r="5" fill="#2b2622"/>
+    </g>
+    <g id="hours">
+      <rect x="1130" y="785" width="650" height="100" rx="12" fill="#f3ead6"/>
+      <text x="1455" y="849" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">घंटे तय: Superintendent</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+({
+  shots: [[0, '#pair'], [5.16, '#att']],
+  on: [
+    [0.28, 'pulse', '#token-card', {amount: 0.05}],
+    [2.24, 'pulse', '#list-card', {amount: 0.05}],
+    [5.38, 'fade', '#term', {dur: 0.4}],
+    [7.44, 'draw', '#clock', {dur: 0.65}],
+    [8.18, 'fade', '#hours', {dur: 0.4}]
+  ]
+})
+</script>
+</section>
