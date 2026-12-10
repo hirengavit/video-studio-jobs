@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s239" data-in="cut" data-section="Part 9 · Record Office के registers और reports" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="sig">
+    <text x="490" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Running sections</text>
+    <text x="490" y="316" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">चलते sections</text>
+    <use href="piece:bo-hours-register" transform="translate(195 390) scale(.92)"/>
+    <path d="M250 420 L740 760 M740 420 L250 760" stroke="#4b4f58" stroke-width="14" stroke-linecap="round"/>
+    <text x="490" y="875" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">अलग व्यवस्था</text>
+    <use href="piece:invoice-sheet" transform="translate(990 315) scale(1.55)"/>
+    <text x="1223" y="377" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Daily report</text>
+    <use href="piece:form-number-stamp" transform="translate(1460 210) scale(.55)"/>
+    <text x="1592" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#fff">MS-83</text>
+    <g font-family="Inter, sans-serif" font-size="43" fill="#2b2622">
+      <text x="1040" y="472">1</text><text x="1040" y="555">2</text><text x="1040" y="638">3</text><text x="1040" y="721">4</text>
+    </g>
+    <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path id="sign1" d="M1130 458 q25 -26 29 0 t36 -3 q16 -18 26 4 t54 -6"/>
+      <path id="sign2" d="M1130 541 q20 -25 30 -2 t32 -3 q18 -16 30 5 t52 -5"/>
+      <path id="sign3" d="M1130 624 q25 -22 31 0 t32 -4 q18 -17 30 5 t52 -6"/>
+      <path id="sign4" d="M1130 707 q24 -22 32 0 t31 -4 q18 -17 31 5 t51 -6"/>
+      <path id="order" d="M1385 455 L1385 710 M1368 690 L1385 710 L1402 690" stroke="#9e1b1b" stroke-width="5"/>
+    </g>
+    <text id="order-label" x="1490" y="585" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#9e1b1b">क्रम में</text>
+  </g>
+  <g id="db">
+    <text id="term-en" x="960" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Delivery book</text>
+    <text id="term-hi" x="960" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" fill="#6f6a63">वितरण पुस्तिका</text>
+    <use href="piece:form-register" transform="translate(442 320) scale(1.85)"/>
+    <g id="left-header" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" text-anchor="middle">
+      <rect x="540" y="530" width="378" height="88" rx="8" fill="#ffffff"/><text x="729" y="477" font-size="36" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Superintendent का पत्र</text>
+      <text id="number" x="650" y="588" font-size="44" font-family="Inter, sans-serif">number</text>
+      <text id="date" x="810" y="588" font-size="44" font-family="'Noto Sans Devanagari', Inter, sans-serif">तारीख</text>
+    </g>
+    <g id="right-header" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" text-anchor="middle">
+      <rect x="1002" y="530" width="378" height="175" rx="8" fill="#ffffff"/><text x="1191" y="477" font-size="43" font-weight="700" font-family="Inter, sans-serif">Official</text>
+      <text id="signature" x="1191" y="588" font-size="44" font-family="Inter, sans-serif">signature</text>
+      <text id="received" x="1191" y="664" font-size="44" font-family="'Noto Sans Devanagari', Inter, sans-serif">मिलने की तारीख</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#sig'], [3.11, '#db']],
+ on: [
+  [0, 'write', '#sign1', {dur:.28}], [.3, 'write', '#sign2', {dur:.28}], [.6, 'write', '#sign3', {dur:.28}], [.9, 'write', '#sign4', {dur:.28}],
+  [1.16, 'draw', '#order', {dur:.5}], [1.16, 'fade', '#order-label', {dur:.35}],
+  [3.29, 'fade', '#term-en', {dur:.3}], [3.79, 'fade', '#term-hi', {dur:.3}],
+  [4.93, 'fade', '#left-header', {dur:.35}], [6.67, 'highlight', '#number', {color:'#fde9a6', opacity:.8, dur:.35}], [7.49, 'highlight', '#date', {color:'#fde9a6', opacity:.8, dur:.35}],
+  [8.31, 'fade', '#right-header', {dur:.35}], [9.09, 'highlight', '#signature', {color:'#fde9a6', opacity:.8, dur:.35}], [10.53, 'highlight', '#received', {color:'#fde9a6', opacity:.8, dur:.35}]
+ ]
+}
+</script>
+</section>
