@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s262" data-in="cut" data-section="PART 12 · Train में extra reserved accommodation" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="तय Requisition form कौन बनाता है">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="177" width="1680" height="99" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="174" y="242" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="710" fill="#2b2622">authority = मौजूद officer</text>
+  <g id="immediate">
+    <rect x="806" y="191" width="943" height="67" rx="32" fill="#fde9a6"/>
+    <text x="840" y="239" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="740" fill="#8a5d00">+ section की तुरंत ज़रूरत</text>
+  </g>
+  <g id="requisition">
+    <text x="180" y="338" font-family="Inter, sans-serif" font-size="62" font-weight="810" fill="#9e1b1b">Requisition</text>
+    <text x="184" y="377" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="33" font-weight="630" fill="#6f6a63">माँग-पत्र</text>
+  </g>
+  <g id="recorder">
+    <rect x="810" y="305" width="337" height="67" rx="32" fill="#9e1b1b"/>
+    <text x="978" y="352" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="760" fill="#fff">Record Officer</text>
+  </g>
+  <g id="hsa">
+    <text x="1177" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="650" fill="#6f6a63">या</text>
+    <rect x="1208" y="305" width="174" height="67" rx="32" fill="#9e1b1b"/>
+    <text x="1295" y="352" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="760" fill="#fff">HSA</text>
+  </g>
+  <g id="fixed-form">
+    <rect x="1452" y="305" width="285" height="67" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="1595" y="351" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="720" fill="#2b2622">तय form</text>
+  </g>
+  <g id="paper"><use href="piece:requisition-four-part" transform="translate(180 380) scale(1.3)"/></g>
+  <g id="perforation-accent" fill="none" stroke="#f2b705" stroke-width="4.5" stroke-dasharray="4 14" stroke-linecap="round">
+    <path d="M578 432v568M960 432v568M1342 432v568"/>
+  </g>
+    <text class="part-number" x="385" y="532" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="850" fill="#fff">1</text>
+    <text class="part-number" x="768" y="532" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="850" fill="#fff">2</text>
+    <text class="part-number" x="1150" y="532" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="850" fill="#fff">3</text>
+    <text class="part-number" x="1532" y="532" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="850" fill="#fff">4</text>
+  <text id="route-heading" x="180" y="350" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="820" fill="#9e1b1b">चारों हिस्से कहाँ?</text>
+  <g id="no-form">
+    <text id="form-no" x="174" y="242" font-family="Inter, sans-serif" font-size="44" font-weight="790" fill="#4b4f58">Form No. —</text>
+    <text id="number-note" x="500" y="242" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="760" fill="#4b4f58">नियम में कोई number नहीं</text>
+  </g>
+  <g id="part-one-destination">
+    <rect id="part-one-tint" x="210" y="575" width="345" height="429" rx="15" fill="#fde9a6" opacity="0.48"/>
+    <rect x="213" y="620" width="342" height="286" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="384" y="680" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="830" fill="#9e1b1b">Station<tspan x="384" dy="51">Master</tspan></text>
+    <text x="384" y="797" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">स्टेशन मास्टर</text>
+    <text id="from-station" x="384" y="868" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="790" fill="#2b2622">जहाँ से reserve</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.00,"fade",".part-number",{dur:0.22,stagger:0.15}],
+    [0.00,"fade","#perforation-accent",{dur:0.22}],
+    [0.42,"out","#perforation-accent",{dur:0.34,scale:1}],
+    [2.16,"swap","#authority-setup",{to:"#no-form",dur:0.38,dist:18}],
+    [3.22,"strike","#form-no",{words:"No.",color:"#4b4f58",width:4,dur:0.28,dim:0.76}],
+    [3.22,"fade","#number-note",{dur:0.28}],
+    [4.48,"swap","#requisition",{to:"#route-heading",dur:0.38,dist:18}],
+    [7.28,"fade","#part-one-destination",{dur:0.36}],
+    [10.66,"fade","#from-station",{dur:0.28}]
+  ]
+}
+</script>
+</section>
