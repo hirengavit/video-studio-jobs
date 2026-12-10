@@ -1,0 +1,89 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="sorting-office">
+    <rect id="compact-frame" x="120" y="172" width="1660" height="248" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="office-title">
+    <text id="office-title-en" x="160" y="232" font-family="Inter, sans-serif" font-size="76" font-weight="840" fill="#9e1b1b">Sorting office</text>
+    <text id="office-title-hi" x="160" y="290" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#6f6a63">छँटाई कार्यालय</text>
+    </g>
+    <rect id="office-panel" x="120" y="317" width="1660" height="495" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+
+    <g id="bag-stage"><g id="sorting-bag">
+      <use href="piece:special-mail-bag" transform="translate(1286 367) scale(.90)"/>
+      <path d="M1475 560l39 36" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+      <rect x="1500" y="585" width="232" height="76" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1616" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="790" fill="#2b2622">Sorting office</text>
+      <g id="open-flap">
+        <ellipse cx="1448" cy="412" rx="51" ry="15" fill="#4b3828" stroke="#2b2622" stroke-width="4"/>
+        <path d="M1398 414q-16-17-32-23m132 23q17-18 31-24" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </g>
+    </g>
+    </g>
+    <g id="sorting-caption">
+      <rect x="371" y="860" width="1178" height="114" rx="30" fill="#f3ead6"/>
+      <text x="960" y="936" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="790" fill="#2b2622">अपने नाम आए sorting mail bags</text>
+    </g>
+    <g id="case-stage">
+    <use id="sorting-case" href="piece:sorting-case" transform="translate(165 332) scale(.8)"/>
+    <use id="article-1" href="piece:plain-envelope" transform="translate(1348 435) scale(0.28)"/>
+    <use id="article-2" href="piece:plain-envelope" transform="translate(1343 445) scale(0.28)"/>
+    <use id="article-3" href="piece:plain-envelope" transform="translate(1338 456) scale(0.28)"/>
+    </g>
+    <g id="article-kinds-stage"><g id="article-kinds">
+      <rect x="791" y="728" width="418" height="64" rx="22" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1000" y="774" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="780" fill="#8a5d00">हर तरह के articles</text>
+    </g></g>
+  </g>
+  <g id="purposes">
+    <rect x="120" y="460" width="1660" height="542" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="176" y="529" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="810" fill="#9e1b1b">तीन मकसद</text>
+    <g id="purpose-1">
+      <rect x="160" y="551" width="1580" height="150" rx="19" fill="#f3ead6"/>
+      <rect x="180" y="598" width="58" height="56" rx="10" fill="#9e1b1b"/>
+      <text x="209" y="638" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="800" fill="#fff">1</text>
+      <text x="267" y="642" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">दूसरी जगहों पर sorting आसान</text>
+    </g>
+    <g id="purpose-placeholders">
+      <rect x="160" y="718" width="1580" height="120" rx="19" fill="#fbf7ee"/>
+      <rect x="180" y="750" width="58" height="56" rx="10" fill="#f3ead6"/>
+      <text x="209" y="790" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="750" fill="#6f6a63">2</text>
+      <rect x="160" y="852" width="1580" height="120" rx="19" fill="#fbf7ee"/>
+      <rect x="180" y="884" width="58" height="56" rx="10" fill="#f3ead6"/>
+      <text x="209" y="924" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="750" fill="#6f6a63">3</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0.98,"pop","#article-1",{from:0.9,spring:"soft"}],
+    [1.08,"move","#article-1",{by:[-963,34],spring:"soft"}],
+    [1.18,"pop","#article-2",{from:0.9,spring:"soft"}],
+    [1.28,"move","#article-2",{by:[-867,24],spring:"soft"}],
+    [1.38,"pop","#article-3",{from:0.9,spring:"soft"}],
+    [1.48,"move","#article-3",{by:[-769,13],spring:"soft"}],
+    [3.96,"pop","#article-kinds",{from:0.96,spring:"soft"}],
+    [6.46,"fade","#compact-frame",{dur:0.42}],
+    [6.46,"slide","#purposes",{from:"down",dist:34,spring:"soft"}],
+    [8.24,"fade","#purpose-1",{dur:0.36}]
+  ],
+  update(t, section, $) {
+    const u = Math.max(0, Math.min(1,(t-6.46)/0.60));
+    const p = u*u*(3-2*u);
+    const lerp=(a,b)=>a+(b-a)*p;
+    const get=id=>section.querySelector('#'+id);
+    get('office-panel').style.opacity=String(1-p);
+    get('sorting-caption').style.opacity=String(1-p);
+    get('article-kinds-stage').style.opacity=String(1-p);
+    get('case-stage').setAttribute('transform','translate('+lerp(165,150)+' '+lerp(332,190)+') scale('+lerp(1,0.375)+') translate(-165 -332)');
+    get('bag-stage').setAttribute('transform','translate('+lerp(1286,1640)+' '+lerp(367,190)+') scale('+lerp(1,1/3)+') translate(-1286 -367)');
+    const en=get('office-title-en'), hi=get('office-title-hi');
+    en.setAttribute('x', lerp(160,960-en.getComputedTextLength()/2));
+    hi.setAttribute('x', lerp(160,960-hi.getComputedTextLength()/2));
+    en.setAttribute('y', lerp(232,266));
+    hi.setAttribute('y', lerp(290,335));
+  }
+}
+</script>
+</section>
