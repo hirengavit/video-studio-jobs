@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s037" data-in="cut" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dml">
+      <rect x="120" y="280" width="820" height="420" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="due-title" x="170" y="405" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#9e1b1b">Due mail list</text>
+      <text id="due-hi" x="170" y="490" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">नियत डाक सूची</text>
+      <use href="piece:registered-list-sheet" transform="translate(1120 180) scale(1.6)"/>
+      <text x="1376" y="248" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">Due mail list</text>
+      <g id="sheet-label">
+        <rect x="1170" y="330" width="420" height="210" rx="12" fill="#fff"/>
+        <text x="1200" y="405" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">mail office</text>
+        <text x="1200" y="470" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">या transit section</text>
+      </g>
+      <g id="receive" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M1000 750 H1190 M1160 726 L1190 750 L1160 774"/></g>
+      <text id="receive-label" x="1010" y="825" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">पाने हैं</text>
+      <g id="dispatch" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M1500 750 H1710 M1680 726 L1710 750 L1680 774"/></g>
+      <text id="dispatch-label" x="1535" y="825" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">भेजने हैं</text>
+    </g>
+    <g id="points">
+      <rect x="120" y="190" width="1680" height="790" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="180" y="282" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Due mail list बताती है</text>
+      <path d="M180 320 H1740" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="#f3ead6"><rect x="170" y="345" width="1580" height="135" rx="16"/><rect x="170" y="500" width="1580" height="135" rx="16"/><rect x="170" y="655" width="1580" height="135" rx="16"/><rect x="170" y="810" width="1580" height="135" rx="16"/></g>
+      <g id="badge1"><circle cx="235" cy="412" r="35" fill="#9e1b1b"/><text x="235" y="428" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">1</text></g>
+      <g id="badge2"><circle cx="235" cy="567" r="35" fill="#9e1b1b"/><text x="235" y="583" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">2</text></g>
+      <g id="badge3"><circle cx="235" cy="722" r="35" fill="#9e1b1b"/><text x="235" y="738" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">3</text></g>
+      <g id="badge4"><circle cx="235" cy="877" r="35" fill="#9e1b1b"/><text x="235" y="893" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">4</text></g>
+      <text id="row1" x="310" y="428" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Loose bags के साथ mail list कब</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.04, 'draw', '#receive', {dur: 0.45}],
+      [1.04, 'fade', '#receive-label', {dur: 0.3}],
+      [2.72, 'draw', '#dispatch', {dur: 0.45}],
+      [2.72, 'fade', '#dispatch-label', {dur: 0.3}],
+      [4.26, 'out', '#dml', {dur: 0.3}],
+      [4.26, 'fade', '#points', {dur: 0.3}],
+      [5.02, 'pop', '#badge1'],
+      [5.17, 'pop', '#badge2'],
+      [5.32, 'pop', '#badge3'],
+      [5.47, 'pop', '#badge4'],
+      [7.18, 'fade', '#row1', {dur: 0.4}],
+    ],
+  }
+  </script>
+</section>
