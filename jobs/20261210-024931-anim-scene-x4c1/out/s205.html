@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s205" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap-banner">
+      <rect x="120" y="180" width="1680" height="150" rx="28" fill="#9e1b1b"/>
+      <path d="M166 216v76" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      <text x="200" y="238" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="790" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="trap-line" x="200" y="299" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="800" fill="#fff">Record Officer report आगे भेजता है</text>
+    </g>
+
+    <g id="hsa-stop">
+      <rect x="120" y="479" width="420" height="347" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="145" y="506" width="370" height="105" rx="18" fill="#9e1b1b"/>
+      <text x="330" y="578" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="850" fill="#fff">HSA</text>
+      <text x="330" y="682" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="730" fill="#2b2622">लिखता है</text>
+      <text x="330" y="758" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="790" fill="#9e1b1b">Form MS-83</text>
+    </g>
+    <path id="to-record" d="M550 560H722m-19-15 19 15-19 15" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="record-stop">
+      <rect x="740" y="479" width="440" height="347" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="765" y="506" width="390" height="105" rx="18" fill="#9e1b1b"/>
+      <text x="960" y="575" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="830" fill="#fff">Record Officer</text>
+      <text x="960" y="682" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#6f6a63">के ज़रिए</text>
+    </g>
+    <path id="to-super" d="M1193 560H1382m-19-15 19 15-19 15" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="super-stop">
+      <rect x="1400" y="479" width="400" height="260" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1420" y="499" width="360" height="86" rx="18" fill="#9e1b1b"/>
+      <text x="1600" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="830" textLength="323" lengthAdjust="spacingAndGlyphs" fill="#fff">Superintendent</text>
+      <g id="sorting-alternative">
+        <text x="1600" y="627" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="660" fill="#6f6a63">या</text>
+        <rect x="1420" y="645" width="360" height="67" rx="17" fill="#f3ead6"/>
+        <text x="1600" y="690" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="800" textLength="334" lengthAdjust="spacingAndGlyphs" fill="#2b2622">Superintendent (Sorting)</text>
+      </g>
+    </g>
+    <g id="ms83"><g id="ms83-packet">
+      <use href="piece:invoice-sheet" transform="translate(275 350) scale(0.36)"/>
+      <rect x="274" y="425" width="110" height="48" rx="10" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="329" y="458" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="810" fill="#9e1b1b">MS-83</text>
+    </g></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.52,'pop','#record-stop',{spring:'soft',from:0.94}],
+      [0.52,'draw','#to-record',{dur:0.52}],
+      [0.60,'move','#ms83',{by:[630,0],spring:'soft'}],
+      [2.40,'pop','#super-stop',{spring:'soft',from:0.94}],
+      [2.40,'draw','#to-super',{dur:0.52}],
+      [2.50,'move','#ms83-packet',{by:[630,0],spring:'soft'}],
+      [3.48,'fade','#sorting-alternative',{dur:0.38}],
+      [6.22,'slide','#trap-banner',{from:'up',dist:34,spring:'soft'}],
+      [7.46,'type','#trap-line',{cps:30}]
+    ]
+  }
+  </script>
+</section>
