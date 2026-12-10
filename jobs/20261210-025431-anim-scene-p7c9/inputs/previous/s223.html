@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s223" data-in="cut" data-section="PART 10 · मुहरें, seals, चाबियाँ और set का सामान" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="मुहर की तारीख: set शुरू होने का दिन">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rule">
+    <rect x="120" y="200" width="1680" height="130" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="153" y="228" width="12" height="74" rx="6" fill="#9e1b1b"/>
+    <text id="rule-line" x="198" y="284" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="750" fill="#2b2622">तारीख = set के working hours शुरू होने का दिन</text>
+  </g>
+  <g id="time-block">
+    <rect x="160" y="402" width="1600" height="322" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M184 402H960V600H160V426Q160 402 184 402Z" fill="#f3ead6"/>
+    <path d="M960 402H1736Q1760 402 1760 426V600H960Z" fill="#fbf7ee"/>
+    <text id="june12" x="560" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="820" fill="#9e1b1b">12 June</text>
+    <text x="1360" y="501" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="820" fill="#2b2622">13 June</text>
+    <path d="M160 600H1760" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <path d="M960 423V572" stroke="#6f6a63" stroke-width="3" stroke-dasharray="6 9"/>
+    <path d="M960 575v50" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="960" cy="600" r="8" fill="#2b2622"/>
+    <text x="960" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="730" fill="#2b2622">00:00</text>
+  </g>
+  <rect id="set-bar" x="780" y="585" width="134" height="30" rx="8" fill="#9e1b1b"/>
+  <rect id="bar-across-midnight" x="906" y="585" width="374" height="30" rx="8" fill="#9e1b1b"/>
+  <g id="start-mark">
+    <circle cx="780" cy="600" r="15" fill="#f2b705" stroke="#9e1b1b" stroke-width="5"/>
+    <path d="M780 616V638" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <rect x="690" y="636" width="180" height="63" rx="29" fill="#fde9a6"/>
+    <text x="780" y="681" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="790" fill="#8a5d00">22:00</text>
+  </g>
+  <g id="end-marker">
+    <circle cx="1280" cy="600" r="14" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="5"/>
+    <path d="M1280 615v23" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1130" y="636" width="300" height="64" rx="29" fill="#f3ead6"/>
+    <text id="end-marker-text" x="1280" y="680" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="770" fill="#2b2622">13 June · खत्म</text>
+  </g>
+  <g id="date-postmark" transform="rotate(-6 960 854)">
+    <rect x="754" y="749" width="412" height="213" rx="80" fill="#9e1b1b"/>
+    <rect x="765" y="760" width="390" height="191" rx="70" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="5 7"/>
+    <text x="960" y="814" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="780" fill="#fff">12 June 22:00</text>
+    <text x="960" y="904" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="860" fill="#fde9a6">→ 12 June</text>
+  </g>
+  <text id="end-not-decisive" x="1478" y="807" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="760" fill="#4b4f58">खत्म होने से तारीख तय नहीं</text>
+  <g id="custody-next">
+    <rect x="1400" y="882" width="400" height="87" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1600" y="941" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="770" fill="#2b2622">Custody के नियम</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, "highlight", "#rule-line", {words: "शुरू", color: "#f2b705", opacity: 0.43, dur: 0.001}],
+    [0, "reveal", "#bar-across-midnight", {from: "left", dur: 1.40}],
+    [1.60, "pop", "#end-marker", {from: 0.94, spring: "snap"}],
+    [4.90, "stamp", "#date-postmark", {from: 1.32, rot: -6, spring: "soft"}],
+    [7.66, "strike", "#end-marker-text", {color: "#4b4f58", width: 6, dur: 0.27, dim: 0.67}],
+    [7.66, "fade", "#end-not-decisive", {dur: 0.32}],
+    [9.81, "fade", "#custody-next", {dur: 0.34}]
+  ]
+}
+</script>
+</section>
