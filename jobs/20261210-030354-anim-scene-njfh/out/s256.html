@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s256" data-in="cut" data-section="PART 11 · रुकावट और misconnection की reporting" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="उसी Division में railway designation ज़रूरी नहीं; अब किसी section के खिलाफ़ report">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="letter">
+      <use href="piece:authority-letter" transform="translate(140 200) scale(1.6)"/>
+      <path id="wide-strip" d="M182 264H697L725 293V359Q725 373 711 373H182Q170 373 170 361V276Q170 264 182 264Z" fill="#9e1b1b"/>
+      <text id="letter-title" x="407" y="337" text-anchor="middle" font-family="Inter,sans-serif" font-size="57" font-weight="800" fill="#fff">Letter</text>
+      <text id="report-title" x="448" y="333" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="760" fill="#fff">Report: section के खिलाफ़</text>
+      <path id="sample-underline" d="M198 545.6H690" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+      <text id="letter-sample" x="198" y="532" font-family="Inter,sans-serif" font-size="36" font-weight="690" fill="#2b2622">Section designation (beat)</text>
+    </g>
+    <g id="pattern">
+      <rect x="860" y="230" width="940" height="298" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="designation">
+        <rect x="896" y="285" width="552" height="101" rx="24" fill="#9e1b1b"/>
+        <text x="1172" y="351" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="790" fill="#fff">Section designation</text>
+      </g>
+      <g id="beat">
+        <g id="beat-contents">
+          <rect x="1480" y="285" width="279" height="101" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+          <text x="1619.5" y="351" text-anchor="middle" font-family="Inter,sans-serif" font-size="53" font-weight="780" fill="#2b2622">( beat )</text>
+        </g>
+        <text x="1619.5" y="466" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#4b4f58">brackets में beat</text>
+      </g>
+    </g>
+    <g id="shared-beat">
+      <rect x="860" y="563" width="940" height="229" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="902" y="626" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="770" fill="#9e1b1b">कई sections, एक beat?</text>
+      <g id="railway-addition">
+        <rect x="902" y="644" width="218" height="64" rx="19" fill="#fde9a6"/>
+        <text x="1011" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#8a5d00">पहली बार:</text>
+        <text x="902" y="761" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">+ train का railway designation</text>
+      </g>
+    </g>
+    <g id="same-division">
+      <rect x="860" y="806" width="940" height="116" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="902" y="877" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="710" fill="#2b2622">उसी <tspan font-weight="830">Division</tspan> के अंदर:</text>
+      <text id="division-exception" x="1748" y="877" text-anchor="end" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="800" fill="#4b4f58">ज़रूरी नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.64, 'fade', '#same-division', {dur:0.34}],
+      [5.06, 'fade', '#division-exception', {dur:0.34}],
+      [6.38, 'fade', '#wide-strip', {dur:0.38}],
+      [6.38, 'swap', '#letter-title', {to:'#report-title',dur:0.46,dist:14}]
+    ],
+    update(t, section, $) {
+      const tile = $("#beat-contents")[0];
+      if (tile) tile.style.opacity = String(1 - 0.65 * Math.min(1, Math.max(0, (t - 5.06) / 0.34)));
+    }
+  }
+  </script>
+</section>
