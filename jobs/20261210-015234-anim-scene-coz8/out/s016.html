@@ -72,7 +72,7 @@
     const u = Math.max(0, Math.min(1,(t-6.46)/0.60));
     const p = u*u*(3-2*u);
     const lerp=(a,b)=>a+(b-a)*p;
-    const get=id=>section.querySelector('#'+id);
+    const get=id=>$('#'+id)[0];
     get('office-panel').style.opacity=String(1-p);
     get('sorting-caption').style.opacity=String(1-p);
     get('article-kinds-stage').style.opacity=String(1-p);
