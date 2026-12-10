@@ -8,7 +8,7 @@
         <use id="transit-bag" href="piece:special-mail-bag" transform="translate(268 428.4) scale(0.9)"/>
       </g>
       <rect x="878" y="284" width="897" height="616" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
-      <text x="952" y="422" font-family="Inter, sans-serif" font-size="77" font-weight="830" fill="#9e1b1b">Forward bags</text>
+      <text id="forward-heading" x="952" y="422" font-family="Inter, sans-serif" font-size="77" font-weight="830" fill="#9e1b1b">Forward bags</text>
       <g id="loose-chip">
         <rect x="951" y="482" width="751" height="112" rx="22" fill="#f3ead6"/>
         <text x="994" y="554" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="740" fill="#2b2622">Loose मिले</text>
@@ -78,6 +78,8 @@
       carry('#small-first',4.60,625);
       carry('#small-second',4.78,501);
       carry('#loose-forward',4.96,1036);
+      const heading=$('#forward-heading')[0];
+      if(heading) heading.style.opacity=String(1-smooth((t-4.43)/0.19)+smooth((t-6.30)/0.24));
       const bag=$('#transit-group')[0];
       if(bag) bag.style.opacity=String(1-0.60*smooth((t-6.14)/0.45));
     }
