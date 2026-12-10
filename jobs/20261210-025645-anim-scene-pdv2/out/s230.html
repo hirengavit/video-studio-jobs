@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s230" data-in="cut" data-section="PART 10 · मुहरें, seals, चाबियाँ और set का सामान" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="पोर्टफोलियो HSA या Mail Guard की निजी अभिरक्षा में, मुख्यालय और बाहरी स्टेशन दोनों जगह बंद या सुरक्षित">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="portfolio">
+      <rect x="585" y="178" width="750" height="411" rx="32" fill="#f3ead6"/>
+      <path d="M662 565h596" fill="none" stroke="#c7a981" stroke-width="4" stroke-linecap="round"/>
+      <use id="case-piece" href="piece:portfolio-case" transform="translate(674 184) scale(1.1)"/>
+      <text id="plate-label" x="960" y="478" text-anchor="middle" textLength="198" lengthAdjust="spacingAndGlyphs" font-family="Inter,sans-serif" font-weight="810" font-size="32" fill="#2b2622">A-26 · Set No. 4</text>
+    </g>
+    <g id="hsa">
+      <rect x="420" y="606" width="480" height="80" rx="28" fill="#9e1b1b"/>
+      <text x="660" y="660" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="40" fill="#fff">HSA</text>
+    </g>
+    <g id="guard">
+      <rect x="1020" y="606" width="480" height="80" rx="28" fill="#9e1b1b"/>
+      <text x="1260" y="660" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="40" fill="#fff">Mail Guard</text>
+    </g>
+    <text id="or" x="960" y="660" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="40" fill="#6f6a63">या</text>
+    <g id="custody">
+      <text x="960" y="730" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="40" fill="#2b2622">personal custody · निजी अभिरक्षा</text>
+      <path id="custody-underline" d="M656 742Q960 750 1264 742" fill="none" stroke="#f2b705" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="hq">
+      <rect x="160" y="765" width="740" height="188" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="202" y="850" font-family="Inter,sans-serif" font-weight="790" font-size="44" fill="#9e1b1b">Headquarters</text>
+      <text x="203" y="903" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="650" font-size="34" fill="#6f6a63">मुख्यालय</text>
+      <g id="hq-lock" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M772 845v-17a25 25 0 0 1 50 0v17" fill="none"/>
+        <rect x="762" y="844" width="70" height="58" rx="10" fill="#fde9a6"/>
+        <path d="M797 869v12" fill="none"/><circle cx="797" cy="867" r="3" fill="#2b2622"/>
+      </g>
+    </g>
+    <g id="outstation">
+      <rect x="1020" y="765" width="740" height="188" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1062" y="850" font-family="Inter,sans-serif" font-weight="790" font-size="44" fill="#9e1b1b">Outstation</text>
+      <text x="1063" y="903" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="650" font-size="34" fill="#6f6a63">बाहरी स्टेशन</text>
+      <g id="outstation-lock" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1632 845v-17a25 25 0 0 1 50 0v17" fill="none"/>
+        <rect x="1622" y="844" width="70" height="58" rx="10" fill="#fde9a6"/>
+        <path d="M1657 869v12" fill="none"/><circle cx="1657" cy="867" r="3" fill="#2b2622"/>
+      </g>
+    </g>
+    <g id="closed-safe">
+      <rect x="160" y="965" width="1600" height="73" rx="23" fill="#fde9a6"/>
+      <text x="960" y="1015" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="700" font-size="38" fill="#2b2622">दोनों जगह बंद या सुरक्षित रखने का इंतज़ाम</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.11, 'pop', '#hsa', {from:0.9,spring:'soft'}],
+      [2.12, 'fade', '#or', {dur:0.25}],
+      [2.76, 'pop', '#guard', {from:0.9,spring:'soft'}],
+      [3.72, 'fade', '#custody', {dur:0.32}],
+      [4.10, 'draw', '#custody-underline', {dur:0.38}],
+      [5.88, 'slide', '#hq', {from:'down',dist:25,spring:'soft'}],
+      [7.26, 'slide', '#outstation', {from:'down',dist:25,spring:'soft'}],
+      [9.48, 'pop', '#hq-lock, #outstation-lock', {from:0.85,spring:'soft'}],
+      [9.48, 'fade', '#closed-safe', {dur:0.32}]
+    ]
+  }
+  </script>
+</section>
