@@ -55,8 +55,9 @@
       [10.78,"fade","#count-correct",{dur:0.2}]
     ],
     update(t,section,$) {
-      const u=Math.max(0,Math.min(1,(t-2.28)/0.36));
+      const u=Math.max(0,Math.min(1,(t-2.08)/0.20));
       const w=u*u*(3-2*u);
+      const fade=Math.max(0,Math.min(1,(t-2.28)/0.25));
       const head=$('#insured-heading')[0];
       head.setAttribute('y',290-45*w);
       head.setAttribute('font-size',87-9*w);
@@ -64,8 +65,8 @@
         const e=$('#'+id)[0];
         e.setAttribute('y',y0+(y1-y0)*w);
         e.setAttribute('font-size',f0+(36-f0)*w);
-        if(w>0) e.style.fill='#6f6a63';
-        e.style.opacity=String(1-.45*w);
+        if(fade>0) e.style.fill='#6f6a63';
+        e.style.opacity=String(1-.45*fade);
       }
       $('#hsa-present')[0].setAttribute('transform','translate(972 '+(536-170*w)+') scale('+(1-.26*w)+') translate(-972 -536)');
     }
