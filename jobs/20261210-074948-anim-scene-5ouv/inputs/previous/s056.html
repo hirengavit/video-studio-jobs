@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s056" data-in="cut" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="recall">
+      <rect x="160" y="230" width="1600" height="680" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:registered-list-sheet" transform="translate(340 305) scale(1.2)"/>
+      <text x="532" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="58" fill="#2b2622">Sorting list</text>
+      <g id="recall-arrow" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M780 530 H1080 M1050 500 L1080 530 L1050 560"/>
+      </g>
+      <g>
+        <rect x="1130" y="420" width="480" height="155" rx="78" fill="#9e1b1b"/>
+        <text x="1370" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="53" fill="#ffffff">Record Officer</text>
+      </g>
+      <text id="recall-label" x="1370" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">वापस मँगवाता है</text>
+    </g>
+    <g id="lost">
+      <rect x="160" y="240" width="1600" height="660" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="none" stroke="#6f6a63" stroke-width="5" stroke-dasharray="16 12">
+        <rect x="310" y="340" width="250" height="330" rx="6"/>
+        <path d="M350 410 H520 M350 455 H520 M350 500 H520 M350 545 H520"/>
+      </g>
+      <text id="lost-label" x="435" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">गुम</text>
+      <g id="arrow-one" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M610 505 H735 M705 475 L735 505 L705 535"/>
+      </g>
+      <g id="recovery">
+        <use href="piece:form-number-stamp" transform="translate(760 355) scale(1)"/>
+        <text x="1000" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="150" font-weight="700" fill="#ffffff">Rs 1</text>
+      </g>
+      <text id="nominal" x="1000" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#6f6a63">नाममात्र वसूली</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#recall'], [4.02, '#lost']],
+    on: [
+      [2.34, 'draw', '#recall-arrow', {dur: 0.6}],
+      [2.34, 'fade', '#recall-label', {dur: 0.5}],
+      [4.74, 'fade', '#lost-label', {dur: 0.4}],
+      [8.30, 'draw', '#arrow-one', {dur: 0.5}],
+      [8.30, 'stamp', '#recovery'],
+      [8.92, 'fade', '#nominal', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
