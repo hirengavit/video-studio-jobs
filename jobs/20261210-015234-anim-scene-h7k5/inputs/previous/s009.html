@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s009" data-in="cut" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="RMS does not work only on trains">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="180" width="1680" height="150" rx="24" fill="#9e1b1b"/>
+    <path d="M167 291l41-75 41 75z" fill="#f2b705" stroke="#f2b705" stroke-width="5" stroke-linejoin="round"/>
+    <path d="M208 245v19" fill="none" stroke="#7d1414" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="208" cy="278" r="4.5" fill="#7d1414"/>
+    <text x="283" y="231" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+    <text id="banner" x="283" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="800" fill="#ffffff">नाम में Railway है, पर काम सिर्फ trains में नहीं</text>
+
+    <g id="wrong-card">
+      <rect x="120" y="380" width="780" height="420" rx="28" fill="#fff" stroke="#4b4f58" stroke-width="4"/>
+      <path d="M120 408q0-28 28-28h724q28 0 28 28v66H120z" fill="#4b4f58"/>
+      <text x="510" y="443" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#fff">भ्रामक विकल्प</text>
+      <text id="wrong-claim" x="510" y="599" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="66" font-weight="800" fill="#4b4f58">RMS सिर्फ trains में</text>
+      <g id="wrong-mark">
+        <circle cx="510" cy="704" r="51" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+        <path d="M490 684l40 40m0-40-40 40" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <g id="right-card">
+      <rect x="1020" y="380" width="780" height="420" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1020 408q0-28 28-28h724q28 0 28 28v66h-780z" fill="#f3ead6"/>
+      <text x="1410" y="443" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">सही बात</text>
+      <text x="1410" y="599" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Rail · Road · River · Air</text>
+      <circle cx="1410" cy="704" r="51" fill="#2e7d4f"/>
+      <path d="M1386 704l17 17 33-36" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <g id="remember">
+      <rect x="120" y="840" width="1680" height="120" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="920" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="800" fill="#2b2622">RMS = चारों रास्ते</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.12, "highlight", "#banner", {words: "Railway", color: "#f2b705", opacity: 0.34, dur: 0.38, pad: 4}],
+      [3.56, "slide", "#wrong-card", {from: "left", dist: 100, spring: "soft"}],
+      [5.74, "underline", "#wrong-claim", {words: "सिर्फ trains", color: "#4b4f58", width: 5, dur: 0.36}],
+      [8.18, "strike", "#wrong-claim", {color: "#4b4f58", width: 8, dur: 0.24, dim: 0.72}],
+      [8.18, "pop", "#wrong-mark", {from: 0.8, spring: "snap"}],
+      [8.60, "fade", "#right-card", {dur: 0.32}],
+      [9.24, "fade", "#remember", {dur: 0.26}]
+    ]
+  }
+  </script>
+</section>
