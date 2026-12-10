@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s109" data-in="cut" data-section="PART 5 · Sorting Assistant का काम" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Return the sorting list to recover the receipt; a lost list requires a one rupee nominal recovery before replacement">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="recover">
+    <g id="sorting-sheet">
+    <use href="piece:registered-list-sheet" transform="translate(160 220) scale(1.6)"/>
+    <text x="416" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="820" fill="#fff">Sorting list</text>
+    <g id="list-hindi">
+      <rect x="296" y="354" width="330" height="61" rx="12" fill="#f3ead6"/>
+      <text x="461" y="398" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="710" fill="#2b2622">छँटाई सूची</text>
+    </g>
+  </g>
+  <g id="receipt-slip">
+    <rect x="516" y="774" width="234" height="104" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M545 800h177" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+    <text x="633" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="780" fill="#2b2622">receipt</text>
+  </g>
+
+    <text id="return-list" x="416" y="965" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="780" fill="#9e1b1b">List लौटाने पर</text>
+    <path id="return-arrow" d="M827 730 C807 779 786 805 761 814 M785 786 L761 814 L799 820" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="receipt-return" x="760" y="935" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="760" fill="#2e7d4f">receipt वापस</text>
+    <path id="split" d="M944 233v725" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <g id="lost">
+      <text x="1020" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="790" fill="#9e1b1b">List खो जाए</text>
+      <path id="lost-outline" d="M1049 354H1215L1267 406V618H1049Z M1215 354V406H1267 M1081 455H1231 M1081 493H1231 M1081 531H1231 M1081 569H1192" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="9 10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="replacement">
+      <rect x="1020" y="675" width="737" height="103" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1388" y="741" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="740" fill="#6f6a63">नई list से पहले</text>
+    </g>
+    <g id="rupee">
+      <rect x="1362" y="354" width="318" height="265" rx="30" fill="#9e1b1b"/>
+      <rect x="1379" y="371" width="284" height="231" rx="18" fill="none" stroke="#f3ead6" stroke-width="6" stroke-dasharray="1 14" stroke-linecap="round"/>
+      <text x="1521" y="531" text-anchor="middle" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="133" font-weight="850" fill="#fff">₹1</text>
+    </g>
+    <g id="nominal">
+      <text x="1388" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="820" fill="#2b2622">nominal recovery</text>
+      <text x="1388" y="932" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="690" fill="#6f6a63">नाम मात्र वसूली</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1}],[6.84,{zoom:1}],[9.04,{on:'#rupee',zoom:1.06},'smooth']],
+  on:[
+    [0.32,'draw','#return-arrow',{dur:0.43}],
+    [1.58,'slide','#receipt-slip',{from:'right',dist:105,spring:'soft'}],
+    [2.06,'fade','#receipt-return',{dur:0.28}],
+    [3.74,'fade','#lost',{dur:0.29}],
+    [3.74,'reveal','#lost-outline',{from:'up',dur:0.44}],
+    [5.36,'fade','#replacement',{dur:0.31}],
+    [6.84,'stamp','#rupee',{from:1.23,spring:'soft',rot:-3}],
+    [7.90,'fade','#nominal',{dur:0.32}]
+  ]
+}
+</script>
+</section>
