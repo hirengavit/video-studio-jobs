@@ -1,0 +1,86 @@
+<section class="vs-scene" id="s285" data-in="cut" data-section="PART 13 · काम पूरा करना, custody सौंपना और records" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="forward">
+      <rect x="145" y="284" width="692" height="616" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M172 828H811" stroke="#a68e65" stroke-width="4" stroke-linecap="round"/>
+      <g id="transit-group">
+        <use id="transit-bag" href="piece:special-mail-bag" transform="translate(268 428.4) scale(0.9)"/>
+      </g>
+      <rect x="878" y="284" width="897" height="616" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="952" y="422" font-family="Inter, sans-serif" font-size="77" font-weight="830" fill="#9e1b1b">Forward bags</text>
+      <g id="loose-chip">
+        <rect x="951" y="482" width="751" height="112" rx="22" fill="#f3ead6"/>
+        <text x="994" y="554" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="740" fill="#2b2622">Loose मिले</text>
+      </g>
+      <g id="transit-chip">
+        <rect x="951" y="631" width="751" height="112" rx="22" fill="#f3ead6"/>
+        <text x="994" y="703" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="740" fill="#2b2622">transit bags से निकाले</text>
+      </g>
+    </g>
+      <g id="dispatch-label">
+      <rect x="145" y="186" width="692" height="68" rx="33" fill="#fde9a6"/>
+      <text x="491" y="233" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="780" fill="#5c3f00">Dispatch तक</text>
+    </g>
+    <text id="custody" x="952" y="237" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#2b2622"><tspan fill="#9e1b1b" font-weight="830">in-charge official</tspan> की custody</text>
+    <g id="custody-box">
+      <use href="piece:mail-box-locked" transform="translate(1040 435) scale(1.21)"/>
+    </g>
+    <g id="forward-cargo">
+      <g id="loose-forward">
+        <use href="piece:special-mail-bag" transform="translate(149 628.2) scale(0.45)"/>
+      </g>
+        <g id="small-forward">
+          <g id="small-first-shift" transform="translate(223 299.16)">
+            <g id="small-first"><use href="piece:special-mail-bag" transform="translate(327.2 369) scale(0.36)"/></g>
+          </g>
+          <g id="small-second-shift" transform="translate(286 288.16)">
+            <g id="small-second"><use href="piece:special-mail-bag" transform="translate(403.2 380) scale(0.36)"/></g>
+          </g>
+        </g>
+    </g>
+    <g id="locked-caption">
+      <rect x="1090" y="807" width="330" height="71" rx="35" fill="#fde9a6"/>
+      <text x="1255" y="857" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="790" fill="#5c3f00">ताले में</text>
+    </g>
+    <g id="own-key">
+      <use href="piece:key-icon" transform="translate(1440 533) scale(1.4)"/>
+      <text x="1621" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="820" fill="#9e1b1b">चाबी:</text>
+      <text x="1621" y="770" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="740" fill="#2b2622">उसी के पास</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.00,'fade','#dispatch-label',{dur:0.25}],
+      [1.72,'fade','#custody',{dur:0.32}],
+      [4.40,'out','#loose-chip',{dur:0.20,scale:1}],
+      [4.40,'out','#transit-chip',{dur:0.20,scale:1}],
+      [4.60,'pop','#custody-box',{from:0.95,spring:'soft'}],
+
+      [5.52,'pulse','#padlock',{amount:0.30}],
+      [5.52,'fade','#locked-caption',{dur:0.28}],
+      [6.48,'pop','#own-key',{from:0.93,spring:'soft'}]
+    ],
+    update(t,section,$) {
+      const clamp=(x)=>Math.max(0,Math.min(1,x));
+      const smooth=(x)=>{const a=clamp(x);return a*a*(3-2*a);};
+      const carry=(sel,start,dx)=>{
+        const node=$(sel)[0];
+        if(!node) return;
+        const q=t-start;
+        const x=dx*smooth(q/0.77);
+        const lift=-355*smooth(q/0.52);
+        const sink=46*smooth((q-0.72)/0.49);
+        node.setAttribute('transform','translate('+x+' '+(lift+sink)+')');
+        node.style.opacity=String(1-smooth((q-0.74)/0.60));
+      };
+      carry('#small-first',4.60,625);
+      carry('#small-second',4.78,501);
+      carry('#loose-forward',4.96,1036);
+      const bag=$('#transit-group')[0];
+      if(bag) bag.style.opacity=String(1-0.60*smooth((t-6.14)/0.45));
+    }
+  }
+  </script>
+</section>
