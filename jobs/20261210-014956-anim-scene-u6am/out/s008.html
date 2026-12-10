@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s008" data-in="cut" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g font-family="Inter, sans-serif">
+      <use href="piece:post-office-icon" transform="translate(147 163) scale(.585)"/>
+      <text x="241" y="381" text-anchor="middle" font-size="57" font-weight="750" fill="#2b2622">Post Offices</text>
+      <text x="241" y="429" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#6f6a63">डाकघर</text>
+      <g fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path id="collection" d="M437 301H531m-20-18 20 18-20 18"/>
+      </g>
+      <g>
+        <rect x="553" y="207" width="410" height="190" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <rect x="990" y="207" width="410" height="190" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <g text-anchor="middle">
+          <text x="758" y="284" font-size="61" font-weight="800" fill="#2b2622">mail offices</text>
+          <text x="1195" y="284" font-size="61" font-weight="800" fill="#2b2622">sections</text>
+          <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">
+            <text x="758" y="347" font-family="'Noto Sans Devanagari', Inter, sans-serif">मेल कार्यालय</text>
+            <text x="1195" y="347" font-family="'Noto Sans Devanagari', Inter, sans-serif">अनुभाग</text>
+          </g>
+        </g>
+      </g>
+      <g fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path class="fan-trace" d="M1425 301H1457C1515 301 1530 213 1584 213h52m-18-15 18 15-18 15"/>
+        <path class="fan-trace" d="M1425 301H1636m-18-15 18 15-18 15"/>
+        <path class="fan-trace" d="M1425 301H1457C1515 301 1530 389 1584 389h52m-18-15 18 15-18 15"/>
+      </g>
+      <g id="envelopes">
+        <use href="piece:plain-envelope" transform="translate(1660 170) scale(.455)"/>
+        <use href="piece:plain-envelope" transform="translate(1660 258) scale(.455)"/>
+        <use href="piece:plain-envelope" transform="translate(1660 346) scale(.455)"/>
+      </g>
+    </g>
+    <g id="rule-card">
+      <rect x="120" y="470" width="1680" height="530" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M151 470H1769Q1800 470 1800 501H120Q120 470 151 470Z" fill="#9e1b1b"/>
+      <text id="rule-phrase" x="203" y="637" font-family="Georgia, serif" font-size="59" fill="#2b2622">RMS work: by rail, road, river and air</text>
+      <path d="M203 699H1717" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <g id="rule-gist" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622">
+        <text x="203" y="744" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="650" fill="#6f6a63">सार (gist)</text>
+        <text x="203" y="797" font-size="45" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Post Offices की mail, mail offices और sections से</text>
+        <text x="203" y="855" font-size="45" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">इकट्ठी होकर बँटती है</text>
+      </g>
+      <text id="source" x="203" y="960" font-family="Inter, sans-serif" font-size="38" font-weight="730" fill="#6f6a63">Postal Manual Volume V · Rule 2</text>
+      <g id="postmark" fill="#9e1b1b" stroke="#9e1b1b">
+        <circle cx="1558" cy="644" r="107" fill="none" stroke-width="5"/>
+        <circle cx="1558" cy="644" r="94" fill="none" stroke-width="2"/>
+        <path d="M1497 653h122" fill="none" stroke-width="2"/>
+        <g text-anchor="middle" stroke="none" font-family="Inter, sans-serif">
+          <text x="1558" y="627" font-size="42" font-weight="800">RULE 2</text>
+          <text x="1558" y="704" font-size="35" font-weight="750">VOL V</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.24, 'draw', '#collection', {dur: 0.48}],
+      [3.90, 'draw', '.fan-trace', {dur: 0.46}],
+      [3.90, 'fade', '#envelopes', {dur: 0.36}],
+      [4.92, 'slide', '#rule-card', {from: 'down', dist: 64, spring: 'soft'}],
+      [4.92, 'type', '#source', {cps: 60}],
+      [7.06, 'stamp', '#postmark', {from: 1.16, rot: -5, spring: 'soft'}],
+      [7.88, 'highlight', '#rule-phrase', {words: 'rail, road, river and air', color: '#f2b705', opacity: 0.45}],
+      [8.50, 'fade', '#rule-gist', {dur: 0.28}]
+    ]
+  }
+  </script>
+</section>
