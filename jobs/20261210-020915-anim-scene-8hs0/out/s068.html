@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s068" data-in="cut" data-section="PART 3 · चार departments और काम का बँटवारा" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="140" y="220" width="1640" height="740" rx="35" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="162" y="241" width="770" height="115" rx="21" fill="#9e1b1b"/>
+    <text x="547" y="316" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="800" fill="#fff">Sorting office के लिए</text>
+    <g id="duty-column-heading" opacity="0.4">
+      <rect x="988" y="241" width="770" height="115" rx="21" fill="#9e1b1b"/>
+      <text x="1373" y="316" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="800" fill="#fff">Section के लिए</text>
+    </g>
+    <path d="M960 240V938" stroke="#ead9a8" stroke-width="3"/>
+    <g id="sorting-duty">
+      <text x="547" y="435" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">कौन-सा SA, किन bags</text>
+      <rect x="212" y="623" width="670" height="9" rx="4.5" fill="#ead9a8"/>
+      <g class="mail-bag"><use href="piece:special-mail-bag" transform="translate(280 461) scale(0.35)"/></g>
+      <g class="mail-bag"><use href="piece:special-mail-bag" transform="translate(484 461) scale(0.35)"/></g>
+      <g class="mail-bag"><use href="piece:special-mail-bag" transform="translate(688 461) scale(0.35)"/></g>
+      <g id="inspect-action">
+        <rect x="214" y="637" width="666" height="95" rx="20" fill="#f3ead6"/>
+        <text x="547" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">articles जाँचे + pack करे</text>
+      </g>
+      <path d="M212 760H882" stroke="#ead9a8" stroke-width="2"/>
+      <g id="important-bags">
+        <text x="214" y="832" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="760" fill="#2b2622">ज़्यादा ज़रूरी bags →</text>
+      </g>
+      <g id="senior-sas">
+        <rect x="662" y="781" width="260" height="73" rx="17" fill="#fde9a6"/>
+        <text x="792" y="832" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#8a5d00">senior SAs</text>
+      </g>
+    </g>
+      <text id="including-hsa" x="792" y="905" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="770" fill="#8a5d00">(HSA समेत)</text>
+    <g id="section-wagon">
+      <use href="piece:rail-wagon-icon" transform="translate(1213 344) scale(0.8)"/>
+    </g>
+    <g id="weight">
+      <rect x="990" y="595" width="750" height="133" rx="22" fill="#f3ead6"/>
+      <text x="1365" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">van में वज़न बराबर</text>
+      <text x="1365" y="704" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="650" fill="#2b2622">bags का इंतज़ाम</text>
+    </g>
+    <g id="cage-details">
+      <rect x="990" y="771" width="750" height="156" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1365" y="836" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="780" fill="#9e1b1b">Prescribed cage transit bags</text>
+      <text x="1365" y="899" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="660" fill="#2b2622">का ब्योरा</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.00,'fade','#including-hsa',{dur:0.28}],
+      [2.10,'fade','#section-wagon',{dur:0.40}],
+      [3.08,'fade','#weight',{dur:0.34}],
+      [7.38,'fade','#cage-details',{dur:0.34}]
+    ],
+    update(t,section,$) {
+      const u=Math.max(0,Math.min(1,(t-2.10)/0.40));
+      const wagon=$('#section-wagon')[0];
+      const heading=$('#duty-column-heading')[0];
+      if (wagon) wagon.setAttribute('transform','translate(0 '+(20*(1-u))+')');
+      if (heading) heading.setAttribute('opacity',0.4+0.6*u);
+    }
+  }
+  </script>
+</section>
