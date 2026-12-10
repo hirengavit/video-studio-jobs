@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s030" data-in="cut" data-section="PART 2 · Set और उसकी numbering" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="260" y="186" width="9" height="65" rx="4" fill="#f2b705"/>
+  <text x="292" y="237" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="760" fill="#2b2622">Section के sets: क्रम से numbered</text>
+  <g id="section-designation">
+    <rect x="200" y="260" width="700" height="340" rx="26" fill="#9e1b1b"/>
+    <rect x="214" y="274" width="672" height="312" rx="17" fill="none" stroke="#c86860" stroke-width="3" stroke-dasharray="3 8"/>
+    <text x="550" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="780" fill="#fff">Section designation</text>
+    <text x="550" y="446" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="630" fill="#f3ead6">अनुभाग की पहचान</text>
+    <rect x="430" y="480" width="240" height="76" rx="32" fill="#7d1414"/>
+    <text x="550" y="534" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="740" fill="#fff">पहले</text>
+  </g>
+  <g id="set-number">
+    <rect x="1020" y="260" width="700" height="340" rx="26" fill="#fde9a6" stroke="#d2a842" stroke-width="3"/>
+    <rect x="1034" y="274" width="672" height="312" rx="17" fill="none" stroke="#d2a842" stroke-width="3" stroke-dasharray="3 8"/>
+    <text x="1370" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="780" fill="#2b2622">Set number</text>
+    <text x="1370" y="446" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="630" fill="#664604">सेट क्रमांक</text>
+    <rect x="1250" y="480" width="240" height="76" rx="32" fill="#fff5d8"/>
+    <text x="1370" y="534" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="740" fill="#664604">बाद में</text>
+  </g>
+  <path id="order-arrow" d="M923 430h74m-17-17 17 17-17 17" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="example-plate">
+    <rect x="260" y="660" width="1400" height="240" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="275" y="675" width="1370" height="210" rx="18" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <circle cx="307" cy="707" r="6" fill="#ead9a8"/><circle cx="1613" cy="707" r="6" fill="#ead9a8"/>
+    <text id="example-prefix" x="565" y="820" font-family="Inter, sans-serif" font-size="120" font-weight="770" fill="#2b2622">A-26</text>
+    <text id="example-suffix" x="880" y="820" font-family="Inter, sans-serif" font-size="120" font-weight="770" fill="#2b2622">/ Set No.</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [4.46, 'pop', '#section-designation', {from:0.98,spring:'soft'}],
+    [6.52, 'pop', '#set-number', {from:0.98,spring:'soft'}],
+    [6.52, 'fade', '#order-arrow', {dur:0.13}],
+    [8.00, 'slide', '#example-plate', {from:'down',dist:36,spring:'soft'}],
+    [8.50, 'type', '#example-prefix', {cps:18}],
+    [9.40, 'type', '#example-suffix', {cps:18}]
+  ],
+  update(t, section, $) {
+    if (t < 9.40) return;
+    const prefix = $('#example-prefix')[0];
+    const suffix = $('#example-suffix')[0];
+    if (prefix && suffix) suffix.setAttribute('x', 565 + prefix.getComputedTextLength() + 30);
+  }
+}
+</script>
+</section>
