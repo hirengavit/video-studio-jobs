@@ -1,0 +1,75 @@
+<section class="vs-scene" id="s225" data-in="cut" data-section="PART 10 · मुहरें, seals, चाबियाँ और set का सामान" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="custody">
+    <rect id="custody-shell" x="120" y="220" width="780" height="560" rx="33" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="144" y="244" width="732" height="138" rx="26" fill="#9e1b1b"/>
+    <text x="200" y="310" font-family="Inter, sans-serif" font-size="58" font-weight="820" fill="#fff">Custody</text>
+    <text x="200" y="352" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#fde9a6">सुरक्षा</text>
+    <g id="row1">
+      <rect x="157" y="414" width="706" height="143" rx="23" fill="#f3ead6"/>
+      <circle cx="216" cy="484" r="32" fill="#9e1b1b"/>
+      <text x="216" y="499" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#fff">1</text>
+      <text id="locked-rule" x="274" y="503" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="760" fill="#2b2622">इस्तेमाल न हों → ताले में</text>
+    </g>
+    <g id="row2">
+      <rect x="157" y="586" width="706" height="169" rx="23" fill="#f3ead6"/>
+      <circle cx="216" cy="670" r="32" fill="#9e1b1b"/>
+      <text x="216" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#fff">2</text>
+      <text x="274" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="740" fill="#2b2622">office बंद करने से पहले:</text>
+      <text x="274" y="711" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="790" fill="#2b2622">HSA इकट्ठा करता है</text>
+    </g>
+    <path d="M943 820H1790" stroke="#ead9a8" stroke-width="6" stroke-linecap="round"/>
+    <g id="lockbox"><use href="piece:seal-lock-box" transform="translate(1418 508) scale(1.20)"/></g>
+    <g id="row3">
+      <rect x="157" y="779" width="706" height="183" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:brass-seal" transform="translate(185 808) scale(0.35)"/>
+      <text id="insurance-title" x="275" y="842" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#2b2622">Insurance seal</text>
+      <text id="to-hsa" x="650" y="842" font-family="Inter, sans-serif" font-size="44" font-weight="810" fill="#9e1b1b">→ HSA</text>
+      <g id="protection">
+        <rect x="265" y="870" width="151" height="64" rx="17" fill="#fff"/>
+        <text x="340" y="916" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">सुरक्षा</text>
+      </g>
+      <g id="misuse">
+        <rect x="429" y="870" width="410" height="64" rx="17" fill="#fff"/>
+        <text x="634" y="916" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">गलत इस्तेमाल का जवाब</text>
+      </g>
+    </g>
+    <g id="exception">
+      <rect x="1340" y="376" width="460" height="154" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1362" y="398" width="8" height="110" rx="4" fill="#f2b705"/>
+      <text x="1390" y="440" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">insured bags बंद</text>
+      <text x="1390" y="491" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">करने का काम मिला हो</text>
+    </g>
+    <g id="lsg">
+      <rect x="1340" y="267" width="460" height="84" rx="22" fill="#9e1b1b"/>
+      <text x="1570" y="324" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#fff">LSG Supervisor</text>
+    </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.10,"fade","#row3",{dur:.30}],
+      [0.12,"type","#insurance-title",{cps:24}],
+      [1.18,"pop","#to-hsa",{from:0.94,spring:"soft"}],
+      [3.92,"pop","#protection",{from:0.94,spring:"soft"}],
+      [5.54,"pop","#misuse",{from:0.94,spring:"soft"}],
+      [9.78,"reveal","#exception",{from:"left",dur:0.40}],
+      [11.14,"pop","#lsg",{from:0.94,spring:"soft"}]
+    ],
+    update(t, section, $) {
+      const ease = (start,dur) => {
+        const p = Math.min(1,Math.max(0,(t-start)/dur));
+        return p*p*(3-2*p);
+      };
+      const shell = $("#custody-shell")[0];
+      if (shell) shell.setAttribute("height", String(560+212*ease(.04,.34)));
+      for (const id of ["#row1","#row2"]) {
+        const row = $(id)[0];
+        if (row) row.setAttribute("opacity",String(1-.45*ease(.01,.32)));
+      }
+    }
+  }
+  </script>
+</section>
