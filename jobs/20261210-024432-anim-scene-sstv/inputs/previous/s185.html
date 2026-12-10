@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s185" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="Transit bag में सामान और निगरानी करने वाले अधिकारी">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><clipPath id="transit-body"><rect x="300" y="462" width="504" height="462"/></clipPath></defs>
+  <text x="140" y="232" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="66" font-weight="800" fill="#9e1b1b">2 · Transit bag में</text>
+  <path d="M389 452Q400 345 463 338H641Q704 345 715 452L754 567H350Z" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+  <ellipse cx="552" cy="344" rx="112" ry="37" fill="#4b4f58" stroke="#2b2622" stroke-width="5"/>
+  <g id="load-a-x"><g id="load-a-y"><use href="piece:special-mail-bag" transform="translate(145 257) scale(.22)"/></g></g>
+  <g id="load-b-x"><g id="load-b-y"><use href="piece:special-mail-bag" transform="translate(247 276) scale(.20)"/></g></g>
+  <g id="load-list-x"><g id="load-list-y"><use href="piece:registered-list-sheet" transform="translate(340 264) scale(.22)"/></g></g>
+  <g clip-path="url(#transit-body)"><use href="piece:special-mail-bag" transform="translate(300 280) scale(1.4)"/></g>
+  <path d="M443 347Q552 394 661 347L727 459H377Z" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M467 378q-26 36-30 72m199-72q26 36 31 72" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+  <rect x="423" y="654" width="258" height="99" rx="21" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="552" y="716" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="790" fill="#9e1b1b">transit</text>
+  <text id="supervision" x="1440" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="730" fill="#2b2622">हमेशा … के सामने</text>
+  <g id="officer-1">
+    <rect x="1100" y="330" width="680" height="108" rx="24" fill="#9e1b1b"/>
+    <text x="1440" y="400" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="790" fill="#fff">HSA</text>
+  </g>
+  <g id="officer-2">
+    <rect x="1100" y="482" width="680" height="108" rx="24" fill="#9e1b1b"/>
+    <text x="1440" y="552" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="790" fill="#fff">Head Mail Guard</text>
+  </g>
+  <g id="officer-3">
+    <rect x="1100" y="634" width="680" height="108" rx="24" fill="#9e1b1b"/>
+    <text x="1440" y="704" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="790" fill="#fff">Mail Agent</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.30, "move", "#load-a-x", {by:[367,0],spring:"fast"}],
+    [0.52, "fall", "#load-a-y", {by:111,bounce:0}],
+    [0.60, "move", "#load-b-x", {by:[269,0],spring:"fast"}],
+    [0.81, "fall", "#load-b-y", {by:98,bounce:0}],
+    [1.16, "move", "#load-list-x", {by:[177,0],spring:"fast"}],
+    [1.39, "fall", "#load-list-y", {by:109,bounce:0}],
+    [1.08, "out", "#load-a-x", {dur:0.26,scale:0.95}],
+    [1.38, "out", "#load-b-x", {dur:0.26,scale:0.95}],
+    [1.91, "out", "#load-list-x", {dur:0.26,scale:0.95}],
+    [5.46, "fade", "#supervision", {dur:0.36}],
+    [6.10, "pop", "#officer-1", {from:0.9,spring:"soft"}],
+    [7.52, "pop", "#officer-2", {from:0.9,spring:"soft"}],
+    [9.06, "pop", "#officer-3", {from:0.9,spring:"soft"}]
+  ]
+}
+</script>
+</section>
