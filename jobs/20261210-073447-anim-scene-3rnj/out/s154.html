@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s154" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="wide">
+      <rect x="100" y="170" width="1720" height="790" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Head Sorting Assistant</text>
+      <text id="hindi-term" x="960" y="325" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">प्रधान छँटाई सहायक</text>
+      <text id="caption" x="960" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">अगला trip / duty period</text>
+      <use id="sack" href="piece:sack-bag" transform="translate(520 520) scale(0.9)"/>
+      <use id="labels" href="piece:stationery-bundle" transform="translate(1040 540) scale(0.8)"/>
+      <path id="check" d="M 745 495 A 45 45 0 1 1 655 495 A 45 45 0 1 1 745 495 M 675 495 L 692 512 L 726 477" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="check-label" x="765" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">जाँच</text>
+      <path id="turn-arrow" d="M 510 620 C 440 680 450 785 510 825 M 479 818 L 510 825 L 506 794" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="turn-note" x="700" y="930" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">उलटकर देखता है</text>
+    </g>
+    <defs><clipPath id="entry-crop"><rect x="290" y="652" width="775" height="280" rx="10"/></clipPath></defs>
+    <g id="entry" clip-path="url(#entry-crop)">
+      <use href="piece:mail-abstract-form" transform="translate(260 200)"/>
+      <text x="960" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Mail abstract</text>
+      <text x="395" y="510" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Mails</text>
+      <text x="395" y="810" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Bags</text>
+      <text x="782" y="403" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Receipts</text>
+      <text x="1347" y="403" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Dispatches</text>
+      <text x="782" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Receipts</text>
+      <text x="1347" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Dispatches</text>
+      <g id="bags-receipts"><rect x="390" y="666" width="537" height="280" fill="none"/></g>
+        <text id="record-entry" x="532" y="752" font-family="Georgia, serif" font-size="32" fill="#2b2622">Received from Record Office</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#wide'], [2.30, '#entry']],
+    camera: [[0, {zoom: 1}], [2.29, {zoom: 1}], [2.30, {on: '#bags-receipts', zoom: 1.9}]],
+    on: [
+      [0.80, 'fade', '#turn-note', {dur: 0.35}],
+      [0.80, 'draw', '#turn-arrow', {dur: 0.65}],
+      [4.82, 'type', '#record-entry', {cps: 16}],
+      [7.32, 'highlight', '#record-entry', {color: '#fde9a6', opacity: 1, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
