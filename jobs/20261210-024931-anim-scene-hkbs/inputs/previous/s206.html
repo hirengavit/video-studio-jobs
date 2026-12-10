@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s206" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <g id="trap-banner">
+      <rect x="120" y="180" width="1680" height="150" rx="28" fill="#9e1b1b"/>
+      <path d="M166 216v76" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      <text x="200" y="238" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="790" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="trap-line" x="200" y="299" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="800" fill="#fff">Record Officer report आगे भेजता है</text>
+    </g>
+      <g id="wrong-answer">
+        <rect x="120" y="400" width="780" height="360" rx="29" fill="#eeefef" stroke="#4b4f58" stroke-width="4"/>
+        <text x="175" y="501" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#4b4f58">गलत भूमिका</text>
+        <text id="wrong-role" x="175" y="603" font-family="Inter,sans-serif" font-size="51" font-weight="770" fill="#4b4f58">Record Officer</text>
+        <text id="wrong-write" x="175" y="680" font-family="Inter,sans-serif" font-size="51" font-weight="770" fill="#4b4f58">writes MS-83</text>
+        <path id="wrong-cross" d="M775 596l37 37m0-37-37 37" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      </g>
+      <g id="right-answer">
+        <rect x="1020" y="400" width="780" height="360" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1075" y="501" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="740" fill="#6f6a63">सही भूमिका</text>
+        <text id="hsa-writes" x="1075" y="603" font-family="Inter,sans-serif" font-size="62" font-weight="800" fill="#9e1b1b">HSA writes</text>
+        <text x="1075" y="680" font-family="Inter,sans-serif" font-size="55" font-weight="740" fill="#2b2622">RO forwards</text>
+        <g id="right-tick"><circle cx="1690" cy="609" r="45" fill="#e3f1e8"/><path d="m1669 611 14 14 27-31" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+    </g>
+    <g id="contents">
+      <use href="piece:invoice-sheet" transform="translate(120 241) scale(1.45)"/>
+      <text x="337.5" y="329" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">MS-83</text>
+      <text x="700" y="243" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="65" font-weight="800" fill="#9e1b1b">Report में</text>
+      <g id="hsa-sees">
+        <rect x="700" y="300" width="1100" height="176" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="728" y="326" width="10" height="122" rx="5" fill="#9e1b1b"/>
+        <text x="774" y="407" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="770" fill="#2b2622">HSA की देखी irregularities</text>
+      </g>
+      <g id="assistants-report">
+        <rect x="700" y="520" width="1100" height="180" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="728" y="547" width="10" height="124" rx="5" fill="#9e1b1b"/>
+        <text x="774" y="598" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="770" fill="#2b2622">दूसरे assistants की बताई</text>
+        <text x="774" y="662" font-family="Inter,sans-serif" font-size="53" font-weight="770" fill="#2b2622">irregularities</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0,'#trap'], [2.71,'#contents']],
+    on: [
+      [0,'strike','#wrong-role, #wrong-write',{color:'#4b4f58',width:5,dur:0.32,dim:0.8}],
+      [0,'draw','#wrong-cross',{dur:0.31}],
+      [0.54,'fade','#right-tick',{dur:0.22}],
+      [0.54,'highlight','#hsa-writes',{color:'#f2b705',opacity:0.4,dur:0.39}],
+      [3.73,'slide','#hsa-sees',{from:'right',dist:29,spring:'soft'}],
+      [7.43,'slide','#assistants-report',{from:'right',dist:29,spring:'soft'}]
+    ]
+  }
+  </script>
+</section>
