@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s104" data-in="cut" data-section="PART 5 · Sorting Assistant का काम" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="सही भरी check-slip और Senior Sorting Assistant की ज़िम्मेदारी">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="duty">
+      <g id="tie">
+        <rect x="160" y="280" width="755" height="620" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="225" y="353" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="810" fill="#9e1b1b">हर bundle</text>
+        <ellipse cx="530" cy="712" rx="259" ry="24" fill="#f3ead6"/>
+        <use id="tied-bundle" href="piece:mail-bundle" transform="translate(314 420) scale(1.2)"/>
+        <g id="check-slip" transform="translate(427 348) rotate(-5) scale(1.05)">
+          <use href="piece:check-slip"/>
+          <path id="slip-ink" d="M53 54q10-7 18 0t16-1m10-1q12-6 22 0t23 0m12 0q12-6 22-1M53 73q10-7 22 0t19 0m10-1q9-7 21 0t23-1m10 0q11-5 21-1M53 92q9-6 19-1t23 0m9-1q12-7 23-1t23-1" fill="none" stroke="#2b2622" stroke-width="3.3" stroke-linecap="round"/>
+        </g>
+        <g id="tie-caption">
+          <text x="410" y="786" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#9e1b1b">Check-slip</text>
+          <text x="410" y="850" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#6f6a63">चेक-स्लिप</text>
+          <rect x="589" y="765" width="255" height="83" rx="26" fill="#e3f1e8"/>
+          <path d="M613 806l11 11 22-25" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="735" y="821" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="780" fill="#2e7d4f">सही भरी</text>
+        </g>
+      </g>
+      <g id="duty-card">
+        <rect id="duty-shell" x="1010" y="280" width="750" height="266" rx="34" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="1065" y="333" width="640" height="174" rx="27" fill="#f3ead6"/>
+        <text x="1385" y="403" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#2b2622">Set में 2 या ज़्यादा</text>
+        <text x="1385" y="469" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="810" fill="#2b2622">Sorting Assistants</text>
+        <g id="general-duties">
+          <text x="1385" y="566" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="810" fill="#2b2622">General duties</text>
+          <text x="1385" y="611" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="720" fill="#6f6a63">सामान्य कर्तव्य</text>
+          <path d="M1385 626v34m-13-14 13 14 13-14" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g id="senior-sa">
+          <rect x="1060" y="680" width="650" height="163" rx="28" fill="#9e1b1b"/>
+          <text x="1385" y="747" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="810" fill="#fff">Senior Sorting Assistant</text>
+          <text id="senior-hi" x="1385" y="809" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#fde9a6">वरिष्ठ छँटाई सहायक</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0.32,"write","#slip-ink",{dur:0.9}],
+      [1.36,"fade","#tie-caption",{dur:0.30}],
+      [2.84,"pop","#duty-card",{from:0.97,spring:"soft"}],
+      [5.94,"fade","#general-duties",{dur:0.35}],
+      [7.28,"pop","#senior-sa",{from:0.96,spring:"soft"}],
+      [7.80,"fade","#senior-hi",{dur:0.30}]
+    ],
+    update(t, section, $) {
+      const shell = $("#duty-shell")[0];
+      if (!shell) return;
+      const ease = u => { u = Math.max(0, Math.min(1, u)); return u*u*(3-2*u); };
+      const h = 266 + 124 * ease((t-5.70)/0.28) + 230 * ease((t-7.00)/0.28);
+      shell.setAttribute("height", h.toFixed(2));
+    }
+  }
+  </script>
+</section>
