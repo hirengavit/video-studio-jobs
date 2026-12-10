@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s198" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="record-officer">
+      <rect x="120" y="330" width="480" height="230" rx="28" fill="#9e1b1b"/>
+      <rect x="143" y="353" width="434" height="184" rx="17" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="360" y="435" text-anchor="middle" font-family="Inter,sans-serif" font-weight="790" font-size="52" fill="#fff">Record Officer</text>
+      <text x="360" y="502" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="650" font-size="40" fill="#fde9a6">अभिलेख अधिकारी</text>
+    </g>
+    <g id="hsa">
+      <rect x="1320" y="330" width="480" height="230" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1560" y="434" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="74" fill="#9e1b1b">HSA</text>
+      <text x="1560" y="502" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="650" font-size="40" fill="#6f6a63">प्रधान छँटाई सहायक</text>
+    </g>
+    <path id="handoff" d="M623 446h674m-22-18 22 18-22 18" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <g id="work-papers">
+      <use href="piece:invoice-sheet" transform="translate(829 238) scale(0.7)"/>
+      <use href="piece:invoice-sheet" transform="translate(850 252) scale(0.7)"/>
+      <rect x="720" y="557" width="478" height="79" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="959" y="611" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="48" fill="#2b2622">set के work papers</text>
+    </g>
+    <g id="khud">
+      <text x="1560" y="664" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="820" font-size="74" fill="#9e1b1b">खुद</text>
+      <path id="khud-underline" d="M1477 685Q1550 695 1642 681" fill="none" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    </g>
+    <g id="no-delegation">
+      <rect x="560" y="798" width="800" height="102" rx="28" fill="#eeefef" stroke="#4b4f58" stroke-width="3"/>
+      <text id="delegate-name" x="942" y="867" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="750" font-size="53" fill="#4b4f58">दूसरा Sorting Assistant</text>
+      <path id="reject" d="M1400 822l56 56m0-56-56 56" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <text id="cannot-hand-off" x="960" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-weight="600" font-size="48" fill="#4b4f58">नहीं सौंपा जा सकता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1}], [4.22,{zoom:1}], [5.72,{zoom:1.05,x:-26},'inOut'], [7.06,{zoom:1.05,x:-26}], [8.32,{zoom:1},'inOut']],
+    on: [
+      [2.06, 'pop', '#work-papers', {from:0.9,spring:'soft'}],
+      [3.10, 'draw', '#handoff', {dur:0.46}],
+      [3.62, 'move', '#work-papers', {by:[88,0],spring:'slow'}],
+      [4.22, 'fade', '#khud', {dur:0.28}],
+      [4.22, 'draw', '#khud-underline', {dur:0.45}],
+      [8.32, 'fade', '#no-delegation', {dur:0.30}],
+      [9.44, 'strike', '#delegate-name', {color:'#4b4f58',width:5,dur:0.28,dim:0.78}],
+      [9.44, 'draw', '#reject', {dur:0.28}],
+      [9.44, 'fade', '#cannot-hand-off', {dur:0.30}]
+    ]
+  }
+  </script>
+</section>
