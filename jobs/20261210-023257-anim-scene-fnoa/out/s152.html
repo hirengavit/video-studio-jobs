@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s152" data-in="cut" data-section="PART 7 · Registration और Parcel Department" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="232" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="65" font-weight="800" fill="#9e1b1b">Transfer की receipt</text>
+    <g id="left-card">
+      <rect x="120" y="280" width="780" height="540" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M150 280h720q30 0 30 30v151H120V310q0-30 30-30Z" fill="#9e1b1b"/>
+      <text x="510" y="359" text-anchor="middle" font-family="Inter,sans-serif" font-size="60" font-weight="790" fill="#fff">Registered</text>
+      <text x="510" y="422" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="650" fill="#fff">रजिस्टर्ड</text>
+      <g id="bulk-left">
+        <rect x="159" y="528" width="702" height="120" rx="30" fill="#f3ead6"/>
+        <text x="510" y="605" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="57" font-weight="770" fill="#2b2622">bulk entry की receipt</text>
+        <text x="510" y="732" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="650" fill="#6f6a63">इजाज़त हो तो</text>
+      </g>
+    </g>
+    <g id="right-card">
+      <rect x="1020" y="280" width="780" height="540" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1050 280h720q30 0 30 30v151h-780V310q0-30 30-30Z" fill="#fde9a6"/>
+      <text x="1410" y="359" text-anchor="middle" font-family="Inter,sans-serif" font-size="60" font-weight="790" fill="#2b2622">Insured</text>
+      <text x="1410" y="422" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="650" fill="#8a5d00">बीमित</text>
+      <rect x="1061" y="516" width="698" height="106" rx="25" fill="#eeefef"/>
+      <text id="bulk-right" x="1385" y="587" text-anchor="middle" font-family="Inter,sans-serif" font-size="53" font-weight="750" fill="#4b4f58">bulk entry</text>
+      <path id="reject" d="M1638 553l29 29m0-29-29 29" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+      <g id="detail">
+        <rect x="1061" y="653" width="698" height="119" rx="28" fill="#e3f1e8"/>
+        <path d="m1107 715 13 13 25-29" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1440" y="730" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="790" fill="#2e7d4f">detailed entry · हमेशा</text>
+      </g>
+    </g>
+    <g id="takeaway">
+      <rect x="407" y="874" width="1106" height="115" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="takeaway-text" x="960" y="945" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="770" fill="#9e1b1b">Insured: हमेशा detailed entry</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    // The target center is x=1410. Offset it to keep both cards readable at 1.05×.
+    camera: [[0,{zoom:1}], [8.90,{zoom:1}], [10.40,{on:'#right-card',zoom:1.05,x:-416,y:-10},'inOut']],
+    on: [
+      [0, 'reveal', '#bulk-left', {from:'left',dur:0.40}],
+      [3.62, 'slide', '#right-card', {from:'right',dist:45,spring:'soft'}],
+      [5.20, 'strike', '#bulk-right', {color:'#4b4f58',width:5,dur:0.32,dim:0.8}],
+      [5.20, 'draw', '#reject', {dur:0.31}],
+      [8.90, 'pop', '#detail', {from:0.9,spring:'soft'}],
+      [9.60, 'fade', '#takeaway', {dur:0.28}],
+      [10.00, 'highlight', '#takeaway-text', {words:'हमेशा',color:'#f2b705',opacity:0.4,dur:0.42}]
+    ]
+  }
+  </script>
+</section>
