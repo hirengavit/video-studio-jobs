@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="120" y="180" width="1680" height="170" rx="24" fill="#9e1b1b"/>
+      <text x="180" y="244" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text x="180" y="315" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">Unusual ≠ खराब या संदिग्ध</text>
+      <g id="wrong">
+        <rect x="120" y="390" width="800" height="390" rx="24" fill="#f0f0ee" stroke="#90948f" stroke-width="4"/>
+        <text x="170" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">गलत अर्थ</text>
+        <text id="wrong-name" x="170" y="550" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Unusual = damaged bag</text>
+        <text x="170" y="616" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">खराब या संदिग्ध bag</text>
+        <use href="piece:parcel-damaged-icon" transform="translate(635 572) scale(0.55)"/>
+      </g>
+      <g id="cross" stroke="#6f6a63" stroke-width="12" stroke-linecap="round"><path d="M820 427 l45 45 M865 427 l-45 45"/></g>
+      <g id="right">
+        <rect x="960" y="390" width="840" height="390" rx="24" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+        <text x="1010" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#6f6a63">सही अर्थ</text>
+        <text id="technical" x="1010" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Unusual = technical वर्ग</text>
+        <rect x="1010" y="605" width="300" height="110" rx="14" fill="#9e1b1b"/>
+        <text x="1160" y="678" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">वर्ग</text>
+      </g>
+      <g id="remember">
+        <rect x="120" y="820" width="1680" height="130" rx="24" fill="#f3ead6"/>
+        <text x="960" y="902" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सिर्फ एक technical नाम</text>
+      </g>
+    </g>
+    <g id="dml">
+      <rect x="120" y="280" width="820" height="420" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="due-title" x="170" y="405" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#9e1b1b">Due mail list</text>
+      <text id="due-hi" x="170" y="490" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">नियत डाक सूची</text>
+      <use href="piece:registered-list-sheet" transform="translate(1120 180) scale(1.6)"/>
+      <text x="1376" y="248" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">Due mail list</text>
+      <g id="sheet-label">
+        <rect x="1170" y="330" width="420" height="210" rx="12" fill="#fff"/>
+        <text x="1200" y="405" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">mail office</text>
+        <text x="1200" y="470" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">या transit section</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap'], [8.01, '#dml']],
+    on: [
+      [1.44, 'pop', '#wrong'],
+      [2.68, 'strike', '#wrong-name', {color: '#6f6a63', width: 7}],
+      [2.68, 'pop', '#cross'],
+      [5.12, 'pop', '#right'],
+      [5.84, 'highlight', '#technical', {words: 'technical', color: '#f2b705'}],
+      [6.98, 'fade', '#remember', {dur: 0.3}],
+      [8.21, 'type', '#due-title', {cps: 28}],
+      [8.7, 'fade', '#due-hi', {dur: 0.4}],
+      [11.17, 'fade', '#sheet-label', {dur: 0.4}],
+    ],
+  }
+  </script>
+</section>
