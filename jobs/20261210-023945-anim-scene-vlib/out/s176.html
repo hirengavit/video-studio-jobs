@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s176" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="चलते section में attendance register न हो तो daily report में क्रम से sign">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="140" y="222" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="67" font-weight="790" fill="#9e1b1b">चलता section</text>
+  <g id="register">
+    <rect x="137" y="318" width="562" height="501" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:form-register" transform="translate(192 385) scale(.80)"/>
+  </g>
+  <g id="register-none">
+    <path d="M249 415l326 221m0-221L249 636" stroke="#fbf7ee" stroke-width="28" stroke-linecap="round"/>
+    <path d="M249 415l326 221m0-221L249 636" stroke="#4b4f58" stroke-width="16" stroke-linecap="round"/>
+    <text x="418" y="773" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="680" fill="#4b4f58">attendance register नहीं</text>
+  </g>
+  <g id="report">
+    <defs><clipPath id="report-sheet-crop"><rect x="780" y="230" width="780" height="770" rx="20"/></clipPath></defs>
+    <g clip-path="url(#report-sheet-crop)">
+      <rect x="780" y="230" width="780" height="770" fill="#fff"/>
+      <use href="piece:invoice-sheet" transform="translate(780 230) scale(2.6)"/>
+    </g>
+    <rect x="780" y="230" width="780" height="770" rx="20" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="824" y="275" width="692" height="122" rx="14" fill="#f3ead6"/>
+    <text x="1170" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="790" fill="#9e1b1b">Daily report</text>
+    <text x="1170" y="374" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="650" fill="#6f6a63">दैनिक रिपोर्ट</text>
+    <rect x="824" y="407" width="692" height="560" rx="12" fill="#fff"/>
+    <rect x="842" y="480" width="656" height="90" rx="13" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+    <path d="M1204 550h238" stroke="#d6c99f" stroke-width="3" stroke-linecap="round"/>
+    <text id="duty-1" x="899" y="542" font-family="Inter, sans-serif" font-size="40" font-weight="690" fill="#2b2622">duty 1</text>
+    <path id="sign-1" transform="translate(70 15)" d="M1176 521q22-44 36-37t-6 35q-11 12 6 11t30-20q8-8 9 1t27 4q15-9 37-6" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="842" y="590" width="656" height="90" rx="13" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+    <path d="M1204 660h238" stroke="#d6c99f" stroke-width="3" stroke-linecap="round"/>
+    <text id="duty-2" x="899" y="652" font-family="Inter, sans-serif" font-size="40" font-weight="690" fill="#2b2622">duty 2</text>
+    <path id="sign-2" transform="translate(70 1)" d="M1176 647q30-11 39-38q4-8 11-2t-2 25q-9 18 8 14t25-19q8-12 13 6t39 0" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="842" y="700" width="656" height="90" rx="13" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+    <path d="M1204 770h238" stroke="#d6c99f" stroke-width="3" stroke-linecap="round"/>
+    <text id="duty-3" x="899" y="762" font-family="Inter, sans-serif" font-size="40" font-weight="690" fill="#2b2622">duty 3</text>
+    <path id="sign-3" transform="translate(70 -13)" d="M1176 765q29-22 44-28t-3 16q-13 13-8 22t26-4l17-19q11-9 10 6t41-2" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="order">
+    <rect x="1600" y="590" width="220" height="84" rx="42" fill="#fde9a6"/>
+    <text x="1710" y="644" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="730" fill="#8a5d00">क्रम से sign</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.22, "fade", "#register-none", {dur:0.36}],
+    [3.78, "slide", "#report", {from:"down",dist:56,spring:"soft"}],
+    [5.66, "type", "#duty-1,#duty-2,#duty-3", {cps:23,stagger:0.18}],
+    [7.10, "fade", "#order", {dur:0.33}],
+    [7.10, "draw", "#sign-1,#sign-2,#sign-3", {dur:0.34,stagger:0.3}]
+  ]
+}
+</script>
+</section>
