@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s212" data-in="cut" data-section="PART 9 · Record Office, rough notebook और daily report" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sp">
+      <g id="origin">
+        <rect x="120" y="340" width="504" height="361" rx="30" fill="#9e1b1b"/>
+        <rect x="145" y="365" width="454" height="311" rx="17" fill="none" stroke="#b8403a" stroke-width="3"/>
+        <text x="372" y="456" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="750" fill="#fff">Speed Post Centre</text>
+        <text x="372" y="520" text-anchor="middle" font-family="Inter,sans-serif" font-size="55" font-weight="800" fill="#fff">Supervisor</text>
+        <text x="372" y="607" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="650" fill="#fde9a6">केंद्र पर्यवेक्षक</text>
+      </g>
+      <path id="to-form" d="M648 520h94m-19-15 19 15-19 15" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="form">
+        <path d="M783 254h294l63 63v480H783Z" fill="#fff" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M1077 254v63h63" fill="#f3ead6" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="817" y="349" width="285" height="103" rx="18" fill="#9e1b1b"/>
+        <text x="959.5" y="418" text-anchor="middle" font-family="Inter,sans-serif" font-size="59" font-weight="800" fill="#fff">MS-83</text>
+        <path d="M822 511h278m-278 65h278m-278 65h278m-278 65h204" stroke="#6f6a63" stroke-width="4" fill="none" opacity="0.52" stroke-linecap="round"/>
+      </g>
+      <path id="to-manager" d="M1174 520h99m-19-15 19 15-19 15" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="recipient">
+        <rect x="1296" y="340" width="504" height="361" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="1321" y="365" width="454" height="311" rx="17" fill="none" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1548" y="456" text-anchor="middle" font-family="Inter,sans-serif" font-size="59" font-weight="800" fill="#9e1b1b">Manager,</text>
+        <text x="1548" y="524" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Speed Post</text>
+        <text x="1548" y="607" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="650" fill="#6f6a63">स्पीड पोस्ट प्रबंधक</text>
+      </g>
+    </g>
+    <g id="check">
+      <rect x="120" y="200" width="1680" height="120" rx="25" fill="#9e1b1b"/>
+      <path d="M166 232v56" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+      <text x="197" y="281" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="65" font-weight="800" fill="#fff">भेजने से पहले जाँच</text>
+      <g id="hsa">
+        <rect x="760" y="400" width="400" height="118" rx="30" fill="#9e1b1b"/>
+        <text x="960" y="483" text-anchor="middle" font-family="Inter,sans-serif" font-size="69" font-weight="800" fill="#fff">HSA</text>
+      </g>
+      <g id="assistant-1"><circle cx="828" cy="570" r="31" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="828" y="582" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="750" fill="#9e1b1b">SA</text></g>
+      <g id="assistant-2"><circle cx="960" cy="570" r="31" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="582" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="750" fill="#9e1b1b">SA</text></g>
+      <g id="assistant-3"><circle cx="1092" cy="570" r="31" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1092" y="582" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="750" fill="#9e1b1b">SA</text></g>
+      <text id="assistance" x="960" y="639" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="650" fill="#6f6a63">बाकी assistants की मदद</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#sp'], [8.45, '#check']],
+    on: [
+      [2.10, 'draw', '#to-form', {dur:0.33}],
+      [2.10, 'pop', '#form', {from:0.87,spring:'soft'}],
+      [5.38, 'draw', '#to-manager', {dur:0.36}],
+      [5.38, 'pop', '#recipient', {from:0.9,spring:'soft'}],
+      [10.67, 'pop', '#hsa', {from:0.9,spring:'soft'}],
+      [12.53, 'pop', '#assistant-1, #assistant-2, #assistant-3', {from:0.82,spring:'soft',stagger:0.15}],
+      [13.35, 'fade', '#assistance', {dur:0.26}]
+    ]
+  }
+  </script>
+</section>
