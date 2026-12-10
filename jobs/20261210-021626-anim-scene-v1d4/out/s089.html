@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s089" data-in="cut" data-section="PART 4 · Head Sorting Assistant" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="direct">
+      <rect x="560" y="250" width="800" height="170" rx="32" fill="#9e1b1b"/>
+      <rect x="581" y="271" width="758" height="128" rx="20" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="960" y="325" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="790" fill="#fff">Sorting Department</text>
+      <text x="960" y="379" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="38" font-weight="660" fill="#fde9a6">छँटाई विभाग</text>
+      <g id="hsa-direct">
+        <rect x="563" y="520" width="332" height="80" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="729" y="575" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">HSA</text>
+      </g>
+      <g id="lsg-direct">
+        <text x="943" y="574" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">या</text>
+        <rect x="990" y="520" width="367" height="80" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1173.5" y="574" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="780" fill="#9e1b1b">LSG Supervisor</text>
+      </g>
+      <g id="answerable">
+        <rect x="547" y="665" width="826" height="76" rx="27" fill="#fde9a6"/>
+        <text x="960" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#2b2622">सीधे और खास तौर पर</text>
+      </g>
+    </g>
+      <g id="answerable-mark" transform="rotate(-7 1638 325)">
+      <circle cx="1638" cy="325" r="106" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="1638" cy="325" r="90" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1638" y="344" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="790" fill="#9e1b1b">जवाबदेह</text>
+    </g>
+    <g id="sorting-help">
+      <use href="piece:sorting-case" transform="translate(1475 458) scale(0.45)"/>
+      <g id="help-caption">
+        <rect x="1360" y="750" width="460" height="190" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1384" y="804" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="750" fill="#9e1b1b">फ़ुर्सत में हाथ बँटाना</text>
+        <text x="1384" y="860" font-family="Inter, sans-serif" font-size="40" font-weight="760" fill="#2b2622">Unregistered articles</text>
+        <text x="1384" y="906" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">की sorting</text>
+      </g>
+    </g>
+    <g id="mdw-sheet">
+      <use href="piece:invoice-sheet" transform="translate(240 608) scale(0.95)"/>
+      <text x="382.5" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="830" fill="#9e1b1b">MDW</text>
+    </g>
+    <g id="mdw-bags">
+      <path d="M536 860 Q563 866 589 917 M584 891 L589 917 L565 907" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="600" y="900" width="434" height="81" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="817" y="956" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="730" fill="#2b2622">कुछ bags → HSA</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.50,"stamp","#answerable-mark",{from:1.14,rot:-4,spring:"fast"}],
+      [1.42,"fade","#sorting-help",{dur:0.38}],
+      [4.08,"fade","#help-caption",{dur:0.33}],
+      [7.90,"fade","#mdw-sheet",{dur:0.29}],
+      [9.78,"fade","#mdw-bags",{dur:0.31}]
+    ],
+    update(t, section, $) {
+      const progress = Math.max(0, Math.min(1, (t - 7.90) / 0.40));
+      const opacity = 1 - 0.55 * progress;
+      for (const id of ["#hsa-direct", "#lsg-direct", "#answerable"]) {
+        const element = $(id)[0];
+        if (element) element.setAttribute("opacity", String(opacity));
+      }
+    }
+  }
+</script>
+</section>
