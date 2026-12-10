@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s319" data-in="cut" data-section="Part 12 · Bag-account records" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="regs">
+      <text x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">CBO के 2 और registers</text>
+      <use href="piece:form-register" transform="translate(140 340) scale(1.2)"/>
+      <use href="piece:form-register" transform="translate(1060 340) scale(1.2)"/>
+      <g id="repair-title"><rect x="192" y="390" width="570" height="100" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="477" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="700" fill="#9e1b1b">Repairable-bags</text>
+        <text x="477" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">register</text>
+      </g>
+      <g id="arrived"><rect x="165" y="835" width="285" height="92" rx="14" fill="#f3ead6"/><text x="307" y="896" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">आए bags</text></g>
+      <g id="contractor"><path d="M465 881 h65 m-18 -16 l18 16 -18 16" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="550" y="818" width="405" height="125" rx="14" fill="#f3ead6"/><text x="752" y="868" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">contractor को</text><text x="752" y="921" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">गए bags</text></g>
+      <g id="returned"><rect x="215" y="665" width="515" height="88" rx="12" fill="#f3ead6"/><path d="M244 708 l12 12 23 -27" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="300" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">मरम्मत होकर लौटे</text></g>
+      <g id="unserviceable-title"><rect x="1112" y="390" width="570" height="100" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1397" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">Unserviceable-bags</text><text x="1397" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">register</text></g>
+      <g id="cannot-repair"><rect x="1120" y="665" width="540" height="88" rx="12" fill="#f3ead6"/><path d="M1152 694 l26 26 m0 -26 l-26 26" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/><text x="1200" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">मरम्मत नहीं हो सकती</text></g>
+      <g id="due-strip"><rect x="140" y="820" width="1640" height="140" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="909" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">दूसरे Circles से due bags का लेन-देन</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.38, 'fade', '#returned', {dur: 0.35}],
+      [2.62, 'fade', '#unserviceable-title', {dur: 0.35}],
+      [4.90, 'fade', '#cannot-repair', {dur: 0.35}],
+      [8.00, 'out', '#arrived', {dur: 0.3}],
+      [8.00, 'out', '#contractor', {dur: 0.3}],
+      [8.42, 'slide', '#due-strip', {from: 'down', dist: 100}]
+    ]
+  }
+  </script>
+</section>
