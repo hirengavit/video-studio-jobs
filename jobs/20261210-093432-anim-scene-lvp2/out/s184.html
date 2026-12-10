@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s184" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="150" y="170" width="1620" height="130" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <circle cx="220" cy="235" r="40" fill="#9e1b1b"/>
+      <text x="220" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="white">3</text>
+      <text x="290" y="252" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Record Office को जाने वाले surplus unusual bags</text>
+    </g>
+    <g id="record">
+      <text x="170" y="440" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">Record Office</text>
+      <text x="170" y="505" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">अभिलेख कार्यालय</text>
+    </g>
+    <text id="sub" x="170" y="655" font-family="Inter, sans-serif" font-size="67" font-weight="800" fill="#9e1b1b">Sub-record Office</text>
+    <text id="sub-hi" x="170" y="720" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">उप अभिलेख कार्यालय</text>
+    <g id="sheet">
+      <use href="piece:registered-list-sheet" transform="translate(1150 320) scale(1.4)"/>
+      <text id="band" x="1374" y="382" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="white">रोज़ 1 mail list</text>
+      <g id="row">
+        <rect x="1208" y="451" width="350" height="102" rx="5" fill="#ffffff"/>
+        <text x="1215" y="490" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">surplus unusual</text>
+        <text x="1215" y="535" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">bags</text>
+      </g>
+      <g id="row2">
+        <rect id="row2bg" x="1208" y="565" width="350" height="116" rx="5" fill="#ffffff"/>
+        <text id="row2a" x="1215" y="610" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">इतने “surplus</text>
+        <text id="row2b" x="1215" y="658" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">unusual bags”</text>
+      </g>
+    </g>
+    <g id="sack"><use href="piece:sack-bag" transform="translate(1600 790) scale(0.5)"/></g>
+    <g id="loose">
+      <g fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+        <path d="M1210 925 l30 -17 108 0 27 17 -7 45 -150 0 z"/>
+        <path d="M1218 911 l29 -17 101 0 25 17 -6 40 -143 0 z"/>
+        <path d="M1226 897 l28 -17 94 0 23 17 -6 37 -133 0 z"/>
+        <path d="M1230 899 l68 18 70 -18 M1298 917 v17" fill="none"/>
+      </g>
+    </g>
+    <text id="loose-label" x="1300" y="1030" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">loose packets</text>
+    <text id="sack-label" x="1700" y="1030" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">sacks</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.34, 'pop', '#loose'], [0.34, 'fade', '#loose-label'],
+      [2.04, 'fade', '#sack-label'], [2.04, 'pulse', '#sack'],
+      [2.96, 'pulse', '#loose'],
+      [5.08, 'fade', '#row2bg', {dur: 0.1}], [5.08, 'type', '#row2a', {cps: 30}], [5.50, 'type', '#row2b', {cps: 30}],
+      [6.46, 'highlight', '#row2a', {color: '#f2b705'}], [6.46, 'highlight', '#row2b', {color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
