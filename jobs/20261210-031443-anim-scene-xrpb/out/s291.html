@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s291" data-in="cut" data-section="PART 13 · काम पूरा करना, custody सौंपना और records" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="second-table">
+    <rect x="120" y="190" width="1680" height="100" rx="20" fill="#9e1b1b"/>
+    <path d="M1220 206v68" stroke="#b8403a" stroke-width="3"/>
+    <text x="175" y="257" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="775" fill="#fff">RECORD · रिकॉर्ड</text>
+    <text x="1510" y="257" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="775" fill="#fff">KEEP · कब तक</text>
+      <rect x="120" y="300" width="1090" height="220" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="120" y="530" width="1090" height="220" rx="18" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <rect id="row6-card" x="120" y="760" width="1090" height="220" rx="18" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <rect id="keep-column" x="1220" y="300" width="580" height="680" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <g id="permission" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif">
+        <text x="1510" y="569" font-size="52" font-weight="790" fill="#9e1b1b">Head of the Circle</text>
+        <text id="permission-phrase" x="1510" y="638" font-size="44" font-weight="790" fill="#2b2622">की special permission</text>
+        <text x="1510" y="705" font-size="48" font-weight="790" fill="#2b2622">के बिना नष्ट नहीं</text>
+      </g>
+      <g id="row4">
+        <text x="175" y="428" font-family="Inter, sans-serif" font-size="56" font-weight="675" fill="#2b2622"><tspan font-weight="810">Order Book</tspan> (Record Office)</text>
+      </g>
+      <g id="row5">
+        <text x="175" y="658" font-family="Inter, sans-serif" font-size="56" font-weight="675" fill="#2b2622"><tspan font-weight="810">Nominal roll</tspan> of token-holders</text>
+      </g>
+      <rect id="row6-outline" x="129" y="768" width="1072" height="219" rx="16" fill="none" stroke="#f2b705" stroke-width="5"/>
+      <text id="row6" x="175" y="846" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="810" fill="#2b2622">जाँच या अधूरे case के papers</text>
+      <g id="exam-tag">
+        <rect x="175" y="885" width="393" height="79" rx="20" fill="#fde9a6"/>
+        <path d="M193 946l24-42 24 42Z" fill="#f2b705" stroke="#8a5d00" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M217 920v11m0 6v1" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+        <text x="257" y="941" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="780" fill="#2b2622">परीक्षा का जाल</text>
+      </g>
+      <g id="wrong-period">
+        <rect x="590" y="885" width="568" height="79" rx="20" fill="#4b4f58"/>
+        <text id="wrong-text" x="874" y="941" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#fff">अवधि पूरी → नष्ट</text>
+      </g>
+      <g id="keep-papers">
+        <rect x="1249" y="809" width="522" height="139" rx="24" fill="#edf5ee" stroke="#2e7d4f" stroke-width="3"/>
+        <path d="m1280 874 14 14 28-33" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1340" y="897" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="820" fill="#2e7d4f">तब भी नष्ट नहीं</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on:[
+      [0,'highlight','#permission-phrase',{words:'special permission',color:'#f2b705',opacity:0.4,dur:0.02}],
+      [0.66,'fade','#row6',{dur:0.34}],
+      [0.66,'draw','#row6-outline',{dur:0.48}],
+      [4.26,'pop','#exam-tag',{spring:'soft',from:0.93}],
+      [5.58,'fade','#wrong-period',{dur:0.34}],
+      [6.38,'strike','#wrong-text',{color:'#f2b705',width:4,dur:0.46,dim:1}],
+      [9.62,'stamp','#keep-papers',{from:1.10,rot:-3,spring:'soft'}]
+    ],
+    update(t,section,$) {
+      const a=Math.max(0,Math.min(1,(t-0.66)/0.35));
+      const k=a*a*(3-2*a);
+      const left=$('#row6-card')[0], right=$('#keep-column')[0];
+      if(left) left.setAttribute('height',String(220+20*k));
+      if(right) right.setAttribute('height',String(680+20*k));
+    }
+  }
+  </script>
+</section>
