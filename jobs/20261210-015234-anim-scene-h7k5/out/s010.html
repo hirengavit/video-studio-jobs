@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s010" data-in="cut" data-section="PART 1 · RMS, Division और mail offices" data-series="RMS · SORTING">
+<svg viewBox="0 0 1920 1080" role="img" aria-label="RMS Division और Postal Division के प्रमुख">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="unit-en" x="960" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#2b2622">Administrative unit</text>
+  <text id="unit-hi" x="960" y="303" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">प्रशासनिक इकाई</text>
+  <g id="rms-card">
+    <rect x="120" y="350" width="760" height="550" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M148 350H852Q880 350 880 378V540H120V378Q120 350 148 350Z" fill="#9e1b1b"/>
+    <text x="500" y="436" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#fff">RMS Division</text>
+    <text x="500" y="498" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#fff">आरएमएस डिवीज़न</text>
+    <text id="rms-head-label" x="500" y="596" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">प्रमुख</text>
+    <g id="rms-head">
+      <text x="500" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="780" fill="#2b2622">Superintendent of RMS</text>
+      <text x="500" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">रेल डाक सेवा अधीक्षक</text>
+    </g>
+  </g>
+  <g id="postal-card">
+    <rect x="1040" y="350" width="760" height="550" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M1068 350H1772Q1800 350 1800 378V540H1040V378Q1040 350 1068 350Z" fill="#f2b705"/>
+    <text x="1420" y="436" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#2b2622">Postal Division</text>
+    <text x="1420" y="498" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#2b2622">डाक डिवीज़न</text>
+    <g id="postal-head">
+      <text x="1420" y="596" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">प्रमुख</text>
+      <text x="1420" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="780" fill="#2b2622">Superintendent of Post Offices</text>
+      <text x="1420" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">डाकघरों के अधीक्षक</text>
+    </g>
+  </g>
+  <g id="same-role">
+    <circle cx="960" cy="620" r="47" fill="#2b2622" stroke="#fbf7ee" stroke-width="8"/>
+    <text x="960" y="641" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="780" fill="#fff">=</text>
+    <text x="960" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#2b2622">वही जगह</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.84, "type", "#unit-en", {cps:35}],
+    [1.4, "fade", "#unit-hi", {dur:0.36}],
+    [2.30, "fade", "#rms-head-label", {dur:0.30}],
+    [3.70, "pop", "#rms-head", {from:0.91,spring:"soft"}],
+    [7.88, "pop", "#same-role", {from:0.75,spring:"soft"}],
+    [10.08, "slide", "#postal-card", {from:"right",dist:55,spring:"soft"}],
+    [11.30, "fade", "#postal-head", {dur:0.4}]
+  ]
+}
+</script>
+</section>
