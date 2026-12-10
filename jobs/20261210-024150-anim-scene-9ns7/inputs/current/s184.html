@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s184" data-in="cut" data-section="PART 8 · Mail Guard, Head Mail Guard और Mail Agent" data-series="RMS · SORTING">
+  <svg viewBox="0 0 1920 1080" role="img" aria-label="Step one: match due and unusual bags to the mail list and inspect them">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="214" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="810" fill="#9e1b1b">1 · मिलान और जाँच</text>
+    <g id="mail-list">
+      <use href="piece:registered-list-sheet" transform="translate(140 261) scale(1.3)"/>
+      <text x="348" y="309" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="800" fill="#fff">Mail list</text>
+      <text x="348" y="344" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="700" fill="#fde9a6">डाक सूची</text>
+    </g>
+    <g id="match-lines" fill="none" stroke="#9a8870" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 13">
+      <path d="M554 439H609Q651 439 691 482L718 503"/>
+      <path d="M554 491H602Q671 491 711 390Q759 282 871 302Q932 317 965 374"/>
+      <path d="M554 543H601Q659 543 682 449Q755 252 927 273H1081Q1166 273 1191 374"/>
+    </g>
+    <path id="bag-floor" d="M675 616H1315" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+    <g id="bag-due1">
+      <use href="piece:special-mail-bag" transform="translate(673 370) scale(0.55)"/>
+      <rect x="704" y="646" width="137" height="64" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+      <text x="772" y="690" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="780" fill="#2b2622">due</text>
+    </g>
+    <g id="bag-due2">
+      <use href="piece:special-mail-bag" transform="translate(878 370) scale(0.55)"/>
+      <rect x="909" y="646" width="137" height="64" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+      <text x="977" y="690" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="780" fill="#2b2622">due</text>
+    </g>
+    <g id="bag-unusual">
+      <use href="piece:special-mail-bag" transform="translate(1083 370) scale(0.55)"/>
+      <rect x="1086" y="646" width="192" height="64" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1182" y="690" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="780" fill="#2b2622">unusual</text>
+    </g>
+    <g id="bag-checks">
+      <rect x="1380" y="260" width="420" height="600" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1407 260h366q27 0 27 27v83h-420v-83q0-27 27-27z" fill="#9e1b1b"/>
+      <text x="1428" y="333" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="790" fill="#fff">क्या जाँचें?</text>
+      <g fill="#fbf7ee" stroke="#6f6a63" stroke-width="3">
+        <rect x="1427" y="421" width="54" height="54" rx="10"/>
+        <rect x="1427" y="528" width="54" height="54" rx="10"/>
+        <rect x="1427" y="635" width="54" height="54" rx="10"/>
+        <rect x="1427" y="742" width="54" height="54" rx="10"/>
+      </g>
+      <text x="1511" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">हालत</text>
+      <text x="1511" y="573" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">डोरी</text>
+      <text x="1511" y="680" font-family="Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">labels</text>
+      <text x="1511" y="787" font-family="Inter, sans-serif" font-size="49" font-weight="780" fill="#2b2622">seals</text>
+      <g fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+        <path id="tick1" d="M1438 449l12 12 22-27"/>
+        <path id="tick2" d="M1438 556l12 12 22-27"/>
+        <path id="tick3" d="M1438 663l12 12 22-27"/>
+        <path id="tick4" d="M1438 770l12 12 22-27"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.58, "pop", "#bag-due1,#bag-due2", {from: 0.93, spring: "snap", stagger: 0.1}],
+      [1.46, "pop", "#bag-unusual", {from: 0.93, spring: "snap"}],
+      [3.02, "draw", "#match-lines", {dur: 0.60}],
+      [5.56, "draw", "#tick1", {dur: 0.27}],
+      [6.44, "draw", "#tick2", {dur: 0.27}],
+      [6.92, "draw", "#tick3", {dur: 0.27}],
+      [7.82, "draw", "#tick4", {dur: 0.27}]
+    ]
+  }
+  </script>
+</section>
