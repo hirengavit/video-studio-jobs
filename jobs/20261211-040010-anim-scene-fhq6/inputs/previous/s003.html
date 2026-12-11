@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="आज का topic" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Three connected ideas, each on its own quiet panel. -->
+    <rect x="100" y="190" width="530" height="710" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="check-panel" x="665" y="190" width="530" height="710" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="right-panel" x="1230" y="190" width="590" height="710" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:work-paper-bundle" transform="translate(115 235) scale(1.25)"/>
+    <text id="records" x="365" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">records</text>
+    <g id="magnifier" fill="none" stroke="#2b2622" stroke-width="12" stroke-linecap="round">
+      <circle cx="908" cy="405" r="100"/><path d="M980 477 L1050 547"/>
+    </g>
+    <text id="check" x="930" y="695" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="600" fill="#2b2622">Department काम जाँचता है</text>
+    <g id="bag"><use href="piece:special-mail-bag" transform="translate(1260 285) scale(0.48)"/></g>
+    <g id="envelope" transform="translate(1454 360)" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"><rect width="135" height="98" rx="5"/><path d="M2 4 L67 55 L133 4" fill="none"/></g>
+    <g id="document" transform="translate(1640 340)" stroke="#2b2622" stroke-width="5" stroke-linecap="round"><rect width="120" height="146" rx="5" fill="#fff"/><path d="M20 42 H100 M20 70 H100 M20 98 H85" fill="none"/></g>
+    <text id="missing" x="1525" y="600" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#4b4f58">गुम?</text>
+    <path id="arrow" d="M1525 630 V690 M1508 674 L1525 692 L1542 674" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="responsibility"><rect x="1305" y="725" width="440" height="105" rx="18" fill="#9e1b1b"/><text x="1525" y="795" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">ज़िम्मेदारी तय</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [9.42, {zoom: 1}], [11.2, {zoom: 1.05, x: 35}]],
+    on: [
+      [1.00, 'fade', '#records'],
+      [3.44, 'fade', '#check-panel'],
+      [3.44, 'draw', '#magnifier', {dur: 0.7}],
+      [3.44, 'fade', '#check'],
+      [6.14, 'fade', '#right-panel'],
+      [6.14, 'pop', '#bag'],
+      [7.08, 'pop', '#envelope'],
+      [7.82, 'pop', '#document'],
+      [8.22, 'fade', '#missing'],
+      [9.42, 'draw', '#arrow', {dur: 0.4}],
+      [9.42, 'stamp', '#responsibility']
+    ]
+  }
+  </script>
+</section>
