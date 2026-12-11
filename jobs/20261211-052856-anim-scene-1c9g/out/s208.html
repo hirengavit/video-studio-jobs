@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s208" data-in="cut" data-section="Part 8 · कागज़ पूरे करना और जाँचना" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="clock-chip">
+      <rect x="110" y="256" width="365" height="88" rx="44" fill="#e9e4db"/>
+      <circle cx="154" cy="300" r="19" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <path d="M154 287v14l10 6" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+      <text x="188" y="315" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">दिन बंद से पहले</text>
+    </g>
+    <g id="registration">
+      <use href="piece:work-paper-bundle" transform="translate(480 130) scale(0.75)"/>
+      <text x="630" y="414" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Registration</text>
+    </g>
+    <g id="parcel">
+      <use href="piece:work-paper-bundle" transform="translate(850 130) scale(0.75)"/>
+      <text x="1000" y="414" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Parcel</text>
+    </g>
+    <path id="arrow-registration" d="M745 325 C760 370 770 440 810 440 H1245 Q1290 440 1320 350 L1301 366 L1320 350 L1320 375" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="arrow-parcel" d="M1135 300 H1295 L1275 280 L1295 300 L1275 320" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="hsa">
+      <rect x="1320" y="256" width="270" height="88" rx="44" fill="#9e1b1b"/>
+      <text x="1455" y="317" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">HSA</text>
+    </g>
+    <g id="checks">
+      <rect x="120" y="460" width="1680" height="500" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="170" y="529" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">HSA की पाँच जाँचें</text>
+      <g fill="#2b2622" font-family="Inter, sans-serif" font-size="44">
+        <text x="180" y="606">1</text>
+        <text x="180" y="682">2</text>
+        <text x="180" y="758">3</text>
+        <text x="180" y="834">4</text>
+        <text x="180" y="910">5</text>
+      </g>
+      <path d="M170 625 H1750 M170 701 H1750 M170 777 H1750 M170 853 H1750" stroke="#f3ead6" stroke-width="2"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'fade', '#clock-chip', {dur: 0.25}],
+      [2.86, 'pop', '#registration'],
+      [4.34, 'pop', '#parcel'],
+      [6.64, 'draw', '#arrow-registration', {dur: 0.4}],
+      [6.64, 'draw', '#arrow-parcel', {dur: 0.4}],
+      [7.08, 'pop', '#hsa'],
+      [8.64, 'reveal', '#checks', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
