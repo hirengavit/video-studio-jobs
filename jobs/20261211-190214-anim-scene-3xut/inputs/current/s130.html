@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s130" data-in="fade" data-in-dur="0.4" data-section="PART 7 · ACCOUNT FORMS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(120 270) scale(1.15)"/>
+    <text id="form" x="229" y="615" transform="rotate(-90 229 615)" text-anchor="middle" font-family="Inter" font-size="55" font-weight="700" fill="#2b2622">ACG-8</text>
+    <g id="stamp">
+      <rect x="650" y="175" width="1120" height="320" rx="22" fill="#9e1b1b"/>
+      <rect x="669" y="194" width="1082" height="282" rx="12" fill="none" stroke="#f5d9a0" stroke-width="3" stroke-dasharray="5 12"/>
+      <text id="title" x="1210" y="315" text-anchor="middle" font-family="Inter" font-size="90" font-weight="700" fill="#ffffff">Treasury Passbook</text>
+      <text id="meaning" x="1210" y="408" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="46" fill="#fff0bf">treasury / bank की receipts और payments</text>
+    </g>
+    <g id="open-book">
+      <use href="piece:bo-hours-register" transform="translate(820 510) scale(1.18)"/>
+      <text id="cash" x="1015" y="650" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622">cash के लेन-देन</text>
+      <rect x="1225" y="616" width="310" height="48" rx="4" fill="#f3ead6"/>
+      <text id="transfer" x="1385" y="650" text-anchor="middle" font-family="Inter" font-size="40" font-weight="700" fill="#2b2622">book transfers</text>
+      <path id="divider" d="M1197 600 V950" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'write', '#form', {dur: 0.7}],
+      [2.02, 'tracking', '#title', {dur: 0.6}],
+      [3.52, 'fade', '#meaning', {dur: 0.5}],
+      [7.62, 'pop', '#open-book'],
+      [8.08, 'fade', '#cash', {dur: 0.4}],
+      [9.60, 'fade', '#transfer', {dur: 0.4}],
+      [10.34, 'draw', '#divider', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
