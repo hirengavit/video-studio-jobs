@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s231" data-in="cut" data-section="Part 9 · Record Office के registers और reports" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="opening" x="960" y="560" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="76" font-weight="700" fill="#9e1b1b">हर चीज़ का अलग page</text>
+    <g id="token">
+      <use href="piece:metal-token" transform="translate(180 340) scale(1.2)"/>
+      <text x="420" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">RMS · 27</text>
+    </g>
+    <g id="term">
+      <text x="1255" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Nominal roll of metal-token holders</text>
+      <text x="1255" y="292" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">धातु टोकन धारकों की नामावली</text>
+    </g>
+    <g id="register">
+      <use href="piece:form-register" transform="translate(800 350) scale(1.7)"/>
+      <text x="1063" y="489" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Token 27</text>
+    </g>
+    <g id="hand-note">
+      <rect x="911" y="656" width="290" height="60" rx="5" fill="#fff"/>
+      <text x="1056" y="700" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">हाथ से</text>
+    </g>
+    <g id="chip">
+      <rect x="170" y="830" width="500" height="92" rx="16" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+      <text x="420" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">1 token = 1 page</text>
+    </g>
+    <g id="row1"><rect x="911" y="716" width="290" height="62" fill="#fff"/><text id="row1-text" x="956" y="760" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">holder 1</text></g>
+    <g id="row2"><rect x="911" y="778" width="290" height="56" fill="#fff"/><text id="row2-text" x="956" y="820" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">holder 2</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.98, 'out', '#opening', {dur: 0.3}],
+      [2.98, 'pop', '#token'],
+      [2.98, 'fade', '#term', {dur: 0.5}],
+      [5.3, 'draw', '#register', {dur: 0.8}],
+      [5.7, 'fade', '#hand-note', {dur: 0.5}],
+      [7.28, 'stamp', '#chip'],
+      [9.48, 'fade', '#row1', {dur: 0.15}],
+      [9.48, 'type', '#row1-text', {cps: 30}],
+      [10.32, 'fade', '#row2', {dur: 0.15}],
+      [10.32, 'type', '#row2-text', {cps: 30}]
+    ]
+  }
+  </script>
+</section>
