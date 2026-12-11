@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s175" data-dur="13.260" data-in="cut" data-section="PART 8 · MAIL POSTED IN VAN" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="fee-document">
+ <rect x="620" y="200" width="1160" height="800" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <text x="688" y="271" font-family="Inter,sans-serif" font-size="36" font-weight="800" fill="#9e1b1b">Registration · from 1 October 2025</text>
+ <path d="M688 306H1712M688 493H1712M688 611H1712" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+ <g id="quote-service"><text x="688" y="390" font-family="Georgia,serif" font-size="48" fill="#2b2622">Value-added service on Speed Post</text><text id="quote-scope" x="688" y="453" font-family="Georgia,serif" font-size="48" fill="#2b2622">Documents and Parcels.</text></g>
+ <text id="quote-delivery" x="688" y="565" font-family="Georgia,serif" font-size="48" fill="#2b2622">Delivery to the addressee only.</text>
+ <g id="quote-price"><text id="quote-tax" x="688" y="693" font-family="Georgia,serif" font-size="48" fill="#2b2622">Rs. 5 plus applicable GST per item,</text><text x="688" y="756" font-family="Georgia,serif" font-size="48" fill="#2b2622">in addition to postage.</text></g>
+ <g id="fee-gist">
+  <rect x="678" y="805" width="1044" height="93" rx="21" fill="#f3ead6"/>
+  <text x="711" y="864" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="730" fill="#2b2622">सार (gist): हर item पर ₹5 + GST, postage के ऊपर</text>
+  <text x="688" y="956" font-family="Inter,sans-serif" font-size="32" font-weight="650" fill="#6f6a63">India Post · 1 October 2025</text>
+ </g>
+</g>
+<g id="r4">
+ <g id="registration-term">
+  <use href="piece:form-number-stamp" transform="translate(140 280) scale(1.4)"/>
+  <text id="registration-title" x="476" y="478" text-anchor="middle" font-family="Inter,sans-serif" font-size="96" font-weight="840" fill="#fff" textLength="590" lengthAdjust="spacingAndGlyphs">Registration</text>
+  <text id="registration-translation" x="476" y="571" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="760" fill="#fff">पंजीकरण</text>
+  <text id="registration-service" x="476" y="774" text-anchor="middle" font-family="Inter,sans-serif" font-size="51" font-weight="740" fill="#6f6a63">service</text>
+ </g>
+ <g id="registration-date">
+  <use href="piece:round-postmark" transform="translate(964 290) scale(1)"/>
+  <text x="1120" y="480" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="810" fill="#9e1b1b"><tspan x="1120">1 OCT</tspan><tspan x="1120" dy="62">2025</tspan></text>
+ </g>
+</g>
+
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+   const one=(sel)=>{const q=section?.querySelector?.(sel) ?? $(sel); return typeof q?.setAttribute==='function'?q:q?.[0];};
+   const k=Math.max(0,Math.min(1,t/.36)),z=k*k*(3-2*k);
+   one('#registration-term')?.setAttribute('transform','translate('+(52.5*z)+' '+(180*z)+') scale('+(1-.375*z)+')');
+   one('#registration-date')?.setAttribute('transform','translate('+(-454*z)+' '+(461*z)+') scale('+(1-.28*z)+')');
+ },
+ on:[
+ [0,'reveal','#fee-document',{from:'left',dur:.37}],
+ [.38,'fade','#quote-service',{dur:.30}],
+ [1.54,'highlight','#quote-scope',{words:'Documents and Parcels',color:'#fde9a6',opacity:.87,dur:.34}],
+ [5.34,'fade','#quote-delivery',{dur:.32}],
+ [6.84,'highlight','#quote-delivery',{words:'addressee',color:'#fde9a6',opacity:.87,dur:.34}],
+ [8.46,'fade','#quote-price',{dur:.32}],
+ [9.98,'highlight','#quote-tax',{words:'Rs. 5 plus applicable GST',color:'#fde9a6',opacity:.87,dur:.34}],
+ [11.70,'fade','#fee-gist',{dur:.35}]
+ ]
+}
+</script>
+</section>
