@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s190" data-in="fade" data-in-dur="0.4" data-section="PART 9 · HIARM" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(120 365) scale(0.65)"/>
+    <text x="201" y="572" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622" text-anchor="middle" transform="rotate(-90 201 572)">SBCO</text>
+    <rect x="465" y="176" width="1290" height="785" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="465" y="176" width="1290" height="116" rx="18" fill="#9e1b1b"/>
+    <rect x="465" y="264" width="1290" height="28" fill="#9e1b1b"/>
+    <text x="520" y="252" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="700" fill="#fff">SBCO register के columns</text>
+    <g id="sbco-a">
+      <g id="a1"><rect x="505" y="319" width="1210" height="104" rx="10" fill="#f3ead6"/><text id="office" x="550" y="386" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">office और SOL</text></g>
+      <g id="a2"><rect x="505" y="440" width="1210" height="104" rx="10" fill="#fbf7ee"/><text x="550" y="507" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">scheme</text></g>
+      <g id="a3"><rect x="505" y="561" width="1210" height="104" rx="10" fill="#f3ead6"/><text x="550" y="628" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">account</text></g>
+      <g id="a4"><rect x="505" y="682" width="1210" height="104" rx="10" fill="#fbf7ee"/><text x="550" y="749" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">depositor</text></g>
+      <g id="a5"><rect x="505" y="803" width="1210" height="104" rx="10" fill="#f3ead6"/><text x="550" y="870" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">debit या credit रकम</text></g>
+    </g>
+    <g id="sbco-b">
+      <g id="b1"><rect x="505" y="319" width="1210" height="104" rx="10" fill="#f3ead6"/><text x="550" y="386" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">कारण</text></g>
+      <g id="b2"><rect x="505" y="440" width="1210" height="104" rx="10" fill="#fbf7ee"/><text x="550" y="507" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">order number</text></g>
+      <g id="b3"><rect x="505" y="561" width="1210" height="104" rx="10" fill="#f3ead6"/><text id="transaction" x="550" y="628" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">transaction ID</text></g>
+      <g id="b4"><rect x="505" y="682" width="1210" height="104" rx="10" fill="#fbf7ee"/><text id="signatures" x="550" y="749" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">signatures</text></g>
+      <g id="b5"><rect x="505" y="803" width="1210" height="104" rx="10" fill="#f3ead6"/><text x="550" y="870" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">remarks</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#sbco-a'], [7.00, '#sbco-b']],
+    on: [
+      [2.10, 'reveal', '#a1', {dur: 0.25}], [2.50, 'reveal', '#a2', {dur: 0.25}],
+      [2.90, 'reveal', '#a3', {dur: 0.25}], [3.30, 'reveal', '#a4', {dur: 0.25}],
+      [3.70, 'reveal', '#a5', {dur: 0.25}], [4.88, 'highlight', '#office', {color: '#f2b705'}],
+      [7.00, 'reveal', '#b1', {dur: 0.25}], [7.30, 'reveal', '#b2', {dur: 0.25}],
+      [7.60, 'reveal', '#b3', {dur: 0.25}], [7.90, 'reveal', '#b4', {dur: 0.25}],
+      [8.20, 'reveal', '#b5', {dur: 0.25}], [7.60, 'highlight', '#transaction', {color: '#f2b705'}],
+      [8.60, 'highlight', '#signatures', {color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
