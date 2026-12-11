@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s169" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="route-parcel" transform="translate(-360 385) scale(0.7)">
+    <path d="M750 266 L1190 266 L1270 326 L1270 560 L750 560 Z" fill="#e8d5ac" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M750 326 H1270 M750 266 L830 326 M1190 266 L1110 326 M986 266 L986 560 M1028 266 L1028 560" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <path d="M986 326 C940 298 934 283 957 283 C979 283 996 307 1007 326 C1018 307 1035 283 1057 283 C1080 283 1074 298 1028 326" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1080" y="385" width="125" height="72" rx="3" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+  </g>
+  <path id="route-arrow" d="M580 595 H735 M710 570 L735 595 L710 620" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="question">
+    <rect x="800" y="300" width="980" height="260" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="870" y="395" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="700">उसी section / office की</text>
+    <rect x="859" y="426" width="272" height="64" rx="8" fill="#fde9a6" opacity="0.8"/>
+    <text id="parcel-list" x="870" y="477" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">parcel list में?</text>
+  </g>
+  <g id="yes"><rect x="1550" y="425" width="155" height="82" rx="41" fill="#2e7d4f"/><text x="1627" y="480" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" text-anchor="middle">हाँ</text></g>
+  <path id="down" d="M1280 565 V615 M1257 594 L1280 617 L1303 594" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="assistant-card">
+    <rect x="800" y="630" width="980" height="270" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M824 630 H1756 Q1780 630 1780 654 V745 H800 V654 Q800 630 824 630 Z" fill="#9e1b1b"/>
+    <text id="assistant" x="1290" y="703" fill="#fff" font-family="Inter, sans-serif" font-size="59" font-weight="700" text-anchor="middle">Parcel Sorting Assistant</text>
+    <g id="receipt"><rect x="885" y="785" width="52" height="52" rx="5" fill="#fff" stroke="#2b2622" stroke-width="4"/><text x="970" y="832" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52">Mail list पर receipt</text></g>
+    <path id="tick" d="M894 809 L907 825 L930 794" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="no"><rect x="1550" y="320" width="155" height="82" rx="41" fill="#4b4f58"/><text x="1627" y="377" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" text-anchor="middle">नहीं</text></g>
+  <g id="forward-card">
+    <rect x="800" y="630" width="980" height="270" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M824 630 H1756 Q1780 630 1780 654 V745 H800 V654 Q800 630 824 630 Z" fill="#9e1b1b"/>
+    <text id="forward" x="1290" y="703" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" text-anchor="middle">forward parcel bag मानकर</text>
+    <text id="outgoing" x="1290" y="835" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" text-anchor="middle">→ बाहर जाने वाली mail list</text>
+  </g>
+  <g id="title-chip"><rect x="880" y="940" width="820" height="80" rx="40" fill="#fde9a6"/><text x="1290" y="996" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" text-anchor="middle">बाहर जाने वाली mail list</text></g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.38, 'pop', '#no'],
+  [0.70, 'out', '#assistant-card', {dur: 0.35}],
+  [1.24, 'pop', '#forward-card'],
+  [1.24, 'type', '#forward', {cps: 24}],
+  [3.56, 'fade', '#outgoing', {dur: 0.45}],
+  [4.60, 'highlight', '#outgoing', {color: '#fde9a6', opacity: 0.8, dur: 0.45}],
+  [8.14, 'reveal', '#title-chip', {dur: 0.6}]
+ ]
+}
+</script>
+</section>
