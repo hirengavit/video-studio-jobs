@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s148" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g transform="translate(260 190)">
+    <use href="piece:mail-abstract-form"/>
+    <rect id="bags-receipts" x="254" y="466" width="537" height="254" fill="none"/>
+    <rect id="bags-dispatches" x="819" y="466" width="537" height="254" fill="none"/>
+    <text id="bags-label-text" x="135" y="600" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="48">BAGS</text>
+    <text id="bags-receipts-label" x="523" y="506" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="38">Receipts</text>
+    <text id="bags-dispatches-label" x="1085" y="506" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="38">Dispatches</text>
+    <g id="department-chip">
+      <rect x="300" y="630" width="455" height="70" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="527" y="678" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">Department का सामान</text>
+    </g>
+    <text id="received" x="275" y="557" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">आए bags — प्रकार के हिसाब से</text>
+    <text id="supply" x="275" y="610" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">खाली bags की supply</text>
+    <g id="office-pills">
+      <rect x="275" y="620" width="500" height="48" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="525" y="655" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Unit Bag Office</text>
+      <rect x="275" y="674" width="500" height="48" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="525" y="709" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">District Bag Office</text>
+    </g>
+    <text id="due" x="838" y="557" fill="#2b2622" font-family="Inter, sans-serif" font-size="36">Due bags (dispatch)</text>
+    <text id="used" x="838" y="610" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">इस्तेमाल हुए bags</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {on: '#bags-receipts', zoom: 1.9}], [0.54, {on: '#bags-receipts', zoom: 1.6}], [5.32, {on: '#bags-receipts', zoom: 1.6}], [6.12, {on: '#bags-dispatches', zoom: 1.6}]],
+  on: [
+    [0, 'out', '#mails', {dur: 0.01}],
+    [0, 'highlight', '#received', {words: 'प्रकार', color: '#fde9a6', opacity: 0.8, dur: 0.01}],
+    [0.1, 'out', '#department-chip', {dur: 0.35}],
+    [0.54, 'fade', '#office-pills', {dur: 0.4}],
+    [2.9, 'type', '#supply', {cps: 30}],
+    [5.32, 'out', '#bags-label-text', {dur: 0.2}],
+    [5.32, 'out', '#bags-receipts-label', {dur: 0.2}],
+    [5.32, 'out', '#received', {dur: 0.2}],
+    [5.32, 'out', '#supply', {dur: 0.2}],
+    [5.32, 'out', '#office-pills', {dur: 0.2}],
+    [5.32, 'fade', '#bags-dispatches-label', {dur: 0.3}],
+    [6.12, 'type', '#due', {cps: 25}],
+    [8.32, 'type', '#used', {cps: 25}]
+  ]
+}
+</script>
+</section>
