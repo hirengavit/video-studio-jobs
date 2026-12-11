@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s082" data-in="cut" data-section="PART 5 · COMPLAINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="steps">
+    <use href="piece:complaint-form-sheet" transform="translate(120 320)"/>
+    <text x="300" y="372" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">MS-94</text>
+    <path d="M600 306 V854" stroke="#ead9a8" stroke-width="7" fill="none"/>
+    <rect x="560" y="210" width="1240" height="160" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="560" y="390" width="1240" height="160" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="560" y="570" width="1240" height="160" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="560" y="750" width="1240" height="160" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="disc1"><circle cx="620" cy="290" r="40" fill="#9e1b1b"/><text x="620" y="308" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">1</text></g>
+    <g><circle cx="620" cy="470" r="40" fill="#9e1b1b"/><text x="620" y="488" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">2</text></g>
+    <g><circle cx="620" cy="650" r="40" fill="#9e1b1b"/><text x="620" y="668" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">3</text></g>
+    <g><circle id="disc4" cx="620" cy="830" r="40" fill="#9e1b1b"/><text x="620" y="848" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">4</text></g>
+    
+    <rect id="band3" x="690" y="589" width="1010" height="116" rx="5" fill="#fde9a6"/>
+    <rect id="band4" x="690" y="769" width="770" height="116" rx="5" fill="#fde9a6"/>
+    <g id="row1"><text id="step1" x="700" y="307" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">अधिकार में — तुरंत निपटारा</text></g>
+    <g id="row2"><text id="step2" x="700" y="455" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">कार्रवाई लिखना, sign और तारीख,</text><text id="notice" x="700" y="513" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">complainant को सूचना</text></g>
+    <g id="row3"><text id="superior" x="700" y="635" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">अधिकार से बाहर — immediate superior को</text><text id="extract" x="700" y="693" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">extract, complainant को सूचना</text></g>
+    <g id="row4"><text id="step4" x="700" y="847" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">आख़िरी निपटारा book में</text></g>
+    </g>
+    <g id="trap">
+      <rect x="120" y="160" width="1680" height="90" rx="12" fill="#9e1b1b"/>
+      <text x="960" y="219" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">EXAM TRAP · परीक्षा का जाल</text>
+      <rect id="wrong-card" x="160" y="315" width="1600" height="320" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="wrong" x="930" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="600" fill="#4b4f58">complaint आगे भेज दी = entry पूरी</text>
+      <path id="cross" d="M1570 433 L1648 511 M1648 433 L1570 511" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#steps'], [6.57, '#trap']],
+    on: [
+      [0.47, 'pulse', '#extract', {amount: 0.04}],
+      [2.79, 'out', '#band3', {dur: 0.14, scale: 1}],
+      [2.79, 'reveal', '#band4', {dur: 0.4}],
+      [4.17, 'color', '#disc4', {to: '#2e7d4f', dur: 0.3}],
+      [8.13, 'fade', '#wrong-card', {dur: 0.2}],
+      [8.13, 'reveal', '#wrong', {dur: 0.5}],
+      [10.43, 'strike', '#wrong', {color: '#4b4f58', width: 6, dur: 0.35}],
+      [10.93, 'draw', '#cross', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
