@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s086" data-in="cut" data-section="PART 5 · COMPLAINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="ho-clip"><rect x="0" y="0" width="400" height="340"/></clipPath></defs>
+    <g id="copies">
+      <g id="copy-back" transform="translate(620 175) scale(.85)">
+        <use href="piece:invoice-sheet"/>
+        <text x="150" y="67" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">CPT-3</text>
+      </g>
+      <g id="copy-front" transform="translate(620 600) scale(.85)">
+        <use href="piece:invoice-sheet"/>
+        <text x="150" y="67" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">CPT-3</text>
+      </g>
+      <path id="office-arrow" d="M 920 345 H 1110 M 1085 326 L 1110 345 L 1085 364" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="office" transform="translate(1190 175) scale(.75)" clip-path="url(#ho-clip)"><use href="piece:office-icons"/></g>
+      <text id="office-label" x="1470" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">office में</text>
+      <path id="super-arrow" d="M 920 770 H 1110 M 1085 751 L 1110 770 L 1085 789" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="super-label" x="1200" y="790" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Superintendent को</text>
+    </g>
+    <g id="compare">
+      <rect x="120" y="200" width="810" height="680" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M136 200 H914 Q930 200 930 216 V365 H120 V216 Q120 200 136 200Z" fill="#9e1b1b"/>
+      <text x="525" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#fff">MS-94</text>
+      <rect x="990" y="200" width="810" height="680" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1006 200 H1784 Q1800 200 1800 216 V365 H990 V216 Q990 200 1006 200Z" fill="#9e1b1b"/>
+      <text x="1395" y="310" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#fff">CPT-3</text>
+      <text id="ms-meaning" x="525" y="560" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">public की complaints और सुझाव</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#copies'], [5.56, '#compare']],
+    on: [
+      [0.44, 'draw', '#office-arrow', {dur: 0.6}],
+      [0.44, 'fade', '#office-label', {dur: 0.4}],
+      [2.50, 'draw', '#super-arrow', {dur: 0.6}],
+      [3.44, 'fade', '#super-label', {dur: 0.4}],
+      [8.38, 'fade', '#ms-meaning', {dur: 0.4}],
+      [8.38, 'highlight', '#ms-meaning', {words: 'public', color: '#fde9a6', opacity: 1, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
