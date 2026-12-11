@@ -56,9 +56,12 @@
 <script type="text/scene">
 {
  camera:[[0,{zoom:1}]],
+ update(t, section, $) {
+  const z=Math.max(0,Math.min(1,(t-1.29)/.22));
+  for(const e of $('#r4-first-line')) e.setAttribute('transform','translate(0 '+(-24*z*z*(3-2*z))+')');
+ },
  on:[
    [0,'fade','#r4-rough',{dur:.20}],
-   [1.52,'move','#r4-first-line',{by:[0,-24],spring:'fast'}],
    [1.52,'fade','#r4-extract',{dur:.32}],
    [3.02,'draw','#r4-tick',{dur:.22}],
  ]
