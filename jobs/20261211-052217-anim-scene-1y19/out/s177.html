@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s177" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <circle cx="202" cy="276" r="57" fill="#9e1b1b"/>
+    <text x="202" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#fff">1</text>
+    <text id="term" x="300" y="284" font-family="Inter, sans-serif" font-size="66" font-weight="700" fill="#2b2622">protecting bags</text>
+    <text id="hindi" x="302" y="350" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">सुरक्षा थैले</text>
+    <g id="bag">
+      <use href="piece:parcel-bag" transform="translate(294 592) scale(0.7)"/>
+    </g>
+    <g id="tag">
+      <rect x="530" y="654" width="300" height="84" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="680" y="707" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">By parcel post</text>
+    </g>
+    <g id="grid">
+      <rect x="900" y="360" width="880" height="520" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="902" y="362" width="876" height="132" rx="10" fill="#9e1b1b"/>
+      <text id="total" x="1340" y="445" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#fff">Total unusual mails</text>
+      <text x="1340" y="568" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Detailed columns</text>
+      <g id="cells" fill="#fde9a6" stroke="#c8bda8" stroke-width="3">
+        <rect x="932" y="620" width="188" height="175"/>
+        <rect x="1135" y="620" width="188" height="175"/>
+        <rect x="1338" y="620" width="188" height="175"/>
+        <rect x="1541" y="620" width="207" height="175"/>
+      </g>
+      <g stroke="#d4cbb9" stroke-width="2">
+        <path d="M945 680h162 M945 738h162 M1148 680h162 M1148 738h162 M1351 680h162 M1351 738h162 M1554 680h181 M1554 738h181"/>
+      </g>
+    </g>
+    <path id="cross" d="M 1610 655 L 1700 745 M 1700 655 L 1610 745" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+    <path id="arrow" d="M 560 570 C 690 470, 780 430, 890 430 M 866 414 L 890 430 L 866 446" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="tick" d="M 1655 420 L 1675 440 L 1715 400" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="remark-strip"><rect x="900" y="910" width="880" height="80" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/></g>
+    <text id="remark" x="925" y="965" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">Remark: इसमें</text>
+    <path id="blank" d="M 1210 966 h 60" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <text id="remark-term" x="1280" y="965" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">protecting bags</text>
+    <text id="remark-end" x="1615" y="965" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">शामिल हैं</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'strike', '#cells', {color:'#4b4f58', width:7}],
+      [0, 'draw', '#cross', {dur:0.5}],
+      [1.48, 'draw', '#arrow', {dur:0.4}],
+      [1.88, 'highlight', '#total', {color:'#f2b705', opacity:0.45, dur:0.5}],
+      [3.86, 'draw', '#tick', {dur:0.4}],
+      [4.90, 'reveal', '#remark-strip', {from:'left', dur:0.4}],
+      [5.36, 'type', '#remark', {cps:30}],
+      [6.2, 'fade', '#blank', {dur:0.2}],
+      [7.2, 'fade', '#remark-term', {dur:0.25}],
+      [7.4, 'fade', '#remark-end', {dur:0.25}]
+    ]
+  }
+  </script>
+</section>
