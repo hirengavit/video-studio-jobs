@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s058" data-section="PART 3 · ATTENDANCE" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-book">
+      <use href="piece:register-book" transform="translate(280 190)"/>
+      <text x="375" y="490" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 375 490)" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">S-37</text>
+      <text id="left-cover-text" x="580" y="350" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622"><tspan x="580">उपस्थिति</tspan><tspan x="580" dy="42">रजिस्टर</tspan></text>
+    </g>
+    <g id="left-pill">
+      <rect x="220" y="875" width="580" height="90" rx="45" fill="#9e1b1b"/>
+      <text x="510" y="932" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">attendance register</text>
+    </g>
+    <g id="right-book">
+      <use href="piece:register-book" transform="translate(1180 190)"/>
+      <text x="1275" y="490" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 1275 490)" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">MS-12</text>
+      <text id="right-cover-text" x="1480" y="380" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">नामावली</text>
+    </g>
+    <g id="right-pill">
+      <rect x="1120" y="875" width="580" height="90" rx="45" fill="#9e1b1b"/>
+      <text x="1410" y="932" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">nominal roll</text>
+    </g>
+    <text id="not-equal" x="960" y="580" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="700" fill="#9e1b1b">≠</text>
+    <text id="warning" x="960" y="1025" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">एक-दूसरे की जगह नहीं</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.26, 'pop', '#left-pill'],
+      [1.26, 'fade', '#left-cover-text', {dur: 0.3}],
+      [3.06, 'pop', '#right-book'],
+      [4.54, 'pop', '#right-pill'],
+      [4.54, 'fade', '#right-cover-text', {dur: 0.3}],
+      [6.46, 'stamp', '#not-equal'],
+      [7.88, 'fade', '#warning', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
