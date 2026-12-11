@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s188" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="100" y="160" width="1720" height="830" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="custody" x="960" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#9e1b1b">custody</text>
+    <text id="hindi" x="960" y="335" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">अभिरक्षा</text>
+    <text id="office" x="960" y="423" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">Sorting / transit mail office</text>
+    <g id="bag1"><use href="piece:special-mail-bag" transform="translate(215 510) scale(0.6)"/></g>
+    <g id="bag2"><use href="piece:insured-letter-bag" transform="translate(440 520) scale(0.6)"/></g>
+    <text id="bags-label" x="430" y="880" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">forward bags</text>
+    <path id="arrow" d="M690 705 H770 M748 685 L770 705 L748 725" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="hsa">
+      <rect x="927" y="535" width="710" height="96" rx="48" fill="#9e1b1b"/>
+      <text x="1282" y="599" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Head Sorting Assistant</text>
+    </g>
+    <g id="timeline">
+      <rect x="800" y="686" width="980" height="28" rx="14" fill="#ead9a8"/>
+      <circle cx="814" cy="700" r="18" fill="#9e1b1b"/>
+      <circle cx="1766" cy="700" r="18" fill="#9e1b1b"/>
+    </g>
+    <text id="period" x="1290" y="792" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">आने से → dispatch तक</text>
+  </svg>
+  <script type="text/scene">
+  ({
+    on: [
+      [0.5, 'fade', '#hindi', {dur: 0.5}],
+      [2.4, 'fade', '#office', {dur: 0.5}],
+      [5.11, 'pop', '#bag1'],
+      [5.31, 'pop', '#bag2'],
+      [5.11, 'fade', '#bags-label', {dur: 0.5}],
+      [6.83, 'fade', '#arrow', {dur: 0.4}],
+      [6.83, 'grow', '#timeline', {axis: 'x', origin: 'left', spring: 'slow'}],
+      [6.83, 'fade', '#period', {dur: 0.5}],
+      [7.88, 'pop', '#hsa'],
+      [9.37, 'highlight', '#custody', {color: '#fde9a6', opacity: 0.8, dur: 0.45}]
+    ]
+  })
+  </script>
+</section>
