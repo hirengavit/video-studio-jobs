@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s179" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="two">
+      <rect x="120" y="220" width="1680" height="720" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="badge"><circle cx="960" cy="350" r="64" fill="#9e1b1b"/><text x="960" y="373" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">2</text></g>
+      <text id="title" x="960" y="555" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="800" fill="#2b2622">बीच के offices से होकर जाने वाली mail list</text>
+    </g>
+    <path id="route" d="M300 600 H1620" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <g id="stops">
+      <g class="stop"><circle cx="300" cy="600" r="75" fill="#9e1b1b"/><text x="300" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">शुरू</text></g>
+      <g id="middle1" class="stop"><circle cx="820" cy="600" r="75" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><text x="820" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">बीच 1</text></g>
+      <g class="stop"><circle cx="1300" cy="600" r="75" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><text x="1300" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">बीच 2</text></g>
+      <g class="stop"><circle cx="1620" cy="600" r="75" fill="#9e1b1b"/><text x="1620" y="614" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">मंज़िल</text></g>
+    </g>
+    <g id="mail" transform="translate(300 482)">
+      <rect x="-75" y="-35" width="95" height="65" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M-73 -32 L-27 2 L18 -32" fill="none" stroke="#2b2622" stroke-width="4"/>
+      <path d="M38 -32 Q51 -48 64 -32 L60 -20 Q78 0 72 29 Q51 39 29 29 Q23 0 42 -20 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M40 -20 H62" stroke="#9e1b1b" stroke-width="5"/>
+    </g>
+    <g id="list1">
+      <rect x="640" y="700" width="360" height="200" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="820" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#9e1b1b">अपनी mail list</text>
+      <path d="M695 801 H945 M695 833 H945 M695 865 H895" stroke="#b7ada0" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.30, 'out', '#badge', {dur: 0.3}],
+      [0.30, 'move', '#title', {by: [0, -160]}],
+      [0.30, 'pop', '.stop', {stagger: 0.15}],
+      [0.80, 'fade', '#mail', {dur: 0.35}],
+      [1.24, 'draw', '#route', {dur: 1.0}],
+      [2.36, 'move', '#mail', {by: [520, 0]}],
+      [5.30, 'pulse', '#middle1'],
+      [8.10, 'pop', '#list1']
+    ]
+  }
+  </script>
+</section>
