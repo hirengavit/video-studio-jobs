@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s301" data-in="cut" data-section="PART 16 · BO, RMS, CIRCLE" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cmp">
+      <g id="left-card">
+        <rect x="120" y="200" width="810" height="680" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M138 200 H912 Q930 200 930 218 V350 H120 V218 Q120 200 138 200Z" fill="#9e1b1b"/>
+        <text x="525" y="264" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">BO Journal के साथ slips</text>
+        <text x="525" y="319" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">बीओ जर्नल के साथ पर्चियाँ</text>
+        <use href="piece:invoice-sheet" transform="translate(260 388) scale(0.82)"/>
+        <g transform="translate(505 451)">
+          <rect x="0" y="24" width="202" height="160" rx="4" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+          <rect x="20" y="0" width="202" height="160" rx="4" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+          <path d="M45 45 H190 M45 77 H190 M45 109 H160" stroke="#6f6a63" stroke-width="3"/>
+          <path d="M113 -12 v35 c0 17 25 17 25 0 v-26 c0 -9 -13 -9 -13 0 v23" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+        </g>
+        <g id="left-period">
+          <rect x="205" y="745" width="640" height="91" rx="45" fill="#f3ead6"/>
+          <text x="525" y="804" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">journal की अवधि · 3 साल</text>
+        </g>
+      </g>
+      <g id="right-card">
+        <rect x="990" y="200" width="810" height="680" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M1008 200 H1782 Q1800 200 1800 218 V350 H990 V218 Q990 200 1008 200Z" fill="#9e1b1b"/>
+        <text x="1395" y="264" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700">अलग BO slips</text>
+        <text x="1395" y="319" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">अलग बीओ पर्चियाँ</text>
+        <g transform="translate(1265 430)">
+          <rect x="0" y="30" width="220" height="180" rx="4" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+          <rect x="30" y="0" width="220" height="180" rx="4" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+          <path d="M58 48 H220 M58 85 H220 M58 122 H187" stroke="#6f6a63" stroke-width="3"/>
+        </g>
+        <g id="right-period">
+          <rect x="1205" y="745" width="380" height="91" rx="45" fill="#f3ead6"/>
+          <text x="1395" y="804" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">2 साल</text>
+        </g>
+      </g>
+      <path id="wrong-arrow" d="M1200 910 C1050 978 770 978 660 900 M660 900 L692 900 M660 900 L677 929" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.62, 'pop', '#left-period'],
+      [5.06, 'slide', '#right-card', {from: 'right', dist: 240}],
+      [6.76, 'stamp', '#right-period'],
+      [7.92, 'draw', '#wrong-arrow', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
