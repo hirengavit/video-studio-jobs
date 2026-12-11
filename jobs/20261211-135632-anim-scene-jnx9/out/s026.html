@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s026" data-dur="4.53" data-in="cut" data-section="PART 2 · WHO ISSUES" data-series="RMS RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <g id="banner">
+        <rect x="160" y="200" width="1600" height="164" rx="26" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <path d="M239 313L270 252L301 313Z" fill="#f2b705" stroke="#f2b705" stroke-width="9" stroke-linejoin="round"/>
+        <path d="M270 274V291" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/><circle cx="270" cy="302" r="4" fill="#9e1b1b"/>
+        <text x="340" y="303" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="800" font-size="54" fill="#fff">EXAM TRAP · परीक्षा का जाल</text>
+      </g>
+      <g id="record-card">
+        <rect x="160" y="410" width="1070" height="546" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <text x="225" y="518" font-family="Inter,sans-serif" font-weight="800" font-size="64" fill="#9e1b1b">Record Officer</text>
+        <path d="M225 551H1165" stroke="#ead9a8" stroke-width="3"/>
+      </g>
+      <g id="deliver-row">
+        <rect x="225" y="578" width="940" height="99" rx="17" fill="#f3ead6"/>
+        <text x="265" y="645" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="700" fill="#2b2622">पहुँचाता है</text>
+        <path d="M1065 628L1081 646L1114 609" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="explain-row">
+        <rect x="225" y="695" width="940" height="99" rx="17" fill="#f3ead6"/>
+        <text x="265" y="762" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="700" fill="#2b2622">समझाता है</text>
+        <path d="M1065 745L1081 763L1114 726" fill="none" stroke="#2e7d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="issue-row">
+        <rect x="225" y="812" width="940" height="99" rx="17" fill="#f3ead6"/>
+        <text id="issue-text" opacity=".45" x="265" y="879" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="700" fill="#2b2622">order जारी करता है</text>
+        <path id="settled-strike" d="M259 860Q469 863 679 858" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <path id="reject-cross" d="M1072 843L1109 880M1109 843L1072 880" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <g id="verdict">
+      <circle cx="1545" cy="625" r="251.5" fill="#fff9ee" stroke="#9e1b1b" stroke-width="7"/>
+      <circle cx="1545" cy="625" r="231" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1545" y="548" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-weight="800" font-size="44" fill="#9e1b1b">जारी: सिर्फ</text>
+      <text x="1545" y="635" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="48" fill="#9e1b1b">Superintendent,</text>
+      <text id="verdict-rms" x="1545" y="741" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="80" fill="#9e1b1b">RMS</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+({
+  on:[
+    [1.88,'stamp','#verdict',{from:1.015,rot:-3}],
+    [3.24,'highlight','#verdict-rms',{color:'#f2b705',opacity:.35,pad:8,dur:.25}]
+  ],
+  update(t, section, $) {
+    const text=$("#issue-text")[0]
+    const line=$("#settled-strike")[0]
+    if (text && line && typeof text.getBBox === 'function') {
+      const b=text.getBBox(), y=b.y + b.height*.55, w=b.height*.06;
+      if (b.width) line.setAttribute('d', 'M'+(b.x-6)+' '+y+' Q'+(b.x+b.width/2)+' '+(y+w)+' '+(b.x+b.width+6)+' '+(y-w*.5));
+    }
+  }
+})
+</script>
+</section>
