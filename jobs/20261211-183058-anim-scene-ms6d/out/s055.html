@@ -1,0 +1,71 @@
+<section class="vs-scene" id="s055" data-in="cut" data-section="PART 3 · ATTENDANCE" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-a">
+
+    <!-- A single timeline is the anchor for the whole scene. -->
+    <path d="M150 560 H1770" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1750 548 L1770 560 L1750 572" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g>
+      <use href="piece:register-book" transform="translate(1022 235) scale(0.42)"/>
+      <rect x="1068" y="355" width="92" height="45" rx="5" fill="#ffffff"/>
+      <text x="1114" y="386" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="27" fill="#9e1b1b">S-37</text>
+    </g>
+    <g id="opening">
+      <circle cx="300" cy="560" r="13" fill="#9e1b1b"/>
+      <path d="M300 560 V620" stroke="#9e1b1b" stroke-width="4"/>
+      <text x="300" y="695" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">खुलने का तय समय</text>
+    </g>
+    <g id="interval">
+      <path d="M390 502 V476 H1000 V502" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="695" y="450" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">कुछ minutes</text>
+    </g>
+    <g id="inspection">
+      <circle cx="1100" cy="560" r="13" fill="#9e1b1b"/>
+      <path d="M1100 560 V620" stroke="#9e1b1b" stroke-width="4"/>
+      <text x="1100" y="695" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">register जाँच</text>
+    </g>
+    <g id="officer">
+      <rect x="1320" y="735" width="500" height="225" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1570" y="799" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Postmaster</text>
+      <text id="incharge" x="1570" y="865" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">/ in-charge officer</text>
+    </g>
+  
+      <text id="initial-chip" x="1785" y="938" text-anchor="end" font-family="Caveat, cursive" font-size="44" fill="#2b2622">initial</text>
+    </g>
+    <g id="shot-b">
+      <use href="piece:bo-hours-register" transform="translate(320 180) scale(2.0)"/>
+      <rect x="1069" y="266" width="400" height="67" rx="8" fill="#ead9a8"/>
+      <text x="1269" y="319" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="700" fill="#2b2622">आने का समय</text>
+      <g id="late-note">
+        <rect x="1024" y="371" width="486" height="68" rx="10" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1267" y="418" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">देर से: असली समय लिखता</text>
+      </g>
+      <g id="split-label">
+        <text x="651" y="435" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Split duty</text>
+        <text x="651" y="500" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" style="line-height:1.3" fill="#2b2622">दो बार हाज़िरी</text>
+      </g>
+      <g id="mark-one">
+        <rect x="1210" y="466" width="115" height="72" rx="12" fill="#ffffff" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1267" y="517" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">1</text>
+      </g>
+      <g id="mark-two">
+        <rect x="1210" y="558" width="115" height="72" rx="12" fill="#ffffff" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1267" y="609" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">2</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#shot-a'], [2.64, '#shot-b']],
+    on: [
+      [1.06, 'draw', '#initial-chip', {dur: 0.6}],
+      [3.70, 'fade', '#late-note', {dur: 0.35}],
+      [7.32, 'pop', '#split-label'],
+      [9.40, 'pop', '#mark-one'],
+      [9.80, 'pop', '#mark-two']
+    ]
+  }
+  </script>
+</section>
