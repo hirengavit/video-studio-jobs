@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s171" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="mail-list" href="piece:delivery-slip" transform="translate(160 260)"/>
+    <rect id="row-one-mark" x="164" y="401" width="897" height="53" fill="#fde9a6" opacity="0.5"/>
+    <rect id="row-two-mark" x="164" y="457" width="897" height="53" fill="#fde9a6" opacity="0.5"/>
+    <text x="612" y="315" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700">बाहर जाने वाली mail list</text>
+    <text id="assistant-en" x="1150" y="330" fill="#2b2622" font-family="Inter, sans-serif" font-size="53" font-weight="700">Head Sorting Assistant</text>
+    <text id="assistant-hi" x="1150" y="400" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43">प्रधान छँटाई सहायक</text>
+    <g id="carbon-chip">
+      <rect x="1150" y="502" width="620" height="110" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1185" y="572" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">Carbon</text>
+    </g>
+    <text id="copies" x="1420" y="572" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">· 2 copies</text>
+    <g id="due">
+      <rect x="1150" y="675" width="620" height="120" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="due-en" x="1185" y="725" fill="#2b2622" font-family="Inter, sans-serif" font-size="45" font-weight="700">due mails</text>
+      <text x="1185" y="778" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">नियत डाक</text>
+    </g>
+    <g id="unusual">
+      <rect x="1150" y="809" width="620" height="120" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="unusual-en" x="1185" y="859" fill="#2b2622" font-family="Inter, sans-serif" font-size="45" font-weight="700">unusual mails</text>
+      <text x="1185" y="912" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">अनियत डाक</text>
+    </g>
+    <g id="note-card">
+      <rect x="1150" y="502" width="620" height="160" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="question" x="1180" y="548" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700">तय गिनती से अलग?</text>
+    <text id="writer" x="1180" y="596" fill="#2b2622" font-family="Inter, sans-serif" font-size="39" font-weight="700">Mail Sorting Assistant</text>
+    <text id="reason" x="1180" y="644" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39">कारण लिखता है</text>
+    <text id="row-reason" x="810" y="440" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">कारण…</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'move', '#copy', {by: [18, 18]}],
+      [0.8, 'color', '#assistant-en', {to: '#6f6a63', dur: 0.3}],
+      [0.8, 'color', '#due-en', {to: '#6f6a63', dur: 0.3}],
+      [0.8, 'color', '#unusual-en', {to: '#6f6a63', dur: 0.3}],
+      [0.8, 'out', '#carbon-chip', {dur: 0.3}],
+      [0.8, 'out', '#copies', {dur: 0.3}],
+      [1.26, 'pop', '#note-card'],
+      [1.26, 'fade', '#question'],
+      [3.10, 'type', '#writer', {cps: 30}],
+      [6.52, 'fade', '#reason'],
+      [6.52, 'fade', '#row-reason'],
+      [6.52, 'underline', '#row-reason'],
+      [8.76, 'color', '#unusual-en', {to: '#2b2622', dur: 0.25}],
+      [8.76, 'pulse', '#unusual', {amount: 0.04}],
+      [10.02, 'color', '#row-two-mark', {to: '#f2b705', dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
