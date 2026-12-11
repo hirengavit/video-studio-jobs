@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s199" data-in="fade" data-in-dur="0.4" data-section="PART 9 · HIARM" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:system-screen-icon" transform="translate(400 200) scale(1.5)"/>
+    <text id="command" x="700" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">HFINRPT</text>
+    <path d="M600 704 V756 H800 V704" fill="none" stroke="#b6a78a" stroke-width="4"/>
+    <g id="maker">
+      <rect x="404" y="756" width="280" height="132" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="544" y="809" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Maker</text>
+      <text x="544" y="860" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">निर्माता</text>
+    </g>
+    <g id="checker">
+      <rect x="716" y="756" width="280" height="132" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="856" y="809" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Checker</text>
+      <text x="856" y="860" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">जाँचकर्ता</text>
+    </g>
+    <g id="report">
+      <rect x="1090" y="275" width="640" height="535" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1090" y="275" width="640" height="22" rx="10" fill="#9e1b1b"/>
+      <path d="M1160 558 H1660 M1160 618 H1660 M1160 678 H1570" stroke="#e1d8ca" stroke-width="4" stroke-linecap="round"/>
+      <text id="report-hiarm" x="1160" y="387" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">HIARM</text>
+      <text id="report-title" x="1160" y="464" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">Consolidated Report</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#maker'],
+      [0.91, 'pop', '#checker'],
+      [2.65, 'slide', '#report', {from: 'left', dist: 260}],
+      [2.65, 'type', '#report-hiarm', {cps: 12}],
+      [4.93, 'words', '#report-title', {gap: 1.28}],
+      [6.86, 'type', '#command', {cps: 7}],
+      [7.4, 'highlight', '#command', {color: '#fde9a6', opacity: 0.75}]
+    ]
+  }
+  </script>
+</section>
