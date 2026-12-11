@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s306" data-in="cut" data-section="PART 16 · BO, RMS, CIRCLE" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="destroy">
+      <rect x="130" y="275" width="460" height="530" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text id="officer" x="360" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Record Officer</text>
+      <text x="360" y="574" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">के सामने</text>
+      <g id="tear">
+        <path d="M795 310 H1125 V651 L1089 678 L1053 654 L1015 680 L974 654 L938 679 L898 655 L859 680 L825 654 L795 676 Z" fill="#fff" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M850 402 H1070 M850 458 H1070 M850 514 H1040" fill="none" stroke="#b9b0a1" stroke-width="5" stroke-linecap="round"/>
+        <text x="960" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">फाड़कर</text>
+      </g>
+      <path id="arrow1" d="M610 540 H735 M708 513 L735 540 L708 567" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="arrow2" d="M1185 540 H1310 M1283 513 L1310 540 L1283 567" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="bin">
+        <use href="piece:shred-bin" transform="translate(1350 300) scale(1.05)"/>
+        <text x="1487" y="599" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="700" fill="#2b2622">रद्दी</text>
+        <rect x="1330" y="739" width="460" height="96" rx="15" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1560" y="805" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">रद्दी में बेचना</text>
+      </g>
+    </g>
+    <g id="hro">
+      <rect x="140" y="190" width="1640" height="710" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M160 192 H1760 Q1778 192 1778 212 V328 H142 V212 Q142 192 160 192" fill="#9e1b1b"/>
+      <text x="210" y="282" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Head Record Office</text>
+      <g id="cash">
+        <text x="240" y="458" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">cash books</text>
+        <text x="240" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">नकद बहियाँ</text>
+      </g>
+      <g id="bags">
+        <text x="240" y="665" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">bags की stock book</text>
+        <text x="240" y="727" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">थैलों की स्टॉक बही</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#destroy'], [5.79, '#hro']],
+    on: [
+      [1.59, 'highlight', '#officer', {color: '#fde9a6', opacity: 1, dur: 0.45}],
+      [1.59, 'color', '#officer', {to: '#8a5d00', dur: 0.1}],
+      [3.35, 'pop', '#tear'],
+      [3.35, 'draw', '#arrow1', {dur: 0.6}],
+      [4.67, 'pop', '#bin'],
+      [4.67, 'draw', '#arrow2', {dur: 0.6}],
+      [7.37, 'reveal', '#cash', {dur: 0.45}],
+      [8.41, 'reveal', '#bags', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
