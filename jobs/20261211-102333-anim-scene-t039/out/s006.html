@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s006" data-in="cut" data-section="TOPIC · OVERVIEW" data-series="RMS RULES" lang="hi">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="map"><g id="p1">
+  <rect x="160" y="180" width="1600" height="800" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4" filter="url(#vs-shadow)"/>
+  <text x="230" y="285" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="830" fill="#9e1b1b">इस lecture के 11 हिस्से</text>
+  <path d="M230 326H1690" stroke="#ead9a8" stroke-width="3"/>
+  <g id="map-stamp">
+   <circle cx="960" cy="617" r="175" fill="#9e1b1b"/>
+   <circle cx="960" cy="617" r="156" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="4 7" stroke-linecap="round"/>
+   <text x="960" y="678" text-anchor="middle" font-family="Inter,sans-serif" font-size="174" font-weight="850" fill="#fff">11</text>
+  </g>
+ <g id="page-one">
+   <circle cx="1245" cy="262" r="8" fill="#9e1b1b"/><circle cx="1272" cy="262" r="7" fill="#ead9a8"/><circle cx="1298" cy="262" r="7" fill="#ead9a8"/>
+   <text x="1330" y="274" font-family="Inter,sans-serif" font-size="36" font-weight="750" fill="#6f6a63">1–4 / 11</text>
+ </g>
+ <g id="map-row-1">
+  <rect x="230" y="351" width="1460" height="105" rx="19" fill="#f3ead6"/>
+  <circle cx="300" cy="403" r="35" fill="#9e1b1b"/>
+  <text x="300" y="417" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#fff">1</text>
+  <text x="372" y="421" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="760" fill="#2b2622">A, B और TB orders</text>
+ </g>
+ <g id="map-row-2">
+  <rect x="230" y="501" width="1460" height="105" rx="19" fill="#f3ead6"/>
+  <circle cx="300" cy="553" r="35" fill="#9e1b1b"/>
+  <text x="300" y="567" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#fff">2</text>
+  <text x="372" y="571" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="760" fill="#2b2622">Order कौन जारी करता है</text>
+ </g>
+ <g id="map-row-3">
+  <rect x="230" y="651" width="1460" height="105" rx="19" fill="#f3ead6"/>
+  <circle cx="300" cy="703" r="35" fill="#9e1b1b"/>
+  <text x="300" y="717" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#fff">3</text>
+  <text x="372" y="721" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="760" fill="#2b2622">Guidance book, order book, guard file</text>
+ </g>
+ <g id="map-row-4">
+  <rect x="230" y="801" width="1460" height="105" rx="19" fill="#f3ead6"/>
+  <circle cx="300" cy="853" r="35" fill="#9e1b1b"/>
+  <text x="300" y="867" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#fff">4</text>
+  <text x="372" y="871" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="760" fill="#2b2622">Sets को मिलने वाली books</text>
+ </g>
+</g></g></svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}]],
+ update(t,section,$) {
+   const n=Math.max(0,Math.min(1,(t-.22)/.70)), e=n*n*(3-2*n);
+   for(const el of $('#map-stamp')) el.setAttribute('transform','translate('+(960+642*e)+' '+(617-355*e)+') scale('+(1-.76*e)+') translate(-960 -617)');
+ },
+ on:[
+  [.94,'fade','#page-one',{dur:.24}],
+  [1.70,'fade','#map-row-1',{dur:.25}],
+  [3.34,'fade','#map-row-2',{dur:.25}],
+  [5.50,'fade','#map-row-3',{dur:.25}],
+  [9.02,'fade','#map-row-4',{dur:.25}]
+ ]
+})
+</script>
+</section>
