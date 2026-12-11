@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s084" data-dur="10.43" data-in="cut" data-section="PART 8 · ORDER BOOK" data-series="RMS RULES" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" font-family="Inter,sans-serif">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="book">
+  <g id="exc">
+    <g id="exception-stamp">
+      <rect x="754" y="178" width="412" height="114" rx="21" fill="#9e1b1b"/>
+      <rect x="767" y="191" width="386" height="88" rx="13" fill="none" stroke="#fde9a6" stroke-width="3" stroke-dasharray="5 8"/>
+      <text x="960" y="254" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="850" fill="#fff">अपवाद</text>
+    </g>
+    <g id="assistant-card">
+      <rect id="assistant-card-paper" x="225" y="321" width="1470" height="293" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="head-sorting-assistant" x="960" y="433" text-anchor="middle" font-family="Inter,sans-serif" font-size="68" font-weight="840" fill="#2b2622">Head Sorting Assistant</text>
+      <text id="sub-record-assistant" x="960" y="549" text-anchor="middle" font-family="Inter,sans-serif" font-size="63" font-weight="780" fill="#8a5d00">= sub-record assistant</text>
+    </g>
+  </g>
+    <g id="single-order-book">
+      <use href="piece:record-book" transform="translate(750 630) scale(.96)"/>
+      <text x="910" y="770" text-anchor="middle" font-family="Inter,sans-serif" font-size="31" font-weight="840" fill="#9e1b1b">Order</text>
+      <text x="910" y="808" text-anchor="middle" font-family="Inter,sans-serif" font-size="31" font-weight="840" fill="#9e1b1b">Book</text>
+      <rect x="1090" y="720" width="208" height="71" rx="35.5" fill="#fde9a6"/>
+      <text x="1194" y="769" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="800" fill="#8a5d00">1 book</text>
+    </g>
+    <g id="blank-headings">
+      <rect id="heading-strip-1" x="876" y="832" width="424" height="59" rx="13" fill="#fff" stroke="#d7c48d" stroke-width="3"/>
+      <rect id="heading-strip-2" x="876" y="907" width="424" height="59" rx="13" fill="#fff" stroke="#d7c48d" stroke-width="3"/>
+    </g>
+    <text id="mail-heading" x="1088" y="874" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#2b2622">Mail Office</text>
+    <text id="sro-heading" x="1088" y="949" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#2b2622">Sub-Record Office</text>
+    <g id="two-heading-stamp">
+      <rect x="1380" y="736" width="350" height="148" rx="20" fill="#9e1b1b"/>
+      <rect x="1392" y="748" width="326" height="124" rx="13" fill="none" stroke="#fde9a6" stroke-width="2" stroke-dasharray="5 7"/>
+      <text x="1555" y="797" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="850" fill="#fff">1 book</text>
+      <text x="1555" y="850" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="850" fill="#fde9a6">2 headings</text>
+    </g>
+  </g>
+  <g id="portfolio">
+    <text x="120" y="246" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="66" font-weight="850" fill="#9e1b1b">Section की order book</text>
+    <g id="book-in-transit"><g transform="translate(788 443) scale(.70)">
+      <use href="piece:record-book"/>
+      <text x="167" y="151" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" font-weight="850" fill="#9e1b1b">Order</text>
+      <text x="167" y="199" text-anchor="middle" font-family="Inter,sans-serif" font-size="36" font-weight="850" fill="#9e1b1b">Book</text>
+    </g></g>
+    <use id="locked-case" href="piece:portfolio-locked" transform="translate(189 300) scale(1.73)"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#book'],[6.10,'#portfolio']],
+ on:[
+  [0,'fade','#mail-heading',{dur:.27}],
+  [2.30,'fade','#sro-heading',{dur:.27}],
+  [3.66,'stamp','#two-heading-stamp',{from:1.10,rot:-4}],
+ ],
+ update(t,section,$){
+  const q=Math.max(0,Math.min(1,(t-8.45)/.84));
+  const dx=-420*q*q*(3-2*q);
+  for(const e of $('#book-in-transit')){
+   e.setAttribute('transform','translate('+dx+' 0)');
+   e.setAttribute('opacity',String(1-Math.max(0,Math.min(1,(q-.69)/.20))));
+  }
+ }
+}
+</script>
+</section>
