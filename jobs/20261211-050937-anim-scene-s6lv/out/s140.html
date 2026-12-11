@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s140" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="parts">
+    <g id="form">
+      <use href="piece:mail-abstract-form" transform="translate(260 220)"/>
+      <text x="960" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">MAIL ABSTRACT</text>
+    </g>
+    <g id="mails-label">
+      <rect x="294" y="374" width="203" height="273" rx="8" fill="#fde9a6"/>
+      <text x="395" y="489" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">MAILS</text>
+      <text x="395" y="549" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डाक</text>
+    </g>
+    <g id="bags-label">
+      <rect x="294" y="676" width="203" height="273" rx="8" fill="#fde9a6"/>
+      <text x="395" y="791" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">BAGS</text>
+      <text x="395" y="851" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">थैले</text>
+    </g>
+    <g id="left-heads" font-size="42" font-weight="700" fill="#2b2622" text-anchor="middle">
+      <text x="783" y="426" font-family="'Noto Sans Devanagari', Inter, sans-serif">← RECEIPTS · प्राप्ति</text>
+      <text x="783" y="728" font-family="'Noto Sans Devanagari', Inter, sans-serif">← RECEIPTS · प्राप्ति</text>
+    </g>
+    <g id="right-heads" font-size="42" font-weight="700" fill="#2b2622" text-anchor="middle">
+      <text x="1347" y="426" font-family="'Noto Sans Devanagari', Inter, sans-serif">DISPATCHES · प्रेषण</text>
+      <text x="1347" y="728" font-family="'Noto Sans Devanagari', Inter, sans-serif">DISPATCHES · प्रेषण</text>
+    </g>
+  </g>
+  <g id="trap">
+    <g id="flag">
+      <rect x="130" y="180" width="1660" height="220" rx="28" fill="#9e1b1b"/>
+      <text x="190" y="238" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">परीक्षा का जाल</text>
+      <text id="banner" x="190" y="325" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Receipts और Dispatches भागों के नाम नहीं</text>
+    </g>
+    <g id="left-card">
+      <rect x="130" y="435" width="800" height="330" rx="28" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+      <text x="190" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">भाग</text>
+      <text x="190" y="625" font-family="Inter, sans-serif" font-size="74" font-weight="800" fill="#2b2622">Mails / Bags</text>
+      <text x="190" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डाक / थैले</text>
+    </g>
+    <g id="right-card">
+      <rect x="990" y="435" width="800" height="330" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1050" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">हिस्से</text>
+      <text x="1050" y="615" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Receipts / Dispatches</text>
+      <text x="1050" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">प्राप्ति / प्रेषण</text>
+    </g>
+    <g id="remember">
+      <rect x="130" y="800" width="1660" height="150" rx="28" fill="#f3ead6"/>
+      <text x="960" y="895" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="800" fill="#2b2622">2 भाग × 2 हिस्से</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#parts'], [5, '#trap']],
+  on: [
+    [1.22, 'fade', '#left-heads', {dur: 0.35}],
+    [3.22, 'fade', '#right-heads', {dur: 0.35}],
+    [5, 'reveal', '#flag', {from: 'left', dur: 0.6}],
+    [6.4, 'pop', '#left-card'],
+    [6.7, 'pop', '#right-card'],
+    [6.7, 'fade', '#remember', {dur: 0.4}],
+    [8.92, 'underline', '#banner', {words: 'नहीं', color: '#fde9a6', width: 6, dur: 0.4}]
+  ]
+}
+</script>
+</section>
