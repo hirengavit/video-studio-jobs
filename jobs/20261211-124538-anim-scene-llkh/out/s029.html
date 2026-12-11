@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s029" data-section="PART 2 · DISTRIBUTION OF WORK" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-a">
+      <use href="piece:register-book" transform="translate(130 265) scale(1)"/>
+      <text id="spine-a" x="225" y="565" text-anchor="middle" transform="rotate(-90 225 565)" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">MS-11</text>
+      <rect x="640" y="180" width="1160" height="250" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="condition" x="1220" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">एक या ज़्यादा Assistants वाला office</text>
+      <text id="description" x="1220" y="367" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">काम के बँटवारे का memorandum</text>
+      <g id="stamp-card">
+        <rect x="640" y="480" width="1160" height="480" rx="18" fill="#9e1b1b"/>
+        <rect x="662" y="502" width="1116" height="436" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="3 14" stroke-linecap="round"/>
+      </g>
+      <g id="term" fill="#ffffff" font-family="Inter, sans-serif" font-size="72" font-weight="700" text-anchor="middle">
+        <text x="1220" y="665">Memorandum of</text>
+        <text x="1220" y="760">Distribution of Work</text>
+      </g>
+      <text id="translation" x="1220" y="859" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#fde9a6">कार्य-वितरण ज्ञापन</text>
+      <text x="1010" y="557" font-family="Inter, sans-serif" font-size="36" fill="#e3d4c8">Form</text>
+      <g id="form-pill"><rect x="1135" y="511" width="200" height="64" rx="32" fill="#ffffff"/><text x="1235" y="556" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">MS-11</text></g>
+    </g>
+    <g id="shot-b">
+      <use href="piece:register-book" transform="translate(140 275) scale(0.78)"/>
+      <text x="214" y="509" text-anchor="middle" transform="rotate(-90 214 509)" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">MS-11</text>
+      <path id="arrow" d="M 535 525 L 750 525 M 710 489 L 750 525 L 710 561" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="superintendent">
+        <rect x="800" y="245" width="970" height="395" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1285" y="372" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="700" fill="#2b2622">Superintendent</text>
+        <text x="1285" y="448" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">अधीक्षक</text>
+      </g>
+      <g id="approval" transform="translate(1285 543) rotate(-6)">
+        <ellipse rx="180" ry="62" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+        <ellipse rx="169" ry="51" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+        <text y="16" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">approval</text>
+      </g>
+      <g id="first-class">
+        <rect x="640" y="710" width="1130" height="210" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1205" y="786" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">First-class Post Office</text>
+        <text id="self-approve" x="1205" y="863" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#2b2622">Postmaster खुद approve करता है</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    shots: [[0, '#shot-a'], [2.06, '#shot-b']],
+    on: [
+      [0.43, 'fade', '#spine-a', {dur: 0.3}],
+      [0.43, 'pop', '#form-pill'],
+      [2.06, 'draw', '#arrow', {dur: 0.6}],
+      [4.25, 'pop', '#superintendent'],
+      [5.37, 'stamp', '#approval'],
+      [6.29, 'reveal', '#first-class', {dur: 0.5}],
+      [9.17, 'highlight', '#self-approve', {words: 'खुद', color: '#fde9a6', opacity: 1, dur: 0.4}]
+    ]
+  })
+  </script>
+</section>
