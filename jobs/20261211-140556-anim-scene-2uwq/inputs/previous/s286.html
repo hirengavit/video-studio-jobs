@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s286" data-section="PART 15 · BAGS AND FRANKING" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="bagA">
+    <use href="piece:records-table-card" transform="translate(120 180)"/>
+    <text x="155" y="240" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#ffffff">Bag-account records · 10</text>
+    <text x="1660" y="240" font-family="Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#ffffff">1/2</text>
+    <rect id="band" x="126" y="270" width="1668" height="110" fill="#fde9a6"/>
+    <g font-size="48" fill="#2b2622" font-weight="600">
+      <text id="cbo" x="165" y="341" font-family="Inter, sans-serif">CBO Day Bag Book</text>
+      <text id="ubo" x="165" y="451" font-family="'Noto Sans Devanagari', Inter, sans-serif">UBO या DBO Day Bag Book</text>
+      <text x="165" y="561" font-family="Inter, sans-serif">Bag Stock Register</text>
+      <text x="165" y="671" font-family="Inter, sans-serif">Repairable Bags Register</text>
+      <text x="165" y="781" font-family="Inter, sans-serif">Unserviceable Bags Register</text>
+    </g>
+    <text id="ten" x="1490" y="341" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">10 साल</text>
+    <text id="two-years" x="1490" y="451" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">2 साल</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'stamp', '#ten'],
+    [0.94, 'highlight', '#ubo', {words: 'UBO या DBO', color: '#f2b705', opacity: 0.35}],
+    [3.88, 'stamp', '#two-years']
+  ],
+  update(t, section, $) {
+    const row = t >= 8.78 ? 4 : t >= 6.40 ? 3 : t >= 4.86 ? 2 : t >= 0.94 ? 1 : 0;
+    $('#band').forEach(el => el.setAttribute('transform', `translate(0 ${row * 110})`));
+  }
+}
+</script>
+</section>
