@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s201" data-in="cut" data-section="Part 8 · कागज़ पूरे करना और जाँचना" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="balance">
+      <g transform="translate(295 200) scale(0.95)">
+        <use href="piece:mail-abstract-form"/>
+        <rect id="bags-highlight" x="31" y="453" width="1338" height="278" rx="10" fill="#f2b705" opacity="0.18"/>
+        <text id="form-title" x="700" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Mail abstract</text>
+        <g text-anchor="middle" fill="#2b2622">
+          <text x="135" y="270" font-family="Inter, sans-serif" font-size="50" font-weight="700">Mails</text>
+          <text x="135" y="330" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">डाक</text>
+          <text x="135" y="572" font-family="Inter, sans-serif" font-size="50" font-weight="700">Bags</text>
+          <text x="135" y="632" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">थैले</text>
+          <g id="receipts"><text x="522" y="204" font-family="Inter, sans-serif" font-size="42" font-weight="700">Receipts</text><text x="522" y="258" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्राप्ति</text></g>
+          <g id="dispatches"><text x="1088" y="204" font-family="Inter, sans-serif" font-size="42" font-weight="700">Dispatches</text><text x="1088" y="258" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्रेषण</text></g>
+          <g id="bags-headings"><text x="522" y="506" font-family="Inter, sans-serif" font-size="42" font-weight="700">Receipts</text><text x="522" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्राप्ति</text>
+          <text x="1088" y="506" font-family="Inter, sans-serif" font-size="42" font-weight="700">Dispatches</text><text x="1088" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्रेषण</text></g>
+        </g>
+        <text id="mails-equation" x="802" y="370" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">आए forward mails = भेजे forward mails</text>
+        <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">
+          <text id="bags-left" x="272" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">आए bags =</text>
+          <text id="bags-sent" x="558" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">भेजे bags</text>
+          <text id="bags-hand" x="800" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">+ हाथ में बचे bags</text>
+        </g>
+        <g id="return-tag">
+          <rect x="735" y="520" width="635" height="118" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+          <text x="1052" y="570" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Returned to Record Office</text>
+          <text id="return-hi" x="1052" y="616" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">Record Office को लौटाए</text>
+        </g>
+        <path id="return-arrow" d="M 1300 690 C 1350 735, 920 748, 805 720 C 780 714, 785 651, 765 643 L 735 638 M 746 628 L 735 638 L 747 647" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <g id="section-pill">
+          <rect x="300" y="780" width="220" height="70" rx="32" fill="#9e1b1b"/>
+          <text x="410" y="828" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">Section</text>
+        </g>
+        <g id="out-trip">
+          <rect x="880" y="780" width="445" height="70" rx="12" fill="#9e1b1b"/>
+          <text x="1102" y="828" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">out-trip के अंत में</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [2, {on: '#bags', zoom: 1.08, y: -220}, 'inOut']],
+    on: [
+      [0, 'pulse', '#bags-hand', {amount: 0.08}],
+      [0.96, 'out', '#band', {dur: 0.25}],
+      [0.96, 'out', '#form-title', {dur: 0.25}],
+      [0.96, 'move', '#bags-headings', {by: [0, -44], spring: 'fast'}],
+      [0.96, 'move', '#bags-receipts-head', {by: [0, -44], spring: 'fast'}],
+      [0.96, 'move', '#bags-dispatches-head', {by: [0, -44], spring: 'fast'}],
+      [0.96, 'pop', '#return-tag'],
+      [1.5, 'fade', '#return-hi', {dur: 0.4}],
+      [2.90, 'draw', '#return-arrow', {dur: 0.5}],
+      [4.92, 'fade', '#section-pill', {dur: 0.4}],
+      [6.36, 'pop', '#out-trip']
+    ]
+  }
+  </script>
+</section>
