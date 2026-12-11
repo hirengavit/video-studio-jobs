@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s301" data-in="cut" data-section="Part 12 · Bag-account records" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="aims-shot">
+      <rect x="120" y="200" width="740" height="500" rx="12" fill="#9e1b1b"/>
+      <rect x="141" y="221" width="698" height="458" rx="3" fill="none" stroke="#d37c72" stroke-width="3" stroke-dasharray="8 9"/>
+      <text x="490" y="285" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fff">सभी bags पर लागू</text>
+      <text id="stock" x="490" y="375" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#f3ead6">Stock + circulation के सारे bags</text>
+      <text id="pool" x="490" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#fff">All India Pool</text>
+      <text id="pool-hi" x="490" y="580" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#f3ead6">अखिल भारतीय pool</text>
+      <g id="aims">
+        <rect x="940" y="200" width="860" height="760" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M942 214 Q942 202 954 202 H1786 Q1798 202 1798 214 V326 H942 Z" fill="#9e1b1b"/>
+        <text x="1000" y="282" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">3 मकसद</text>
+        <g id="row1">
+          <circle cx="1018" cy="416" r="31" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="1018" y="429" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">1</text>
+          <text x="1075" y="414" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">खाली bags की बेवजह</text>
+          <text x="1075" y="479" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">आवाजाही</text>
+          <rect x="1330" y="432" width="92" height="62" fill="#fde9a6"/>
+          <text id="less" x="1335" y="479" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">कम</text>
+        </g>
+        <g id="row2">
+          <circle cx="1018" cy="615" r="31" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="1018" y="628" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">2</text>
+          <text x="1075" y="628" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">काम लायक stock रखना</text>
+        </g>
+        <g id="row3">
+          <circle cx="1018" cy="805" r="31" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="1018" y="818" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">3</text>
+          <text x="1075" y="818" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">गलत इस्तेमाल रोकना</text>
+        </g>
+      </g>
+    </g>
+    <g id="ladder">
+      <text x="960" y="170" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">4 bag offices · नीचे से ऊपर</text>
+      <use id="office-ladder" href="piece:bag-office-ladder" transform="translate(410 220)"/>
+      <text id="unit" x="510" y="910" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Unit Bag Office</text>
+      <text id="unit-hi" x="510" y="952" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">इकाई थैला कार्यालय</text>
+      <g id="ubo"><rect x="1250" y="872" width="190" height="70" rx="35" fill="#9e1b1b"/><text x="1345" y="923" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">UBO</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#aims-shot'], [4.29, '#ladder']],
+    on: [
+      [0, 'fade', '#row2', {dur: 0.45}],
+      [2.18, 'fade', '#row3', {dur: 0.45}],
+      [5.61, 'draw', '#up-1', {dur: 0.4}],
+      [5.91, 'draw', '#up-2', {dur: 0.4}],
+      [6.21, 'draw', '#up-3', {dur: 0.4}],
+      [6.3, 'pulse', '#tier-1', {amount: 0.04}],
+      [7.91, 'type', '#unit', {cps: 15}],
+      [9.39, 'pop', '#ubo'],
+      [9.9, 'fade', '#unit-hi', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
