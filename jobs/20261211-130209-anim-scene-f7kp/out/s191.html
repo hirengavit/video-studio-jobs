@@ -8,10 +8,10 @@
     <rect x="465" y="264" width="1290" height="28" fill="#9e1b1b"/>
     <text x="520" y="252" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="700" fill="#fff">CPC register के columns</text>
     <g id="cpc-a">
-      <g id="a1"><rect x="505" y="319" width="1210" height="104" rx="10" fill="#f3ead6"/><text id="receipt" x="550" y="386" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">HO से receipt</text></g>
-      <g id="a2"><rect x="505" y="440" width="1210" height="104" rx="10" fill="#fbf7ee"/><text id="sanction" x="550" y="507" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">sanction ब्योरा</text></g>
-      <g id="a3"><rect x="505" y="561" width="1210" height="104" rx="10" fill="#f3ead6"/><text id="entry" x="550" y="628" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">HIARM entry की तारीख</text></g>
-      <g id="a4"><rect x="505" y="682" width="1210" height="104" rx="10" fill="#fbf7ee"/><text id="verification" x="550" y="749" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">verification की तारीख</text></g>
+      <g id="a1"><rect x="505" y="319" width="1210" height="104" rx="10" fill="#f3ead6"/><rect id="band-receipt" x="540" y="332" width="310" height="76" rx="5" fill="#fde9a6"/><text id="receipt" x="550" y="386" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">HO से receipt</text></g>
+      <g id="a2"><rect x="505" y="440" width="1210" height="104" rx="10" fill="#fbf7ee"/><rect id="band-sanction" x="540" y="453" width="340" height="76" rx="5" fill="#fde9a6"/><text id="sanction" x="550" y="507" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">sanction ब्योरा</text></g>
+      <g id="a3"><rect x="505" y="561" width="1210" height="104" rx="10" fill="#f3ead6"/><rect id="band-entry" x="540" y="574" width="560" height="76" rx="5" fill="#fde9a6"/><text id="entry" x="550" y="628" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">HIARM entry की तारीख</text></g>
+      <g id="a4"><rect x="505" y="682" width="1210" height="104" rx="10" fill="#fbf7ee"/><rect id="band-verification" x="540" y="695" width="570" height="76" rx="5" fill="#fde9a6"/><text id="verification" x="550" y="749" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" fill="#2b2622">verification की तारीख</text></g>
       <g id="a5"><rect x="505" y="803" width="1210" height="104" rx="10" fill="#f3ead6"/><text x="550" y="870" font-family="Inter, sans-serif" font-size="49" fill="#2b2622">status</text></g>
     </g>
     <g id="cpc-b">
@@ -29,8 +29,10 @@
       [0, 'reveal', '#a1', {dur: 0.3}], [1.58, 'reveal', '#a2', {dur: 0.3}],
       [2.38, 'reveal', '#a3', {dur: 0.3}], [3.18, 'reveal', '#a4', {dur: 0.3}],
       [3.98, 'reveal', '#a5', {dur: 0.3}],
-      [2.40, 'highlight', '#receipt', {color: '#f2b705'}], [3.22, 'highlight', '#sanction', {color: '#f2b705'}],
-      [4.20, 'highlight', '#entry', {color: '#f2b705'}], [5.14, 'highlight', '#verification', {color: '#f2b705'}],
+      [2.40, 'reveal', '#band-receipt', {dur: 0.2}], [3.20, 'out', '#band-receipt', {dur: 0.01}],
+      [3.22, 'reveal', '#band-sanction', {dur: 0.2}], [4.18, 'out', '#band-sanction', {dur: 0.01}],
+      [4.20, 'reveal', '#band-entry', {dur: 0.2}], [5.12, 'out', '#band-entry', {dur: 0.01}],
+      [5.14, 'reveal', '#band-verification', {dur: 0.2}],
       [6.14, 'reveal', '#b1', {dur: 0.3}], [6.44, 'reveal', '#b2', {dur: 0.3}],
       [6.74, 'reveal', '#b3', {dur: 0.3}], [7.04, 'reveal', '#b4', {dur: 0.3}],
       [7.34, 'reveal', '#b5', {dur: 0.3}], [7.24, 'highlight', '#hacint', {color: '#f2b705'}]
