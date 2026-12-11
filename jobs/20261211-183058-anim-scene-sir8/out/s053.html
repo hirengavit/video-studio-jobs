@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s053" data-section="PART 3 · ATTENDANCE" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="a">
+      <use id="book" href="piece:register-book" transform="translate(125 258) scale(1.03)"/>
+      <text id="spine-number" x="223" y="567" text-anchor="middle" transform="rotate(90 223 567)" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">S-37</text>
+      <g id="stamp-card">
+        <rect x="650" y="240" width="1150" height="400" rx="12" fill="#9e1b1b"/>
+        <rect x="670" y="260" width="1110" height="360" rx="4" fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>
+        <text id="term" x="1225" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#ffffff">Attendance register</text>
+        <text id="translation" x="1225" y="475" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#fde9a6">उपस्थिति रजिस्टर</text>
+        <g id="form-pill">
+          <rect x="1115" y="520" width="220" height="65" rx="32" fill="#e4e0da"/>
+          <text id="form-number" x="1225" y="565" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">S-37</text>
+        </g>
+      </g>
+      <g id="condition">
+        <rect x="650" y="685" width="1150" height="112" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text id="condition-text" x="1225" y="755" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">1 से ज़्यादा Assistant वाला post office</text>
+      </g>
+      <text id="source" x="1225" y="860" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Volume VI Part I, Rule 4-A</text>
+    </g>
+    <g id="b">
+      <text x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">बड़ा office</text>
+      <path id="book-rest" d="M80 890 H1840" fill="none" stroke="none"/>
+      <g id="branch-a">
+        <use href="piece:register-book" transform="translate(150 250) scale(1)"/>
+        <text x="245" y="550" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 245 550)" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">S-37</text>
+      </g>
+      <g id="branch-b">
+        <use href="piece:register-book" transform="translate(730 250) scale(1)"/>
+        <text x="825" y="550" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 825 550)" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">S-37</text>
+      </g>
+      <g id="staff-book">
+        <use href="piece:register-book" transform="translate(1310 250) scale(1)"/>
+        <text x="1405" y="550" text-anchor="middle" dominant-baseline="middle" transform="rotate(90 1405 550)" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">S-37</text>
+      </g>
+      <text id="label-a" x="380" y="955" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">branch A</text>
+      <text id="label-b" x="960" y="955" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">branch B</text>
+      <text id="postmen" x="1540" y="955" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">Postmen</text>
+      <text id="mts" x="1540" y="1012" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">/ MTS staff</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#a'], [0.98, '#b']],
+    on: [
+      [0, 'stamp', '#form-number', {spring: 'snap'}],
+      [0, 'fade', '#spine-number', {dur: 0.35}],
+      [1.60, 'place', '#branch-a', {on: '#book-rest', x: 380}],
+      [1.85, 'place', '#branch-b', {on: '#book-rest', x: 960}],
+      [1.60, 'fade', '#branch-a', {dur: 0.25}],
+      [1.85, 'fade', '#branch-b', {dur: 0.25}],
+      [2.62, 'fade', '#label-a', {dur: 0.25}],
+      [2.62, 'fade', '#label-b', {dur: 0.25}],
+      [6.10, 'pop', '#staff-book', {spring: 'snap'}],
+      [6.10, 'fade', '#postmen', {dur: 0.25}],
+      [7.08, 'fade', '#mts', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
