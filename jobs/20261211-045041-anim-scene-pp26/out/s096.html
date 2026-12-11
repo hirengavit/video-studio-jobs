@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s096" data-in="cut" data-section="Part 4 · Daily report, Form MS-83" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="lsg">
+      <text x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">extra supervisors वाले mail office</text>
+      <g id="hsa-tile">
+        <path id="top-tile" d="M 496 320 H 1424 Q 1440 320 1440 336 V 484 Q 1440 500 1424 500 H 496 Q 480 500 480 484 V 336 Q 480 320 496 320 Z" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+        <path id="tile-shape" d="M 596 430 H 1324 Q 1340 430 1340 446 V 674 Q 1340 690 1324 690 H 596 Q 580 690 580 674 V 446 Q 580 430 596 430 Z"/>
+        <text id="lsg-label" x="960" y="548" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">LSG</text>
+        <text id="hsg-label" x="1000" y="548" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">/ HSG</text>
+        <text id="hsa-label" x="960" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Head Sorting Assistant</text>
+      </g>
+      <g id="addition">
+        <text x="1060" y="580" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">+</text>
+        <rect x="1160" y="430" width="560" height="260" rx="16" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+        <text x="1440" y="548" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">LSG</text>
+        <text x="1440" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Supervisors</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.05, 'morph', '#top-tile', {to: '#tile-shape', dur: 0.9}],
+      [1.50, 'type', '#lsg-label', {cps: 12}],
+      [2.86, 'move', '#lsg-label', {by: [-100, 0], spring: 'fast'}],
+      [2.86, 'type', '#hsg-label', {cps: 12}],
+      [3.90, 'fade', '#hsa-label', {dur: 0.5}],
+      [6.18, 'move', '#hsa-tile', {by: [-380, 0], spring: 'soft'}],
+      [6.18, 'pop', '#addition', {spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
