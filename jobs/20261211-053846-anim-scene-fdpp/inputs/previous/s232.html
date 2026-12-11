@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s232" data-in="cut" data-section="Part 9 · Record Office के registers और reports" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="token">
+      <use href="piece:metal-token" transform="translate(180 340) scale(1.2)"/>
+      <text x="420" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">RMS · 27</text>
+    </g>
+    <g id="term">
+      <text x="1255" y="226" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Nominal roll of metal-token holders</text>
+      <text x="1255" y="292" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">धातु टोकन धारकों की नामावली</text>
+    </g>
+    <g id="register">
+      <use href="piece:form-register" transform="translate(800 350) scale(1.7)"/>
+      <text x="1063" y="489" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Token 27</text>
+    </g>
+    <g id="hand-note"><rect x="911" y="553" width="290" height="58" rx="5" fill="#fff"/><text x="1056" y="596" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">हाथ से</text></g>
+    <g id="chip"><rect x="170" y="830" width="500" height="92" rx="16" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="420" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">1 token = 1 page</text></g>
+    <g id="row1"><rect x="1420" y="555" width="220" height="55" fill="#fff"/><text x="1434" y="597" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">holder 1</text></g>
+    <g id="row2"><rect x="1420" y="636" width="220" height="55" fill="#fff"/><text x="1434" y="678" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">holder 2</text></g>
+    <g id="remark"><rect x="1270" y="710" width="440" height="58" fill="#fff"/><text x="1280" y="752" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">stock या loss — remark</text></g>
+    <g id="recovery"><rect x="848" y="800" width="855" height="60" fill="#fff"/><text id="recovery-text" x="862" y="844" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#2b2622">वसूली: बनाने की लागत + दूसरे खर्च</text></g>
+    <g id="receipts">
+      <g><rect x="120" y="850" width="180" height="110" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/><text x="210" y="919" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" fill="#2b2622">1</text></g>
+      <g><rect x="320" y="850" width="180" height="110" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/><text x="410" y="919" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" fill="#2b2622">2</text></g>
+      <g><rect x="520" y="850" width="180" height="110" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/><text x="610" y="919" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" fill="#2b2622">3</text></g>
+      <text x="410" y="1020" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">Token receipts</text>
+    </g>
+    <g id="filing"><path d="M 710 900 L 800 900 M 780 882 L 800 900 L 780 918" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><text x="1100" y="1034" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">serial number क्रम में</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.66, 'fade', '#remark', {dur: 0.4}],
+      [3.92, 'fade', '#recovery', {dur: 0.4}],
+      [4.05, 'highlight', '#recovery-text', {words: 'वसूली', color: '#fde9a6', opacity: 0.7}],
+      [7.2, 'move', '#chip', {by: [0, -120]}],
+      [7.46, 'slide', '#receipts', {from: 'down', dist: 100}],
+      [10.58, 'fade', '#filing', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
