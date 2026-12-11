@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="आज का topic" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="245" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">एक set का हिसाब-किताब</text>
+    <g fill="#ffffff" stroke="#ead9a8" stroke-width="3">
+      <rect x="120" y="330" width="380" height="420" rx="18"/>
+      <rect x="545" y="330" width="380" height="420" rx="18"/>
+      <rect x="970" y="330" width="380" height="420" rx="18"/>
+      <rect x="1395" y="330" width="380" height="420" rx="18"/>
+    </g>
+    <g id="received-icon" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="208" y="430" width="204" height="132" rx="8"/>
+      <path d="M210 435 L310 506 L410 435 M210 557 L280 500 M410 557 L340 500"/>
+      <path d="M310 365 V414 M288 393 L310 415 L332 393" stroke="#9e1b1b"/>
+    </g>
+    <text id="received-label" x="310" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">पाया</text>
+    <g id="sent-icon" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="633" y="430" width="204" height="132" rx="8"/>
+      <path d="M635 435 L735 506 L835 435 M635 557 L705 500 M835 557 L765 500"/>
+      <path d="M735 414 V365 M713 387 L735 365 L757 387" stroke="#9e1b1b"/>
+    </g>
+    <text id="sent-label" x="735" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">भेजा</text>
+    <g id="remaining-icon" fill="#ffffff" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1088" y="406" width="180" height="120" rx="7"/>
+      <rect x="1069" y="428" width="180" height="120" rx="7"/>
+      <rect x="1051" y="450" width="180" height="120" rx="7"/>
+      <path d="M1054 455 L1141 518 L1228 455" fill="none"/>
+    </g>
+    <text id="remaining-label" x="1160" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">बचा</text>
+    <g id="warning-icon" stroke="#4b4f58" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1585 396 L1684 568 H1486 Z" fill="#ffffff"/>
+      <path d="M1585 451 V507 M1585 537 V539" fill="none"/>
+    </g>
+    <text id="warning-label" x="1585" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">गड़बड़ी</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.78, 'draw', '#received-icon', {dur: 0.55}],
+      [1.78, 'fade', '#received-label', {dur: 0.35}],
+      [2.74, 'draw', '#sent-icon', {dur: 0.55}],
+      [2.74, 'fade', '#sent-label', {dur: 0.35}],
+      [4.24, 'draw', '#remaining-icon', {dur: 0.55}],
+      [4.24, 'fade', '#remaining-label', {dur: 0.35}],
+      [7.34, 'pop', '#warning-icon'],
+      [7.34, 'fade', '#warning-label', {dur: 0.35}],
+    ],
+  }
+  </script>
+</section>
