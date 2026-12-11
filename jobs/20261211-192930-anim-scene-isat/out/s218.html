@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s218" data-in="fade" data-in-dur="0.4" data-section="PART 10 · PRESERVATION RULES" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(140 275)"/>
+    <text id="spine-text" x="235" y="575" transform="rotate(-90 235 575)" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">ACG-91</text>
+    <g id="term-card">
+      <rect x="640" y="220" width="1160" height="340" rx="18" fill="#9e1b1b"/>
+      <rect x="658" y="238" width="1124" height="304" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="5 12"/>
+    </g>
+    <g fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="76">
+      <text id="term-first" x="700" y="330">Register of</text>
+      <text id="term-second" x="700" y="425">Destruction of Records</text>
+    </g>
+    <text id="hindi" x="700" y="505" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">अभिलेख विनाश रजिस्टर</text>
+    <g id="form-pill" transform="translate(660 600) scale(1.4)">
+      <rect width="390" height="90" rx="45" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="195" y="59" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">Form ACG-91</text>
+    </g>
+    <g id="period">
+      <use href="piece:period-postmark" transform="translate(1210 600)"/>
+      <text x="1410" y="815" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">हमेशा</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.30, 'fade', '#term-card', {dur: 0.3}],
+      [2.42, 'words', '#term-first', {gap: 0.62}],
+      [3.70, 'words', '#term-second', {gap: 0.58}],
+      [5.30, 'fade', '#hindi', {dur: 0.4}],
+      [6.06, 'pop', '#form-pill'],
+      [6.06, 'fade', '#spine-text', {dur: 0.4}],
+      [8.10, 'stamp', '#period']
+    ]
+  }
+  </script>
+</section>
