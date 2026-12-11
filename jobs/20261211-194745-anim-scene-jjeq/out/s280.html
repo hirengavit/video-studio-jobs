@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s280" data-in="cut" data-section="PART 14 · OFFICE REGISTERS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dg">
+      <g id="circle-card">
+        <rect x="120" y="200" width="810" height="680" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M138 200 H912 Q930 200 930 218 V370 H120 V218 Q120 200 138 200Z" fill="#9e1b1b"/>
+        <text x="525" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="700" fill="#fff">Circle circulars</text>
+        <text x="525" y="510" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">Circle के परिपत्र</text>
+      </g>
+      <g id="dg-card">
+        <rect x="990" y="200" width="810" height="680" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M1008 200 H1782 Q1800 200 1800 218 V370 H990 V218 Q990 200 1008 200Z" fill="#9e1b1b"/>
+        <text x="1395" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="700" fill="#fff">Director General</text>
+        <text x="1395" y="510" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">महानिदेशक</text>
+        <g id="dg-lines"><text x="1395" y="636" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">circulars · general orders</text><text x="1395" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">परिपत्र · सामान्य आदेश</text></g>
+      </g>
+      <g id="period-bar">
+        <rect x="430" y="907" width="1060" height="88" rx="18" fill="#9e1b1b"/>
+        <text x="960" y="966" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">3 साल · अगले April से</text>
+      </g>
+    </g>
+    <g id="so" transform="translate(0 60)">
+      <g id="stamp-card">
+        <rect x="345" y="205" width="1230" height="410" rx="18" fill="#9e1b1b"/>
+        <rect x="365" y="225" width="1190" height="370" rx="10" fill="none" stroke="#f3ead6" stroke-width="4" stroke-dasharray="3 16" stroke-linecap="round"/>
+      </g>
+      <text id="term" x="960" y="375" text-anchor="middle" font-family="Inter, sans-serif" font-size="100" font-weight="700" fill="#ffffff">Standing Orders</text>
+      <text id="translation" x="960" y="485" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#fde9a6">स्थायी आदेश</text>
+      <g id="permanent">
+        <rect x="610" y="650" width="700" height="100" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="960" y="715" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#2b2622">permanent निर्देश</text>
+      </g>
+      <g id="retain">
+        <rect x="490" y="805" width="940" height="108" rx="54" fill="#2e7d4f"/>
+        <text x="960" y="875" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">खास निर्देश आने तक रखो</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#dg'], [3.26, '#so']],
+    on: [
+      [0, 'reveal', '#period-bar', {dur: 0.6}],
+      [3.26, 'stamp', '#stamp-card', {from: 1.1, rot: 0}],
+      [3.26, 'tracking', '#term', {dur: 0.6}],
+      [3.76, 'fade', '#translation', {dur: 0.4}],
+      [4.28, 'fade', '#permanent', {dur: 0.4}],
+      [8.0, 'pop', '#retain', {spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
