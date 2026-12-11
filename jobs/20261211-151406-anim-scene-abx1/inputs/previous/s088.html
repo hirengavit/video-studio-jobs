@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s088" data-in="cut" data-section="PART 5 · COMPLAINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="hours">
+      <g transform="translate(160 300)">
+        <use href="piece:timings-notice-board"/>
+        <text x="260" y="65" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Business hours</text>
+      </g>
+      <g id="hours-line" fill="#2b2622" font-size="56" font-weight="700">
+        <text x="790" y="490" font-family="'Noto Sans Devanagari', Inter, sans-serif">mail की delivery और</text>
+        <text x="790" y="570" font-family="'Noto Sans Devanagari', Inter, sans-serif">despatch के घंटे</text>
+      </g>
+      <g id="hours-line-2" fill="#2b2622" font-size="56" font-weight="700">
+        <text x="790" y="685" font-family="'Noto Sans Devanagari', Inter, sans-serif">public के साथ लेन-देन</text>
+        <text x="790" y="765" font-family="'Noto Sans Devanagari', Inter, sans-serif">के घंटे</text>
+      </g>
+      <text id="source" x="790" y="850" font-family="Inter, sans-serif" font-size="34" fill="#686868">Postal Manual Volume VI Part I, Rule 51</text>
+    </g>
+    <g id="two">
+      <use href="piece:records-table-card" transform="translate(120 180)"/>
+      <text x="165" y="242" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Office</text>
+      <text x="1230" y="242" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Notices</text>
+      <text id="office" x="165" y="342" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">HO और important SO</text>
+      <g id="notices">
+        <text x="1225" y="342" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">2 notices</text>
+        <use href="piece:timings-notice-board" transform="translate(1510 280) scale(0.15)"/>
+        <use href="piece:timings-notice-board" transform="translate(1620 280) scale(0.15)"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#hours'], [4.52, '#two']],
+    on: [
+      [1.34, 'reveal', '#hours-line-2', {from: 'left', dur: 0.6}],
+      [4.52, 'reveal', '#office', {from: 'left', dur: 0.6}],
+      [7.24, 'pop', '#notices']
+    ]
+  }
+  </script>
+</section>
