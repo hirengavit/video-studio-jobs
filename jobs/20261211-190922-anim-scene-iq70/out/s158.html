@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s158" data-in="fade" data-in-dur="0.4" data-section="PART 8 · CBS REGISTER" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(120 240) scale(1)"/>
+    <text x="215" y="540" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" transform="rotate(-90 215 540)">CBS Register</text>
+    <g id="permanent">
+      <use href="piece:period-postmark" transform="translate(530 649) scale(0.7)"/>
+      <text x="670" y="803" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#9e1b1b">हमेशा</text>
+    </g>
+    <g id="year-strip">
+      <rect x="750" y="205" width="420" height="110" rx="12" fill="#9e1b1b"/>
+      <text x="960" y="277" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">FY</text>
+      <path d="M1195 260 H1260 M1243 244 L1260 260 L1243 276" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1285" y="205" width="420" height="110" rx="12" fill="#9e1b1b"/>
+      <text x="1495" y="277" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">FY</text>
+    </g>
+    <g id="open-register">
+      <use href="piece:bo-hours-register" transform="translate(790 410) scale(1.45)"/>
+      <text x="1020" y="530" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#6f6a63">1, 2, 3…</text>
+      <g id="closing-line" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round">
+        <path d="M850 675 H1200 M850 689 H1200"/>
+      </g>
+      <g id="new-serial">
+        <text x="1360" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">1</text>
+      </g>
+    </g>
+    <g id="closing-caption">
+      <rect x="845" y="325" width="820" height="70" rx="10" fill="#f3ead6"/>
+      <text x="1255" y="375" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">financial year के अंत में बंद</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.94, 'stamp', '#permanent'],
+      [3.12, 'fade', '#year-strip', {dur: 0.35}],
+      [3.12, 'pop', '#open-register'],
+      [4.56, 'fade', '#closing-caption', {dur: 0.4}],
+      [5.36, 'draw', '#closing-line', {dur: 0.6}],
+      [8.26, 'fade', '#new-serial', {dur: 0.4}],
+      [9.34, 'highlight', '#new-serial', {color: '#fde9a6', opacity: 0.8, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
