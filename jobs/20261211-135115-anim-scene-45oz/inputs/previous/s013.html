@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s013" data-dur="10.78" data-in="cut" data-section="PART 1 · A, B AND TB ORDERS" data-series="RMS RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+      <g id="b-card">
+        <use href="piece:order-stamp-card" transform="translate(120 230)"/>
+        <use href="piece:icon-guidance-book" transform="translate(205 249) scale(.875)"/>
+        <text x="310" y="661" text-anchor="middle" font-family="Inter,sans-serif" font-weight="800" font-size="164" fill="#ffffff">B</text>
+      </g>
+      <g id="document">
+        <rect x="570" y="230" width="1230" height="528" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <path d="M598 230H1772Q1786 230 1795 243H575Q584 230 598 230Z" fill="#9e1b1b"/>
+        <text x="634" y="333" font-family="Inter,sans-serif" font-weight="800" font-size="40" fill="#9e1b1b">RULE 47</text>
+        <path d="M634 359H1736" stroke="#ead9a8" stroke-width="2"/>
+        <g font-family="Georgia,serif" font-size="42" fill="#2b2622">
+          <rect id="guidance-mark" x="798" y="389" width="658" height="55" rx="2" fill="#f2b705" opacity=".35"/>
+          <text id="guidance-line" x="634" y="430">B order: for the guidance of subordinates</text>
+          <text x="634" y="495">in performing their duties in mail offices</text>
+          <text id="all-subjects" x="634" y="560">on all subjects</text>
+          <path id="subject-mark" d="M631 568 Q760 571 891 569" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+          <text id="exception" x="634" y="625">except alterations in sorting lists.</text>
+        </g>
+        <g id="postmark">
+          <rect x="1452" y="659" width="238" height="70" rx="10" fill="#fff9ee" stroke="#9e1b1b" stroke-width="3"/>
+          <rect x="1460" y="667" width="222" height="54" rx="6" fill="none" stroke="#9e1b1b" stroke-width="1.5"/>
+          <text x="1571" y="706" text-anchor="middle" font-family="Inter,sans-serif" font-size="34" font-weight="800" fill="#9e1b1b">RULE 47</text>
+        </g>
+      </g>
+      <g id="rule-gist">
+        <rect x="570" y="790" width="1230" height="154" rx="24" fill="#f3ead6"/>
+        <text x="614" y="857" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">सार: sorting list के बदलाव को छोड़कर,</text>
+        <text x="614" y="914" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">हर विषय पर काम की guidance</text>
+      </g>
+    </g>
+    <g id="decide">
+      <rect id="decision-paper" x="120" y="183" width="1680" height="810" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="decision-question" x="960" y="305" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="71" font-weight="810" fill="#9e1b1b">Order का विषय क्या है?</text>
+      <g id="branch-left">
+        <rect x="196" y="446" width="678" height="114" rx="28" fill="#f3ead6"/>
+        <text x="535" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="750" fill="#2b2622">Sorting list बदल रही है?</text>
+      </g>
+      <path id="branch-left-line" d="M960 338 V378 H535 V434 M521 421 L535 434 L549 421" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="branch-left-drop" d="M535 568 V607 M521 594 L535 607 L549 594" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="decision-card-a" transform="translate(400.1 621) scale(.71)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-sorting-list" transform="translate(85 19) scale(.875)"/>
+        <text x="190" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="164" font-weight="800" fill="#ffffff">A</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#rule'], [4.60, '#decide']],
+    on: [
+      [1.40, 'highlight', '#exception', {words:'except alterations in sorting lists', color:'#f2b705', opacity:.43, dur:.38, pad:6}],
+      [2.12, 'fade', '#rule-gist', {dur:.25}],
+      [7.66, 'draw', '#branch-left-line', {dur:.38}],
+      [7.66, 'fade', '#branch-left', {dur:.25}],
+      [9.52, 'draw', '#branch-left-drop', {dur:.24}],
+      [9.78, 'pop', '#decision-card-a', {from:.96, spring:'soft'}],
+    ],
+  }
+  </script>
+</section>
