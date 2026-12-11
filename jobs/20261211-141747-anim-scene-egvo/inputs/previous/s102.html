@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s102" data-in="cut" data-section="PART 6 · STATISTICS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="table">
+      <use href="piece:records-table-card" transform="translate(120 180)"/>
+      <rect x="125" y="185" width="1670" height="84" fill="#9e1b1b"/>
+      <rect x="125" y="821" width="1670" height="151" fill="#fff"/>
+      <rect x="180" y="270" width="1560" height="550" fill="#fff"/>
+      <rect x="180" y="270" width="1560" height="110" fill="#fbf7ee"/>
+      <rect x="180" y="490" width="1560" height="110" fill="#fbf7ee"/>
+      <rect x="180" y="710" width="1560" height="110" fill="#fbf7ee"/>
+      <g stroke="#ead9a8" stroke-width="2"><path d="M180 380H1740 M180 490H1740 M180 600H1740 M180 710H1740 M180 820H1740"/></g>
+      <text x="180" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">MS-13 में आँकड़े</text>
+      <g id="band4"><rect x="180" y="600" width="1560" height="110" fill="#fde9a6"/></g>
+      <g id="band5"><rect x="180" y="710" width="1560" height="110" fill="#fde9a6"/></g>
+      <g id="row1"><text x="210" y="339" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">registered articles (office और उसके BOs)</text></g>
+      <g id="row2"><text x="210" y="449" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">insured articles, insured value, insurance fee</text></g>
+      <g id="row3"><text x="210" y="559" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">BO आँकड़े (BO daily account के पीछे से)</text></g>
+      <g id="row4"><text x="210" y="669" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">VP articles और senders को भेजी जाने वाली रकम</text></g>
+      <g id="row5"><text x="210" y="779" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">Postal Service पर भेजे registered articles और parcels</text></g>
+      <text id="source" x="120" y="1024" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Volume VI Part I, Rule 170</text>
+    </g>
+    <g id="flow">
+      <g id="box1">
+        <rect x="160" y="430" width="620" height="260" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="160" y="430" width="620" height="90" rx="18" fill="#9e1b1b"/>
+        <rect x="160" y="500" width="620" height="20" fill="#9e1b1b"/>
+        <text x="470" y="494" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#fff">MS-13</text>
+        <text x="470" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">रोज़</text>
+      </g>
+      <rect x="1140" y="430" width="620" height="260" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="calendar">
+        <use href="piece:calendar-leaf" transform="translate(1350 190) scale(0.62)"/>
+        <text x="1443" y="356" text-anchor="middle" font-family="Inter, sans-serif" font-size="83" font-weight="700" fill="#2b2622">1</text>
+      </g>
+      <path id="arrow" d="M810 560 H1102 M1074 540 L1102 560 L1074 580" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="assistants" x="1450" y="780" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" fill="#6f6a63">Registration + Parcel Assistants</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#table'], [5.69, '#flow']],
+    on: [
+      [0, 'out', '#band4', {dur: 0.2, scale: 1}],
+      [0, 'reveal', '#band5', {from: 'left', dur: 0.6}],
+      [0, 'reveal', '#row5', {from: 'left', dur: 0.6}],
+      [6.69, 'pop', '#calendar'],
+      [8.05, 'draw', '#arrow', {dur: 0.7}],
+      [8.05, 'fade', '#assistants', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
