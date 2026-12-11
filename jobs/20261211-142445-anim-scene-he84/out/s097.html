@@ -42,7 +42,7 @@
   </g>
 </g>
 <g id="speed-post-exception">
-   <rect x="1240" y="160" width="560" height="250" rx="24" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+   <rect id="exception-paper" x="1240" y="160" width="560" height="250" rx="24" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
    <text x="1520" y="216" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="820" fill="#2b2622">Speed Post Centre</text>
    <text x="1520" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="820" fill="#2b2622">Supervisor</text>
    <text id="speed-post-form" x="1520" y="310" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="740" fill="#2b2622">भरता: MS-83</text>
@@ -56,7 +56,8 @@
   const u=Math.max(0,Math.min(1,t/.45)), q=u*u*(3-2*u);
   for(const n of $('#route-to-record, #route-record-officer, #route-to-superintendent, #route-superintendent')) n.setAttribute('transform','translate(0 '+(98*q)+')');
   for(const n of $('#extract-art')) n.setAttribute('transform','translate('+(835*q)+' '+(406*q)+') scale('+(1-.50*q)+')');
-  for(const n of $('#extract-art text')){n.setAttribute('x',1687.5-142*q);n.setAttribute('font-size',36/(1-.50*q));}
+  for(const n of $('#exception-paper')) n.setAttribute('height',Math.min(250,160+98*q));
+  for(const n of $('#extract-art text')){n.setAttribute('y',677+56*q);n.setAttribute('x',1687.5-142*q);n.setAttribute('font-size',36/(1-.50*q));}
   const e=$('#same-number')[0], m=$('#inherited-number-mark')[0];
   if(e&&m){const b=e.getBBox();m.setAttribute('x',b.x-5);m.setAttribute('y',b.y-5);m.setAttribute('width',b.width+10);m.setAttribute('height',b.height+10);}
  },
