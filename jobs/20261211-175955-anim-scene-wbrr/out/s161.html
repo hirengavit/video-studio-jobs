@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s161" data-dur="8.77" data-in="cut" data-section="PART 7 · WORK-PAPERS" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="paper-review">
+  <rect x="149" y="286" width="752" height="534" rx="38" fill="#f3ead6"/>
+  <g id="papers">
+   <rect x="272" y="377" width="407" height="360" rx="21" fill="#e8dac0" stroke="#4b4f58" stroke-width="4" transform="rotate(-9 476 557)"/>
+   <rect x="270" y="378" width="407" height="360" rx="21" fill="#fffaf0" stroke="#4b4f58" stroke-width="4" transform="rotate(7 476 559)"/>
+   <rect x="267" y="376" width="407" height="360" rx="21" fill="#fff" stroke="#4b4f58" stroke-width="4"/>
+   <rect x="316" y="427" width="308" height="48" rx="9" fill="#fde9a6"/>
+   <path d="M316 516H624 M316 565H624 M316 614H624 M316 663H559" fill="none" stroke="#c9bca5" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="magnifier" fill="none" stroke="#2b2622" stroke-linecap="round">
+   <circle cx="567" cy="531" r="149" fill="#fff6d1" fill-opacity=".69" stroke-width="19"/>
+   <path d="M679 630L805 754" stroke-width="37"/>
+   <path d="M478 516q17-64 83-78" stroke="#9e1b1b" stroke-width="9"/>
+  </g>
+  <g id="review-label">
+   <text x="525" y="887" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="820" fill="#9e1b1b">detail में जाँच</text>
+   <text x="525" y="948" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="700" fill="#6f6a63">in-charge + दूसरों की मदद</text>
+  </g>
+ </g>
+ <g id="right-card">
+  <rect x="980" y="300" width="800" height="560" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M1007 300h746q27 0 27 27v85H980v-85q0-27 27-27z" fill="#9e1b1b"/>
+  <rect id="exempt-mark" width="0" height="0" rx="4" fill="#f2b705" opacity=".25"/><text id="exempt-title" x="1380" y="373" text-anchor="middle" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="800" fill="#fff">Record Office attendance से छूट</text>
+  <text id="exempt-papers" x="1030" y="474" class="hi" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="50" font-weight="770" fill="#2b2622">उनके papers…</text>
+   <text id="duty-end" x="1030" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="720" fill="#2b2622">duty के अंत में जाँच</text>
+  <text id="send-ro" x="1030" y="596" font-family="Inter,sans-serif" font-size="46" font-weight="760" fill="#9e1b1b">→ Record Office</text>
+  <g id="closed-ro-bag">
+   <use href="piece:special-mail-bag" transform="translate(1110 626) scale(.45)"/>
+   <rect x="1242" y="724" width="80" height="48" rx="11" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+   <text x="1282" y="756" text-anchor="middle" font-family="Inter,sans-serif" font-size="26" font-weight="800" fill="#2b2622">R.O.</text>
+  </g>
+  <g id="mail-list">
+   <use href="piece:registered-list-sheet" transform="translate(1500 622) scale(.5)"/>
+   <text id="mail-list-label" x="1580" y="647" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="790" fill="#fff">mail list</text>
+  </g>
+  <path id="list-bag-arrow" d="M1470 736H1343m17-12-17 12 17 12" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ </g>
+
+</svg>
+<script type="text/scene">
+({
+ camera:[[0,{zoom:1}],[6.85,{zoom:1.05,x:28},"inOut"]],
+ update(t,section,$){
+  const e=$('#exempt-title')[0],m=$('#exempt-mark')[0],word='छूट';if(!e||!m||!e.getExtentOfChar)return;
+  const i=e.textContent.indexOf(word);if(i<0)return;
+  let l=Infinity,r=-Infinity,y=Infinity,b=-Infinity;
+  for(let k=i;k<i+word.length;k++){const a=e.getExtentOfChar(k);l=Math.min(l,a.x);r=Math.max(r,a.x+a.width);y=Math.min(y,a.y);b=Math.max(b,a.y+a.height);}
+  if(Number.isFinite(l)){for(const [key,val] of Object.entries({x:l-5,y:y-5,width:r-l+10,height:b-y+10}))m.setAttribute(key,val);}
+ },
+ on:[
+  [.46,"fade","#duty-end",{dur:.28}],
+  [2.78,"fade","#send-ro",{dur:.28}],
+  [4.46,"pop","#closed-ro-bag",{from:.95}],
+  [6.48,"pop","#mail-list",{from:.95}],
+  [7.38,"draw","#list-bag-arrow",{dur:.39}],
+  [7.38,"underline","#mail-list-label",{color:"#fde9a6",dur:.30,width:2,gap:3}]
+ ]
+})
+</script>
+</section>
