@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s217" data-in="fade" data-in-dur="0.4" data-section="PART 10 · PRESERVATION RULES" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="207" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">Pecuniary claim</text>
+    <text x="960" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">पैसे वाला दावा (सार)</text>
+    <rect x="120" y="320" width="810" height="620" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="990" y="320" width="810" height="620" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="left-header">
+      <rect x="122" y="322" width="806" height="128" rx="18" fill="#9e1b1b"/>
+      <text x="525" y="403" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">बंद · rejected claim</text>
+    </g>
+    <text id="left-claim" x="525" y="530" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">rejected pecuniary claim</text>
+    <g id="postmark">
+      <use href="piece:period-postmark" transform="translate(265 500) scale(1.3)"/>
+      <text x="525" y="777" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">तय अवधि</text>
+    </g>
+    <g id="right-header">
+      <rect x="992" y="322" width="806" height="128" rx="18" fill="#9e1b1b"/>
+      <text x="1395" y="403" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">pending claim या जाँच</text>
+    </g>
+    <text id="pending" x="1395" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">pending</text>
+    <g id="empty-bar">
+      <rect x="1110" y="653" width="570" height="42" rx="21" fill="#ffffff" stroke="#6f6a63" stroke-width="4"/>
+      <text x="1395" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">अवधि शुरू ही नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.52, 'fade', '#left-header', {dur: 0.4}],
+      [3.46, 'words', '#left-claim', {gap: 0.22}],
+      [5.64, 'stamp', '#postmark'],
+      [7.44, 'fade', '#right-header', {dur: 0.4}],
+      [9.04, 'fade', '#pending', {dur: 0.2}],
+      [9.04, 'highlight', '#pending', {color: '#fde9a6', opacity: 0.8}],
+      [10.46, 'fade', '#empty-bar', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
