@@ -1,0 +1,73 @@
+<section class="vs-scene" id="s015" data-dur="11.45" data-in="cut" data-section="PART 1 · A, B AND TB ORDERS" data-series="RMS RULES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="example">
+      <rect x="120" y="183" width="1680" height="810" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="example-row1">
+        <rect id="example-row1-panel" x="168" y="327" width="1584" height="530" rx="28" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+        <g id="new-bag">
+          <use id="ex1-bag-piece" href="piece:parcel-bag" transform="translate(285 302) scale(1.053)"/>
+          <rect id="ex1-tag" x="526" y="462" width="232" height="94" rx="13" fill="#fff" stroke="#9e1b1b" stroke-width="3"/>
+          <text id="ex1-tag-copy" x="642" y="525" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="850" fill="#9e1b1b">नया office</text>
+          <text id="new-bag-caption" x="209" y="810" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="780" fill="#2b2622">नए office के लिए अलग bag</text>
+        </g>
+        <path id="sorting-arrow" d="M790 605H952m-23-22 23 22-23 22" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="sorting-change" x="1002" y="579" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">sorting list</text>
+        <text id="sorting-change-sub" x="1002" y="639" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">का बदलाव</text>
+        <g id="example-card-a"><g id="ex1-stamp-piece" transform="translate(1428 443) scale(.64)">
+          <use href="piece:order-stamp-card"/>
+          <use href="piece:icon-sorting-list" transform="translate(85 19) scale(.875)"/>
+          <text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">A</text>
+        </g></g>
+      </g>
+      <text id="example-heading" x="960" y="291" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="71" font-weight="830" fill="#9e1b1b">जैसे</text>
+      <g id="example-row2">
+        <rect x="168" y="570" width="1584" height="350" rx="26" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:parcel-bag" transform="translate(246 633) scale(.53)"/>
+        <circle cx="413" cy="745" r="42" fill="#fff" fill-opacity=".45" stroke="#4b4f58" stroke-width="8"/>
+        <path d="M443 775l57 57" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+        <text x="546" y="758" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="820" fill="#2b2622">bags की जाँच कैसे करनी है</text>
+        <path d="M1190 746h175m-22-20 22 20-22 20" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="example-card-b"><g transform="translate(1450 603) scale(.58)"><use href="piece:order-stamp-card"/><use href="piece:icon-guidance-book" transform="translate(85 19) scale(.875)"/><text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">B</text></g></g>
+    </g>
+<g id="tb">
+  <g id="tb-source-b"><g transform="translate(140 276) scale(1.15)"><use href="piece:order-stamp-card"/><use href="piece:icon-guidance-book" transform="translate(85 19) scale(.875)"/><text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">B</text></g></g>
+  <path id="tb-arrow" d="M598 552h60m-18-18 18 18-18 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="tb-stamp"><g transform="translate(680 276) scale(1.15)"><use href="piece:order-stamp-card"/><use href="piece:icon-tour-bag" transform="translate(85 19) scale(.875)"/><text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="139" font-weight="800" fill="#fff">TB</text></g></g>
+  <g id="camp">
+    <use href="piece:icon-camp" transform="translate(1230 305) scale(1.4375)"/>
+    <text x="1460" y="756" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="820" fill="#2b2622">दौरे पर गए बड़े अधिकारी</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#example'],[4.80,'#tb']],
+ on:[
+  [.22,'fade','#example-row2',{dur:.32}],
+  [3.90,'stamp','#example-card-b',{from:1.10,rot:-3}],
+  [5.17,'draw','#tb-arrow',{dur:.31}],
+  [5.17,'pop','#tb-stamp',{from:.95,spring:'snap'}],
+  [7.81,'reveal','#camp',{from:'left',dur:.42}],
+ ],
+ update(t,section,$){
+   const u=Math.max(0,Math.min(1,t/.22)), q=u*u*(3-2*u);
+   const m=(a,b)=>a+(b-a)*q;
+   const attrs=(id, values)=>{for(const n of $(id)) for(const [k,a,b] of values) n.setAttribute(k,m(a,b));};
+   const piece=(id,x1,y1,s1,x2,y2,s2)=>{for(const n of $(id)) n.setAttribute('transform','translate('+m(x1,x2)+' '+m(y1,y2)+') scale('+m(s1,s2)+')');};
+   attrs('#example-row1-panel',[['y',327,190],['height',530,350]]);
+   attrs('#example-heading',[['x',960,300],['y',291,264],['font-size',71,50]]);
+   piece('#ex1-bag-piece',285,302,1.053,355,207,.60);
+   attrs('#ex1-tag',[['x',526,572],['y',462,333],['height',94,74]]);
+   attrs('#ex1-tag-copy',[['x',642,688],['y',525,385],['font-size',46,42]]);
+   attrs('#new-bag-caption',[['y',810,499]]);
+   attrs('#sorting-change',[['y',579,340]]);
+   attrs('#sorting-change-sub',[['y',639,400]]);
+   for(const n of $('#sorting-arrow')) n.setAttribute('transform','translate(0 '+m(0,-239)+')');
+   piece('#ex1-stamp-piece',1428,443,.64,1428,224,.61);
+ }
+}
+</script>
+</section>
