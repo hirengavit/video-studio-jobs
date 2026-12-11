@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s287" data-section="PART 15 · BAGS AND FRANKING" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="bagA">
+    <use href="piece:records-table-card" transform="translate(120 180)"/>
+    <text x="155" y="240" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#ffffff">Bag-account records · 10</text>
+    <text x="1660" y="240" font-family="Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#ffffff">1/2</text>
+    <rect id="bandA" x="126" y="710" width="1668" height="110" fill="#fde9a6"/>
+    <g font-size="48" fill="#2b2622" font-weight="600">
+      <text x="165" y="341" font-family="Inter, sans-serif">CBO Day Bag Book</text>
+      <text x="165" y="451" font-family="'Noto Sans Devanagari', Inter, sans-serif">UBO या DBO Day Bag Book</text>
+      <text x="165" y="561" font-family="Inter, sans-serif">Bag Stock Register</text>
+      <text x="165" y="671" font-family="Inter, sans-serif">Repairable Bags Register</text>
+      <text x="165" y="781" font-family="Inter, sans-serif">Unserviceable Bags Register</text>
+    </g>
+    <g text-anchor="middle" font-size="48" font-weight="700" fill="#9e1b1b">
+      <text x="1490" y="341" font-family="'Noto Sans Devanagari', Inter, sans-serif">10 साल</text>
+      <text x="1490" y="451" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+      <text id="a3" x="1490" y="561" font-family="'Noto Sans Devanagari', Inter, sans-serif">10 साल</text>
+      <text id="a4" x="1490" y="671" font-family="'Noto Sans Devanagari', Inter, sans-serif">10 साल</text>
+      <text id="a5" x="1490" y="781" font-family="'Noto Sans Devanagari', Inter, sans-serif">10 साल</text>
+    </g>
+  </g>
+  <g id="bagB">
+    <use href="piece:records-table-card" transform="translate(120 180)"/>
+    <text x="155" y="240" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#ffffff">Bag-account records · 10</text>
+    <text x="1660" y="240" font-family="Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#ffffff">2/2</text>
+    <rect id="bandB" x="126" y="270" width="1668" height="110" fill="#fde9a6"/>
+    <g font-size="43" fill="#2b2622" font-weight="600">
+      <text x="165" y="341" font-family="Inter, sans-serif">Bag Balance Reports (Annexure C)</text>
+      <text x="165" y="451" font-family="Inter, sans-serif">Due Bag Lists</text>
+      <text x="165" y="561" font-family="'Noto Sans Devanagari', Inter, sans-serif">UBO या DBO closing balances register</text>
+      <text x="165" y="671" font-family="'Noto Sans Devanagari', Inter, sans-serif">Circles के बीच bags का register</text>
+      <text x="165" y="781" font-family="'Noto Sans Devanagari', Inter, sans-serif">bags के physical verification records</text>
+    </g>
+    <g text-anchor="middle" font-size="48" font-weight="700" fill="#9e1b1b">
+      <text id="b6" x="1490" y="341" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+      <text id="b7" x="1490" y="451" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+      <text id="b8" x="1490" y="561" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+      <text id="b9" x="1490" y="671" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+      <text id="b10" x="1490" y="781" font-family="'Noto Sans Devanagari', Inter, sans-serif">2 साल</text>
+    </g>
+    <g id="tip">
+      <rect x="126" y="830" width="1668" height="130" rx="8" fill="#f3ead6"/>
+      <text id="tiptext" x="960" y="912" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पहले office देखिए → फिर record</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#bagA'], [0.98, '#bagB']],
+  on: [
+    [0, 'stamp', '#a3'], [0.1, 'stamp', '#a4'], [0.2, 'stamp', '#a5'],
+    [6.74, 'stamp', '#b6'], [6.84, 'stamp', '#b7'], [6.94, 'stamp', '#b8'], [7.04, 'stamp', '#b9'], [7.14, 'stamp', '#b10'],
+    [7.42, 'slide', '#tip', {from: 'down'}],
+    [7.96, 'highlight', '#tiptext', {words: 'office', color: '#f2b705', opacity: 0.35}]
+  ],
+  update(t, section, $) {
+    const row = t >= 4.58 ? 4 : t >= 2.86 ? 1 : 0;
+    $('#bandB').forEach(el => el.setAttribute('transform', `translate(0 ${row * 110})`));
+  }
+}
+</script>
+</section>
