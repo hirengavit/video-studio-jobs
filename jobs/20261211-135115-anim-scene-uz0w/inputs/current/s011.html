@@ -1,0 +1,77 @@
+<section class="vs-scene" id="s011" data-dur="8.57" data-in="cut" data-section="PART 1 · A, B AND TB ORDERS" data-series="RMS RULES">
+<svg viewBox="0 0 1920 1080" font-family="Inter,sans-serif">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="sorting-list">
+    <use href="piece:registered-list-sheet" transform="translate(120 200) scale(1.5)"/>
+    <text x="360" y="275" text-anchor="middle" font-size="59" font-weight="820" fill="#fff">Sorting List</text>
+  </g>
+  <g id="sorting-rows" font-family="'Noto Sans Devanagari',Inter,sans-serif">
+    <g id="row1">
+      <rect x="700" y="236" width="737" height="157" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:parcel-bag" transform="translate(724 252) scale(.25)"/>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="304" font-size="46" font-weight="780" fill="#2b2622">वो offices, जिनके लिए</text>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="359" font-size="43" font-weight="690" fill="#2b2622">mail bags बनाने हैं</text>
+    </g>
+    <g id="row2">
+      <rect id="row2-bed" x="700" y="448" width="1100" height="157" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:parcel-bag" transform="translate(724 464) scale(.25)"/><rect x="769" y="519" width="41" height="34" rx="7" fill="#fff" stroke="#9e1b1b" stroke-width="2"/><text x="789.5" y="543" text-anchor="middle" font-size="24" fill="#9e1b1b" font-weight="850">R</text>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="516" font-size="46" font-weight="780" fill="#2b2622">registered bags भी</text>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="571" font-size="43" font-weight="690" fill="#2b2622">इन offices के लिए बनाए जाते हैं</text>
+    </g>
+    <g id="row3">
+      <rect id="row3-bed" x="700" y="639" width="1100" height="157" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M734 693l35-22 45 17v43l-39 23-41-19Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3.5" stroke-linejoin="round"/><path d="M734 693l41 17 39-22m-39 22v44m-20-75 41 19v13" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="707" font-size="46" font-weight="780" fill="#2b2622">जिन्हें parcel-mail articles</text>
+      <text font-family="'Noto Sans Devanagari',Inter,sans-serif" x="842" y="762" font-size="43" font-weight="690" fill="#2b2622">सीधे भेजे जा सकते हैं</text>
+    </g>
+    <g id="row4">
+      <rect x="700" y="830" width="950" height="139" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M740 917v-32h64m-17-17 17 17-17 17" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+      <text x="842" y="916" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">भेजने का तरीका</text>
+    </g>
+  </g>
+  <g id="mail-bags-cutout">
+    <g transform="rotate(-1 1630 306)">
+      <rect x="1460" y="193" width="340" height="222" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1472" y="205" width="316" height="198" rx="12" fill="#f3ead6"/>
+      <path d="M1509 378H1749" stroke="#d7c59d" stroke-width="3" stroke-linecap="round"/>
+      <use href="piece:parcel-bag" transform="translate(1624 237) scale(.32)"/>
+      <use href="piece:parcel-bag" transform="translate(1517 232) scale(.33)"/>
+      <use href="piece:parcel-bag" transform="translate(1570 219) scale(.37)"/>
+    </g>
+  </g>
+  <path id="change-bracket" d="M694 217H673V988H694m929-771h42v771h-42" fill="none" stroke="#b78806" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="change-label">
+    <rect x="1068" y="166" width="239" height="66" rx="33" fill="#fde9a6"/>
+    <text x="1187.5" y="211" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="800" fill="#2b2622">बदलाव</text>
+  </g>
+  <g id="change-order">
+    <g transform="translate(1714 528) scale(.29)">
+      <use href="piece:order-stamp-card"/>
+      <use href="piece:icon-sorting-list" transform="translate(94 42) scale(.8)"/>
+      <text x="190" y="411" text-anchor="middle" font-family="Inter" font-size="135" font-weight="800" fill="#fff">A</text>
+    </g>
+    <text x="1769" y="718" text-anchor="middle" font-family="Inter" font-size="34" font-weight="800" fill="#9e1b1b">A order</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$) {
+   const z=Math.max(0,Math.min(1,(t-.05)/.55));
+   const s=z*z*(3-2*z);
+   for(const e of $('#mail-bags-cutout')) {
+     e.setAttribute('transform',t<.30?'translate(0 0)':'translate(-960 650) scale(.8)');
+     e.setAttribute('opacity',String(t<.30?Math.max(0,1-(t-.04)/.22):Math.min(1,(t-.30)/.30)));
+   }
+   for(const id of ['#row2-bed','#row3-bed']) for(const e of $(id)) e.setAttribute('width',String(1100-150*s));
+ },
+ on:[
+   [.68,'fade','#row4',{dur:.30}],
+   [2.80,'draw','#change-bracket',{dur:.65}],
+   [4.54,'pop','#change-label',{from:.93}],
+   [5.22,'stamp','#change-order',{from:1.15}]
+ ]
+}
+</script>
+</section>
