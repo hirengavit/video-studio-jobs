@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s219" data-in="cut" data-section="PART 10 · PRESERVATION RULES" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="sack-clip"><rect x="0" y="0" width="240" height="400"/></clipPath></defs>
+    <g id="detail">
+      <use href="piece:register-book" transform="translate(140 275)"/>
+      <text id="spine-text" x="235" y="575" transform="rotate(-90 235 575)" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">ACG-91</text>
+      <rect x="640" y="220" width="1160" height="340" rx="18" fill="#9e1b1b"/>
+      <rect x="658" y="238" width="1124" height="304" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="5 12"/>
+      <g fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="76">
+        <text id="w1" x="700" y="330">Register</text><text id="w2" x="1035" y="330">of</text>
+        <text id="w3" x="700" y="425">Destruction of Records</text>
+      </g>
+      <text id="hindi" x="700" y="505" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">अभिलेख विनाश रजिस्टर</text>
+      <g id="form-pill"><rect x="1350" y="460" width="390" height="75" rx="45" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1545" y="513" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">Form ACG-91</text></g>
+      <g id="period"><use href="piece:period-postmark" transform="translate(550 640)"/><text x="750" y="855" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">हमेशा</text></g>
+      <text id="detail-caption" x="660" y="640" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">नष्ट records का पूरा ब्योरा</text>
+    </g>
+    <g id="ways">
+      <rect x="120" y="190" width="800" height="800" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect id="right-card" x="1000" y="190" width="800" height="800" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(315 100) scale(1.56)"><g clip-path="url(#sack-clip)"><use href="piece:shred-bin"/></g></g>
+      <text x="518" y="522" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">रद्दी</text>
+      <g id="ordinary" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="52">
+        <text x="520" y="800" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700">आम कागज़</text>
+        <text x="520" y="875" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">फाड़कर, रद्दी में बिक्री</text>
+      </g>
+      <g transform="translate(-399 -250) scale(1.3)"><g id="fire-pot" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1260 607 l-24 68 M1400 607 l24 68 M1330 620 v55" fill="none"/>
+        <path d="M1220 540 H1440 L1410 610 Q1330 630 1250 610 Z" fill="#4b4f58"/>
+        <path d="M1214 540 H1446" fill="none"/>
+      </g>
+      <g id="flame" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <path d="M1270 540 C1248 475 1294 449 1288 405 C1320 435 1318 465 1330 455 C1330 412 1355 385 1350 345 C1402 400 1410 475 1390 540 Z" fill="#f2b705"/>
+        <path d="M1305 540 C1300 505 1323 490 1330 469 C1350 492 1360 515 1355 540 Z" fill="#fde9a6"/>
+      </g>
+      </g>
+      <g text-anchor="middle" fill="#2b2622">
+        <text id="confidential" x="1400" y="750" font-family="Inter, sans-serif" font-size="52" font-weight="700">Confidential records</text>
+        <text id="postmarks" x="1400" y="820" font-family="Inter, sans-serif" font-size="52" font-weight="700">Books of Postmarks</text>
+        <text id="burn" x="1400" y="900" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">जलाकर नष्ट</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#detail'], [3.92, '#ways']],
+    on: [
+      [0, 'fade', '#detail-caption', {dur: 0.4}],
+      [1.94, 'highlight', '#detail-caption', {words: 'पूरा ब्योरा', color: '#fde9a6', opacity: 0.8}],
+      [4.32, 'fade', '#ordinary', {dur: 0.4}],
+      [5.48, 'draw', '#strips', {dur: 0.6}],
+      [7.98, 'fade', '#right-card', {dur: 0.25}],
+      [7.98, 'pop', '#fire-pot'],
+      [7.98, 'fade', '#confidential', {dur: 0.4}],
+      [9.52, 'fade', '#postmarks', {dur: 0.4}],
+      [11.08, 'draw', '#flame', {dur: 0.6}],
+      [11.08, 'fade', '#burn', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
