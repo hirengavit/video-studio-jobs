@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s156" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="160" y="200" width="1600" height="760" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="245" y="310" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Abstract में समझाने वाले फर्क</text>
+    <path d="M245 345 H1675" stroke="#ead9a8" stroke-width="3"/>
+      <g id="step1">
+        <rect x="245" y="390" width="1430" height="210" rx="24" fill="#f3ead6"/>
+        <circle cx="320" cy="495" r="42" fill="#9e1b1b"/>
+        <text x="320" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">1</text>
+        <text x="400" y="475" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Due mails का</text>
+        <rect x="395" y="493" width="393" height="70" fill="#fde9a6"/>
+        <text id="difference1" x="400" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">कम या ज़्यादा</text>
+        <text x="805" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">आना / जाना</text>
+      </g>
+      <g id="step2">
+        <rect x="245" y="645" width="1430" height="210" rx="24" fill="#f3ead6"/>
+        <circle cx="320" cy="750" r="42" fill="#9e1b1b"/>
+        <text x="320" y="769" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">2</text>
+        <text x="400" y="730" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">बिना mail list वाले forward bags</text>
+        <text x="400" y="805" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">कम / ज़्यादा</text>
+      </g>
+      <g id="step3">
+        <rect x="245" y="690" width="1430" height="250" rx="24" fill="#f3ead6"/>
+        <circle cx="320" cy="740" r="38" fill="#9e1b1b"/>
+        <text x="320" y="757" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">3</text>
+        <text id="difference3" x="400" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Bag का प्रकार तय से अलग</text>
+        <text id="case1" x="400" y="830" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" style="line-height:1.3" fill="#6f6a63">due mails के साथ खुला / बंद</text>
+        <text id="case2" x="400" y="895" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" style="line-height:1.3" fill="#6f6a63">या surplus due bag आया / गया</text>
+      </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.85, 'slide', '#step3', {from: 'right', dist: 80, spring: 'soft'}],
+      [1.50, 'highlight', '#difference3', {words: 'तय से अलग', color: '#fde9a6', opacity: 1, dur: 0.45}],
+      [4.30, 'fade', '#case1', {dur: 0.4}],
+      [7.50, 'fade', '#case2', {dur: 0.4}],
+    ],
+    update(t, section, $) {
+      const u = Math.max(0, Math.min(1, t / 0.75));
+      const v = u * u * (3 - 2 * u);
+      const s = 1 - 0.3 * v;
+      for (const [id, y, target] of [['#step1', 390, 375], ['#step2', 645, 530]]) {
+        for (const el of $(id)) {
+          el.setAttribute('transform', `translate(${245 * (1-s)} ${y * (1-s) + (target-y)*v}) scale(${s})`);
+          el.querySelector('rect').setAttribute('width', 1430 / s);
+        }
+      }
+    },
+  }
+  </script>
+</section>
