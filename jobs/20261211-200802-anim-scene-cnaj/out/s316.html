@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s316" data-in="cut" data-section="KEY POINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="kp2">
+      <rect x="200" y="170" width="1520" height="790" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M202 192 L960 385 L1718 192" fill="#fbf7ee" stroke="#ead9a8" stroke-width="4" stroke-linejoin="round"/>
+      <text x="960" y="255" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#9e1b1b">याद रखने वाली बातें · 2</text>
+      <text x="960" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">दूसरी बात · दो order books</text>
+      <rect x="270" y="412" width="1380" height="150" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="270" y="585" width="1380" height="150" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="row1" x="410" y="502" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#6f6a63">MS-1 · Postmaster's Order Book</text>
+      <text id="row2" x="410" y="675" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#6f6a63">Post Office Order Book</text>
+      <circle cx="1508" cy="487" r="49" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="1508" cy="660" r="49" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <g id="period1">
+        <use href="piece:period-postmark" transform="translate(1394 373) scale(0.57)"/>
+        <text x="1508" y="496" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#9e1b1b">3 साल</text>
+      </g>
+      <g id="period2">
+        <use href="piece:period-postmark" transform="translate(1394 546) scale(0.57)"/>
+        <text x="1508" y="669" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#9e1b1b">हमेशा</text>
+      </g>
+      <path id="tick1" d="M1280 486 l18 18 34 -40" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="tick2" d="M1280 659 l18 18 34 -40" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="connector" d="M960 735 L960 751" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g id="permission">
+        <rect x="410" y="751" width="1100" height="112" rx="18" fill="#ead9a8"/>
+        <text x="920" y="821" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Circle Head की खास इजाज़त</text>
+        <path id="tick-permission" d="M1400 805 l16 16 31 -37" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'color', '#row1', {to: '#2b2622', dur: 0.1}],
+      [2.74, 'stamp', '#period1'],
+      [2.74, 'pop', '#tick1', {spring: 'soft'}],
+      [3.78, 'color', '#row2', {to: '#2b2622', dur: 0.2}],
+      [5.22, 'stamp', '#period2'],
+      [5.4, 'pop', '#tick2', {spring: 'soft'}],
+      [7.58, 'draw', '#connector', {dur: 0.3}],
+      [7.58, 'fade', '#permission', {dur: 0.5}],
+      [7.8, 'pop', '#tick-permission', {spring: 'soft'}],
+    ],
+  }
+  </script>
+</section>
