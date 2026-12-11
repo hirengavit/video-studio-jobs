@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s084" data-in="cut" data-section="PART 5 · COMPLAINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="ho-only"><rect x="0" y="0" width="400" height="340"/></clipPath></defs>
+    <g id="inspect">
+      <use href="piece:complaint-form-sheet" transform="translate(300 185) scale(1.6)"/>
+      <text x="588" y="273" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">MS-94</text>
+      <text x="380" y="785" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#2b2622">आख़िरी entry</text>
+      <path id="sign-rule" d="M380 855 H760" stroke="#2b2622" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path id="signature" d="M426 835 C445 805 444 851 461 826 S475 807 477 830 S494 844 506 820 C514 804 511 842 524 834 S541 818 549 828 S564 839 581 827" stroke="#2b2622" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="line1"><text x="1040" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Inspecting officers —</text><text x="1040" y="340" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">visit / inspection पर जाँच</text></g>
+      <use id="magnifier" href="piece:icon-magnifier-check" transform="translate(1200 405) scale(1.4)"/>
+      <g id="line2"><rect x="1000" y="760" width="720" height="125" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="1360" y="840" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">सही कार्रवाई हुई?</text></g>
+    </g>
+    <g id="cpt">
+      <use id="register" href="piece:register-book" transform="translate(140 260)"/>
+      <text x="670" y="285" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">complaints का register</text>
+      <text x="670" y="365" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">और statement</text>
+      <g id="office-line">
+        <text x="670" y="490" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">First-class Head Office —</text>
+        <text id="record-line" x="670" y="575" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">record Postmaster रखता है</text>
+      </g>
+      <g id="ho" transform="translate(1100 600) scale(0.8)"><g clip-path="url(#ho-only)"><use href="piece:office-icons"/></g></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#inspect'], [1.54, '#cpt']],
+    on: [
+      [0, 'draw', '#signature', {dur: 0.8}],
+      [4.50, 'pop', '#ho'],
+      [4.50, 'fade', '#office-line', {dur: 0.4}],
+      [7.66, 'highlight', '#record-line', {words: 'Postmaster', color: '#fde9a6', opacity: 1, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
