@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="Part 3 · Set की books, portfolio और stationery" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="sheet-clip"><rect x="500" y="160" width="720" height="820"/></clipPath></defs>
+    <g id="remark">
+      <g clip-path="url(#sheet-clip)"><use href="piece:invoice-sheet" transform="translate(500 30) scale(2.4)"/></g>
+      <path d="M515 180 Q515 160 535 160 H1185 Q1205 160 1205 180" fill="#fff" stroke="#2b2622" stroke-width="5"/>
+      <rect x="560" y="185" width="600" height="88" rx="6" fill="#f3ead6"/>
+      <text x="860" y="246" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Mail list</text>
+      <rect x="550" y="315" width="620" height="180" rx="8" fill="#fff"/>
+      <text id="remark-line-1" x="570" y="380" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">Remark: portfolio / sack bag /</text>
+      <text id="remark-line-2" x="570" y="449" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">equipment bag</text>
+      <rect x="550" y="832" width="620" height="96" fill="#fff"/>
+      <text x="575" y="899" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Total</text>
+      <path id="arrow" d="M1055 493 C1110 585 1100 716 1040 835 M1040 835 l1 -29 M1040 835 l27 -11" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="not-total" x="1250" y="899" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">total में नहीं</text>
+    </g>
+    <g id="stationery">
+      <use href="piece:stationery-bundle" transform="translate(240 310) scale(1.6)"/>
+      <text id="stationery-en" x="1020" y="438" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">Stationery</text>
+      <text id="stationery-hi" x="1020" y="510" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">लेखन सामग्री</text>
+      <g id="rate-card">
+        <rect x="980" y="620" width="640" height="166" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1020" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Superintendent की</text>
+        <text x="1020" y="753" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">stationery rate list</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#remark'], [7.44, '#stationery']],
+    on: [
+      [1.22, 'type', '#remark-line-1', {cps: 35}],
+      [2.15, 'type', '#remark-line-2', {cps: 35}],
+      [4.6, 'draw', '#arrow', {dur: 0.5}],
+      [5.5, 'strike', '#arrow', {color: '#4b4f58', dur: 0.3}],
+      [5.6, 'fade', '#not-total', {dur: 0.3}],
+      [7.60, 'type', '#stationery-en', {cps: 24}],
+      [7.70, 'fade', '#stationery-hi', {dur: 0.3}],
+      [10.7, 'slide', '#rate-card', {from: 'down', dist: 100, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
