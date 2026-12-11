@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s042" data-section="PART 2 · DISTRIBUTION OF WORK" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-b">
+      <text x="960" y="205" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">फर्क</text>
+      <g id="left-card"><rect x="120" y="240" width="810" height="580" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><path d="M140 240 H910 Q930 240 930 260 V480 H120 V260 Q120 240 140 240Z" fill="#9e1b1b"/>
+        <g id="left-title"><text x="525" y="346" text-anchor="middle" font-family="Inter, sans-serif" font-size="90" font-weight="700" fill="#ffffff">MS-11</text><text x="525" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#ffffff">कार्य-वितरण ज्ञापन</text></g>
+        <text id="left-body" x="525" y="670" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">approved बँटवारा</text>
+      </g>
+      <g id="right-card"><rect x="990" y="240" width="810" height="580" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><path d="M1010 240 H1780 Q1800 240 1800 260 V480 H990 V260 Q990 240 1010 240Z" fill="#9e1b1b"/>
+        <g id="right-title"><text x="1395" y="346" text-anchor="middle" font-family="Inter, sans-serif" font-size="90" font-weight="700" fill="#ffffff">MS-12</text><text x="1395" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#ffffff">नामावली</text></g>
+        <text id="right-body" x="1395" y="630" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">duty असल में किसने की</text>
+      </g>
+    </g>
+    <g id="slip"><use href="piece:invoice-sheet" transform="translate(140 860) scale(0.4)"/><text x="200" y="927" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">₹</text></g>
+    <text id="slip-label" x="285" y="925" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">लेन-देन / गड़बड़ी</text>
+    <g id="trace"><path d="M265 970 H1300 V820" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="14 10"/><path d="M1288 838 L1300 820 L1312 838" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><text x="900" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#6f6a63">trace</text></g>
+    <g id="badge"><path d="M1300 820 V755 H1360 M1344 743 L1360 755 L1344 767" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><rect x="1370" y="710" width="220" height="90" rx="14" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><circle cx="1410" cy="740" r="14" fill="none" stroke="#2b2622" stroke-width="3"/><path d="M1389 778 Q1410 752 1431 778" fill="none" stroke="#2b2622" stroke-width="3"/><text x="1510" y="770" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">official</text></g>
+    <text id="example" x="1800" y="1010" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">एक उदाहरण</text>
+  </svg>
+  <script type="text/scene">
+  {
+    update(t, section, $) {
+      $('#left-card').forEach(el => el.setAttribute('opacity', String(1 - 0.45 * Math.max(0, Math.min(1, (t - 3.85) / 0.4)))));
+    },
+    on: [
+      [1.31, 'pop', '#slip'],
+      [1.79, 'fade', '#slip-label', {dur: 0.3}],
+      [3.85, 'reveal', '#trace', {from: 'left', dur: 0.8}],
+      [5.37, 'pulse', '#right-card', {amount: 0.015}],
+      [6.25, 'pop', '#badge'],
+      [7.75, 'fade', '#example', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
