@@ -80,7 +80,7 @@
  camera:[[0,{zoom:1}]],
  update(t,section,$){
   const set=(id,k,v)=>{const e=$(id)[0];if(e)e.setAttribute(k,v);};
-  const q=Math.max(0,Math.min(1,t/.37)),u=1-(1-q)**3,s=1-.45*u;
+  const q=Math.max(0,Math.min(1,(t-.23)/.25)),u=1-(1-q)**3,s=1-.45*u;
   set('#regulations-card','transform','translate('+(140*(1-s))+' '+(700-510*u-700*s)+') scale('+s+')');
   set('#night-card','transform','translate(214 38) scale(.6)');
   set('#day-card','transform','translate(554 38) scale(.6)');
