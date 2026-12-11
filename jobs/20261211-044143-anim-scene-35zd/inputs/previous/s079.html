@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s079" data-in="cut" data-section="Part 3 · Set की books, portfolio और stationery" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="220" y="270" width="400" height="105" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="420" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">1 trip की ज़रूरत</text>
+    <use href="piece:stationery-bundle" transform="translate(220 480) scale(1)"/>
+
+    <path id="arrow1" d="M625 660 H720 M700 640 L720 660 L700 680" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="bag-group">
+      <use href="piece:special-mail-bag" transform="translate(744 328) scale(1.2)"/>
+      <text x="960" y="930" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">spare bag</text>
+      <text x="960" y="985" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">अतिरिक्त थैला</text>
+    </g>
+    <g id="seal">
+      <circle cx="1020" cy="470" r="85" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="6"/>
+      <circle cx="1020" cy="470" r="74" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1020" y="463" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="29" font-weight="700" fill="#9e1b1b">set की</text>
+      <text x="1020" y="497" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#9e1b1b">DATE SEAL</text>
+    </g>
+    <path id="arrow2" d="M1200 660 H1300 M1280 640 L1300 660 L1280 680" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office">
+      <text x="1500" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Record Office</text>
+      <text x="1500" y="316" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">अभिलेख कार्यालय</text>
+      <rect x="1320" y="360" width="360" height="520" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+      <rect x="1340" y="382" width="320" height="474" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+      <path d="M1500 382 V856 M1340 618 H1660" fill="none" stroke="#2b2622" stroke-width="3"/>
+      <path d="M1472 580 V615 M1528 580 V615" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="lock">
+      <path d="M1476 660 V641 A24 24 0 0 1 1524 641 V660" fill="none" stroke="#2b2622" stroke-width="8"/>
+      <rect x="1462" y="660" width="76" height="65" rx="8" fill="#9e1b1b" stroke="#2b2622" stroke-width="4"/>
+      <circle cx="1500" cy="685" r="6" fill="#fbf7ee"/>
+      <path d="M1500 688 V703" stroke="#fbf7ee" stroke-width="5"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.18, 'draw', '#arrow1', {dur: 0.6}],
+      [2.18, 'pop', '#bag-group'],
+      [5.62, 'stamp', '#seal', {from: 1.5, rot: -6}],
+      [7.72, 'draw', '#arrow2', {dur: 0.6}],
+      [7.72, 'fade', '#office', {dur: 0.4}],
+      [9.18, 'pop', '#lock']
+    ]
+  }
+  </script>
+</section>
