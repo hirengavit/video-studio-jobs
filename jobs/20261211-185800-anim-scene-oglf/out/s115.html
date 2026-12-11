@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s115" data-in="fade" data-in-dur="0.4" data-section="PART 7 · ACCOUNT FORMS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs><clipPath id="table-clip"><rect x="120" y="180" width="1680" height="640"/></clipPath></defs>
+    <g clip-path="url(#table-clip)"><use href="piece:records-table-card" transform="translate(120 180)"/></g>
+    <!-- Cover the original divider; the table uses a narrower Form column here. -->
+    <rect x="1186" y="195" width="8" height="60" fill="#9e1b1b"/>
+    <rect x="1186" y="271" width="8" height="108" fill="#fbf7ee"/>
+    <rect x="1186" y="381" width="8" height="108" fill="#ffffff"/>
+    <rect x="1186" y="491" width="8" height="108" fill="#fbf7ee"/>
+    <rect x="1186" y="601" width="8" height="108" fill="#ffffff"/>
+    <rect x="1186" y="711" width="8" height="108" fill="#fbf7ee"/>
+    <path d="M520 198 V252" stroke="#b8403a" stroke-width="3"/>
+    <path d="M122 820 H1798" stroke="#ead9a8" stroke-width="4"/>
+    <text x="155" y="239" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#ffffff">Form</text>
+    <text x="555" y="239" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#ffffff">Name</text>
+    <g id="summary-bands" fill="#fde9a6">
+      <rect x="125" y="274" width="1670" height="102"/>
+      <rect x="125" y="494" width="1670" height="102"/>
+      <rect x="125" y="604" width="1670" height="102"/>
+    </g>
+    <g id="cash-bands" fill="#fde9a6">
+      <rect x="125" y="384" width="1670" height="102"/>
+      <rect x="125" y="714" width="1670" height="102"/>
+    </g>
+    <path d="M520 270 V820" stroke="#ead9a8" stroke-width="2"/>
+    <g font-family="Inter, sans-serif" font-size="48" fill="#2b2622">
+      <g id="row1"><text x="155" y="342" font-weight="700">ACG-1</text><text x="555" y="342">Head Office Summary</text></g>
+      <g id="row2"><text x="155" y="452" font-weight="700">ACG-2</text><text x="555" y="452">Treasurer's Cash Book</text></g>
+      <g id="row3"><text x="155" y="562" font-weight="700">ACG-3</text><text x="555" y="562">Sub Office Summary</text></g>
+      <g id="row4"><text x="155" y="672" font-weight="700">ACG-3(a)</text><text x="555" y="672">Branch Office Summary</text></g>
+      <g id="row5"><text x="155" y="782" font-weight="700">ACG-4</text><text x="555" y="782">Head Office Cash Book</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.82, 'reveal', '#row1', {dur: 0.4}],
+      [1.72, 'reveal', '#row2', {dur: 0.4}],
+      [2.62, 'reveal', '#row3', {dur: 0.4}],
+      [3.52, 'reveal', '#row4', {dur: 0.4}],
+      [4.42, 'reveal', '#row5', {dur: 0.4}],
+      [4.20, 'fade', '#summary-bands', {dur: 0.25}],
+      [7.70, 'out', '#summary-bands', {dur: 0.2, scale: 1}],
+      [7.70, 'fade', '#cash-bands', {dur: 0.25}]
+    ]
+  }
+  </script>
+</section>
