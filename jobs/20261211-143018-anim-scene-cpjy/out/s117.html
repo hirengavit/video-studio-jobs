@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s117" data-dur="10.02" data-in="cut" data-section="KEY POINTS" data-series="RMS RULES" lang="hi">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="closing-recap">
+      <g id="recap-envelope">
+        <rect x="80" y="170" width="740" height="820" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M96 174 H804 L450 415 Z" fill="#f3ead6"/>
+        <path d="M96 174 L450 415 L804 174" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linejoin="round"/>
+        <text x="450" y="276" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="790" fill="#9e1b1b">याद रखने वाली बातें</text>
+        <g id="page-seal">
+          <circle cx="450" cy="414" r="53" fill="#9e1b1b"/>
+          <circle cx="450" cy="414" r="43" fill="none" stroke="#fde9a6" stroke-width="2" stroke-dasharray="3 7"/>
+          <text x="450" y="429" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="800" fill="#ffffff">1/2</text>
+        </g>
+        <path d="M134 645 H766 M134 801 H766" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+        <g id="recap-row-1">
+          <circle cx="177" cy="563" r="34" fill="#e3f1e8"/>
+          <path id="recap-tick-1" d="M162 562 L173 574 L193 552" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+          <text x="244" y="581" font-family="Inter, sans-serif" font-size="60" font-weight="820" fill="#2b2622">A, B, TB</text>
+        </g>
+      </g>
+      <g id="recap-detail">
+        <rect id="s116-trio-panel" x="880" y="170" width="960" height="820" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <g id="recap-orders">
+      <g id="order-a" transform="translate(955.5 420) scale(.55)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-sorting-list" transform="translate(95 28) scale(.8)"/>
+        <text x="190" y="403" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="142" font-weight="820">A</text>
+      </g>
+      <g id="order-b" transform="translate(1255.5 420) scale(.55)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-guidance-book" transform="translate(95 28) scale(.8)"/>
+        <text x="190" y="403" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="142" font-weight="820">B</text>
+      </g>
+      <g id="order-tb" transform="translate(1555.5 420) scale(.55)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-tour-bag" transform="translate(95 28) scale(.8)"/>
+        <text x="190" y="403" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="142" font-weight="820">TB</text>
+      </g>
+        </g>
+        <text id="meaning-a" x="1060" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622" style="font-family:'Noto Sans Devanagari', Inter, sans-serif">sorting list बदलाव</text>
+        <text id="meaning-b" x="1360" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622" style="font-family:'Noto Sans Devanagari', Inter, sans-serif"><tspan x="1360" y="754" font-family="'Noto Sans Devanagari',sans-serif" style="font-family:'Noto Sans Devanagari',sans-serif">काम की</tspan><tspan x="1360" y="802" font-family="Inter,sans-serif">guidance</tspan></text>
+        <text id="meaning-tb" x="1660" y="754" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="680" fill="#2b2622"><tspan x="1660" y="754">camp articles,</tspan><tspan x="1660" y="802">camp bags</tspan></text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1}]],
+    update(t,section,$){
+      const u=Math.max(0,Math.min(1,(t-4.22)/.60));
+      const p=1+.08*Math.sin(Math.PI*u);
+      for(const n of $('#order-tb')) n.setAttribute('transform','translate('+(1660-104.5*p)+' '+(552-132*p)+') scale('+(.55*p)+')');
+    },
+    on: [
+      [0,"fade","#meaning-b",{dur:.24}],
+      [7.22,"fade","#meaning-tb",{dur:.24}]
+    ]
+  }
+  </script>
+</section>
