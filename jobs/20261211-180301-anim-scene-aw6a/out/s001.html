@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s001" data-in="cut" data-section="TOPIC" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="a">
+      <use href="piece:register-book" transform="translate(120 300) scale(1)"/>
+      <text x="215" y="610" transform="rotate(-90 215 610)" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">MS-11</text>
+      <rect x="640" y="200" width="1160" height="420" rx="24" fill="#9e1b1b"/>
+      <rect x="658" y="218" width="1124" height="384" rx="15" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-dasharray="2 24" stroke-linecap="round"/>
+      <text x="1220" y="395" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">Head Office</text>
+      <text id="hindi" x="1220" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">प्रधान डाकघर</text>
+      <g id="chip1"><rect x="640" y="700" width="370" height="120" rx="18" fill="#f3ead6"/><text x="825" y="775" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">organisation</text></g>
+      <g id="chip2"><rect x="1030" y="700" width="290" height="120" rx="18" fill="#f3ead6"/><text x="1175" y="775" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">registers</text></g>
+      <g id="chip3"><rect x="1340" y="700" width="460" height="120" rx="18" fill="#f3ead6"/><text x="1570" y="775" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">records रखने के नियम</text></g>
+    </g>
+    <g id="b">
+      <defs><clipPath id="ho-clip"><rect x="0" y="0" width="400" height="340"/></clipPath></defs>
+      <g transform="translate(630 105) scale(1.65)" clip-path="url(#ho-clip)"><use href="piece:office-icons" transform="translate(0 0)"/></g>
+      <text id="ho-label" x="960" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">HO</text>
+      <g id="account"><rect x="480" y="700" width="960" height="180" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text id="account-en" x="960" y="778" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#2b2622">office of account</text><text id="account-hi" x="960" y="850" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">लेखा कार्यालय</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.23, {zoom: 1.05}], [7.24, {zoom: 1}], [10.64, {zoom: 1}]],
+    shots: [[0, '#a'], [7.24, '#b']],
+    on: [
+      [0.30, 'fade', '#hindi', {dur: 0.5}],
+      [2.04, 'pop', '#chip1'],
+      [3.60, 'pop', '#chip2'],
+      [4.66, 'pop', '#chip3'],
+      [7.24, 'draw', '#ho', {dur: 0.6}],
+      [7.24, 'fade', '#ho-label', {dur: 0.6}],
+      [9.10, 'fade', '#account', {dur: 0.2}],
+      [9.10, 'type', '#account-en', {cps: 38}],
+      [9.60, 'fade', '#account-hi', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
