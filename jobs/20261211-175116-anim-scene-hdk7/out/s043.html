@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s043" data-dur="11.56" data-in="cut" data-section="PART 2 · DUTIES &amp; CUSTODY" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="960" y="220" text-anchor="middle" fill="#9e1b1b" font-family="Inter,sans-serif" font-size="72" font-weight="820">Example</text>
+<g id="transit-example">
+ <path d="M125 860H1482" stroke="#c9ad7f" stroke-width="4" stroke-linecap="round"/>
+ <g id="tmo-building" transform="translate(150 520)">
+  <use href="piece:post-office-front"/>
+  <text id="tmo-sign" x="210" y="154" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="850" fill="#2b2622">TMO</text>
+ </g>
+ <g id="outer-bag">
+  <use href="piece:parcel-bag" transform="translate(740 420) scale(1)"/>
+  <g id="outer-tag">
+   <rect id="outer-tag-fill" x="755" y="325" width="330" height="76" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="920" y="377" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="780" fill="#2b2622">Transit bag</text>
+  </g>
+ </g>
+ <g id="inner-bags">
+  <g id="office-1">
+   <use href="piece:special-mail-bag" transform="translate(1100 717.4) scale(.31)"/>
+   <rect x="1096" y="640" width="119" height="62" rx="15" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+   <text x="1155.5" y="679" text-anchor="middle" font-family="Inter,sans-serif" font-size="27" font-weight="790" fill="#2b2622">Office A</text>
+  </g>
+  <g id="office-2">
+   <use href="piece:special-mail-bag" transform="translate(1227 717.4) scale(.31)"/>
+   <rect x="1223" y="640" width="119" height="62" rx="15" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+   <text x="1282.5" y="679" text-anchor="middle" font-family="Inter,sans-serif" font-size="27" font-weight="790" fill="#2b2622">Office B</text>
+  </g>
+  <g id="office-3">
+   <use href="piece:special-mail-bag" transform="translate(1354 717.4) scale(.31)"/>
+   <rect x="1350" y="640" width="119" height="62" rx="15" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+   <text x="1409.5" y="679" text-anchor="middle" font-family="Inter,sans-serif" font-size="27" font-weight="790" fill="#2b2622">Office C</text>
+  </g>
+ </g>
+ <text id="opening-label" x="920" y="937" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="800" fill="#9e1b1b">Mail Agent खोलता है</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+   const plate=$('#tmo-building #sign-plate')[0], sign=$('#tmo-sign')[0];
+   if(plate&&sign){
+     const b=plate.getBBox();
+     if(b.width>0&&b.height>0){
+       const f=Math.min(38, b.height*.65);
+       sign.setAttribute('x',b.x+b.width/2);sign.setAttribute('y',b.y+b.height/2+f*.34);
+       sign.setAttribute('font-size',f);
+     }
+   }
+ },
+ on:[
+  [2.56,"slide","#outer-bag",{from:"right",dist:160}],
+  [4.64,"pop","#inner-bags",{from:.94}],
+  [7.90,"fade","#opening-label",{dur:.28}],
+  [9.48,"color","#outer-tag-fill",{to:"#fde9a6",dur:.30}]
+ ]
+}
+</script>
+</section>
