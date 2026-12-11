@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s131" data-in="cut" data-section="PART 7 · ACCOUNT FORMS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(120 270) scale(1.15)"/>
+    <text id="form" x="229" y="615" transform="rotate(-90 229 615)" text-anchor="middle" font-family="Inter" font-size="55" font-weight="700" fill="#2b2622">ACG-8</text>
+    <g id="stamp">
+      <rect x="650" y="175" width="1120" height="320" rx="22" fill="#9e1b1b"/>
+      <rect x="669" y="194" width="1082" height="282" rx="12" fill="none" stroke="#f5d9a0" stroke-width="3" stroke-dasharray="5 12"/>
+      <text id="title" x="1210" y="315" text-anchor="middle" font-family="Inter" font-size="90" font-weight="700" fill="#ffffff">Treasury Passbook</text>
+      <text id="meaning" x="1210" y="408" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="46" fill="#fff0bf">treasury / bank की receipts और payments</text>
+    </g>
+    <g id="open-book">
+      <use href="piece:bo-hours-register" transform="translate(820 510) scale(1.18)"/>
+      <text id="cash" x="1015" y="650" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622">cash के लेन-देन</text>
+      <rect x="1225" y="616" width="310" height="48" rx="4" fill="#f3ead6"/>
+      <text id="transfer" x="1385" y="650" text-anchor="middle" font-family="Inter" font-size="40" font-weight="700" fill="#2b2622">book transfers</text>
+      <path id="divider" d="M1197 600 V950" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <g id="spm"><rect x="335" y="190" width="210" height="68" rx="12" fill="#f3ead6"/><text x="440" y="239" text-anchor="middle" font-family="Inter" font-size="48" font-weight="700" fill="#9e1b1b">SPM</text></g>
+    <g id="receipts">
+      <use href="piece:invoice-sheet" transform="translate(690 545) scale(0.8)"/>
+      <text x="810" y="615" text-anchor="middle" font-family="Inter" font-size="38" font-weight="700" fill="#9e1b1b">receipts</text>
+    </g>
+    <g id="vouchers">
+      <use href="piece:invoice-sheet" transform="translate(995 545) scale(0.8)"/>
+      <text x="1115" y="615" text-anchor="middle" font-family="Inter" font-size="38" font-weight="700" fill="#9e1b1b">vouchers</text>
+    </g>
+    <g id="custody">
+      <rect x="1290" y="540" width="480" height="325" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1479 667 v-38 a51 51 0 0 1 102 0 v38" fill="none" stroke="#2b2622" stroke-width="12" stroke-linecap="round"/>
+      <rect x="1466" y="660" width="128" height="100" rx="14" fill="#9e1b1b" stroke="#2b2622" stroke-width="4"/>
+      <circle cx="1530" cy="699" r="9" fill="#fff"/><path d="M1530 707 v19" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+      <text x="1530" y="824" text-anchor="middle" font-family="Inter" font-size="42" font-weight="700" fill="#2b2622">personal custody</text>
+    </g>
+    <g id="entries"><rect x="690" y="915" width="1080" height="85" rx="14" fill="#f3ead6"/><text x="1230" y="974" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">entries भी खुद</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#spm', {dur: 0.4}],
+      [1.15, 'out', '#open-book', {dur: 0.35}],
+      [1.70, 'slide', '#receipts', {from: 'left', dist: 100}],
+      [2.60, 'slide', '#vouchers', {from: 'left', dist: 100}],
+      [4.42, 'pop', '#custody'],
+      [6.80, 'fade', '#entries', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
