@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s172" data-in="fade" data-in-dur="0.4" data-section="PART 9 · HIARM" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Perforated postal stamp: the scalloped edge is part of the card. -->
+    <rect x="260" y="220" width="1400" height="420" rx="8" fill="#9e1b1b"/>
+    <rect x="260" y="220" width="1400" height="420" rx="8" fill="none" stroke="#fbf7ee" stroke-width="20" stroke-dasharray="1 30" stroke-linecap="round"/>
+    <rect x="282" y="242" width="1356" height="376" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+    <rect x="816" y="257" width="288" height="76" rx="38" fill="#ffffff"/>
+    <text x="960" y="311" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">HIARM</text>
+    <text id="first" x="960" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#ffffff">Interest Adjustment</text>
+    <text id="second" x="960" y="527" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#ffffff">Register Maintenance</text>
+    <text id="hindi" x="960" y="596" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">ब्याज समायोजन रजिस्टर रखरखाव</text>
+    <g id="interest">
+      <rect x="220" y="735" width="700" height="150" rx="75" fill="#2e7d4f"/>
+      <text x="570" y="827" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Interest adjustment ✓</text>
+    </g>
+    <g id="principal">
+      <rect x="1000" y="735" width="700" height="150" rx="75" fill="#e4e4e3"/>
+      <text id="principal-text" x="1330" y="827" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">Principal adjustment</text>
+    </g>
+    <path id="cross" d="M1615 785 L1655 835 M1655 785 L1615 835" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.88, 'words', '#first', {gap: 0.94}],
+      [4.64, 'words', '#second', {gap: 0.34}],
+      [5.4, 'fade', '#hindi', {dur: 0.4}],
+      [6.34, 'pop', '#interest'],
+      [6.94, 'fade', '#principal', {dur: 0.4}],
+      [8.42, 'strike', '#principal-text', {color: '#4b4f58', dur: 0.35, dim: 1}],
+      [8.42, 'draw', '#cross', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
