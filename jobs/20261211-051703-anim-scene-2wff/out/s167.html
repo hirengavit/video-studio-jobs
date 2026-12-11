@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s167" data-in="cut" data-section="Part 7 · Mail list की entries" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <path d="M160 860 H1760" fill="none" stroke="#2b2622" stroke-width="3"/>
+  <use id="bag" href="piece:parcel-bag" transform="translate(278 464) scale(0.9)"/>
+  <g id="parcel">
+    <path d="M750 266 L1190 266 L1270 326 L1270 560 L750 560 Z" fill="#e8d5ac" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M750 326 H1270 M750 266 L830 326 M1190 266 L1110 326 M986 266 L986 560 M1028 266 L1028 560" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <path d="M986 326 C940 298 934 283 957 283 C979 283 996 307 1007 326 C1018 307 1035 283 1057 283 C1080 283 1074 298 1028 326" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <rect x="1080" y="385" width="125" height="72" rx="3" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+  </g>
+  <path id="cross" d="M650 576 l54 54 m0 -54 l-54 54" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  <text id="term" x="1090" y="300" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700" text-anchor="middle">loose parcel</text>
+  <text id="hindi" x="1090" y="365" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" text-anchor="middle">खुला parcel</text>
+  <g id="list">
+    <use href="piece:invoice-sheet" transform="translate(1480 520) scale(1.0)"/>
+    <text x="1630" y="566" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle">Mail list</text>
+    <rect id="row" x="1498" y="590" width="264" height="42" fill="none"/>
+    <text id="entry" x="1510" y="622" fill="#2b2622" font-family="Inter, sans-serif" font-size="32">loose parcel</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}], [5.46, {zoom: 1}], [9.16, {zoom: 1.05, x: 80}]],
+ on: [
+  [1.00, 'fade', '#parcel', {dur: 0.12}],
+  [1.00, 'fall', '#parcel', {by: 300, bounce: 0.15}],
+  [2.80, 'pulse', '#bag'],
+  [2.80, 'draw', '#cross', {dur: 0.6}],
+  [5.46, 'type', '#term', {cps: 22}],
+  [5.96, 'fade', '#hindi'],
+  [7.10, 'slide', '#list', {from: 'right', dist: 240}],
+  [7.96, 'highlight', '#row', {color: '#fde9a6', opacity: 0.8, dur: 0.45}],
+  [7.96, 'type', '#entry', {cps: 30}]
+ ]
+}
+</script>
+</section>
