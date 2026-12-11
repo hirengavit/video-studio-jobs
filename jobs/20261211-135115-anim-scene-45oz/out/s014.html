@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s014" data-dur="12.300" data-in="cut" data-section="PART 1 · A, B AND TB ORDERS" data-series="RMS RULES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="decide">
+      <rect id="decision-paper" x="120" y="183" width="1680" height="810" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="decision-question" x="960" y="305" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="71" font-weight="810" fill="#9e1b1b">Order का विषय क्या है?</text>
+      <g id="branch-left">
+        <rect x="196" y="446" width="678" height="114" rx="28" fill="#f3ead6"/>
+        <text x="535" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="750" fill="#2b2622">Sorting list बदल रही है?</text>
+      </g>
+      <path id="branch-left-line" d="M960 338 V378 H535 V434 M521 421 L535 434 L549 421" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="branch-left-drop" d="M535 568 V607 M521 594 L535 607 L549 594" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="decision-card-a" transform="translate(400.1 621) scale(.71)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-sorting-list" transform="translate(85 19) scale(.875)"/>
+        <text x="190" y="431" text-anchor="middle" font-family="Inter, sans-serif" font-size="164" font-weight="800" fill="#ffffff">A</text>
+      </g>
+      <path id="branch-right-line" d="M960 338 V378 H1385 V434 M1371 421 L1385 434 L1399 421" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="branch-right">
+        <rect x="1046" y="446" width="678" height="114" rx="28" fill="#f3ead6"/>
+        <text x="1385" y="520" font-family="'Noto Sans Devanagari',Inter,sans-serif" text-anchor="middle" font-size="52" font-weight="750" fill="#2b2622">काम का तरीका?</text>
+      </g>
+      <path id="branch-right-drop" d="M1385 568 V607 M1371 594 L1385 607 L1399 594" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="decision-card-b"><g transform="translate(1250.1 621) scale(.71)">
+        <use href="piece:order-stamp-card"/>
+        <use href="piece:icon-guidance-book" transform="translate(85 19) scale(.875)"/>
+        <text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">B</text>
+      </g></g>
+    </g>
+    <g id="example">
+      <rect x="120" y="183" width="1680" height="810" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="291" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="71" font-weight="830" fill="#9e1b1b">जैसे</text>
+      <g id="example-row1">
+        <rect x="168" y="327" width="1584" height="530" rx="28" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+        <g id="new-bag">
+          <use href="piece:parcel-bag" transform="translate(285 302) scale(1.053)"/>
+          <rect x="526" y="462" width="232" height="94" rx="13" fill="#fff" stroke="#9e1b1b" stroke-width="3"/>
+          <text x="642" y="525" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="850" fill="#9e1b1b">नया office</text>
+          <text id="new-bag-caption" x="209" y="810" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="780" fill="#2b2622">नए office के लिए अलग bag</text>
+        </g>
+        <path id="sorting-arrow" d="M790 605H952m-23-22 23 22-23 22" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="sorting-change" x="1002" y="579" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">sorting list</text>
+        <text id="sorting-change-sub" x="1002" y="639" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="800" fill="#2b2622">का बदलाव</text>
+        <g id="example-card-a"><g transform="translate(1428 443) scale(.64)">
+          <use href="piece:order-stamp-card"/>
+          <use href="piece:icon-sorting-list" transform="translate(85 19) scale(.875)"/>
+          <text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">A</text>
+        </g></g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}]],
+    shots:[[0,'#decide'],[4.40,'#example']],
+    on:[
+      [0,'draw','#branch-right-line',{dur:.38}],
+      [0,'fade','#branch-right',{dur:.28}],
+      [2.46,'draw','#branch-right-drop',{dur:.24}],
+      [2.70,'pop','#decision-card-b',{from:.96,spring:'soft'}],
+      [5.92,'fade','#new-bag-caption',{dur:.21}],
+      [8.78,'draw','#sorting-arrow',{dur:.35}],
+      [8.78,'fade','#sorting-change,#sorting-change-sub',{dur:.28}],
+      [11.26,'stamp','#example-card-a',{from:1.10,rot:-3}],
+    ]
+  }
+  </script>
+</section>
