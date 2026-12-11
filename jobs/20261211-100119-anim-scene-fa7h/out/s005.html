@@ -60,7 +60,11 @@
 <script type="text/scene">
 ({
  shots:[[0,'#records'],[6.80,'#map']],
- camera:[[0,{zoom:1}],[.70,{on:'#bundle',zoom:1.15}],[6.79,{on:'#bundle',zoom:1.15}],[6.80,{zoom:1}]],
+ camera:[[0,{zoom:1}]],
+ update(t,section,$) {
+  const z=Math.max(0,Math.min(1,t/.70)), s=1+.15*z*z*(3-2*z);
+  for(const e of $('#bundle')) e.setAttribute('transform','translate(1560 700) scale('+s+') translate(-1560 -700)');
+ },
  on:[
   [.76,'slide','#check-chip',{from:'down',dist:18,spring:'soft'}],
   [2.44,'slide','#file-chip',{from:'down',dist:18,spring:'soft'}],
