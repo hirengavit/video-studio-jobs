@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s265" data-section="PART 13 · MAIL AND REMITTANCES" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="260" y="160" width="1400" height="80" rx="10" fill="#9e1b1b"/>
+      <text x="960" y="216" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">EXAM TRAP · परीक्षा का जाल</text>
+      <g id="folder">
+        <path d="M260 350 L260 320 Q260 300 280 300 L700 300 L745 340 L1640 340 Q1660 340 1660 360 L1660 880 Q1660 900 1640 900 L280 900 Q260 900 260 880 Z" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <line x1="960" y1="515" x2="960" y2="865" stroke="#ead9a8" stroke-width="4"/>
+        <text id="file-label" x="610" y="605" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">File</text>
+        <text id="paid-label" x="1310" y="605" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">अंदर के paid orders</text>
+      </g>
+      <text id="folder-title" x="960" y="450" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">PAO से आए paid orders की case file</text>
+      <g id="file-period"><use href="piece:period-postmark" transform="translate(410 565)"/><text x="610" y="782" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">1 साल</text></g>
+      <g id="paid-period"><use href="piece:period-postmark" transform="translate(1110 565)"/><text x="1310" y="782" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">2 साल</text></g>
+    </g>
+    <g id="ipo">
+      <use href="piece:records-table-card" transform="translate(120 180)"/>
+      <text x="165" y="241" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#fff">Indian Postal Orders</text>
+      <g id="ipo-count"><rect x="1640" y="196" width="125" height="58" rx="29" fill="#fff"/><text x="1702" y="239" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">3</text></g>
+      <rect id="band-1" x="124" y="270" width="1668" height="110" fill="#fde9a6"/>
+      <rect id="band-2" x="124" y="380" width="1668" height="110" fill="#fde9a6"/>
+      <g id="ipo-row-1"><text x="175" y="339" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">1.  बिके IPOs की lists और journals</text></g>
+      <g id="ipo-row-2"><text x="175" y="449" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">2.  paid IPOs की lists</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  { shots: [[0, '#trap'], [5.59, '#ipo']], on: [
+    [0, 'highlight', '#file-label', {color: '#f2b705'}],
+    [0.54, 'stamp', '#file-period'],
+    [2.98, 'highlight', '#paid-label', {words: 'paid orders', color: '#f2b705'}],
+    [3.94, 'stamp', '#paid-period'],
+    [5.59, 'pop', '#ipo-count'],
+    [8.43, 'fade', '#band-1', {dur: 0.2}],
+    [8.43, 'reveal', '#ipo-row-1', {from: 'left', dur: 0.6}],
+    [11.89, 'out', '#band-1', {dur: 0.15, scale: 1}],
+    [11.89, 'fade', '#band-2', {dur: 0.2}],
+    [11.89, 'reveal', '#ipo-row-2', {from: 'left', dur: 0.6}]
+  ] }
+  </script>
+</section>
