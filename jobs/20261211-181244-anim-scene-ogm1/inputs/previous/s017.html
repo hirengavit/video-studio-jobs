@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s017" data-section="PART 1 · HO BRANCHES" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="215" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">दो branches पर सवाल</text>
+  <g id="left-card">
+    <rect x="120" y="250" width="810" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M138 250H912Q930 250 930 268V400H120V268Q120 250 138 250Z" fill="#9e1b1b"/>
+    <text id="subaccounts" x="525" y="340" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="68" font-weight="700">Sub Accounts</text>
+    <text id="left-line1" x="180" y="490" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">अधीनस्थ offices के</text>
+    <text id="left-line1b" x="180" y="555" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">लेन-देन जाँचना</text>
+    <text id="left-line2" x="180" y="680" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">→ HO के हिसाब में जोड़ना</text>
+    <g id="office-arrow" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M380 772H645 M630 758L645 772 630 786"/>
+    </g>
+    <text id="so" x="340" y="787" text-anchor="end" fill="#6f6a63" font-family="Inter, sans-serif" font-size="38" font-weight="700">SO</text>
+    <text id="ho" x="670" y="787" fill="#6f6a63" font-family="Inter, sans-serif" font-size="38" font-weight="700">HO</text>
+  </g>
+  <g id="right-card">
+    <rect x="990" y="250" width="810" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1008 250H1782Q1800 250 1800 268V400H990V268Q990 250 1008 250Z" fill="#9e1b1b"/>
+    <text x="1395" y="340" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="68" font-weight="700">Cash</text>
+    <g id="safe" transform="rotate(-1 1395 535)">
+      <image href="photo:iron-cash-chest-safe-cutout" x="1245" y="420" width="300" height="235" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+      <text x="1395" y="682" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="25">Safe · Old Colony History Museum</text>
+    </g>
+    <g id="cash-line" fill="#2b2622">
+      <text x="1050" y="750" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">Treasurer को सौंपे cash और</text>
+      <text id="valuables" x="1050" y="818" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">कीमती सामान</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+   [0, 'words', '#left-line1', {gap:0.22, dist:0}],
+   [1.92, 'words', '#left-line1b', {gap:0.22, dist:0}],
+   [3.68, 'words', '#left-line2', {gap:0.18, dist:0}],
+   [4.10, 'draw', '#office-arrow', {dur:0.6}],
+   [4.10, 'fade', '#so', {dur:0.3}], [4.10, 'fade', '#ho', {dur:0.3}],
+   [6.68, 'pulse', '#right-card', {amount:0.025}],
+   [7.44, 'pop', '#safe', {spring:'snap'}],
+   [7.92, 'fade', '#cash-line', {dur:0.4}],
+   [9.44, 'highlight', '#valuables', {color:'#f2b705', opacity:0.35, dur:0.45}]
+ ]
+}
+</script>
+</section>
