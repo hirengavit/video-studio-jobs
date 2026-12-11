@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s194" data-section="PART 9 · HIARM" data-series="RECORDS" data-in="fade" data-in-dur="0.4">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Open register, with a central gutter and quiet ruled lines. -->
+    <path d="M200 248 Q570 201 960 249 Q1350 201 1720 248 L1720 925 Q1340 881 960 930 Q580 881 200 925 Z" fill="#ead9a8" stroke="#2b2622" stroke-width="4"/>
+    <path d="M218 235 Q590 190 960 242 L960 912 Q590 865 218 910 Z" fill="#fffdf8" stroke="#b7a98f" stroke-width="3"/>
+    <path d="M960 242 Q1330 190 1702 235 L1702 910 Q1330 865 960 912 Z" fill="#fffdf8" stroke="#b7a98f" stroke-width="3"/>
+    <path d="M960 325 V912" stroke="#b7a98f" stroke-width="4"/>
+    <text x="960" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#9e1b1b">SBCO · Interest Adjustment Register</text>
+    <path d="M290 325 H1630 M290 825 H1630 M290 875 H1630" stroke="#d9cbb4" stroke-width="3"/>
+    <g id="notice">
+      <rect x="1060" y="350" width="600" height="120" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1088 381 h90 v60 h-90 z M1088 383 l45 32 45-32" fill="none" stroke="#9e1b1b" stroke-width="3" stroke-linejoin="round"/>
+      <text x="1200" y="428" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#2b2622">काम पूरा — सूचना</text>
+    </g>
+    <rect x="290" y="500" width="1340" height="280" rx="6" fill="#ffffff" stroke="#b7a98f" stroke-width="3"/>
+    <rect id="row" x="296" y="506" width="1328" height="268" fill="#fde9a6" opacity="0.45"/>
+    <path d="M290 585 H1630 M960 500 V780" stroke="#b7a98f" stroke-width="3"/>
+    <text x="340" y="560" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Transaction ID</text>
+    <text x="985" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Postmaster का signature</text>
+    <g id="idbar"><rect x="345" y="650" width="410" height="16" rx="8" fill="#6f6a63"/></g>
+    <path id="signature" d="M1035 692 C1061 648 1075 647 1071 684 C1068 710 1099 636 1111 651 C1125 667 1082 714 1112 697 C1146 676 1150 659 1145 687 C1141 708 1175 659 1180 677 C1184 691 1190 696 1210 677 C1224 665 1214 705 1249 687 C1264 680 1277 678 1296 679" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="signlabel" x="1380" y="697" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">हस्ताक्षर</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [2.52, {zoom: 1}], [9.26, {zoom: 1.06}]],
+    on: [
+      [0, 'pop', '#notice'],
+      [0.3, 'pulse', '#notice'],
+      [2.52, 'highlight', '#row', {color: '#f2b705', opacity: 0.22, dur: 0.7}],
+      [3.96, 'reveal', '#idbar', {dur: 0.7}],
+      [6.48, 'draw', '#signature', {dur: 1.0}],
+      [7.6, 'fade', '#signlabel', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
