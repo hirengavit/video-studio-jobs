@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s001" data-section="आज का topic" data-series="RMS RECORDS" data-in="fade" data-in-dur="0.4">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect id="mail-mark" x="140" y="235" width="645" height="112" fill="none"/>
+    <rect id="daily-mark" x="140" y="425" width="590" height="112" fill="none"/>
+    <rect id="records-mark" x="140" y="615" width="385" height="112" fill="none"/>
+    <text id="mail" x="140" y="330" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="96" font-weight="700">Mail abstract</text>
+    <text id="mail-hi" x="140" y="400" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">डाक सार</text>
+    <text id="daily" x="140" y="520" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="96" font-weight="700">Daily report</text>
+    <text id="daily-hi" x="140" y="590" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">दैनिक रिपोर्ट</text>
+    <text id="records" x="140" y="710" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="96" font-weight="700">Records</text>
+    <text id="records-hi" x="140" y="780" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">अभिलेख</text>
+    <g transform="rotate(-2 1460 515)">
+      <image href="photo:rms-mail-van-railway-cutout" x="1120" y="260" width="680" height="510" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    </g>
+    <text x="1460" y="820" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30">RMS mail van · Railway Mail Service</text>
+    <g id="summary">
+      <rect x="140" y="880" width="1640" height="100" rx="8" fill="#f3ead6"/>
+      <text id="summary-text" x="960" y="947" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48"><tspan font-weight="700">RMS</tspan> · sorting और transit काम का हिसाब</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [9.4, {zoom: 1.04}]],
+    on: [
+      [0.3, 'fade', '#mail-hi', {dur: 0.5}],
+      [0.3, 'fade', '#daily-hi', {dur: 0.5}],
+      [0.3, 'fade', '#records-hi', {dur: 0.5}],
+      [1.5, 'highlight', '#mail-mark', {color: '#fde9a6', opacity: 0.8, pad: 0}],
+      [3.0, 'out', '#mail-mark', {dur: 0.01, scale: 1}],
+      [3.0, 'highlight', '#daily-mark', {color: '#fde9a6', opacity: 0.8, pad: 0}],
+      [4.5, 'out', '#daily-mark', {dur: 0.01, scale: 1}],
+      [4.5, 'highlight', '#records-mark', {color: '#fde9a6', opacity: 0.8, pad: 0}],
+      [5.98, 'reveal', '#summary', {from: 'left', dur: 0.6}],
+      [7.86, 'underline', '#summary-text', {words: 'transit', color: '#9e1b1b', dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
