@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s174" data-in="cut" data-section="PART 9 · HIARM" data-series="RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="scope">
+    <use href="piece:records-table-card" transform="translate(120 180)"/>
+    <rect x="123" y="183" width="1674" height="87" fill="#9e1b1b"/>
+    <rect x="122" y="270" width="1676" height="707" fill="#fff"/>
+    <rect id="maker-band" x="124" y="270" width="1672" height="350" fill="#fde9a6"/>
+    <path d="M120 620H1800 M560 180V978 M1060 180V978" fill="none" stroke="#ead9a8" stroke-width="4"/>
+    <text x="160" y="242" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">भूमिका</text>
+    <text x="600" y="242" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">दायरा</text>
+    <text x="1100" y="242" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">user ID</text>
+    <text x="160" y="380" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">Maker</text>
+    <text x="160" y="458" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">SBCO Supervisor,</text>
+    <text x="160" y="522" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">संबंधित HO</text>
+    <g id="checker"><text x="160" y="735" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">Checker</text></g>
+    <g id="maker-scope"><text x="600" y="405" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">HO और उसके</text><text x="600" y="475" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">अधीनस्थ offices</text></g>
+    <g id="checker-role"><text x="160" y="813" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">CPC Supervisor,</text><text x="160" y="877" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">Circle</text></g>
+    <g id="checker-scope"><text x="600" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">Circle के accounts</text></g>
+    <text id="maker-id" x="1100" y="464" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">HO की SOL ID</text>
+    <text id="checker-id-prefix" x="1100" y="820" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">Circle CPC की</text>
+    <text id="checker-sol" x="1450" y="820" font-family="Inter, sans-serif" font-size="52" fill="#2b2622">SOL ID</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'reveal', '#checker-role', {from: 'left', dur: 0.6}],
+    [1.08, 'reveal', '#checker-scope', {from: 'left', dur: 0.6}],
+    [5.52, 'type', '#maker-id', {cps: 18}],
+    [10.18, 'type', '#checker-id-prefix', {cps: 18}],
+    [11.58, 'type', '#checker-sol', {cps: 18}],
+    [11.6, 'underline', '#checker-sol', {color: '#8a5d00', dur: 0.5}]
+  ],
+  update(t, section, $) {
+    const blend = (start) => {
+      const k = Math.max(0, Math.min(1, (t - start) / 0.4));
+      return k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+    };
+    const y = 270 + 350 * (blend(1.08) - blend(2.60) + blend(8.38));
+    $('#maker-band').forEach(el => el.setAttribute('y', y));
+  }
+}
+</script>
+</section>
