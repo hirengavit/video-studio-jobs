@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s145" data-in="cut" data-section="PART 8 · CBS REGISTER" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>#s145-so, #s145-bo { display: none; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="names">
+      <text x="120" y="215" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">तीन नाम</text>
+      <rect x="120" y="260" width="530" height="600" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="695" y="260" width="530" height="600" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1270" y="260" width="530" height="600" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M120 376 H650 M695 376 H1225 M1270 376 H1800" stroke="#ead9a8" stroke-width="3"/>
+      <text id="cbs" x="385" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="100" font-weight="700" fill="#9e1b1b">CBS</text>
+      <g id="cbs-detail" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" text-anchor="middle">
+        <text x="385" y="644">Core Banking</text><text x="385" y="710">Solution</text>
+      </g>
+      <text id="finacle" x="960" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#9e1b1b">Finacle</text>
+      <g id="finacle-detail" fill="#2b2622" font-size="46" text-anchor="middle">
+        <text x="960" y="644" font-family="'Noto Sans Devanagari', Inter, sans-serif">savings लेन-देन</text>
+        <text x="960" y="710" font-family="'Noto Sans Devanagari', Inter, sans-serif">का data</text>
+      </g>
+      <text id="apt" x="1535" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="100" font-weight="700" fill="#9e1b1b">APT</text>
+      <text id="apt-detail" x="1535" y="662" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">API से data → हिसाब</text>
+    </g>
+    <g id="duty">
+      <rect x="120" y="190" width="1680" height="590" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:system-screen-icon" transform="translate(180 265) scale(1.05)"/>
+      <text x="390" y="414" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Finacle</text>
+      <path d="M602 475 H742 M722 458 L742 475 L722 492" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="670" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">API</text>
+      <use href="piece:system-screen-icon" transform="translate(750 265) scale(1.05)"/>
+      <text x="960" y="414" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">APT</text>
+      <path id="office-arrow" d="M1170 475 H1320 M1300 458 L1320 475 L1300 492" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <svg x="1360" y="275" width="380" height="320" viewBox="0 0 380 320" overflow="hidden"><use href="piece:office-icons"/></svg>
+      <text id="accounts" x="1540" y="678" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">office के accounts तक</text>
+      <g id="responsibility">
+        <rect x="430" y="810" width="1060" height="120" rx="16" fill="#9e1b1b"/>
+        <text x="960" y="887" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#ffffff">ज़िम्मेदारी: Postmaster</text>
+      </g>
+      <text id="source" x="960" y="991" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Post Office Regulations 2024, Regulation 180</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#names'], [6.04, '#duty']],
+    on: [
+      [0, 'tracking', '#apt'],
+      [1.74, 'fade', '#apt-detail', {dur: 0.4}],
+      [8.24, 'draw', '#office-arrow', {dur: 0.6}],
+      [8.24, 'highlight', '#accounts', {words: 'accounts तक', color: '#fde9a6', opacity: 1, dur: 0.5}],
+      [10.08, 'pop', '#responsibility'],
+      [10.08, 'fade', '#source', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
