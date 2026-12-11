@@ -35,8 +35,12 @@
 <script type="text/scene">
 ({
  camera:[[0,{zoom:1}]],
+ update(t,section,$) {
+  const z=Math.max(0,Math.min(1,t/.16)), dy=-17*z*z*(3-2*z);
+  for (const e of $('#step-3-prior, #step-3-settled-marker')) e.setAttribute('transform','translate(0 '+dy+')');
+ },
  on:[
-  [0.0,'fade','#step-3-owner',{dur:.23}],
+  [.14,'fade','#step-3-owner',{dur:.24}],
   [2.46,'highlight','#step-4-copy',{color:'#f2b705',opacity:.30,pad:5,dur:.25}],
   [6.26,'fade','#step-4-audience',{dur:.28}]
  ]
