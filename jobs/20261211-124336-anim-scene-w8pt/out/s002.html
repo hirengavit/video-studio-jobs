@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="TOPIC" data-series="RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs>
+    <clipPath id="ho-clip"><rect x="0" y="0" width="400" height="340"/></clipPath>
+    <clipPath id="so-clip"><rect x="410" y="100" width="260" height="230"/></clipPath>
+    <clipPath id="bo-clip"><rect x="690" y="150" width="190" height="180"/></clipPath>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#9e1b1b"/></marker>
+  </defs>
+  <g id="ho-group">
+    <g transform="translate(750 125) scale(1.05)" clip-path="url(#ho-clip)"><use href="piece:office-icons"/></g>
+    <text id="ho-label" x="960" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">HO</text>
+  </g>
+  <g id="account"><rect x="1200" y="210" width="620" height="170" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text id="account-en" x="1510" y="280" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">office of account</text><text id="account-hi" x="1510" y="345" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">लेखा कार्यालय</text></g>
+  <g id="flows" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" marker-end="url(#arrowhead)">
+    <path id="flow1" d="M260 680 L260 570 L810 440"/><path id="flow2" d="M610 710 L610 590 L875 445"/><path id="flow3" d="M960 680 L960 460"/><path id="flow4" d="M1310 710 L1310 590 L1045 445"/><path id="flow5" d="M1660 680 L1660 570 L1110 440"/>
+  </g>
+  <g id="rupees" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b"><text x="490" y="530">₹</text><text x="745" y="540">₹</text><text x="980" y="560">₹</text><text x="1145" y="540">₹</text><text x="1400" y="530">₹</text></g>
+  <g id="so-offices">
+    <g transform="translate(-280 520)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(420 520)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(1120 520)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+  </g>
+  <g id="bo-offices">
+    <g transform="translate(-175 570)" clip-path="url(#bo-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(525 570)" clip-path="url(#bo-clip)"><use href="piece:office-icons"/></g>
+  </g>
+  <g id="so-title"><text x="560" y="951" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Sub Offices</text><text x="560" y="1010" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">उप डाकघर</text></g>
+  <g id="bo-title"><text x="1360" y="951" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Branch Offices</text><text x="1360" y="1010" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">शाखा डाकघर</text></g>
+  <g id="ledger"><rect x="110" y="225" width="480" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text id="ledger-text" x="350" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">HO accounts</text></g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [9.29, {zoom: 1}], [12.15, {zoom: 1.04}]],
+  on: [
+    [1.04, 'draw', '#so-offices', {dur: 0.6}],
+    [1.54, 'fade', '#so-title', {dur: 0.4}],
+    [2.20, 'draw', '#bo-offices', {dur: 0.6}],
+    [2.54, 'fade', '#bo-title', {dur: 0.4}],
+    [4.32, 'draw', '#flow1', {dur: 0.6}], [4.44, 'draw', '#flow2', {dur: 0.6}],
+    [4.56, 'draw', '#flow3', {dur: 0.6}], [4.68, 'draw', '#flow4', {dur: 0.6}],
+    [4.80, 'draw', '#flow5', {dur: 0.6}], [4.32, 'fade', '#rupees', {dur: 0.5}],
+    [5.58, 'pop', '#ledger'], [6.16, 'highlight', '#ledger-text', {color: '#fde9a6', opacity: 0.6}],
+    [9.29, 'pulse', '#ho-group', {amount: 0.10}]
+  ]
+}
+</script>
+</section>
