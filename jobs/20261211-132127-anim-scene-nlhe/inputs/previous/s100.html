@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s100" data-in="fade" data-in-dur="0.4" data-section="PART 6 · STATISTICS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:records-table-card" transform="translate(120 180)"/>
+    <!-- Merge the library card's two columns into one wide table. -->
+    <rect x="125" y="185" width="1670" height="84" fill="#9e1b1b"/>
+    <rect x="125" y="821" width="1670" height="151" fill="#fff"/>
+    <rect x="180" y="270" width="1560" height="550" fill="#fff"/>
+    <rect x="180" y="270" width="1560" height="110" fill="#fbf7ee"/>
+    <rect x="180" y="490" width="1560" height="110" fill="#fbf7ee"/>
+    <rect x="180" y="710" width="1560" height="110" fill="#fbf7ee"/>
+    <g stroke="#ead9a8" stroke-width="2"><path d="M180 380H1740 M180 490H1740 M180 600H1740 M180 710H1740 M180 820H1740"/></g>
+    <text x="180" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">MS-13 में आँकड़े</text>
+    <g id="band1"><rect x="180" y="270" width="1560" height="110" fill="#fde9a6"/></g>
+    <g id="band2"><rect x="180" y="380" width="1560" height="110" fill="#fde9a6"/></g>
+    <g id="row1"><text x="210" y="339" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">registered articles (office और उसके BOs)</text></g>
+    <g id="row2"><text x="210" y="449" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">insured articles, insured value, insurance fee</text></g>
+    <g id="remaining" font-size="42" fill="#2b2622">
+      <text x="210" y="559" font-family="'Noto Sans Devanagari', Inter, sans-serif">BO आँकड़े (BO daily account के पीछे से)</text>
+      <text x="210" y="669" font-family="'Noto Sans Devanagari', Inter, sans-serif">VP articles और senders को भेजी जाने वाली रकम</text>
+      <text x="210" y="779" font-family="'Noto Sans Devanagari', Inter, sans-serif">Postal Service पर भेजे registered articles और parcels</text>
+    </g>
+    <text id="source" x="120" y="1024" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Volume VI Part I, Rule 170</text>
+  </svg>
+  <script type="text/scene">
+  { on: [
+    [1.10, 'fade', '#source'],
+    [2.22, 'fade', '#remaining', {dur: 0.5}],
+    [3.20, 'reveal', '#row1', {from: 'left', dur: 0.6}],
+    [3.20, 'fade', '#band1', {dur: 0.3}],
+    [7.38, 'out', '#band1', {dur: 0.2, scale: 1}],
+    [7.38, 'reveal', '#row2', {from: 'left', dur: 0.6}],
+    [7.38, 'fade', '#band2', {dur: 0.3}]
+  ] }
+  </script>
+</section>
