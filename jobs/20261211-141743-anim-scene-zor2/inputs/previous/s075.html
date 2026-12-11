@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="PART 4 · ORDER BOOKS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs>
+      <clipPath id="ho-clip"><rect x="0" y="0" width="400" height="340"/></clipPath>
+      <clipPath id="so-clip"><rect x="400" y="0" width="280" height="340"/></clipPath>
+    </defs>
+    <g id="a">
+      <use href="piece:register-book" transform="translate(260 270) scale(0.95)"/>
+      <text x="350" y="555" transform="rotate(-90 350 555)" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">MS-104</text>
+      <rect x="790" y="250" width="1010" height="600" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="meaning" x="1295" y="380" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">लगातार चलने वाली जानकारी</text>
+      <g id="attendance"><rect x="865" y="465" width="860" height="130" rx="20" fill="#f3ead6"/><text id="attendance-text" x="1230" y="549" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" fill="#4b4f58">रोज़ की हाज़िरी</text><path d="M1600 510 l40 40 m0 -40 l-40 40" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/></g>
+      <g id="cash"><rect x="865" y="645" width="860" height="130" rx="20" fill="#f3ead6"/><text id="cash-text" x="1230" y="729" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" fill="#4b4f58">cash का record</text><path d="M1600 690 l40 40 m0 -40 l-40 40" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/></g>
+    </g>
+    <g id="b">
+      <g id="stamp-frame"><rect x="160" y="200" width="1600" height="450" rx="18" fill="#9e1b1b"/><rect x="182" y="222" width="1556" height="406" rx="8" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 14"/></g>
+      <text id="term" x="960" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="76" fill="#fff">Inward correspondence register</text>
+      <text id="hindi" x="960" y="500" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#f3ead6">public complaints के references</text>
+      <text id="source" x="960" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" fill="#6f6a63">Volume VI Part I, Rule 48-A</text>
+      <g id="ho"><g transform="translate(670 735) scale(0.62)" clip-path="url(#ho-clip)"><use href="piece:office-icons"/></g><text x="794" y="1004" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">HO</text></g>
+      <g id="so"><g transform="translate(870 735) scale(0.62)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g><text x="1205" y="1004" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">SO</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#a'], [8.38, '#b']],
+    on: [
+      [0.42, 'words', '#meaning', {gap: 0.35, from: 'none'}],
+      [4.44, 'pop', '#attendance'],
+      [4.70, 'strike', '#attendance-text', {color: '#4b4f58', dim: 1}],
+      [6.24, 'pop', '#cash'],
+      [6.50, 'strike', '#cash-text', {color: '#4b4f58', dim: 1}],
+      [8.64, 'tracking', '#term', {from: 3, dur: 0.8}],
+      [9.20, 'fade', '#hindi', {dur: 0.5}],
+      [11.26, 'pop', '#ho'],
+      [11.26, 'type', '#source', {cps: 24}],
+      [12.36, 'pop', '#so']
+    ]
+  }
+  </script>
+</section>
