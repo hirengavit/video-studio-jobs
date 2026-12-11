@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s307" data-in="cut" data-section="PART 16 · BO, RMS, CIRCLE" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="hro">
+      <rect x="140" y="190" width="1640" height="710" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M160 192 H1760 Q1778 192 1778 212 V328 H142 V212 Q142 192 160 192" fill="#9e1b1b"/>
+      <text x="210" y="282" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Head Record Office</text>
+      <g id="cash">
+        <rect x="195" y="388" width="1120" height="155" rx="12" fill="#fbf7ee"/>
+        <text x="240" y="486" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">cash books</text>
+      </g>
+      <g id="bags">
+        <rect x="195" y="580" width="1120" height="155" rx="12" fill="#fbf7ee"/>
+        <text x="240" y="680" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">bags की stock book</text>
+      </g>
+      <circle cx="1515" cy="570" r="155" fill="none" stroke="#ead9a8" stroke-width="4" stroke-dasharray="12 12"/>
+      <g id="three-years">
+        <use href="piece:period-postmark" transform="translate(1285 340) scale(1.15)"/>
+        <text x="1515" y="588" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">3 साल</text>
+      </g>
+      <g id="statements">
+        <rect x="195" y="755" width="1120" height="115" rx="12" fill="#fbf7ee"/>
+        <text x="240" y="800" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">half-yearly accommodation · bag-weighment</text>
+        <text x="240" y="850" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">statements + पत्राचार</text>
+      </g>
+      <g id="one-year">
+        <use href="piece:period-postmark" transform="translate(1385 680) scale(.65)"/>
+        <text x="1515" y="824" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">1 साल</text>
+      </g>
+    </g>
+    <g id="circle">
+      <defs><clipPath id="ho-only"><rect x="0" y="0" width="400" height="340"/></clipPath></defs>
+      <g transform="translate(620 205) scale(1.7)" clip-path="url(#ho-only)">
+        <use href="piece:office-icons"/>
+      </g>
+      <text x="960" y="464" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Circle Office</text>
+      <text id="circle-title" x="960" y="886" text-anchor="middle" font-family="Inter, sans-serif" font-size="94" font-weight="700" fill="#9e1b1b">Circle Office</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#hro'], [7.65, '#circle']],
+    on: [
+      [0, 'stamp', '#three-years'],
+      [1.43, 'reveal', '#statements', {dur: 0.6}],
+      [6.23, 'stamp', '#one-year'],
+      [7.65, 'tracking', '#circle-title', {dur: 0.8}]
+    ]
+  }
+  </script>
+</section>
