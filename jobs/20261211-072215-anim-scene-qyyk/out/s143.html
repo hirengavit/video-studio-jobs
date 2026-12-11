@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s143" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="form">
+    <rect x="300" y="270" width="900" height="370" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M312 270 H1188 Q1200 270 1200 282 V352 H300 V282 Q300 270 312 270Z" fill="#9e1b1b"/>
+    <text x="750" y="327" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="49" font-weight="700">MAIL ABSTRACT</text>
+    <rect x="300" y="352" width="180" height="288" fill="#f3ead6"/>
+    <path d="M300 352 H1200 M480 352 V640" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <g id="dispatch-mails-label"><text x="390" y="487" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">MAILS</text><text x="390" y="542" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">डाक</text></g>
+    <g fill="none" stroke="#ead9a8" stroke-width="2"><path d="M480 430 H1200 M480 482 H1200 M480 534 H1200 M480 586 H1200"/></g>
+    <g id="mails-dispatches"><rect x="488" y="360" width="574" height="65" rx="5" fill="#fde9a6"/><text x="775" y="405" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">DISPATCHES · प्रेषण</text></g>
+    <g id="dispatch-rows">
+      <text id="dispatch-line1" x="500" y="467" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">Due mails — जानी थीं</text>
+      <text id="dispatch-line2" x="500" y="519" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">Actually dispatched — सच में गईं</text>
+    </g>
+  </g>
+  <g id="previous-form">
+    <rect x="300" y="270" width="900" height="370" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M312 270 H1188 Q1200 270 1200 282 V352 H300 V282 Q300 270 312 270Z" fill="#9e1b1b"/>
+    <text x="750" y="327" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="49" font-weight="700">MAIL ABSTRACT</text>
+    <rect x="300" y="352" width="180" height="288" fill="#f3ead6"/>
+    <path d="M300 352 H1200 M480 352 V640" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <g id="mails-label"><text x="390" y="487" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">MAILS</text><text x="390" y="542" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">डाक</text></g>
+    <g fill="none" stroke="#ead9a8" stroke-width="2"><path d="M480 430 H1200 M480 482 H1200 M480 534 H1200 M480 586 H1200"/></g>
+    <g id="mails-receipts">
+      <rect id="mails-left-highlight" x="488" y="360" width="574" height="65" rx="5" fill="#fde9a6"/>
+      <text id="receipts-head" x="775" y="405" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">RECEIPTS · प्राप्ति</text>
+    </g>
+    <g id="receipt-rows">
+      <text id="line1" x="500" y="467" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">Due mails — आनी थीं</text>
+      <text id="line2" x="500" y="519" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">Actually received — सच में आईं</text>
+      <rect id="unusual-highlight" x="495" y="542" width="128" height="43" rx="4" fill="#fde9a6"/>
+      <text id="line3" x="500" y="571" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">Unusual mails — अनियत डाक</text>
+      <text id="line4" x="500" y="623" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="30">खोले गए bags</text>
+      <g id="forward-receipt"><path d="M790 590 V631" stroke="#2b2622" stroke-width="2"/><text x="850" y="623" fill="#2b2622" font-family="Inter, sans-serif" font-size="30">Forward bags</text></g>
+      <g id="separate-pill"><rect x="705" y="593" width="78" height="36" rx="18" fill="#fde9a6"/><text x="744" y="619" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="23">अलग</text></g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {on: '#mails-receipts', zoom: 1.9}]],
+  on: [
+    [3.52, 'fade', '#form', {dur: 0.01}],
+    [3.52, 'out', '#previous-form', {dur: 0.01, scale: 1}],
+    [0.54, 'fade', '#forward-receipt', {dur: 0.4}],
+    [1.70, 'fade', '#separate-pill', {dur: 0.3}],
+    [4.96, 'type', '#dispatch-line1', {cps: 30}],
+    [7.38, 'type', '#dispatch-line2', {cps: 40}]
+  ]
+}
+</script>
+</section>
