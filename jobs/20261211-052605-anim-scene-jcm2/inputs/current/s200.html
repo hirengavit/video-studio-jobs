@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s200" data-in="cut" data-section="Part 8 · कागज़ पूरे करना और जाँचना" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="balance">
+      <g transform="translate(295 200) scale(0.95)">
+        <use href="piece:mail-abstract-form"/>
+        <rect id="mails-highlight" x="31" y="151" width="1338" height="278" rx="10" fill="#f2b705" opacity="0.18"/>
+        <rect id="bags-highlight" x="31" y="453" width="1338" height="278" rx="10" fill="#f2b705" opacity="0.18"/>
+        <text x="700" y="94" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Mail abstract</text>
+        <g text-anchor="middle" fill="#2b2622">
+          <text x="135" y="270" font-family="Inter, sans-serif" font-size="50" font-weight="700">Mails</text>
+          <text x="135" y="330" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">डाक</text>
+          <text x="135" y="572" font-family="Inter, sans-serif" font-size="50" font-weight="700">Bags</text>
+          <text x="135" y="632" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">थैले</text>
+          <g id="receipts"><text x="522" y="204" font-family="Inter, sans-serif" font-size="42" font-weight="700">Receipts</text><text x="522" y="258" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्राप्ति</text></g>
+          <g id="dispatches"><text x="1088" y="204" font-family="Inter, sans-serif" font-size="42" font-weight="700">Dispatches</text><text x="1088" y="258" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्रेषण</text></g>
+          <text x="522" y="506" font-family="Inter, sans-serif" font-size="42" font-weight="700">Receipts</text><text x="522" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्राप्ति</text>
+          <text x="1088" y="506" font-family="Inter, sans-serif" font-size="42" font-weight="700">Dispatches</text><text x="1088" y="560" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">प्रेषण</text>
+        </g>
+        <text id="mails-equation" x="802" y="370" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">आए forward mails = भेजे forward mails</text>
+        <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">
+          <text id="bags-left" x="272" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">आए bags =</text>
+          <text id="bags-sent" x="558" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">भेजे bags</text>
+          <text id="bags-hand" x="800" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif">+ हाथ में बचे bags</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'fade', '#mails-equation', {dur: 0.4}],
+      [1.88, 'out', '#mails-highlight', {dur: 0.3}],
+      [1.88, 'fade', '#bags-highlight', {dur: 0.4}],
+      [3.10, 'fade', '#bags-left', {dur: 0.4}],
+      [6.68, 'fade', '#bags-sent', {dur: 0.4}],
+      [8.10, 'fade', '#bags-hand', {dur: 0.4}],
+      [9.58, 'underline', '#bags-hand', {words: 'हाथ में बचे bags', color: '#9e1b1b', width: 4, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
