@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s217" data-dur="10.670" data-in="cut" data-section="PART 10 · BEFORE LEAVING" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="closing-trap">
+  <g id="flag">
+   <rect x="160" y="170" width="1600" height="160" rx="26" fill="#9e1b1b"/>
+   <path d="M233 282l38-73 38 73Z" stroke="#f2b705" stroke-width="8" stroke-linejoin="round" fill="#f2b705"/>
+   <path d="M271 231v21" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/><circle cx="271" cy="267" r="5" fill="#9e1b1b"/>
+   <text x="350" y="227" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="37" font-weight="770" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+   <text id="trap-question" x="350" y="297" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="57" font-weight="830" fill="#fff">आख़िरी काम: किसके?</text>
+   <path id="trap-question-underline" d="M685 327Q778 332 876 325" fill="none" stroke="#fde9a6" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="sorting-office">
+   <rect x="160" y="370" width="780" height="430" rx="27" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+   <text x="216" y="470" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#9e1b1b">SORTING OFFICE</text>
+   <text x="216" y="584" font-family="Inter,sans-serif" font-size="54" font-weight="840" fill="#2b2622">Head Sorting Assistant</text>
+   <path d="M216 621H886" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+   <g id="rule-66-stamp">
+    <use href="piece:form-number-stamp" transform="translate(698 400) scale(.38)"/>
+    <text x="789" y="478" text-anchor="middle" font-family="Inter,sans-serif" font-size="63" font-weight="850" fill="#fff">66</text>
+   </g>
+   <text id="sort-compartment" x="216" y="696" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="760" fill="#2b2622">हर sorting compartment देखना</text>
+   <path id="carry-sort" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+   <text id="self-check" x="216" y="762" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="760" fill="#2b2622">झाड़न, labels, टूटी seals: खुद जाँच</text>
+   <path id="carry-check" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="transit-duties">
+   <rect x="980" y="370" width="780" height="430" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+   <text x="1036" y="470" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#9e1b1b">TRANSIT</text>
+   <text x="1036" y="584" font-family="Inter,sans-serif" font-size="49" font-weight="840" fill="#2b2622">Mail Guard / Mail Agent</text>
+   <path d="M1036 621H1706" fill="none" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+   <g id="rule-115-stamp">
+    <use href="piece:form-number-stamp" transform="translate(1518 400) scale(.38)"/>
+    <text x="1609" y="478" text-anchor="middle" font-family="Inter,sans-serif" font-size="59" font-weight="850" fill="#fff">115</text>
+   </g>
+   <text id="transit-work" x="1036" y="723" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="780" fill="#2b2622">transit के काम</text>
+  </g>
+  <g id="remember-bar">
+    <rect x="160" y="830" width="1600" height="160" rx="28" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+    <text id="remember-lead" x="214" y="927" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="780" fill="#6d4700">sorting compartments / झाड़न →</text>
+    <text id="remember-end" x="992" y="927" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#6d4700">sorting office के closing duties</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section){
+   for(const [query,phrase,out] of [['#sort-compartment','sorting compartment','#carry-sort'],['#self-check','खुद जाँच','#carry-check']]){
+     const row=section.querySelector(query);
+     if(!row || !row.getExtentOfChar) continue;
+     try {
+       const k=row.textContent.indexOf(phrase), a=row.getExtentOfChar(k), b=row.getExtentOfChar(k+phrase.length-1);
+       const x=a.x,right=b.x+b.width,y=Math.max(a.y+a.height,b.y+b.height)+3;
+       section.querySelector(out).setAttribute('d','M'+x+' '+y+'Q'+((x+right)/2)+' '+(y+5)+' '+right+' '+(y-1));
+     } catch {}
+   }
+ },
+ on:[
+ [2.63,'fade','#remember-end',{dur:.34}],
+ [5.22,'fade','#transit-duties',{dur:.35}],
+ [8.42,'fade','#transit-work',{dur:.30}],
+ [8.60,'highlight','#transit-work',{color:'#f2b705',opacity:.42,dur:.32}]
+ ]
+}
+</script>
+</section>
