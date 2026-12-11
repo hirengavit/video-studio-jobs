@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s089" data-in="cut" data-section="Part 4 · Daily report, Form MS-83" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="530" y="210" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Daily report</text>
+    <text x="530" y="263" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">दैनिक रिपोर्ट</text>
+    <use href="piece:invoice-sheet" transform="translate(290 300) scale(1.6)"/>
+    <text x="530" y="390" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Daily report</text>
+    <g fill="#6f6a63" font-family="Inter, sans-serif" font-size="36" font-weight="700" text-anchor="middle">
+      <text x="350" y="478">1</text><text x="350" y="529">2</text>
+      <text x="350" y="632">4</text><text x="350" y="683">5</text>
+    </g>
+    <g id="selected-row">
+      <rect x="320" y="536" width="420" height="48" rx="5" fill="#fde9a6"/>
+      <path d="M391 561 H704" stroke="#a4a098" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="slip">
+      <rect x="1100" y="386" width="520" height="360" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="6"/>
+      <rect x="1123" y="409" width="474" height="90" rx="5" fill="#f3ead6"/>
+      <text x="1360" y="472" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Extract</text>
+      <path d="M1193 562 H1558 M1193 620 H1558 M1193 678 H1485" stroke="#b7b0a6" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <path id="arrow" d="M785 561 H1055 M1032 543 L1055 561 L1032 579" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="copy" x="920" y="528" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">copy</text>
+    <circle id="row-badge" cx="350" cy="560" r="23" fill="#fff" stroke="#9e1b1b" stroke-width="4"/>
+    <circle id="slip-badge" cx="1157" cy="562" r="23" fill="#fff" stroke="#9e1b1b" stroke-width="4"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.65, 'slide', '#slip', {from: 'right', dist: 180}],
+      [1.65, 'fade', '#selected-row', {dur: 0.3}],
+      [1.65, 'draw', '#arrow', {dur: 0.65}],
+      [2.86, 'fade', '#copy', {dur: 0.35}],
+      [5.08, 'pop', '#row-badge'],
+      [5.08, 'pop', '#slip-badge']
+    ]
+  }
+  </script>
+</section>
