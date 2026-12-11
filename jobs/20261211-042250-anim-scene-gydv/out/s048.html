@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s048" data-in="cut" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="compare-shot">
+    <text id="heading" transform="translate(0 -65)" x="960" y="251" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">फर्क</text>
+    <g id="left" transform="translate(0 -80)">
+      <rect x="130" y="310" width="800" height="590" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M156 310 H904 Q930 310 930 336 V520 H130 V336 Q130 310 156 310 Z" fill="#9e1b1b"/>
+      <text x="530" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Due mail list</text>
+      <text x="530" y="477" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#ffffff">नियत डाक सूची</text>
+      <text id="left-value" x="530" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#2b2622">तय लेन-देन</text>
+    </g>
+    <g id="right" transform="translate(0 -80)">
+      <rect x="990" y="310" width="800" height="590" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1016 310 H1764 Q1790 310 1790 336 V520 H990 V336 Q990 310 1016 310 Z" fill="#f2b705"/>
+      <text x="1390" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#2b2622">Sorting list</text>
+      <text x="1390" y="477" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">छँटाई सूची</text>
+      <text id="right-value" x="1390" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">हर मंज़िल के लिए कैसे…</text>
+      <text id="right-end" x="1390" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">छाँटी और बनाई जाए</text>
+    </g>
+    <g id="arrows" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M540 838 C600 875 670 885 720 865 M700 852 L720 865 L699 875"/>
+      <path d="M1380 838 C1320 875 1250 885 1200 865 M1220 852 L1200 865 L1221 875"/>
+    </g>
+    <g id="stamp">
+      <use href="piece:form-number-stamp" transform="translate(768 740) scale(0.8)"/>
+      <text x="960" y="858" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="800" fill="#ffffff">M-9</text>
+      <text x="960" y="922" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#ffffff">standard form</text>
+    </g>
+    <text id="help" x="960" y="1030" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">बनाने और इस्तेमाल करने वालों की मदद</text>
+    </g>
+    <g id="section-shot">
+    <text x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Section की lists</text>
+    <path d="M650 520 H1270" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <use href="piece:mail-van-icon" transform="translate(760 220) scale(1)"/>
+    <g id="out-card">
+      <rect x="120" y="555" width="760" height="330" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:registered-list-sheet" transform="translate(170 573) scale(0.7)"/>
+      <text id="out-label" x="430" y="730" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#2b2622">Out-trip</text>
+    </g>
+    <g id="in-card">
+      <rect x="1040" y="555" width="760" height="330" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:registered-list-sheet" transform="translate(1090 573) scale(0.7)"/>
+      <text id="in-label" x="1350" y="730" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#2b2622">In-trip</text>
+    </g>
+    <path id="divider" d="M960 590 V860" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <text id="separate" x="960" y="960" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">अलग रखी जाती हैं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#compare-shot'], [3.4, '#section-shot']],
+    on: [
+      [1.0, 'pulse', '#help', {amount: 0.08}],
+      [4.60, 'slide', '#out-card', {from: 'left'}],
+      [4.60, 'type', '#out-label', {cps: 18}],
+      [5.72, 'slide', '#in-card', {from: 'right'}],
+      [5.72, 'type', '#in-label', {cps: 18}],
+      [6.78, 'draw', '#divider', {dur: 0.01}],
+      [6.78, 'fade', '#separate', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
