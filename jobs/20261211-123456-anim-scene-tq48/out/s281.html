@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s281" data-in="cut" data-section="PART 14 · OFFICE REGISTERS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="155" width="1680" height="84" rx="12" fill="#9e1b1b"/>
+    <text x="960" y="212" text-anchor="middle" fill="#fff" font-size="48" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">EXAM TRAP · परीक्षा का जाल</text>
+
+    <g id="option">
+      <rect x="120" y="265" width="1680" height="150" rx="18" fill="#ffffff" stroke="#d7d4d0" stroke-width="4"/>
+      <text id="wrong" x="230" y="358" fill="#4b4f58" font-size="58" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Standing Order — 3 साल पुराना → नष्ट</text>
+    </g>
+    <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round">
+      <path d="M1665 311 L1719 365 M1719 311 L1665 365"/>
+    </g>
+    <g id="correct">
+      <rect x="250" y="450" width="1420" height="112" rx="56" fill="#2e7d4f"/>
+      <text x="960" y="523" text-anchor="middle" fill="#fff" font-size="53" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Standing Order — खास निर्देश तक</text>
+    </g>
+    <g id="loans">
+      <rect x="120" y="610" width="1680" height="350" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="210" y="710" fill="#2b2622" font-size="72" font-weight="700" font-family="Inter, sans-serif">Government Loans</text>
+      <text x="210" y="785" fill="#6f6a63" font-size="44" font-family="'Noto Sans Devanagari', Inter, sans-serif">सरकारी ऋण</text>
+      <text x="210" y="870" fill="#2b2622" font-size="48" font-family="'Noto Sans Devanagari', Inter, sans-serif">issue और discharge के खास निर्देश</text>
+      <g id="permanent">
+        <use href="piece:period-postmark" transform="translate(1340 600)"/>
+        <text x="1540" y="817" text-anchor="middle" fill="#9e1b1b" font-size="48" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">हमेशा</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.46, 'fade', '#option', {dur: 0.4}],
+      [4.98, 'strike', '#wrong', {color: '#4b4f58', dim: 1}],
+      [4.98, 'fade', '#cross', {dur: 0.2}],
+      [5.74, 'pop', '#correct'],
+      [6.66, 'slide', '#loans', {from: 'down', dist: 120}],
+      [10.06, 'stamp', '#permanent']
+    ]
+  }
+  </script>
+</section>
