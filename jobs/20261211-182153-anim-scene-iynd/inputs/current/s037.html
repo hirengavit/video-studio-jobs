@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s037" data-section="PART 2 · DISTRIBUTION OF WORK" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="a">
+      <rect x="120" y="160" width="1680" height="96" rx="12" fill="#9e1b1b"/>
+      <text x="960" y="226" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">EXAM TRAP · परीक्षा का जाल</text>
+      <g id="wrong-card"><rect x="160" y="300" width="1600" height="220" rx="18" fill="#ffffff" stroke="#d5d2cc" stroke-width="4"/></g>
+      <text id="wrong-text" x="960" y="433" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#4b4f58">छूट तीनों पाबंदियों पर</text>
+      <path d="M 615 407 L 1305 407" stroke="#4b4f58" stroke-width="8"/>
+      <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"><path d="M 1630 370 L 1692 432 M 1692 370 L 1630 432"/></g>
+      <g id="correct"><rect x="200" y="565" width="1520" height="154" rx="77" fill="#2e7d4f"/><text x="960" y="660" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="700" fill="#ffffff">छूट सिर्फ पहली पाबंदी पर</text></g>
+      <g id="chip1"><rect x="160" y="782" width="760" height="140" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="540" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Delivery ≠ Deposit</text></g>
+      <g id="chip2"><rect x="1000" y="782" width="760" height="140" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="1380" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Sub Accounts ≠ Mail</text></g>
+      <text id="everywhere" x="960" y="1000" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">हर जगह लागू</text>
+    </g>
+    <g id="b">
+      <text id="title" x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">अस्थायी व्यवस्था</text>
+      <g id="left-card">
+        <rect x="120" y="315" width="810" height="590" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+        <text x="525" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#2b2622">Assistant</text>
+        <g id="badge" fill="#ffffff" stroke="#2b2622" stroke-width="5">
+          <rect id="badge-face" x="390" y="500" width="270" height="210" rx="18"/>
+          <rect x="480" y="478" width="90" height="38" rx="10" fill="#f3ead6"/>
+          <path d="M 435 563 H 615 M 435 610 H 570 M 435 657 H 600" fill="none" stroke="#6f6a63"/>
+        </g>
+        <text id="sick" x="525" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">बीमार</text>
+        <text id="leave" x="525" y="865" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">/ casual leave</text>
+      </g>
+      <g id="right-card">
+        <rect x="990" y="315" width="810" height="590" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text id="authority1" x="1395" y="510" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">Postmaster</text>
+        <text id="authority2" x="1395" y="595" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">/ Sub Postmaster</text>
+        <path d="M 1120 665 H 1670" stroke="#ead9a8" stroke-width="4"/>
+        <text id="arrangement" x="1395" y="755" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">temporary</text>
+        <text id="arrangement2" x="1395" y="830" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">arrangement</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#a'], [2.14, '#b']],
+    on: [
+      [0, 'words', '#everywhere', {gap: 0.12, dist: 0}],
+      [2.14, 'fade', '#title', {dur: 0.35}],
+      [4.10, 'slide', '#left-card', {from: 'left', dist: 160}],
+      [5.30, 'color', '#badge-face', {to: '#b7b0a4', dur: 0.3}],
+      [5.30, 'fade', '#sick', {dur: 0.3}],
+      [6.78, 'fade', '#leave', {dur: 0.3}],
+      [10.00, 'slide', '#right-card', {from: 'right', dist: 160}],
+      [10.00, 'fade', '#authority1', {dur: 0.3}],
+      [10.98, 'fade', '#authority2', {dur: 0.3}],
+      [11.92, 'tracking', '#arrangement', {dur: 0.5, from: 12}],
+      [12.42, 'tracking', '#arrangement2', {dur: 0.5, from: 12}]
+    ]
+  }
+  </script>
+</section>
