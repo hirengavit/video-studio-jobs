@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s151" data-in="cut" data-section="PART 8 · CBS REGISTER" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+    <text x="960" y="215" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">सबसे ज़रूरी नियम</text>
+    <g id="receipt-card">
+      <rect x="120" y="260" width="810" height="500" rx="12" fill="#9e1b1b"/>
+      <rect x="137" y="277" width="776" height="466" rx="5" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-dasharray="2 16" stroke-linecap="round"/>
+      <text id="receipt-cue" x="525" y="370" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#ffffff">Receipt छूटे →</text>
+      <text id="receipt-term" x="525" y="492" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#ffffff">CBS Receipt Mismatch</text>
+      <text id="receipt-hi" x="525" y="595" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">CBS प्राप्ति अंतर</text>
+    </g>
+    <g id="payment-card">
+      <rect x="990" y="260" width="810" height="500" rx="12" fill="#9e1b1b"/>
+      <rect x="1007" y="277" width="776" height="466" rx="5" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-dasharray="2 16" stroke-linecap="round"/>
+      <text id="payment-cue" x="1395" y="370" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#ffffff">Payment छूटे →</text>
+      <text id="payment-term" x="1395" y="492" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#ffffff">CBS Payment Mismatch</text>
+      <text id="payment-hi" x="1395" y="595" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">CBS भुगतान अंतर</text>
+    </g>
+
+      <path id="minus" d="M940 510 L980 510" fill="none" stroke="#2b2622" stroke-width="10" stroke-linecap="round"/>
+      <path id="cross" d="M940 482 L980 538 M980 482 L940 538" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g id="ex">
+      <text x="960" y="225" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">एक उदाहरण</text>
+      <g id="receipt-row">
+        <rect x="160" y="300" width="1600" height="220" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="230" y="385" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Receipts में अंतर</text>
+      </g>
+      <text id="receipt-amount" x="1450" y="395" text-anchor="end" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">₹5,000</text>
+      <text id="receipt-label" x="230" y="465" font-family="Inter, sans-serif" font-size="48" fill="#6f6a63">Receipt mismatch</text>
+      <path id="receipt-tick" d="M1510 410 L1545 445 L1620 365" fill="none" stroke="#2e7d4f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="payment-row">
+        <rect x="160" y="570" width="1600" height="220" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="230" y="655" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Payments में अंतर</text>
+      </g>
+      <text id="payment-amount" x="1450" y="665" text-anchor="end" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">₹2,000</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#rule'], [4.46, '#ex']],
+    on: [
+      [0, 'draw', '#minus', {dur: 0.5}],
+      [2.36, 'strike', '#minus', {color: '#4b4f58', width: 8}],
+      [3.46, 'fade', '#cross', {dur: 0.2}],
+      [5.54, 'reveal', '#receipt-row', {from: 'left', dur: 0.5}],
+      [6.70, 'count', '#receipt-amount', {to: 5000, prefix: '₹', locale: 'en-IN', dur: 0.6}],
+      [8.60, 'reveal', '#payment-row', {from: 'left', dur: 0.5}],
+      [9.48, 'count', '#payment-amount', {to: 2000, prefix: '₹', locale: 'en-IN', dur: 0.6}],
+      [11.10, 'fade', '#receipt-label'],
+      [12.66, 'pop', '#receipt-tick']
+    ]
+  }
+  </script>
+</section>
