@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s054" data-dur="11.94" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="where">
+  <text id="attendants-en" x="960" y="222" text-anchor="middle" font-family="Inter,sans-serif" font-size="76" font-weight="820" fill="#9e1b1b">Mail Attendants</text>
+  <text id="attendants-hi" x="960" y="296" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="750" fill="#6f6a63">डाक परिचर</text>
+  <use href="piece:post-office-front" transform="translate(282 378) scale(1.1)"/>
+  <text x="513" y="539" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#2b2622">Post Office</text>
+  <g id="platform">
+   <path d="M1110 758H1740M1136 774H1714M1292 738V587M1568 738V587" stroke="#6f6a63" fill="none" stroke-width="6" stroke-linecap="round"/>
+   <rect x="1190" y="453" width="480" height="134" rx="16" fill="#fde9a6" stroke="#8a5d00" stroke-width="4"/>
+   <text x="1430" y="538" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">Station</text>
+  </g>
+  <g id="near-po">
+   <rect x="182" y="801" width="680" height="102" rx="51" fill="#e3f1e8"/>
+   <path d="M221 851l14 15 28-32" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+   <text x="550" y="868" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#2e7d4f">station पर या पास post office</text>
+  </g>
+  <g id="no-mail-office">
+   <rect x="1180" y="801" width="500" height="102" rx="51" fill="#e8eaed"/>
+   <text x="1403" y="868" text-anchor="middle" font-family="Inter,sans-serif" font-size="50" font-weight="800" fill="#4b4f58">mail office</text>
+   <path id="mail-office-cross" d="M1575 834l35 35m0-35-35 35" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <text id="where-source" x="192" y="978" font-family="Inter,sans-serif" font-size="35" font-weight="620" fill="#6f6a63">Postal Manual Vol. VI Part III</text>
+ </g>
+ <g id="jobs">
+  <rect x="160" y="180" width="1600" height="780" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="225" y="287" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">Mail Attendant के 3 काम</text>
+  <path d="M224 326H1696" stroke="#ead9a8" stroke-width="3"/>
+  <g id="job-row-1"><rect x="215" y="363" width="1490" height="156" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+   <circle cx="292" cy="441" r="38" fill="#9e1b1b"/><text x="292" y="456" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#fff">1</text>
+   <g id="job-one-content">
+    <text x="370" y="461" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="800" fill="#2b2622">post office ↔ station: डाक ले जाना</text>
+    <g fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"><rect x="1425" y="418" width="76" height="52" rx="7" fill="#fff"/><path d="M1431 424l32 25 32-25M1517 444h95m-18-15 18 15-18 15"/></g>
+   </g>
+  </g>
+  <g id="job-row-2"><rect x="215" y="550" width="1490" height="156" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+   <circle cx="292" cy="628" r="38" fill="#9e1b1b"/><text x="292" y="643" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#fff">2</text>
+   
+  </g>
+  <g id="job-row-3"><rect x="215" y="737" width="1490" height="156" rx="20" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+   <circle cx="292" cy="815" r="38" fill="#9e1b1b"/><text x="292" y="830" text-anchor="middle" font-family="Inter,sans-serif" font-size="43" font-weight="830" fill="#fff">3</text>
+   
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#where'],[7.20,'#jobs']],
+ on:[
+  [.42,'pop','#no-mail-office',{from:.95,spring:'soft'}],
+  [1.06,'draw','#mail-office-cross',{dur:.31}],
+  [2.38,'fade','#attendants-en',{dur:.28}],
+  [2.88,'fade','#attendants-hi',{dur:.24}],
+  [4.68,'fade','#where-source',{dur:.28}],
+  [8.56,'slide','#job-one-content',{from:'down',dist:24,spring:'soft'}]
+ ]
+}
+</script>
+</section>
