@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s034" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS" data-in="fade" data-in-dur="0.5">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Perforated key-term card -->
+    <rect x="120" y="220" width="740" height="400" rx="10" fill="#9e1b1b"/>
+    <rect x="142" y="242" width="696" height="356" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+    <path d="M120 220 H860 V620 H120 Z" fill="none" stroke="#fbf7ee" stroke-width="18" stroke-dasharray="1 26" stroke-linecap="round"/>
+    <text id="term" x="490" y="400" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="96" font-weight="700">Due mail</text>
+    <text id="translation" x="490" y="488" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">नियत डाक</text>
+    <!-- Meaning card -->
+    <rect x="940" y="220" width="860" height="680" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="bag-row">
+      <use href="piece:special-mail-bag" transform="translate(1000 255) scale(0.28)"/>
+      <text x="1200" y="340" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">bags</text>
+    </g>
+    <g id="article-row">
+      <g transform="translate(1007 421)"><rect x="0" y="0" width="130" height="87" rx="5" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><path d="M2 5 L65 49 L128 5 M2 84 L47 48 M128 84 L83 48" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/></g>
+      <text x="1200" y="490" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">articles</text>
+    </g>
+    <g id="document-row">
+      <use href="piece:invoice-sheet" transform="translate(1020 548) scale(0.30)"/>
+      <text x="1200" y="633" fill="#2b2622" font-family="Inter, sans-serif" font-size="64" font-weight="700">documents</text>
+    </g>
+    <g id="meaning">
+      <rect x="985" y="748" width="770" height="104" rx="8" fill="#f3ead6"/>
+      <text id="meaning-text" x="1370" y="814" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">रोज़ या तय अंतराल पर भेजने ही हैं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.46, 'type', '#term', {cps: 16}],
+      [1.96, 'fade', '#translation', {dur: 0.4}],
+      [2.94, 'pop', '#bag-row'],
+      [3.62, 'pop', '#article-row'],
+      [4.58, 'pop', '#document-row'],
+      [5.92, 'fade', '#meaning', {dur: 0.4}],
+      [6.76, 'highlight', '#meaning-text', {words: 'तय अंतराल', color: '#fde9a6', opacity: 1, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
