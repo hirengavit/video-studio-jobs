@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="PART 2 · DISTRIBUTION OF WORK" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-a">
+    
+    <rect x="120" y="170" width="1680" height="800" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <!-- A postman's bag, with no person. -->
+    <g transform="translate(200 280)" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M38 102 L68 24 Q82 -5 114 10 L218 62" fill="none"/>
+      <path d="M28 96 Q28 78 47 78 H233 Q252 78 252 96 V252 Q252 274 230 274 H50 Q28 274 28 252 Z" fill="#f3ead6"/>
+      <path d="M28 100 L140 175 L252 100 V82 H28 Z" fill="#9e1b1b"/>
+      <rect x="123" y="155" width="34" height="38" rx="4" fill="#ffffff"/>
+    </g>
+    <g fill="#2b2622" font-weight="700">
+      <text id="postmen" x="520" y="300" font-family="Inter, sans-serif" font-size="60">Postmen</text>
+      <text id="and" x="810" y="300" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54">और</text>
+      <text id="village" x="935" y="300" font-family="Inter, sans-serif" font-size="60">Village Postmen</text>
+    </g>
+    <text id="hindi" x="520" y="372" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">डाकिए और ग्रामीण डाकिए</text>
+    <path d="M520 420 H1690" stroke="#ead9a8" stroke-width="3"/>
+    <text id="roll" x="520" y="530" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">nominal roll रखा जा सकता है</text>
+    <text id="condition" x="520" y="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">शर्त</text>
+    <g id="stamp">
+      <rect x="520" y="685" width="880" height="200" rx="14" fill="#9e1b1b"/>
+      <rect x="538" y="703" width="844" height="164" rx="5" fill="none" stroke="#ffffff" stroke-width="3" stroke-dasharray="4 12"/>
+      <text x="575" y="823" font-family="Inter, sans-serif" font-size="112" font-weight="700" fill="#ffffff">25</text>
+      <text id="more" x="755" y="817" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">से ज़्यादा</text>
+      <path id="more-underline" d="M755 839 Q850 846 945 840 T1135 839" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round"/>
+    </g>
+      </g>
+    <g id="shot-b">
+      <rect x="120" y="170" width="1680" height="800" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="160" y="190" width="1600" height="86" rx="8" fill="#9e1b1b"/>
+      <text x="200" y="248" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">परीक्षा का जाल</text>
+      <rect x="270" y="340" width="1380" height="230" rx="16" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+      <text id="wrong" x="960" y="490" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="96" font-weight="700" fill="#4b4f58">25 या ज़्यादा</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"><path d="M1490 405 l75 75 M1565 405 l-75 75"/></g>
+      <g id="correct">
+        <rect x="360" y="660" width="1200" height="190" rx="95" fill="#2e7d4f"/>
+        <text x="960" y="786" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="86" font-weight="700" fill="#ffffff">25 से ज़्यादा</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#shot-a'], [5.90, '#shot-b']],
+    on: [
+      [1.58, 'highlight', '#roll', {words: 'रखा जा सकता है', color: '#f2b705', opacity: 0.35}],
+      [4.10, 'draw', '#more-underline', {dur: 0.5}],
+      [8.82, 'strike', '#wrong', {color: '#4b4f58', width: 7}],
+      [8.82, 'draw', '#cross', {dur: 0.3}],
+      [9.00, 'pop', '#correct']
+    ]
+  }
+  </script>
+</section>
