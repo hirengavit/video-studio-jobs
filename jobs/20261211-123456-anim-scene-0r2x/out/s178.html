@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s178" data-in="fade" data-in-dur="0.4" data-section="PART 9 · HIARM" data-series="RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Sanction document anchors both routes. -->
+  <g id="sanction">
+    <rect x="180" y="300" width="380" height="520" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M192 300 H548 Q560 300 560 312 V400 H180 V312 Q180 300 192 300Z" fill="#9e1b1b"/>
+    <text x="370" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#fff">Sanction</text>
+    <path d="M230 460 H510 M230 505 H510 M230 550 H480 M230 595 H510 M230 640 H455" stroke="#c8c0b2" stroke-width="5" stroke-linecap="round"/>
+    <path d="M380 735 H510" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <!-- Electronic recipients -->
+  <g id="sbco">
+    <rect x="1000" y="270" width="330" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1000" y="270" width="330" height="18" rx="9" fill="#9e1b1b"/>
+    <text x="1165" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">SBCO</text>
+    <text x="1165" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">बचत बैंक नियंत्रण</text>
+  </g>
+  <g id="cpc">
+    <rect x="1370" y="270" width="370" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1370" y="270" width="370" height="18" rx="9" fill="#9e1b1b"/>
+    <text x="1555" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#9e1b1b">Circle CPC</text>
+    <text x="1555" y="425" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">सर्किल सीपीसी</text>
+  </g>
+  <g id="email-route" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M580 425 C710 425 795 370 965 370 M945 354 L965 370 L945 386 M920 373 C950 325 950 240 1010 240 H1555 V258 M1543 246 L1555 258 L1567 246"/>
+  </g>
+  <g id="email-label">
+    <rect x="660" y="290" width="285" height="75" rx="12" fill="#f3ead6"/>
+    <rect x="680" y="312" width="45" height="32" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M682 315 L702 330 L723 315" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <text x="744" y="340" font-family="Inter, sans-serif" font-size="31" font-weight="700" fill="#2b2622">official email</text>
+  </g>
+  <!-- Physical original follows the lower route. -->
+  <g id="post-route" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M580 690 C700 690 780 770 1000 770 M980 754 L1000 770 L980 786"/>
+  </g>
+  <g id="original">
+    <rect x="745" y="662" width="155" height="116" rx="6" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M765 699 H880 M765 722 H865 M765 745 H850" stroke="#a79e91" stroke-width="4" stroke-linecap="round"/>
+    <text x="822" y="645" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">original</text>
+  </g>
+  <g id="archive">
+    <path d="M1130 706 H1690 V905 H1130 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="1108" y="680" width="604" height="55" rx="5" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+    <rect x="1160" y="772" width="500" height="88" rx="8" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1410" y="829" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#2b2622">original · record के लिए</text>
+  </g>
+  <g id="post">
+    <rect x="1020" y="554" width="235" height="82" rx="12" fill="#f3ead6"/>
+    <rect x="1040" y="577" width="50" height="34" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M1042 579 L1065 596 L1088 579" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <text x="1110" y="607" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">post</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.84, 'pop', '#sbco'],
+    [2.32, 'pop', '#cpc'],
+    [3.66, 'draw', '#email-route', {dur: 0.65}],
+    [4.32, 'fade', '#email-label', {dur: 0.35}],
+    [6.06, 'draw', '#post-route', {dur: 0.9}],
+    [6.06, 'slide', '#original', {from: 'left', dist: 150, spring: 'soft'}],
+    [7.72, 'pop', '#post'],
+    [7.72, 'fade', '#archive', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
