@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s016" data-dur="14.23" data-in="cut" data-section="PART 1 · A, B AND TB ORDERS" data-series="RMS RULES">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="tb">
+  <g id="tb-source-b"><g transform="translate(140 276) scale(1.15)"><use href="piece:order-stamp-card"/><use href="piece:icon-guidance-book" transform="translate(85 19) scale(.875)"/><text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="164" font-weight="800" fill="#fff">B</text></g></g>
+  <path id="tb-arrow" d="M598 552h60m-18-18 18 18-18 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="tb-stamp"><g transform="translate(680 276) scale(1.15)"><use href="piece:order-stamp-card"/><use href="piece:icon-tour-bag" transform="translate(85 19) scale(.875)"/><text x="190" y="431" text-anchor="middle" font-family="Inter,sans-serif" font-size="139" font-weight="800" fill="#fff">TB</text></g></g>
+  <g id="camp">
+    <use href="piece:icon-camp" transform="translate(1230 305) scale(1.4375)"/>
+    <text x="1460" y="756" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="820" fill="#2b2622">दौरे पर गए बड़े अधिकारी</text>
+  </g>
+
+  <g id="camp-details">
+    <use id="camp-items-bag" href="piece:camp-bag" transform="translate(1215 818) scale(.51)"/>
+    <text id="articles-label" x="1474" y="851" font-family="Inter,sans-serif" font-size="42" font-weight="810" fill="#2b2622">camp articles</text>
+    <text id="bags-label" x="1474" y="912" font-family="Inter,sans-serif" font-size="42" font-weight="810" fill="#2b2622">camp bags</text>
+    <text id="disposal-label" x="1474" y="978" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="850" fill="#9e1b1b">निपटान</text>
+  </g>
+</g>
+<g id="letters">
+  <rect x="210" y="300" width="1500" height="500" rx="35" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="moving-b"><text x="960" y="600" text-anchor="middle" font-family="Inter,sans-serif" font-size="160" font-weight="850" fill="#2b2622">B order</text></g>
+  <text id="new-t" x="650" y="600" font-family="Inter,sans-serif" font-size="160" font-weight="880" fill="#9e1b1b">T</text>
+  <path id="tb-line" d="M656 646Q968 660 1346 646" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+</g>
+<g id="note">
+  <rect x="260" y="220" width="1400" height="640" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="332" y="324" font-family="Inter,sans-serif" font-size="58" font-weight="850" fill="#9e1b1b">TB order</text>
+  <path d="M332 367H1588" stroke="#ead9a8" stroke-width="3"/>
+  <text x="332" y="472" font-family="Georgia,serif" font-size="56" fill="#2b2622">TB order = B order about</text>
+  <text id="camp-note-phrase" x="332" y="567" font-family="Georgia,serif" font-size="56" fill="#2b2622">camp articles and camp bags</text>
+  <text id="tour-note-phrase" x="332" y="653" font-family="Georgia,serif" font-size="56" fill="#2b2622">for high officials on tour</text>
+  <text id="note-source" x="332" y="790" font-family="Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">Postal Manual Volume VII</text>
+  <g id="tour-orders-pill">
+    <rect x="1120" y="731" width="443" height="89" rx="44.5" fill="#fde9a6"/>
+    <text x="1341.5" y="789" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="840" fill="#8a5d00">tour orders</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#tb'],[3.60,'#letters'],[9.50,'#note']],
+ on:[
+  [0,'pop','#camp-items-bag',{from:.95,spring:'snap'}],
+  [.36,'fade','#articles-label',{dur:.25}],
+  [1.66,'fade','#bags-label',{dur:.25}],
+  [2.72,'fade','#disposal-label',{dur:.26}],
+  [6.20,'slide','#new-t',{from:'left',dist:100,spring:'soft'}],
+  [7.98,'draw','#tb-line',{dur:.38}],
+  [9.68,'fade','#note-source',{dur:.25}],
+  [10.50,'highlight','#camp-note-phrase',{color:'#f2b705',opacity:.37,pad:5,dur:.40}],
+  [11.18,'highlight','#tour-note-phrase',{color:'#f2b705',opacity:.37,pad:5,dur:.40}],
+  [12.50,'pop','#tour-orders-pill',{from:.95,spring:'snap'}],
+ ],
+ update(t,section,$){
+   const q=Math.max(0,Math.min(1,(t-6.20)/.52)),dx=90*q*q*(3-2*q);
+   for(const e of $('#moving-b')) e.setAttribute('transform','translate('+dx+' 0)');
+ }
+}
+</script>
+</section>
