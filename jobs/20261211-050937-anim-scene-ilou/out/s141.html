@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s141" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="form">
+    <rect x="260" y="270" width="1400" height="650" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M272 270 H1648 Q1660 270 1660 282 V352 H260 V282 Q260 270 272 270Z" fill="#9e1b1b"/>
+    <text id="full-title" x="960" y="327" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="49" font-weight="700">MAIL ABSTRACT</text>
+    <rect x="260" y="352" width="220" height="284" fill="#f3ead6"/>
+    <rect x="260" y="636" width="220" height="284" fill="#f3ead6"/>
+    <path d="M260 352 H1660 M260 636 H1660 M480 352 V920 M1070 352 V920" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <g id="mails-label"><text x="370" y="487" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="54" font-weight="700">MAILS</text><text x="370" y="542" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">डाक</text></g>
+    <g id="bags-label"><text x="370" y="770" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="54" font-weight="700">BAGS</text><text x="370" y="825" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">थैले</text></g>
+    <g fill="none" stroke="#ead9a8" stroke-width="2"><path d="M480 430 H1660 M480 500 H1660 M480 568 H1660 M480 714 H1660 M480 784 H1660 M480 852 H1660"/></g>
+    <g id="mails-receipts">
+      <rect x="260" y="270" width="810" height="366" fill="none" stroke="none"/>
+      <rect id="mails-left-highlight" x="488" y="360" width="574" height="65" rx="5" fill="#fde9a6"/>
+      <text id="receipts-head" x="775" y="405" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">RECEIPTS · प्राप्ति</text>
+    </g>
+    <g><rect id="mails-right-highlight" x="1078" y="360" width="574" height="65" rx="5" fill="#fde9a6"/><text x="1365" y="405" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">DISPATCHES · प्रेषण</text></g>
+    <g><rect id="bags-left-highlight" x="488" y="644" width="574" height="65" rx="5" fill="#fde9a6"/><text x="775" y="689" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">RECEIPTS · प्राप्ति</text></g>
+    <g><rect id="bags-right-highlight" x="1078" y="644" width="574" height="65" rx="5" fill="#fde9a6"/><text x="1365" y="689" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">DISPATCHES · प्रेषण</text></g>
+  </g>
+  <g id="focus-mask">
+    <rect x="1072" y="260" width="848" height="820" fill="#fbf7ee"/>
+    <rect x="250" y="638" width="822" height="442" fill="#fbf7ee"/>
+    <path d="M1070 270 V636 H260" fill="none" stroke="#ead9a8" stroke-width="4"/>
+    <text x="665" y="327" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="49" font-weight="700">MAIL ABSTRACT</text>
+  </g>
+  <g id="parts-brace" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"><path d="M240 365 Q205 365 205 400 V580 Q205 620 180 636 Q205 652 205 692 V870 Q205 906 240 906"/></g>
+  <text id="parts-label" x="160" y="650" text-anchor="end" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">भाग</text>
+  <g id="sides-brace" fill="none" stroke="#f2b705" stroke-width="5" stroke-linecap="round"><path d="M490 252 Q490 223 520 223 H1015 Q1048 223 1070 205 Q1092 223 1125 223 H1610 Q1640 223 1640 252"/></g>
+  <text id="sides-label" x="1070" y="195" text-anchor="middle" fill="#8a5d00" font-family="Inter, sans-serif" font-size="44" font-weight="700">sides</text>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [7.08, {zoom: 1}], [9.0, {on: '#mails-receipts', zoom: 1.6}, 'inOut']],
+  on: [
+    [0.82, 'pulse', '#mails-label', {amount: 0.08}],
+    [1.98, 'pulse', '#bags-label', {amount: 0.08}],
+    [1.98, 'draw', '#parts-brace', {dur: 0.55}],
+    [2.05, 'fade', '#parts-label', {dur: 0.35}],
+    [2.90, 'draw', '#sides-brace', {dur: 0.6}],
+    [3.05, 'fade', '#sides-label', {dur: 0.35}],
+    [5.88, 'fade', '#mails-left-highlight', {dur: 0.4}],
+    [5.88, 'fade', '#mails-right-highlight', {dur: 0.4}],
+    [5.88, 'fade', '#bags-left-highlight', {dur: 0.4}],
+    [5.88, 'fade', '#bags-right-highlight', {dur: 0.4}],
+    [7.08, 'out', '#full-title', {dur: 0.3}],
+    [7.08, 'fade', '#focus-mask', {dur: 0.3}],
+    [7.08, 'out', '#parts-brace', {dur: 0.3}],
+    [7.08, 'out', '#parts-label', {dur: 0.3}],
+    [7.08, 'out', '#sides-brace', {dur: 0.3}],
+    [7.08, 'out', '#sides-label', {dur: 0.3}],
+    [8.24, 'highlight', '#receipts-head', {color: '#f2b705', opacity: 0.3, dur: 0.4}]
+  ]
+}
+</script>
+</section>
