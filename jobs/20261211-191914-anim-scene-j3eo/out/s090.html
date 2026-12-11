@@ -46,7 +46,9 @@
   ],
   update(t, _section, $) {
     const q=S.clamp((t-3.66)/.28,0,1), k=q*q*(3-2*q);
-    for(let n=2;n<=4;n++) { const row=$('#area-step-'+n); if(row) row.setAttribute('transform','translate(0 '+(-18*(n-1)*k)+')'); }
+    const one=(sel)=>{ const direct=_section?.querySelector?.(sel); if(direct) return direct; const result=$(sel); return typeof result?.setAttribute==='function'?result:result?.[0]; };
+    for(let n=2;n<=4;n++) { const row=one('#area-step-'+n); row?.setAttribute('transform','translate(0 '+(-18*(n-1)*k)+')'); }
+    const ghost=one('#area-step-shell-4'); ghost?.setAttribute('opacity', String(.25*(1-S.clamp((t-.26)/.36,0,1))));
   }
 }
 </script>
