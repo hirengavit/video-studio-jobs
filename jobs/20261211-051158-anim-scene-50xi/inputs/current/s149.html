@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s149" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="front" transform="translate(260 190)">
+    <use href="piece:mail-abstract-form"/>
+    <text x="700" y="92" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-weight="700" font-size="58">Mail abstract</text>
+    <rect id="bags" x="30" y="452" width="1340" height="280" fill="none"/>
+    <rect id="bags-receipts" x="254" y="466" width="537" height="254" fill="none"/>
+    <text id="bags-label-text" x="135" y="600" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="48">BAGS</text>
+    <rect id="bags-dispatches" x="816" y="466" width="537" height="254" fill="none"/>
+    <text id="bags-dispatches-label" x="1085" y="506" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="38">Dispatches</text>
+    <text id="due" x="838" y="550" fill="#2b2622" font-family="Inter, sans-serif" font-size="32">Due bags (dispatch)</text>
+    <text id="used" x="838" y="600" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32">इस्तेमाल हुए bags</text>
+    <text id="returned" x="838" y="650" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32">RO / SRO को लौटाए bags</text>
+  </g>
+  <g id="back">
+    <g id="back-sheet">
+      <rect x="260" y="190" width="1400" height="760" rx="3" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="340" y="290" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="52">पीछे की तरफ़ · ब्योरा</text>
+      <path d="M340 322 H1580 M340 505 H1580 M340 675 H1580 M340 845 H1580" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="row1" x="370" y="435" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Insured bags</text>
+    <text id="row2" x="370" y="605" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">Paid station bundles ढकने वाले bags</text>
+    <text id="row3" x="370" y="775" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">Registered bundles ढकने वाले bags</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#front'], [4.66, '#back']],
+  camera: [[0, {on: '#bags-dispatches', zoom: 1.9}], [4.65, {on: '#bags-dispatches', zoom: 1.9}], [4.66, {zoom: 1}]],
+  on: [
+    [0, 'out', '#mails', {dur: 0.01}],
+    [0.62, 'type', '#returned', {cps: 25}],
+    [3.14, 'highlight', '#returned', {color: '#fde9a6', opacity: 0.8, dur: 0.4}],
+    [4.66, 'fade', '#back-sheet', {dur: 0.4}],
+    [7.16, 'slide', '#row1', {from: 'left', dist: 100}],
+    [9.10, 'slide', '#row2', {from: 'left', dist: 100}],
+    [11.14, 'slide', '#row3', {from: 'left', dist: 100}]
+  ]
+}
+</script>
+</section>
