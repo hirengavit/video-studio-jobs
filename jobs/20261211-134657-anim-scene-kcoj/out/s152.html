@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s152" data-in="cut" data-section="PART 8 · CBS REGISTER" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="ex">
+      <text x="960" y="225" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">एक उदाहरण</text>
+      <g id="receipt-row">
+        <rect x="160" y="300" width="1600" height="220" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="230" y="385" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Receipts में अंतर</text>
+      </g>
+      <text id="receipt-amount" x="1450" y="395" text-anchor="end" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">₹5,000</text>
+      <text id="receipt-label" x="230" y="465" font-family="Inter, sans-serif" font-size="48" fill="#6f6a63">Receipt mismatch</text>
+      <path id="receipt-tick" d="M1510 410 L1545 445 L1620 365" fill="none" stroke="#2e7d4f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="payment-row">
+        <rect x="160" y="570" width="1600" height="220" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="230" y="655" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Payments में अंतर</text>
+      </g>
+      <text id="payment-amount" x="1450" y="665" text-anchor="end" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">₹2,000</text>
+      <text id="payment-label" x="230" y="735" font-family="Inter, sans-serif" font-size="48" fill="#6f6a63">Payment mismatch</text>
+      <path id="payment-tick" d="M1510 680 L1545 715 L1620 635" fill="none" stroke="#2e7d4f" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="net-row">
+        <rect x="160" y="820" width="1600" height="100" rx="14" fill="#e7e7e8" stroke="#4b4f58" stroke-width="3"/>
+        <text id="net-text" x="230" y="889" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#4b4f58">Net ₹3,000</text>
+      </g>
+      <path id="net-cross" d="M1510 847 L1560 897 M1560 847 L1510 897" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+      <text id="conclusion" x="960" y="995" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">दो अलग गड़बड़ियाँ छिप जाती हैं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#payment-label', {dur: 0.5}],
+      [2.28, 'pop', '#payment-tick'],
+      [3.22, 'reveal', '#net-row', {from: 'left', dur: 0.5}],
+      [6.68, 'strike', '#net-text', {color: '#4b4f58', width: 6}],
+      [7.0, 'fade', '#net-cross', {dur: 0.2}],
+      [7.84, 'fade', '#conclusion', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
