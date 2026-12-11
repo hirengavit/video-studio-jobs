@@ -1,0 +1,71 @@
+<section class="vs-scene" id="s253" data-in="cut" data-section="RECAP" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="140" y="180" width="1640" height="780" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M142 204 Q142 180 166 180 H1754 Q1778 180 1778 204 L960 343 Z" fill="#f3ead6"/>
+    <path d="M150 197 L960 343 L1770 197" fill="none" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="266" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">Recap · Part 10 से 12</text>
+    <circle cx="960" cy="343" r="23" fill="#9e1b1b"/>
+    <g fill="none" stroke="#ead9a8" stroke-width="2">
+      <path d="M220 472 H1700 M220 590 H1700 M220 708 H1700 M220 835 H1700"/>
+    </g>
+    <rect x="342" y="397" width="208" height="58" rx="5" fill="#fde9a6"/>
+    <rect x="557" y="397" width="145" height="58" rx="5" fill="#fde9a6"/>
+    <rect x="797" y="397" width="175" height="58" rx="5" fill="#fde9a6"/>
+    <rect x="1042" y="397" width="130" height="58" rx="5" fill="#fde9a6"/>
+    <rect x="840" y="510" width="145" height="58" rx="5" fill="#fde9a6"/>
+    <rect x="840" y="628" width="150" height="58" rx="5" fill="#fde9a6"/>
+    <g font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#6f6a63">
+      <text id="record" fill="#2b2622" x="350" y="442">Record</text>
+      <text id="office" fill="#2b2622" x="565" y="442">office</text>
+    </g>
+    <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#6f6a63">
+      <text id="avadhi" fill="#2b2622" x="805" y="442" font-family="'Noto Sans Devanagari', Inter, sans-serif">अवधि</text>
+      <text id="event" fill="#2b2622" x="1050" y="442" font-family="'Noto Sans Devanagari', Inter, sans-serif">घटना</text>
+    </g>
+    <g fill="#81776d" font-family="Inter, sans-serif" font-size="38" font-weight="700">
+      <text x="250" y="442">01</text><text x="250" y="560">02</text><text x="250" y="678">03</text><text x="250" y="796">04</text><text x="250" y="914">05</text>
+    </g>
+    <g fill="#6f6a63" font-size="42" font-weight="700">
+      <text id="acg91" fill="#2b2622" x="350" y="558" font-family="Inter, sans-serif">ACG-91</text>
+      <text id="permanent" fill="#2b2622" x="850" y="558" font-family="'Noto Sans Devanagari', Inter, sans-serif">हमेशा</text>
+      <text id="circle" fill="#2b2622" x="1020" y="558" font-family="'Noto Sans Devanagari', Inter, sans-serif">· Circle Head वाले 4 अलग</text>
+      <text id="acg28" fill="#2b2622" x="350" y="676" font-family="Inter, sans-serif">ACG-2, ACG-8</text>
+      <text id="ten" fill="#2b2622" x="850" y="676" font-family="'Noto Sans Devanagari', Inter, sans-serif">10 साल</text>
+      <text id="three" fill="#2b2622" x="1030" y="676" font-family="'Noto Sans Devanagari', Inter, sans-serif">· ACG-4: 3 साल</text>
+      <text id="so" x="350" y="765" font-family="Inter, sans-serif" font-size="52">SO daily account /</text>
+      <text id="bo" x="350" y="820" font-family="Inter, sans-serif" font-size="52">BO daily account</text>
+      <text id="period" x="1100" y="796" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">18 महीने · 2 साल</text>
+      <text id="sbco" x="350" y="914" font-family="Inter, sans-serif" font-size="52" fill="#6f6a63" opacity="0.4">SBCO Objection Register</text>
+      <text id="objections" x="1050" y="914" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63" opacity="0.4">objections निपटने के बाद 2 साल</text>
+    </g>
+    <g fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path id="tick1" d="M195 424 l12 12 22 -26"/>
+      <path id="tick2" d="M195 542 l12 12 22 -26"/>
+      <path id="tick3" d="M195 660 l12 12 22 -26"/>
+      <path id="tick4" d="M195 778 l12 12 22 -26"/>
+      <path id="tick5" d="M195 896 l12 12 22 -26"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    update(t, section, $) {
+      for (const el of $('#tick5')) el.setAttribute('visibility', t < 10.06 ? 'hidden' : 'visible');
+      for (const el of [...$('#sbco'), ...$('#objections')]) {
+        el.setAttribute('fill', t < 4.5 ? '#6f6a63' : '#2b2622');
+        el.setAttribute('opacity', t < 4.5 ? '0.4' : '1');
+      }
+    },
+    on: [
+      [0, 'color', '#so', {to: '#2b2622', dur: 0.2}],
+      [0, 'color', '#bo', {to: '#2b2622', dur: 0.2}],
+      [0.94, 'highlight', '#period', {color: '#fde9a6', opacity: 1, dur: 0.4, words: '18 महीने'}],
+      [0.94, 'color', '#period', {to: '#2b2622', dur: 0.2}],
+      [3.70, 'highlight', '#period', {color: '#fde9a6', opacity: 1, dur: 0.3, words: '2 साल'}],
+      [4.02, 'pop', '#tick4'],
+      [8.28, 'highlight', '#objections', {color: '#fde9a6', opacity: 1, dur: 0.4, words: 'objections निपटने के बाद'}],
+    ]
+  }
+  </script>
+</section>
