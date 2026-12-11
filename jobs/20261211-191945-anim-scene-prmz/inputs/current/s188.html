@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s188" data-section="PART 9 · HIARM" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="135" y="220" width="550" height="680" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="135" y="220" width="550" height="150" rx="18" fill="#9e1b1b"/>
+    <text x="410" y="287" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="52" font-weight="700">Head Postmaster</text>
+    <text x="410" y="346" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">प्रधान डाकपाल</text>
+    <g id="entry">
+      <rect x="185" y="419" width="450" height="170" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="410" y="520" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">entry का ब्योरा</text>
+    </g>
+    <g id="sanction">
+      <rect x="185" y="634" width="450" height="170" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="410" y="735" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">scan किया sanction</text>
+    </g>
+    <g id="mail">
+      <rect x="795" y="419" width="176" height="120" rx="8" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M798 424l85 62 85-62 M798 535l59-55 M968 535l-59-55" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <text x="1010" y="396" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="40" font-weight="600">departmental email</text>
+    </g>
+    <path id="arrow" d="M730 590 H1190 M1150 555 L1190 590 L1150 625" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="cpc">
+      <use href="piece:system-screen-icon" transform="translate(1260 320) scale(1.25)"/>
+      <text x="1510" y="830" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="700">Circle CPC</text>
+    </g>
+    <g id="reject">
+      <rect x="1332" y="464" width="300" height="92" rx="12" fill="#4b4f58"/>
+      <text x="1482" y="526" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="55" font-weight="700">reject</text>
+    </g>
+    <g id="maker">
+      <rect x="735" y="720" width="430" height="170" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="950" y="780" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="50" font-weight="700">Maker</text>
+      <text x="950" y="846" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">कमी ठीक</text>
+    </g>
+    <path id="return" d="M1390 867 H1192 M1224 839 L1192 867 L1224 895" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="resend" d="M710 793 H690 V390 H730 M706 367 L730 390 L706 413" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="again" x="950" y="682" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">फिर भेजता है</text>
+    <g id="verification">
+      <rect x="135" y="930" width="1650" height="125" rx="24" fill="#9e1b1b"/>
+      <use href="piece:icon-magnifier-check" transform="translate(160 935) scale(0.50)"/>
+      <text x="290" y="1006" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">सुधरी entry का verification · HO से request मिलने के</text>
+      <g id="deadline">
+        <rect x="1420" y="951" width="325" height="82" rx="12" fill="#fde9a6"/>
+        <text x="1582" y="1009" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">3 दिनों में</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.92, 'stamp', '#reject'],
+      [2.42, 'pop', '#maker'],
+      [2.42, 'draw', '#return', {dur: 1.18}],
+      [4.64, 'draw', '#resend', {dur: 0.9}],
+      [4.64, 'fade', '#again', {dur: 0.5}],
+      [7.50, 'slide', '#verification', {from: 'down', dist: 100}],
+      [11.76, 'stamp', '#deadline']
+    ]
+  }
+  </script>
+</section>
