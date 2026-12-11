@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s099" data-section="PART 6 · STATISTICS" data-series="RECORDS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(150 270) scale(1)"/>
+    <text x="450" y="435" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#2b2622">Statistical</text>
+    <text x="450" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#2b2622">registers</text>
+    <path d="M402 487 Q410 470 414 486 Q419 495 429 480 Q426 495 438 484 Q444 478 449 486" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    <text id="form-number-spine" x="242" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="35" fill="#2b2622" transform="rotate(-90 242 610)">MS-13</text>
+    <text id="monthly-totals" x="690" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">महीने के अंत में — monthly totals</text>
+    <g id="stamp-base">
+      <rect x="660" y="320" width="1110" height="420" rx="18" fill="#9e1b1b"/>
+      <rect x="674" y="334" width="1082" height="392" rx="12" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="1 24" stroke-linecap="round"/>
+    </g>
+    <text id="term" x="1215" y="461" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#ffffff">Statistical register</text>
+    <text id="hindi" x="1215" y="550" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#fde9a6">सांख्यिकीय रजिस्टर</text>
+    <g id="pill"><rect x="1095" y="590" width="240" height="76" rx="38" fill="#ffffff"/><text x="1215" y="643" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">MS-13</text></g>
+    <text id="source" x="1215" y="805" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Postal Manual Volume VI Part I, Rule 42/1</text>
+    <text id="monthly" x="1215" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">monthly register भी कहते हैं</text>
+    <g id="entries-chip"><rect x="700" y="760" width="430" height="88" rx="44" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text id="entries-text" x="915" y="818" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">entries — रोज़</text></g>
+    <g id="assistant-chip"><rect x="1150" y="760" width="600" height="88" rx="44" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1450" y="818" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">Registration Assistant भरता है</text></g>
+    <g id="records-card"><rect x="700" y="160" width="670" height="120" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1035" y="236" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पिछले दिन के records</text></g>
+    <path id="records-arrow" d="M690 218 C620 218 570 235 520 296 M520 296 L523 270 M520 296 L546 288" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  { camera: [[0, {zoom: 1}]], on: [
+    [0.1, 'out', '#monthly-totals', {dur: 0.35}],
+    [0.1, 'out', '#source', {dur: 0.35}],
+    [0.1, 'out', '#monthly', {dur: 0.35}],
+    [0.84, 'pop', '#entries-chip'],
+    [1.0, 'highlight', '#entries-text', {words: 'रोज़', color: '#fde9a6', opacity: 0.8}],
+    [3.03, 'fade', '#assistant-chip', {dur: 0.5}],
+    [8.95, 'slide', '#records-card', {from: 'left', dist: 160}],
+    [9.6, 'draw', '#records-arrow', {dur: 0.6}]
+  ] }
+  </script>
+</section>
