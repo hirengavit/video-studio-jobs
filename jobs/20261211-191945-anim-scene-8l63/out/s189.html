@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s189" data-section="PART 9 · HIARM" data-series="RECORDS" data-in="fade" data-in-dur="0.4">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="209" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">दो registers</text>
+    <rect x="120" y="240" width="810" height="690" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="990" y="240" width="810" height="690" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="left-book">
+      <use href="piece:register-book" transform="translate(155 265) scale(0.83)"/>
+      <text x="234" y="514" transform="rotate(-90 234 514)" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">SBCO</text>
+    </g>
+    <g id="right-book">
+      <use href="piece:register-book" transform="translate(1025 265) scale(0.83)"/>
+      <text x="1104" y="514" transform="rotate(-90 1104 514)" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">CPC</text>
+    </g>
+    <g id="titles" fill="#9e1b1b" font-family="Inter, sans-serif" font-weight="700">
+      <text x="550" y="424" font-size="40">SBCO · Interest</text>
+      <text x="550" y="480" font-size="40">Adjustment</text>
+      <text x="550" y="536" font-size="40">Register</text>
+      <text x="1420" y="424" font-size="40">CPC · Interest</text>
+      <text x="1420" y="480" font-size="40">Adjustment</text>
+      <text x="1420" y="536" font-size="40">Register</text>
+    </g>
+    <g id="translations" fill="#2b2622" font-size="34">
+      <text x="550" y="601" font-family="'Noto Sans Devanagari', Inter, sans-serif">ब्याज समायोजन</text>
+      <text x="550" y="648" font-family="'Noto Sans Devanagari', Inter, sans-serif">रजिस्टर</text>
+      <text x="1420" y="601" font-family="'Noto Sans Devanagari', Inter, sans-serif">ब्याज समायोजन</text>
+      <text x="1420" y="648" font-family="'Noto Sans Devanagari', Inter, sans-serif">रजिस्टर</text>
+    </g>
+    <g id="case-line">
+      <rect x="160" y="805" width="730" height="96" rx="12" fill="#f3ead6"/>
+      <rect id="sanction-band" x="184" y="820" width="310" height="55" rx="5" fill="#fde9a6"/>
+      <text id="sanction" x="190" y="859" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#2b2622">sanction मिलते ही</text>
+      <text x="508" y="859" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#2b2622">approved case दर्ज</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.9, 'pop', '#left-book'],
+      [3.4, 'pop', '#right-book'],
+      [5.64, 'fade', '#titles', {dur: 0.45}],
+      [6.4, 'fade', '#translations', {dur: 0.4}],
+      [8.04, 'fade', '#case-line', {dur: 0.4}],
+      [10.3, 'fade', '#sanction-band', {dur: 0.2}]
+    ]
+  }
+  </script>
+</section>
