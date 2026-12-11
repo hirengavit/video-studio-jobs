@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="TOPIC" data-series="RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs>
+    <clipPath id="ho-clip"><rect x="0" y="0" width="400" height="340"/></clipPath>
+    <clipPath id="so-clip"><rect x="410" y="100" width="260" height="230"/></clipPath>
+    <clipPath id="bo-clip"><rect x="690" y="150" width="190" height="180"/></clipPath>
+    <marker id="arrowhead" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0 0 L12 6 L0 12 Z" fill="#9e1b1b"/></marker>
+  </defs>
+  <g id="ho-group">
+    <g transform="translate(630 105) scale(1.65)" clip-path="url(#ho-clip)"><use href="piece:office-icons"/></g>
+    <text id="ho-label" x="960" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">HO</text>
+  </g>
+  <g id="account"><rect x="480" y="700" width="960" height="180" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text id="account-en" x="960" y="778" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#2b2622">office of account</text><text id="account-hi" x="960" y="850" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">लेखा कार्यालय</text></g>
+  <g id="flows" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" marker-end="url(#arrowhead)">
+    <path id="flow1" d="M540 550 L540 490 L770 390"/><path id="flow2" d="M785 650 L785 520 L860 410"/><path id="flow3" d="M960 550 L960 440"/><path id="flow4" d="M1135 650 L1135 520 L1060 410"/><path id="flow5" d="M1380 550 L1380 490 L1150 390"/>
+  </g>
+  <g id="rupees" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b"><text id="r1" x="620" y="458">₹</text><text id="r2" x="795" y="560">₹</text><text id="r3" x="970" y="550">₹</text><text id="r4" x="1145" y="560">₹</text><text id="r5" x="1260" y="458">₹</text></g>
+  <g id="so-offices">
+    <g transform="translate(0 450)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(420 450)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(840 450)" clip-path="url(#so-clip)"><use href="piece:office-icons"/></g>
+  </g>
+  <g id="bo-offices">
+    <g transform="translate(0 500)" clip-path="url(#bo-clip)"><use href="piece:office-icons"/></g>
+    <g transform="translate(350 500)" clip-path="url(#bo-clip)"><use href="piece:office-icons"/></g>
+  </g>
+  <g id="so-title"><text x="520" y="914" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Sub Offices</text><text x="520" y="974" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">उप डाकघर</text></g>
+  <g id="bo-title"><text x="1400" y="914" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Branch Offices</text><text x="1400" y="974" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">शाखा डाकघर</text></g>
+  <g id="ledger"><rect x="160" y="250" width="425" height="110" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text id="ledger-text" x="372" y="320" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">HO accounts</text></g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [9.29, {zoom: 1}], [12.15, {zoom: 1.04}]],
+  update(t, section, $) {
+    const q = Math.max(0, Math.min(1, (t - 0.30) / 0.60));
+    const k = q < 0.5 ? 4*q*q*q : 1 - Math.pow(-2*q + 2, 3)/2;
+    $("#ho-group")[0].setAttribute("transform", `translate(${346*k} ${92*k}) scale(${1 - 0.36*k})`);
+    $("#account")[0].setAttribute("transform", `translate(${844*k} ${-226*k}) scale(${1 - 0.32*k})`);
+  },
+  on: [
+    [1.04, 'draw', '#so-offices', {dur: 0.6}], [1.54, 'fade', '#so-title', {dur: 0.4}],
+    [2.20, 'draw', '#bo-offices', {dur: 0.6}], [2.54, 'fade', '#bo-title', {dur: 0.4}],
+    [4.32, 'draw', '#flow1', {dur: 0.6}], [4.44, 'draw', '#flow2', {dur: 0.6}], [4.56, 'draw', '#flow3', {dur: 0.6}], [4.68, 'draw', '#flow4', {dur: 0.6}], [4.80, 'draw', '#flow5', {dur: 0.6}],
+    [4.92, 'fade', '#r1', {dur: 0.2}], [5.04, 'fade', '#r2', {dur: 0.2}], [5.16, 'fade', '#r3', {dur: 0.2}], [5.28, 'fade', '#r4', {dur: 0.2}], [5.40, 'fade', '#r5', {dur: 0.2}],
+    [5.58, 'pop', '#ledger'], [6.16, 'highlight', '#ledger-text', {color: '#fde9a6', opacity: 0.6}],
+    [9.29, 'pulse', '#ho-group', {amount: 0.10}]
+  ]
+}
+</script>
+</section>
