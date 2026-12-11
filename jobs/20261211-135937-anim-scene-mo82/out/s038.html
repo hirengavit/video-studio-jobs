@@ -1,0 +1,76 @@
+<section class="vs-scene" id="s038" data-dur="6.57" data-in="cut" data-section="PART 3 · THREE RECORDS" data-series="RMS RULES" lang="hi">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="page">
+  <g id="book">
+    <use href="piece:numbered-book-open" transform="translate(510 220)"/>
+  </g>
+  <g id="loose-page" transform="translate(260 -40)">
+    <g transform="translate(1110 277) rotate(5 118 200)">
+      <path d="M8 8H219L252 43V405H8Z" fill="#e6d7b6"/>
+      <path d="M0 0H212L245 34V396H0Z" fill="#fffdf8" stroke="#a58e6a" stroke-width="3.5" stroke-linejoin="round"/>
+      <path d="M212 0V34H245" fill="#f3ead6" stroke="#a58e6a" stroke-width="3"/>
+      <path d="M28 79H208 M28 115H208 M28 151H208 M28 187H208 M28 223H208 M28 259H208 M28 295H208 M28 331H185" fill="none" stroke="#ded4bd" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+  <g id="page-offence">
+    <rect id="offence-back" x="348" y="774" width="1224" height="102" rx="22" fill="#9e1b1b"/>
+    <text id="offence-line" x="960" y="841" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="800" fill="#fff">जान-बूझकर page निकालना = गंभीर अपराध</text>
+  </g>
+  <g id="dismissal-pill">
+    <rect id="dismissal-back" x="663" y="899" width="594" height="76" rx="38" fill="#e8eaed"/>
+    <text id="dismissal-line" x="960" y="950" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#4c5560">सेवा से dismissal तक</text>
+  </g>
+
+  <g id="page-numbers">
+    <circle cx="655" cy="283" r="35" fill="#fffdf8" stroke="#a58e6a" stroke-width="3"/>
+    <text x="655" y="297" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="850" fill="#2b2622">47</text>
+    <circle cx="1265" cy="283" r="35" fill="#fffdf8" stroke="#a58e6a" stroke-width="3"/>
+    <text x="1265" y="297" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="850" fill="#2b2622">48</text>
+  </g>
+  <g id="serial-tab-1">
+    <rect x="611" y="670" width="120" height="64" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="671" y="718" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="850" fill="#2b2622">47</text>
+  </g>
+  <g id="serial-tab-2">
+    <rect x="755" y="670" width="120" height="64" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="815" y="718" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="850" fill="#2b2622">48</text>
+  </g>
+  <g id="serial-tab-3">
+    <rect x="899" y="670" width="120" height="64" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="959" y="718" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="850" fill="#2b2622">__</text>
+  </g>
+  <g id="serial-tab-4">
+    <rect x="1043" y="670" width="120" height="64" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="1103" y="718" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="850" fill="#2b2622">50</text>
+  </g>
+  <path id="gap-ring" d="M959 678C988 678 1009 687 1009 702C1009 718 987 727 959 727C931 727 909 717 909 702C909 687 931 678 959 678Z" fill="none" stroke="#2b2622" stroke-width="4"/>
+  <g id="detected">
+    <rect x="1187" y="670" width="285" height="64" rx="25" fill="#fde9a6"/>
+    <text x="1329.5" y="717" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="820" fill="#8a5d00">तुरंत पता</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const q=Math.max(0,Math.min(1,t/.65)),s=q*q*(3-2*q);
+  const set=(sel,k,v)=>{for(const n of $(sel)) n.setAttribute(k,String(v));};
+  set('#book','transform','translate(960 '+(220-22*s)+') scale('+(1-.15*s)+') translate(-960 -220)');
+  set('#offence-back','y',774+16*s); set('#offence-back','height',102-16*s);
+  set('#offence-line','y',841+7*s);
+  set('#dismissal-back','y',899-7*s); set('#dismissal-line','y',950-7*s);
+ },
+ on:[
+  [.76,"fade","#page-numbers",{dur:.20}],
+  [.76,"fade","#serial-tab-1",{dur:.20}],
+  [.91,"fade","#serial-tab-2",{dur:.20}],
+  [1.06,"fade","#serial-tab-3",{dur:.20}],
+  [1.21,"fade","#serial-tab-4",{dur:.20}],
+  [3.44,"draw","#gap-ring",{dur:.30}],
+  [4.48,"fade","#detected",{dur:.22}]
+ ]
+}
+</script>
+</section>
