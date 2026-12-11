@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s023" data-section="PART 1 · HO BRANCHES" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="shot-b">
+  <g id="trap-banner"><rect x="120" y="150" width="1680" height="100" rx="14" fill="#9e1b1b"/><text x="960" y="218" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700">EXAM TRAP · परीक्षा का जाल</text></g>
+  <g id="wrong-card"><rect x="200" y="330" width="1520" height="350" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+  <text id="wrong-text" x="960" y="530" text-anchor="middle" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700">हर branch का अलग official ज़रूरी</text>
+  <path id="cross" d="M1570 470l70 70m0-70l-70 70" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+  <g id="correct"><rect x="270" y="730" width="1380" height="130" rx="65" fill="#2e7d4f"/><text x="960" y="812" text-anchor="middle" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">एक official, कई branches (पाबंदियों के अंदर)</text></g>
+</g>
+<g id="doc-shot">
+  <g id="doc-card"><rect x="160" y="170" width="1600" height="620" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="heading" x="260" y="320" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="74" font-weight="700">Head Postmaster की निगरानी</text>
+    <path d="M260 365H1660" stroke="#ead9a8" stroke-width="3"/>
+    <text id="source1" x="260" y="450" fill="#2b2622" font-family="Georgia, serif" font-size="48">Postal Manual Volume VI Part III,</text>
+    <text id="source2" x="260" y="525" fill="#2b2622" font-family="Georgia, serif" font-size="48">revised provisional edition issued 18 May 2021,</text>
+    <text id="source3" x="260" y="600" fill="#2b2622" font-family="Georgia, serif" font-size="48">Rule 1</text>
+    <g id="postmark" transform="translate(1430 640) rotate(-6)"><circle r="125" fill="none" stroke="#9e1b1b" stroke-width="5"/><circle r="106" fill="none" stroke="#9e1b1b" stroke-width="3"/><path d="M-85 -38H85M-85 42H85" stroke="#9e1b1b" stroke-width="3"/><text x="0" y="19" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="62" font-weight="700">2021</text></g>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#shot-b'], [1.6, '#doc-shot']],
+ on: [
+  [0.28, 'strike', '#wrong-text', {color:'#4b4f58', width:6, dur:0.3}],
+  [0.28, 'draw', '#cross', {dur:0.3}],
+  [0.40, 'pop', '#correct'],
+  [1.6, 'fade', '#doc-card', {dur:0.4}],
+  [1.6, 'fade', '#heading', {dur:0.4}],
+  [2.0, 'type', '#source1', {cps:9}],
+  [5.6, 'fade', '#source2', {dur:0.5}],
+  [7.0, 'type', '#source3', {cps:20}],
+  [6.93, 'stamp', '#postmark'],
+  [8.39, 'highlight', '#source2', {words:'revised', color:'#fde9a6', opacity:0.8, dur:0.4}]
+ ]
+}
+</script>
+</section>
