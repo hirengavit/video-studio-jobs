@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s039" data-in="cut" data-section="Part 2 · Due mail list और sorting list" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="nest">
+    <rect x="100" y="165" width="1720" height="825" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <!-- A cutaway outline makes the nested bags visible. -->
+    <path d="M490 350 Q465 300 500 260 L760 260 Q795 300 770 350 C910 400 960 590 930 805 Q920 910 840 930 L420 930 Q340 910 330 805 C300 590 350 400 490 350 Z" fill="#fbf7ee" stroke="#2b2622" stroke-width="5"/>
+    <path d="M490 350 Q630 385 770 350 M475 330 Q630 360 785 330" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <path d="M930 475 H1080" fill="none" stroke="#b8403a" stroke-width="4"/>
+    <text x="1110" y="467" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Mail bag</text>
+    <text x="1110" y="522" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डाक थैला</text>
+    <g id="registered">
+      <use href="piece:insured-letter-bag" transform="translate(447 445) scale(0.9)"/>
+      <path d="M775 650 H1080" fill="none" stroke="#b8403a" stroke-width="4"/>
+      <text x="1110" y="643" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Registered bag</text>
+      <text x="1110" y="698" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">रजिस्टर्ड थैला</text>
+    </g>
+    <g id="cash">
+      <use href="piece:special-mail-bag" transform="translate(546 650) scale(0.35)"/>
+      <path d="M672 805 H1080" fill="none" stroke="#b8403a" stroke-width="4"/>
+      <text id="cash-label" x="1110" y="824" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Cash bag</text>
+      <text x="1110" y="880" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">नकदी थैला</text>
+    </g>
+  </g>
+  <g id="loose">
+    <rect x="100" y="165" width="1720" height="825" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="loose-term" x="960" y="305" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#9e1b1b">Loose bag</text>
+    <g id="transit">
+      <use href="piece:sack-bag" transform="translate(290 490) scale(0.95)"/>
+      <text x="480" y="925" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Transit bag</text>
+    </g>
+    <g id="lone">
+      <use href="piece:special-mail-bag" transform="translate(1260 480) scale(0.85)"/>
+      <text x="1413" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">अलग</text>
+    </g>
+    <g id="route" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1230 720 C1080 640 870 640 705 720" stroke-dasharray="15 14"/>
+      <path d="M720 699 L705 720 L731 725"/>
+      <path d="M944 652 l45 45 M989 652 l-45 45"/>
+    </g>
+    <text id="route-label" x="960" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">बंद किए बिना</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#nest'], [5, '#loose']],
+  on: [
+    [1.84, 'pop', '#registered'],
+    [3.32, 'pop', '#cash'],
+    [3.6, 'highlight', '#cash-label', {color:'#fde9a6', opacity:0.8}],
+    [5, 'type', '#loose-term', {cps:22}],
+    [9.04, 'pop', '#lone'],
+    [10.14, 'fade', '#transit', {dur:0.4}],
+    [11.28, 'draw', '#route', {dur:0.55}],
+    [11.28, 'fade', '#route-label', {dur:0.35}]
+  ]
+}
+</script>
+</section>
