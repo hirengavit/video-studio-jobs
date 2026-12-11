@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s024" data-section="PART 1 · HO BRANCHES" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><clipPath id="so-crop"><rect x="420" y="115" width="240" height="210"/></clipPath></defs>
+  <g id="doc-card">
+    <rect id="doc-bg" x="160" y="170" width="1600" height="690" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="heading" x="260" y="320" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="74" font-weight="700">Head Postmaster की निगरानी</text>
+    <path id="doc-rule" d="M260 365H1660" stroke="#ead9a8" stroke-width="3"/>
+    <text id="source1" x="260" y="480" fill="#6f6a63" font-family="Inter, sans-serif" font-size="43">Postal Manual Volume VI Part III,</text>
+    <rect id="source-highlight" x="255" y="510" width="160" height="56" rx="4" fill="#fde9a6"/>
+    <text id="source2" x="260" y="555" fill="#6f6a63" font-family="Inter, sans-serif" font-size="43">revised provisional edition issued 18 May 2021, Rule 1</text>
+    <g id="postmark" transform="translate(1430 715) rotate(-6)"><circle r="125" fill="none" stroke="#9e1b1b" stroke-width="5"/><circle r="106" fill="none" stroke="#9e1b1b" stroke-width="3"/><path d="M-85 -38H85M-85 42H85" stroke="#9e1b1b" stroke-width="3"/><text x="0" y="19" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="62" font-weight="700">2021</text></g>
+  </g>
+  <g id="offices">
+    <svg x="107" y="652" width="204" height="179" viewBox="420 115 240 210"><use href="piece:office-icons"/></svg>
+    <svg x="315" y="652" width="204" height="179" viewBox="420 115 240 210"><use href="piece:office-icons"/></svg>
+    <use href="piece:invoice-sheet" transform="translate(550 650) scale(.5)"/>
+    <text x="625" y="928" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">accounts</text>
+  </g>
+  <g id="check">
+    <use href="piece:icon-magnifier-check" transform="translate(780 620) scale(1.2)"/>
+    <text id="check-label" x="900" y="928" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700">शुद्धता की जाँच</text>
+  </g>
+  <path id="arrow" d="M1050 750 H1150 M1124 725 L1150 750 L1124 775" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="note">
+    <rect x="1190" y="620" width="570" height="260" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text id="note1" x="1475" y="720" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">subordinate Postmasters</text>
+    <text id="note2" x="1475" y="800" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">काम समझते हैं?</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.52, 'fade', '#offices', {dur:0.5}],
+  [2.88, 'pop', '#check'],
+  [3.10, 'highlight', '#check-label', {words:'शुद्धता', color:'#fde9a6', opacity:0.8, dur:0.4}],
+  [4.46, 'draw', '#arrow', {dur:0.6}],
+  [6.50, 'fade', '#note', {dur:0.5}]
+ ],
+ update(t, section, $) {
+  const u = Math.max(0, Math.min(1, t / 0.5));
+  const p = u * u * (3 - 2 * u);
+  const v = (a, b) => a + (b - a) * p;
+  const attr = (id, name, value) => { for (const el of $(id)) el.setAttribute(name, value); };
+  attr('#doc-bg', 'height', v(690,350));
+  attr('#heading', 'y', v(320,265));
+  attr('#doc-rule', 'd', `M260 ${v(365,300)}H1660`);
+  attr('#source1', 'y', v(480,365));
+  attr('#source1', 'font-size', v(43,40));
+  attr('#source-highlight', 'y', v(510,392));
+  attr('#source-highlight', 'width', v(160,152));
+  attr('#source-highlight', 'height', v(56,52));
+  attr('#source2', 'y', v(555,433));
+  attr('#source2', 'font-size', v(43,40));
+  attr('#postmark', 'transform', `translate(${v(1430,1550)} ${v(715,385)}) rotate(-6) scale(${v(1,0.55)})`);
+ }
+}
+</script>
+</section>
