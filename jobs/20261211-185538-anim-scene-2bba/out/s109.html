@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s109" data-in="fade" data-in-dur="0.4" data-section="PART 6 · STATISTICS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="150" width="1680" height="76" rx="8" fill="#9e1b1b"/>
+    <text x="960" y="203" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#ffffff">EXAM TRAP · परीक्षा का जाल</text>
+    <g id="wrong-card">
+      <rect x="300" y="244" width="1320" height="102" rx="16" fill="#ffffff" stroke="#4b4f58" stroke-width="3"/>
+      <text id="wrong-text" x="960" y="313" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="700" fill="#4b4f58">1 तारीख = पहला working day</text>
+    </g>
+    <path id="cross" d="M1650 263 L1712 325 M1712 263 L1650 325" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+    <g id="left-card">
+      <rect x="120" y="370" width="840" height="440" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:calendar-leaf" transform="translate(170 430) scale(0.9)"/>
+      <text x="305" y="645" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="92" font-weight="700" fill="#2b2622">1</text>
+      <text x="665" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">1 तारीख</text>
+      <text x="665" y="615" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#2b2622">memorandum</text>
+      <text x="665" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#2b2622">बनता है</text>
+    </g>
+    <g id="right-card">
+      <rect x="1000" y="370" width="840" height="440" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:calendar-leaf" transform="translate(1050 430) scale(0.9)"/>
+      <text x="1540" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">पहला</text>
+      <text x="1540" y="565" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">working day</text>
+      <text x="1540" y="690" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#2b2622">पीछे के आँकड़े</text>
+    </g>
+    <g id="verdict">
+      <rect x="650" y="870" width="620" height="80" rx="40" fill="#2e7d4f"/>
+      <text x="960" y="927" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">दो अलग बातें</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.00, 'reveal', '#wrong-card', {dur: 0.5}],
+      [4.14, 'strike', '#wrong-text', {color: '#4b4f58', width: 7, dim: 1}],
+      [4.58, 'draw', '#cross', {dur: 0.4}],
+      [5.50, 'pop', '#left-card'],
+      [9.60, 'pop', '#right-card'],
+      [12.26, 'pop', '#verdict']
+    ]
+  }
+  </script>
+</section>
