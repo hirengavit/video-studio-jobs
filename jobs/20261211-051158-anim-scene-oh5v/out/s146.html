@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s146" data-in="cut" data-section="Part 6 · Mail abstract और उसके 2 भाग" data-series="RMS RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="95" y="200" width="1730" height="750" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <g id="office">
+    <rect x="810" y="450" width="300" height="260" rx="18" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+    <path d="M810 505 H1110" stroke="#2b2622" stroke-width="3"/>
+    <text x="960" y="575" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Sorting</text>
+    <text x="960" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">office</text>
+  </g>
+  <g id="left-bags">
+    <use id="l1" href="piece:sack-bag" transform="translate(188 500) scale(0.26)"/>
+    <use id="l2" href="piece:sack-bag" transform="translate(283 500) scale(0.26)"/>
+    <use id="l3" href="piece:sack-bag" transform="translate(378 500) scale(0.26)"/>
+    <use id="l4" href="piece:sack-bag" transform="translate(473 500) scale(0.26)"/>
+    <use id="l5" href="piece:sack-bag" transform="translate(568 500) scale(0.26)"/>
+  </g>
+  <path id="in-arrow" d="M670 600 H800 M784 588 L800 600 L784 612" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="out-arrow" d="M1120 600 H1260 M1244 588 L1260 600 L1244 612" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="right-bags">
+    <use id="r1" href="piece:special-mail-bag" transform="translate(1255 390) scale(0.25)"/>
+    <use id="r2" href="piece:special-mail-bag" transform="translate(1375 390) scale(0.25)"/>
+    <use id="r3" href="piece:special-mail-bag" transform="translate(1495 390) scale(0.25)"/>
+    <use id="r4" href="piece:special-mail-bag" transform="translate(1615 390) scale(0.25)"/>
+    <use id="r5" href="piece:special-mail-bag" transform="translate(1255 640) scale(0.25)"/>
+    <use id="r6" href="piece:special-mail-bag" transform="translate(1375 640) scale(0.25)"/>
+    <use id="r7" href="piece:special-mail-bag" transform="translate(1495 640) scale(0.25)"/>
+    <use id="r8" href="piece:special-mail-bag" transform="translate(1615 640) scale(0.25)"/>
+  </g>
+  <text id="five" x="430" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#2b2622">5</text>
+  <text id="eight" x="1480" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#2b2622">8</text>
+  <text id="example" x="960" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">उदाहरण</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.38, 'pop', '#l1, #l2, #l3, #l4, #l5', {stagger: 0.1}],
+    [2.54, 'draw', '#in-arrow', {dur: 0.6}],
+    [4.58, 'draw', '#out-arrow', {dur: 0.6}],
+    [7.86, 'pop', '#five'],
+    [8.4, 'color', '#left-bags', {to: 'rgba(111, 106, 99, 0.5)', dur: 0.4}],
+    [9.9, 'pop', '#eight'],
+    [10.74, 'pop', '#r1, #r2, #r3, #r4, #r5, #r6, #r7, #r8', {stagger: 0.08}],
+    [11.66, 'fade', '#example', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
