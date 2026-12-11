@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s278" data-in="fade" data-in-dur="0.4" data-section="PART 14 · OFFICE REGISTERS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="note">
+      <rect x="500" y="235" width="920" height="105" rx="18" fill="#f3ead6"/>
+      <text x="960" y="302" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">आगे चलने वाले निर्देश…</text>
+    </g>
+    <line x1="200" y1="560" x2="1720" y2="560" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <g id="first">
+      <circle cx="260" cy="560" r="24" fill="#9e1b1b" stroke="#ffffff" stroke-width="6"/>
+      <text x="260" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">circular जारी</text>
+    </g>
+    <g id="year-label">
+      <text x="260" y="735" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">जारी होने वाला</text>
+      <text x="260" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">official year</text>
+    </g>
+    <g id="second">
+      <circle cx="730" cy="560" r="24" fill="#9e1b1b" stroke="#ffffff" stroke-width="6"/>
+      <text x="730" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">official year</text>
+      <text x="730" y="725" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">खत्म</text>
+    </g>
+    <g id="third">
+      <circle cx="1190" cy="560" r="24" fill="#9e1b1b" stroke="#ffffff" stroke-width="6"/>
+      <rect x="1078" y="620" width="224" height="64" rx="10" fill="#fde9a6"/>
+      <text x="1190" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">अगला April</text>
+    </g>
+    <g id="bracket">
+      <path d="M1190 502 V430 H1660 V502" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1351" y="395" width="148" height="68" rx="34" fill="#9e1b1b"/>
+      <text x="1425" y="442" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#ffffff">3 साल</text>
+    </g>
+    <g id="fourth">
+      <circle cx="1660" cy="560" r="56" fill="#ffffff" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="1660" cy="560" r="46" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+      <circle cx="1660" cy="560" r="10" fill="#9e1b1b"/>
+      <text x="1660" y="665" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">नष्ट</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.02, 'pop', '#year-label', {spring: 'soft'}],
+      [3.15, 'pop', '#second', {spring: 'soft'}],
+      [4.87, 'pop', '#third', {spring: 'soft'}],
+      [5.58, 'grow', '#bracket', {axis: 'x', origin: 'left', spring: 'soft'}],
+      [5.58, 'stamp', '#fourth', {from: 1.2, rot: -6, spring: 'soft'}],
+      [6.75, 'fade', '#note', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
