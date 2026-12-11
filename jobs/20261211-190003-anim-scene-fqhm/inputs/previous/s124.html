@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s124" data-in="cut" data-section="PART 7 · ACCOUNT FORMS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule5">
+      <rect x="160" y="170" width="1600" height="690" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="235" y="270" font-family="Georgia, serif" font-size="58" font-weight="700" fill="#9e1b1b">Rule 5</text>
+      <text id="wrong-title" x="450" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">गलत voucher</text>
+      <path d="M235 310 H1685" stroke="#ead9a8" stroke-width="3"/>
+      <g id="sheet">
+        <use href="piece:invoice-sheet" transform="translate(250 340) scale(1.25)"/>
+        <path d="M310 500 C335 478 350 526 375 500 S415 524 445 500 S480 520 505 500" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+        <rect id="signature" x="440" y="685" width="140" height="65" rx="4" fill="#fff" stroke="#4b4f58" stroke-width="4"/>
+      </g>
+      <g id="bad-line"><rect x="800" y="400" width="720" height="125" rx="14" fill="#f3ead6"/><text x="850" y="481" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">ठीक से न बना</text></g>
+      <g id="no-sign"><rect x="800" y="610" width="720" height="125" rx="14" fill="#f3ead6"/><text x="850" y="691" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">sign नहीं</text></g>
+      <g id="outcome1"><rect x="800" y="400" width="720" height="125" rx="14" fill="#f3ead6"/><text x="850" y="481" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">revised voucher माँगा</text></g>
+      <g id="outcome2"><rect x="800" y="610" width="720" height="125" rx="14" fill="#f3ead6"/><text x="850" y="691" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">सुधार के लिए लौटाया</text></g>
+      <g id="slip"><rect x="800" y="755" width="720" height="85" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use href="piece:invoice-sheet" transform="translate(820 765) scale(0.16)"/><text x="895" y="813" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">अगली SO / BO slip</text></g>
+      <text x="165" y="930" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Postal Manual Volume VI Part III · revised 18 May 2021 · Rule 5</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'out', '#bad-line', {dur: 0.25, scale: 1}],
+      [0, 'out', '#no-sign', {dur: 0.25, scale: 1}],
+      [0.32, 'reveal', '#outcome1', {dur: 0.5}],
+      [2.92, 'reveal', '#outcome2', {dur: 0.5}],
+      [5.74, 'slide', '#slip', {from: 'right', dist: 160, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
