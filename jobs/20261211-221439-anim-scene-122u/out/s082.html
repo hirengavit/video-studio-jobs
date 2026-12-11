@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s082" data-dur="11.04" data-in="cut" data-section="PART 4 · ATTENDANCE &amp; CHARGE" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="bag">
+ <text x="960" y="228" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="76" font-weight="780" fill="#9e1b1b">निजी सामान</text>
+ <g id="allowed-role-1"><rect x="1000" y="327" width="760" height="124" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/><text x="1380" y="411" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="780" fill="#2b2622">Sorting Assistant</text></g>
+<g id="allowed-role-2"><rect x="1000" y="501" width="760" height="124" rx="35" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1380" y="585" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="780" fill="#2b2622">Mail Guard</text></g>
+<g id="allowed-role-3"><rect x="1000" y="675" width="760" height="124" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/><text x="1380" y="759" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="780" fill="#2b2622">Van Attendant</text></g>
+ <g id="handbag-reveal"><use id="handbag-only" href="piece:handbag-bedding-roll" transform="translate(245 415) scale(1.4)"/>
+ <text x="382" y="891" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="66" font-weight="780" fill="#9e1b1b">1 handbag</text></g>
+<g id="rule-24"><rect x="210" y="301" width="379" height="78" rx="33" fill="#9e1b1b"/><text x="399.5" y="354" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="780" fill="#fff">Rule 24 · Vol. VII</text></g>
+<text id="roll-count" x="711" y="891" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="780" fill="#2b2622">सिर्फ एक roll</text>
+<defs><clipPath id="girth-clip"><rect id="girth-window" x="534" y="550" width="0" height="283"/></clipPath></defs>
+<path id="girth-arc" d="M566 770Q548 693 596 645Q636 604 690 639Q730 679 714 760" clip-path="url(#girth-clip)" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 13"/>
+<g id="girth-limit"><rect x="466" y="925" width="602" height="88" rx="29" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+<text x="767" y="987" text-anchor="middle" font-family="Inter,sans-serif" font-size="64" font-weight="820" fill="#2b2622">1 m × 1.2 m girth</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[6.56,{zoom:1}],[8.06,{zoom:1.10},'inOut']],
+ update(t,section,$){
+  const p=$('#handbag-only')[0], ease=(q)=>{const u=Math.min(1,Math.max(0,q));return u*u*(3-2*u);};
+  if(p){
+   for(const k of ['ground','girth']){const el=p.querySelector('[id$="'+k+'"]');if(el)el.style.display='none';}
+   const roll=p.querySelector('[id$="bedding"]');if(roll){const u=ease((t-2.82)/.34);roll.setAttribute('opacity',u);roll.setAttribute('transform','translate(0 '+(18*(1-u))+')');}
+  }
+  const h=$('#girth-window')[0];if(h)h.setAttribute('width',270*ease((t-6.56)/1.37));
+  const m=ease((t-1.42)/.35);for(const k of [1,2,3]){const a=$('#allowed-role-'+k)[0];if(a){const tx=a.querySelector('text'),r=a.querySelector('rect');tx.setAttribute('fill','rgb('+Math.round(43+59*m)+','+Math.round(38+61*m)+','+Math.round(34+62*m)+')');r.setAttribute('opacity',1-.21*m);}}
+ },
+ on:[
+ [0,'pop','#rule-24',{from:.94}],
+ [3.56,'fade','#roll-count',{dur:.35}],
+ [8.28,'fade','#girth-limit',{dur:.40}]
+ ]
+}
+</script>
+</section>
