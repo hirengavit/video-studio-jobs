@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s170" data-in="wipe" data-in-dur="0.4" data-in-opts='{"from":"right"}' data-section="PART 9 · HIARM" data-series="RECORDS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="term">
+    <rect x="410" y="260" width="1100" height="440" rx="20" fill="#9e1b1b"/>
+    <rect x="432" y="282" width="1056" height="396" rx="8" fill="none" stroke="#fbf7ee" stroke-width="4" stroke-dasharray="3 16"/>
+    <text id="hiarm" x="960" y="460" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">HIARM</text>
+    <text id="translation" x="960" y="565" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#fde9a6">ब्याज समायोजन रजिस्टर</text>
+    <g id="only-interest">
+      <rect x="705" y="755" width="510" height="110" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="interest" x="960" y="827" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">सिर्फ ब्याज</text>
+    </g>
+  </g>
+  <g id="roles">
+    <g id="left-card">
+      <rect x="120" y="200" width="810" height="680" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M138 200 H912 Q930 200 930 218 V410 H120 V218 Q120 200 138 200Z" fill="#9e1b1b"/>
+      <text id="maker" x="525" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#ffffff">Maker</text>
+      <text id="maker-hi" x="525" y="368" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">प्रविष्टिकर्ता</text>
+      <g id="ho"><rect x="395" y="495" width="260" height="90" rx="45" fill="#f3ead6"/><text x="525" y="558" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">HO</text></g>
+      <text id="sbco" x="525" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#2b2622">SBCO Supervisor</text>
+    </g>
+    <g id="right-card">
+      <rect x="990" y="200" width="810" height="680" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1008 200 H1782 Q1800 200 1800 218 V410 H990 V218 Q990 200 1008 200Z" fill="#9e1b1b"/>
+      <text id="checker" x="1395" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#ffffff">Checker</text>
+      <text id="checker-hi" x="1395" y="368" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">जाँचकर्ता</text>
+      <g id="circle"><rect x="1245" y="495" width="300" height="90" rx="45" fill="#f3ead6"/><text x="1395" y="558" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Circle</text><text x="1395" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#2b2622">CPC Supervisor</text></g>
+      <use id="magnifier" href="piece:icon-magnifier-check" transform="translate(1640 720) scale(0.65)"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#term'], [4.86, '#roles']],
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'tracking', '#hiarm', {dur: 0.5}],
+    [0.5, 'fade', '#translation', {dur: 0.4}],
+    [1.78, 'pop', '#only-interest'],
+    [2.68, 'highlight', '#interest', {words: 'ब्याज', color: '#f2b705', opacity: 0.35}],
+    [4.86, 'fade', '#ho', {dur: 0.3}],
+    [5.84, 'type', '#sbco', {cps: 18}],
+    [7.72, 'stamp', '#maker'],
+    [8.2, 'fade', '#maker-hi', {dur: 0.3}],
+    [9.28, 'fade', '#circle', {dur: 0.4}],
+    [10.54, 'pop', '#magnifier'],
+    [11.36, 'stamp', '#checker', {spring: 'fast'}],
+    [11.8, 'fade', '#checker-hi', {dur: 0.25}]
+  ]
+}
+</script>
+</section>
