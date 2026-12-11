@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s085" data-in="cut" data-section="PART 5 · COMPLAINTS" data-series="RECORDS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cpt">
+      <use id="register" href="piece:register-book" transform="translate(140 260)"/>
+      <text x="670" y="318" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">complaints का register और statement</text>
+      <g id="calendar" transform="translate(700 350) scale(.85)">
+        <use href="piece:calendar-leaf"/>
+        <text x="146" y="260" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="700" fill="#2b2622">1</text>
+      </g>
+      <text id="pending" x="1000" y="432" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">pending cases का statement</text>
+      <text id="remaining" x="1000" y="515" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">पिछले महीने के अंत में बाकी cases</text>
+      <text id="spine-text" x="235" y="560" text-anchor="middle" transform="rotate(-90 235 560)" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">CPT-3</text>
+      <g id="copy-back" transform="translate(1320 555) scale(.85)">
+        <use href="piece:invoice-sheet"/>
+      </g>
+      <g id="copy-front" transform="translate(1190 580) scale(.85)">
+        <use href="piece:invoice-sheet"/>
+        <text x="150" y="67" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">CPT-3</text>
+      </g>
+      <g id="copies-tag">
+        <rect x="1580" y="755" width="240" height="82" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1700" y="809" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">दो copies · ×2</text>
+      </g>
+      <text id="source" x="670" y="995" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Postal Manual Volume VI Part I, Rule 48</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.90, 'pop', '#calendar'],
+      [1.88, 'fade', '#pending', {dur: 0.4}],
+      [4.40, 'fade', '#remaining', {dur: 0.4}],
+      [7.04, 'highlight', '#remaining', {words: 'बाकी', color: '#fde9a6', opacity: 1, dur: 0.4}],
+      [8.58, 'write', '#spine-text', {dur: 0.7}],
+      [8.58, 'slide', '#copy-front', {from: 'down', dist: 100}],
+      [8.58, 'fade', '#source', {dur: 0.4}],
+      [10.34, 'slide', '#copy-back', {from: 'left', dist: 180}],
+      [10.34, 'pop', '#copies-tag']
+    ]
+  }
+  </script>
+</section>
