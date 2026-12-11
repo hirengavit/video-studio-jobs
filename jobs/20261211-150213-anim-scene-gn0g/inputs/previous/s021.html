@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s021" data-section="PART 1 · HO BRANCHES" data-series="RECORDS" data-in="cut">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="shot-a">
+  <g id="tile-left">
+    <rect x="120" y="250" width="810" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M138 250H912Q930 250 930 268V400H120V268Q120 250 138 250Z" fill="#9e1b1b"/>
+    <text x="525" y="345" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="72" font-weight="700">duty 1</text>
+    <use href="piece:invoice-sheet" transform="translate(450 460) scale(0.5)"/>
+    <text x="525" y="565" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">₹</text>
+    <text x="525" y="755" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700">लेन-देन करना</text>
+  </g>
+  <g id="tile-right">
+    <rect x="990" y="250" width="810" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1008 250H1782Q1800 250 1800 268V400H990V268Q990 250 1008 250Z" fill="#9e1b1b"/>
+    <text x="1395" y="345" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="72" font-weight="700">duty 2</text>
+    <use href="piece:icon-magnifier-check" transform="translate(1305 450) scale(0.9)"/>
+    <text x="1395" y="755" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700">हिसाब अलग से जाँचना</text>
+    <text x="1395" y="831" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">दूसरी duty</text>
+  </g>
+</g>
+<g id="shot-b">
+  <text id="title" x="960" y="270" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">काम का बँटवारा लचीला</text>
+  <g id="branch">
+    <rect x="360" y="380" width="600" height="480" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <text x="660" y="465" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">व्यस्त branch</text>
+  </g>
+  <g id="badge1" transform="translate(410 520)">
+    <rect x="0" y="0" width="130" height="170" rx="12" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M45 0v-12h40V0M20 55h90M20 75h90" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/><text x="65" y="135" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" fill="#2b2622">official</text>
+  </g>
+  <g id="badge2" transform="translate(595 520)">
+    <rect x="0" y="0" width="130" height="170" rx="12" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M45 0v-12h40V0M20 55h90M20 75h90" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/><text x="65" y="135" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" fill="#2b2622">official</text>
+  </g>
+  <g id="badge3" transform="translate(780 520)">
+    <rect x="0" y="0" width="130" height="170" rx="12" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M45 0v-12h40V0M20 55h90M20 75h90" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/><text x="65" y="135" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" fill="#2b2622">official</text>
+  </g>
+  <text id="caption" x="660" y="790" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">एक से ज़्यादा official</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#shot-a'], [1.99, '#shot-b']],
+ on: [
+  [0, 'pulse', '#tile-right', {amount:0.04}],
+  [1.99, 'fade', '#title', {dur:0.4}],
+  [3.13, 'highlight', '#title', {words:'लचीला', color:'#fde9a6', opacity:0.8, dur:0.4}],
+  [4.55, 'draw', '#branch', {dur:0.6}],
+  [5.75, 'pop', '#badge1'], [6.37, 'pop', '#badge2'], [7.07, 'pop', '#badge3'],
+  [7.43, 'fade', '#caption', {dur:0.35}]
+ ]
+}
+</script>
+</section>
