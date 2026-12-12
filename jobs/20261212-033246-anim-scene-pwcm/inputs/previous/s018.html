@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s018" data-dur="12.09" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="mailset">
+ <use href="piece:post-office-front" transform="translate(268 316) scale(1.2)"/>
+ <g id="mailset-card">
+  <rect x="865" y="303" width="890" height="402" rx="28" fill="#fff" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="11 8"/>
+  <text x="1310" y="464" text-anchor="middle" font-family="Inter,sans-serif" font-size="82" font-weight="825" fill="#2b2622">Mail office set</text>
+  <g id="mailset-hi">
+   <text x="1310" y="557" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="660" fill="#6f6a63">एक ही समय पर duty</text>
+   <text x="1310" y="627" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="660" fill="#6f6a63">करने वाला दल</text>
+  </g>
+ </g>
+<g id="mailset-differences"><rect x="240" y="790" width="1440" height="115" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="864" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="780" fill="#2b2622">घंटे, sorting, staff — अलग हो सकते हैं</text></g>
+</g>
+<g id="trip">
+ <text x="960" y="266" text-anchor="middle" font-family="Inter,sans-serif" font-size="104" font-weight="830" fill="#9e1b1b">Trip</text>
+ <text x="960" y="341" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="59" font-weight="690" fill="#6f6a63">फेरा</text>
+ <path d="M200 600H1720" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+ <circle cx="200" cy="600" r="24" fill="#9e1b1b"/><circle cx="1720" cy="600" r="24" fill="#9e1b1b"/>
+ <g id="trip-van-motion"><use href="piece:rms-mail-van" transform="translate(200 474) scale(.35)"/></g>
+ <g id="trip-hi"><rect x="355" y="713" width="1210" height="110" rx="36" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="61" font-weight="780" fill="#2b2622">beat के एक सिरे से दूसरे सिरे तक</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#mailset'],[6.46,'#trip']],
+ update(t,section,$){
+   const van=$('#trip-van-motion')[0]; if(!van)return;
+   const p=Math.max(0,Math.min(1,(t-10.29)/1.73));
+   van.setAttribute('transform','translate('+(1200*p*p*(3-2*p))+' 0)');
+ },
+ on:[
+ [.68,'fade','#mailset-differences',{dur:.38}],
+ [7.13,'fade','#trip-hi',{dur:.38}]
+ ]
+}
+</script>
+</section>
