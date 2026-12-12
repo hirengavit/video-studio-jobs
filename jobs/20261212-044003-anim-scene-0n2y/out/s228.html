@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s228" data-dur="10.46" data-in="cut" data-section="KEY POINTS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="stove">
+    <use id="recap-stove-icon" href="piece:stove-icon" transform="translate(240 327) scale(1.4)"/>
+    <path id="stove-flame" d="M520 483c-29 0-38-24-21-44 3 15 9 14 13 11 12-10 13-24 12-38 20 22 27 41 16 59-5 8-12 12-20 12Z" fill="#f2b705" stroke="#9e1b1b" stroke-width="3" stroke-linejoin="round"/>
+    <text id="lamp-word" x="520" y="835" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#2b2622">Stove या lamp</text>
+    <g id="written-authority-card">
+      <rect x="900" y="260" width="900" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="421" font-family="Georgia,serif" font-size="52" fill="#2b2622">specific</text>
+      <rect id="carry-authority-mark" rx="4" fill="#fde9a6" fill-opacity=".88"/><text id="written-authority-phrase" x="960" y="488.6" font-family="Georgia,serif" font-size="52" fill="#2b2622">written authority</text>
+      <text x="960" y="556.2" font-family="Georgia,serif" font-size="52" fill="#2b2622">of the Divisional Superintendent</text>
+      <path d="M960 647H1740" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="717" font-family="Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">Postal Manual Vol. VII</text>
+    </g>
+  
+    <path id="no-flame-cross" d="M482 409l76 78m0-78-76 78" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+    <g id="carry-only-strip">
+      <rect x="920" y="820" width="880" height="114" rx="28" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1360" y="893" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="50" font-weight="800" fill="#2b2622">Stove: ले जाना, जलाना नहीं</text>
+    </g>
+  </g>
+  <g id="order">
+    <g id="section-order">
+      <rect x="160" y="300" width="1600" height="260" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="264" y="454" font-family="Inter,sans-serif" font-size="72" font-weight="810" fill="#2b2622">Section</text>
+      <path d="M835 430h181m-26-24 26 24-26 24" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="take-first-copy" x="1118" y="453" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="810" fill="#2b2622">पहले लेता है</text>
+    </g>
+    <g id="office-order">
+      <rect x="160" y="620" width="1600" height="260" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="264" y="774" font-family="Inter,sans-serif" font-size="72" font-weight="810" fill="#2b2622">Mail office</text>
+      <path d="M835 750h181m-26-24 26 24-26 24" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="give-first-copy" x="1118" y="773" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="810" fill="#2b2622">पहले देता है</text>
+    </g>
+  </g>
+  <g id="seal">
+    <g id="sealed-transit-bag"><use href="piece:special-mail-bag" transform="translate(708 184) scale(1.4)"/></g>
+    <g id="close-watch">
+      <rect x="385" y="854" width="1150" height="115" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="931" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="810" fill="#2b2622">सीधी निगरानी में बंद + seal</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#stove'],[2.36,'#order'],[6.28,'#seal']],
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  if(t>=2.36)return;
+  const e=$('#written-authority-phrase')[0],r=$('#carry-authority-mark')[0]; if(!e||!r)return;
+  const w='written authority',i=e.textContent.indexOf(w); if(i<0)return;
+  let x=Infinity,X=-Infinity,y=Infinity,Y=-Infinity;
+  for(let k=i;k<i+w.length;k++){try{const b=e.getExtentOfChar(k); x=Math.min(x,b.x);X=Math.max(X,b.x+b.width);y=Math.min(y,b.y);Y=Math.max(Y,b.y+b.height);}catch{}}
+  if(Number.isFinite(x)&&X>x)for(const [k,v] of Object.entries({x:x-7,y:y-3.5,width:X-x+14,height:Y-y+7}))r.setAttribute(k,String(v));
+ },
+ on:[
+   [.48,'draw','#no-flame-cross',{dur:.32}],
+   [.98,'fade','#carry-only-strip',{dur:.30}],
+   [3.60,'highlight','#take-first-copy',{words:'लेता',color:'#fde9a6',opacity:.84,pad:7,dur:.30}],
+   [4.20,'fade','#office-order',{dur:.32}],
+   [5.40,'highlight','#give-first-copy',{words:'देता',color:'#fde9a6',opacity:.84,pad:7,dur:.30}],
+   [7.20,'fade','#close-watch',{dur:.34}],
+   [9.56,'pulse','#sealed-transit-bag',{amount:.036}]
+ ]
+}
+</script>
+</section>
