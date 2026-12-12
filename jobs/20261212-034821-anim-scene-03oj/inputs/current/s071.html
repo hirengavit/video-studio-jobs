@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s071" data-dur="14.32" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="more">
+    <rect x="140" y="190" width="1640" height="800" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="attendant-condition">
+      <rect x="165" y="220" width="1590" height="206" rx="23" fill="#fbf7ee"/>
+      <use href="piece:post-office-front" transform="translate(195 256) scale(.32)"/>
+      <text x="382" y="296" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">Mail Attendant का काम</text>
+      <rect x="380" y="324" width="1110" height="72" rx="25" fill="#f3ead6"/>
+      <text x="414" y="374" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#2b2622">शर्त: stamps <tspan font-family="Inter,sans-serif" fill="#8a5d00" font-weight="820">cancel</tspan> करने के काम पर न हो</text>
+    </g>
+    <g id="postman-row">
+      <rect x="165" y="451" width="1590" height="167" rx="23" fill="#fbf7ee"/>
+      <use href="piece:postman-bag-icon" transform="translate(225 472) scale(.35)"/>
+      <text x="382" y="550" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="49" font-weight="790" fill="#2b2622">postman + Mail Attendant का काम</text>
+      <g id="same-rule">
+        <rect x="1310" y="489" width="403" height="88" rx="33" fill="#e3f1e8"/>
+        <text x="1511.5" y="547" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="780" fill="#2e7d4f">यही नियम लागू</text>
+      </g>
+    </g>
+    <g id="carrier-row">
+      <rect x="165" y="644" width="1590" height="317" rx="23" fill="#fbf7ee"/>
+      <use href="piece:rms-mail-van" transform="translate(189 698) scale(.134)"/>
+      <text x="382" y="745" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="790" fill="#2b2622">Departmental और GDS mail carriers</text>
+      <rect id="direct-held-mark" x="1030.5" y="794" width="92.5" height="64" rx="4" fill="#fde9a6" opacity=".85"/>
+      <text id="direct-exchange" x="382" y="837" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="720" fill="#2b2622">RMS sections / mail offices से सीधे डाक बदल सकते</text>
+      <text id="carrier-help" x="382" y="917" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="720" fill="#2b2622">Mail Attendants की मदद में भी</text>
+    </g>
+  </g>
+  <g id="spare">
+    <text x="960" y="218" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="63" font-weight="830" fill="#9e1b1b">RMS exchange न हो तब</text>
+    <path d="M735 860H1185" fill="none" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+    <use href="piece:post-office-front" transform="translate(708 456.8) scale(1.2)"/>
+    <path id="packer-arrow" d="M738 678H625m19-14-19 14 19 14" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="delivery-arrow" d="M1182 678H1295m-19-14 19 14-19 14" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="packer-panel">
+      <rect x="160" y="605" width="460" height="146" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="390" y="697" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="800" fill="#2b2622">अंदर: packer</text>
+    </g>
+    <g id="delivery-panel">
+      <rect x="1300" y="605" width="460" height="146" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1530" y="697" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="53" font-weight="800" fill="#2b2622">बाहर: delivery</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#more'],[3.50,'#spare']],
+ on:[
+  [.60,'fade','#carrier-help',{dur:.28}],
+  [9.36,'draw','#packer-arrow',{dur:.45}],
+  [9.86,'pop','#packer-panel',{from:.96,spring:'soft'}],
+  [11.22,'draw','#delivery-arrow',{dur:.43}],
+  [11.68,'pop','#delivery-panel',{from:.96,spring:'soft'}]
+ ]
+}
+</script>
+</section>
