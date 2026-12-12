@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s066" data-dur="9.32" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="station-locks">
+    <text x="140" y="221" font-family="Inter,sans-serif" font-size="66" font-weight="820" fill="#9e1b1b">Station mail box</text>
+    <use id="station-box" href="piece:station-mail-box-two-locks" transform="translate(624 357.2) scale(1.6)"/>
+    <g id="bag-cutaway">
+      <use href="piece:special-mail-bag" transform="translate(761 655) scale(.25)"/>
+      <use href="piece:special-mail-bag" transform="translate(854 655) scale(.25)"/>
+    </g>
+    <g id="lock-labels">
+      <path d="M1098 792V843H1291L1375 489H1436M1194 774L1325 774L1410 573H1436" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="1098" cy="792" r="7" fill="#fff" stroke="#6f6a63" stroke-width="3"/>
+      <circle cx="1194" cy="774" r="7" fill="#fff" stroke="#6f6a63" stroke-width="3"/>
+      <rect x="1440" y="451" width="260" height="76" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1440" y="535" width="260" height="76" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="lock-label-a" x="1570" y="505" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">ताला A</text>
+      <text id="lock-label-b" x="1570" y="589" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">ताला B</text>
+    </g>
+    <g id="different-pattern">
+      <rect x="1380" y="635" width="350" height="76" rx="27" fill="#fde9a6"/>
+      <text x="1555" y="688" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="790" fill="#8a5d00">अलग pattern</text>
+    </g>
+    <g id="fastener-notes">
+    <g id="hasp-callout">
+      <rect x="1325" y="741" width="410" height="120" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1530" y="790" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="780" fill="#2b2622">hasps, hinges:</text>
+      <text x="1530" y="839" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="730" fill="#2b2622">अंदर से लगे और कसे</text>
+    </g>
+    <g id="nut-callout">
+      <rect x="1325" y="873" width="410" height="111" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="nuts-top" x="1530" y="919" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="780" fill="#2b2622">staples के nuts:</text>
+      <text id="nuts-bottom" x="1530" y="965" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="730" fill="#2b2622">अंदर की तरफ़</text>
+    </g>
+    </g>
+    <path id="key-leader-a" d="M388 772L523 887H1030L1098 802" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 12"/>
+    <path id="key-leader-b" d="M1516 767L1371 807H1276L1194 784" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-dasharray="10 12"/>
+    <g id="attendant-key-a">
+      <use href="piece:key-icon" transform="translate(185 726) scale(.94)"/>
+      <text x="315" y="810" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="830" fill="#2b2622">A</text>
+    </g>
+    <g id="attendant-key-b">
+      <use href="piece:key-icon" transform="translate(1505 726) scale(.94)"/>
+      <text x="1635" y="810" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="830" fill="#2b2622">B</text>
+    </g>
+    <text id="attendant-key-a-caption" x="300" y="863" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="790" fill="#2b2622">Mail Attendant 1</text>
+    <text id="attendant-key-b-caption" x="1620" y="863" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="790" fill="#2b2622">Mail Attendant 2</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1.12,x:-22,y:-10}],[4.74,{zoom:1.12,x:-22,y:-10}],[5.74,{zoom:1,x:0,y:0},'inOut']],
+ update(t,section,$){
+  const a=Math.max(0,Math.min(1,(t-4.74)/.54)), b=a*a*(3-2*a);
+  for(const e of $('#fastener-notes'))e.setAttribute('transform','translate('+(-1180*b)+' '+(-412*b)+')');
+ },
+ on:[
+  [.74,'fade','#nut-callout',{dur:.29}],
+  [4.74,'color','#hasp-callout text,#nuts-top,#nuts-bottom',{to:'#6f6a63',dur:.35}],
+  [5.26,'slide','#attendant-key-a',{from:'left',dist:105,spring:'soft'}],
+  [5.26,'slide','#attendant-key-b',{from:'right',dist:105,spring:'soft'}],
+  [5.56,'fade','#attendant-key-a-caption,#attendant-key-b-caption',{dur:.29}],
+  [8.62,'reveal','#key-leader-a',{from:'left',dur:.42}],
+  [8.62,'reveal','#key-leader-b',{from:'right',dur:.42}]
+ ]
+}
+</script>
+</section>
