@@ -1,0 +1,71 @@
+<section class="vs-scene" id="s078" data-dur="8.820" data-in="cut" data-section="PART 4 · ATTENDANCE &amp; CHARGE" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="reg">
+ <text x="960" y="229" text-anchor="middle" font-family="Inter,sans-serif" font-size="60" font-weight="820" fill="#9e1b1b">TMO · attendance record</text>
+ <g id="attendance-book">
+  <use href="piece:register-book" transform="translate(244 270) scale(.9)"/>
+  <text x="514" y="418" text-anchor="middle" font-family="Inter,sans-serif" font-size="31" font-weight="770" fill="#2b2622">Attendance</text>
+  <text x="514" y="451" text-anchor="middle" font-family="Inter,sans-serif" font-size="31" font-weight="770" fill="#2b2622">Register</text>
+ </g>
+ <g id="attendance-term">
+  <text x="452" y="911" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">attendance register</text>
+  <text x="452" y="968" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="650" fill="#6f6a63">उपस्थिति रजिस्टर</text>
+ </g>
+ <g id="attendance-page">
+  <rect x="820" y="300" width="940" height="600" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="847" y="322" width="887" height="96" rx="14" fill="#f3ead6"/>
+  <path d="M1290 324V867M848 436H1733M848 573H1733M848 710H1733M848 847H1733" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+  <text id="att-sign-heading" x="1068" y="384" text-anchor="middle" font-family="Inter,sans-serif" font-size="50" font-weight="810" fill="#2b2622">sign</text>
+  <path id="sign1" d="M944 523q28-43 49-28 9 11-11 30 25-15 44-36 12-13 26 2 4 13 26 1l75-8m-203 46 206-24" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="sign2" d="M959 654q18-31 44-27 15 5-11 28 31-13 47-32 11-15 26-2 3 14 20 5l74-22m-170 47 161-21" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="sign3" d="M948 785q33-44 53-27 5 8-7 22 35 0 54-25 11-13 23-3 10 15 32-1l52-13m-170 52 155-21" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+ <g id="arrival-times">
+ <text x="1514" y="384" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="810" fill="#2b2622">आने का समय</text>
+</g>
+<path id="arrival-ink" d="M1377 519Q1447 514 1487 516 M1511 516L1636 514 M1384 652Q1432 649 1480 644 M1510 647L1622 647 M1379 785Q1432 783 1490 774 M1510 781L1630 778" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+</g>
+</g>
+
+<g id="checks">
+ <text x="160" y="219" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="62" font-weight="820" fill="#9e1b1b">Section in-charge देखता है</text>
+ <g id="station-time-move"><g id="station-time">
+  <use href="piece:clock-icon" transform="translate(660 361) scale(.24)"/>
+  <text x="765" y="428" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="750" fill="#2b2622">तय समय पर station</text>
+ </g></g>
+ <g id="check-frame-1"><rect x="160" y="300" width="780" height="310" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle cx="235" cy="374" r="32" fill="#9e1b1b"/>
+ <path d="M218 373l12 12 22-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="check-frame-2"><rect x="980" y="300" width="780" height="310" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle cx="1055" cy="374" r="32" fill="#9e1b1b"/>
+ <path d="M1038 373l12 12 22-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="check-frame-3"><rect x="160" y="650" width="780" height="310" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle cx="235" cy="724" r="32" fill="#9e1b1b"/>
+ <path d="M218 723l12 12 22-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="check-frame-4"><rect x="980" y="650" width="780" height="310" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle cx="1055" cy="724" r="32" fill="#9e1b1b"/>
+ <path d="M1038 723l12 12 22-24" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#reg'],[2.00,'#checks']],
+ update(t,section,$){
+  const node=$('#station-time-move')[0];
+  if(!node)return;
+  const f=Math.max(0,Math.min(1,(t-5.90)/.40));
+  const eased=f*f*(3-2*f);
+  node.setAttribute('transform',`translate(${410*eased} ${-208*eased})`);
+ },
+ on:[
+ [.30,'fade','#arrival-times',{dur:.32}],
+ [.30,'draw','#arrival-ink',{dur:.62}],
+ [3.26,'pop','#station-time',{from:.91,spring:'soft'}],
+ [6.16,'fade','#check-frame-1',{dur:.32}],
+ [6.31,'fade','#check-frame-2',{dur:.32}],
+ [6.46,'fade','#check-frame-3',{dur:.32}],
+ [6.61,'fade','#check-frame-4',{dur:.32}]
+ ]
+}
+</script>
+</section>
