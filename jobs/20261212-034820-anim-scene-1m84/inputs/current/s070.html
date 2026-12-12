@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s070" data-dur="10.28" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="more">
+    <rect x="140" y="190" width="1640" height="800" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="attendant-condition">
+      <rect x="165" y="220" width="1590" height="206" rx="23" fill="#fbf7ee"/>
+      <use href="piece:post-office-front" transform="translate(195 256) scale(.32)"/>
+      <text x="382" y="296" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">Mail Attendant का काम</text>
+      <rect x="380" y="324" width="1110" height="72" rx="25" fill="#f3ead6"/>
+      <text x="414" y="374" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#2b2622">शर्त: stamps <tspan font-family="Inter,sans-serif" fill="#8a5d00" font-weight="820">cancel</tspan> करने के काम पर न हो</text>
+    </g>
+    <g id="postman-row">
+      <rect x="165" y="451" width="1590" height="167" rx="23" fill="#fbf7ee"/>
+      <use href="piece:postman-bag-icon" transform="translate(225 472) scale(.35)"/>
+      <text x="382" y="550" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="49" font-weight="790" fill="#2b2622">postman + Mail Attendant का काम</text>
+      <g id="same-rule">
+        <rect x="1310" y="489" width="403" height="88" rx="33" fill="#e3f1e8"/>
+        <text x="1511.5" y="547" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="780" fill="#2e7d4f">यही नियम लागू</text>
+      </g>
+    </g>
+    <g id="carrier-row">
+      <rect x="165" y="644" width="1590" height="317" rx="23" fill="#fbf7ee"/>
+      <use href="piece:rms-mail-van" transform="translate(189 698) scale(.134)"/>
+      <text x="382" y="745" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="54" font-weight="790" fill="#2b2622">Departmental और GDS mail carriers</text>
+      <text id="direct-exchange" x="382" y="837" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="720" fill="#2b2622">RMS sections / mail offices से सीधे डाक बदल सकते</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+   [.20,'pop','#same-rule',{from:.94}],
+   [2.50,'slide','#carrier-row',{from:'down',dist:35,spring:'soft'}],
+   [5.64,'fade','#direct-exchange',{dur:.32}],
+   [8.40,'highlight','#direct-exchange',{words:'सीधे',color:'#fde9a6',opacity:.85,pad:6,dur:.40}]
+ ]
+}
+</script>
+</section>
