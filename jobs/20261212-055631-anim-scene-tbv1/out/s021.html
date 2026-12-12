@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s021" data-dur="11.30" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="record">
+ <text x="960" y="237" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="70" font-weight="820" fill="#9e1b1b">निगरानी</text>
+ <g id="record-diagram-scale">
+ <g id="record-officer">
+  <rect x="160" y="300" width="680" height="177" rx="29" fill="#9e1b1b"/>
+  <text x="500" y="408" text-anchor="middle" font-family="Inter,sans-serif" font-size="62" font-weight="820" fill="#fff">Record Officer</text>
+ </g>
+ <g id="record-staff">
+  <path id="record-link-guide" d="M500 477V620" fill="none" stroke="#c9ad7f" stroke-width="5" stroke-linecap="round"/>
+  <rect x="160" y="620" width="680" height="177" rx="29" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="500" y="729" text-anchor="middle" font-family="Inter,sans-serif" font-size="54" font-weight="800" fill="#2b2622">Record Office staff</text>
+ </g>
+
+<path id="officer-staff-arrow" d="M500 486V606m-15-19 15 19 15-19" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="direct-report" x="559" y="563" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="43" font-weight="750" fill="#6f6a63">सीधे नीचे</text>
+ </g>
+</g>
+<g id="paper-route">
+ <use href="piece:registered-list-sheet" transform="translate(884 377) scale(.68)"/>
+ <text x="992.8" y="725" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="810" fill="#2b2622">Work-papers</text>
+ <use href="piece:post-office-front" transform="translate(1312 316) scale(1.24)"/>
+ <text x="1572.4" y="496" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="830" fill="#2b2622">Record Office</text>
+ <path d="M1312 736H1833" fill="none" stroke="#c9ad7f" stroke-width="3" stroke-linecap="round"/>
+</g>
+<path id="papers-out" d="M1294 478H1120m20-16-20 16 20 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="papers-return" d="M1120 622H1294m-20-16 20 16-20 16" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="records-returned" x="1207" y="827" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">records वापस जमा</text>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,"draw","#officer-staff-arrow",{dur:.60}],
+  [1.68,"fade","#direct-report",{dur:.28}],
+  [3,"fade","#paper-route",{dur:.30}],
+  [5.20,"draw","#papers-out",{dur:.45}],
+  [8.88,"draw","#papers-return",{dur:.45}],
+  [8.88,"fade","#records-returned",{dur:.29}]
+ ],
+ update(t,section,$) {
+  const f=Math.max(0,Math.min(1,(t-.68)/.78));
+  const z=1+.18*f*f*(3-2*f);
+  $("#record-diagram-scale")[0]?.setAttribute("transform",`translate(160 300) scale(${z}) translate(-160 -300)`);
+ }
+}
+</script>
+</section>
