@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s010" data-dur="11.16" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="table">
+    <rect x="120" y="180" width="1680" height="780" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M148 180H1772Q1800 180 1800 208V277H120V208Q120 180 148 180Z" fill="#9e1b1b"/>
+    <text x="152" y="244" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="810" fill="#fff">Unit · इकाई</text>
+    <text x="672" y="244" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="810" fill="#fff">क्या है</text>
+    <text x="1410" y="244" font-family="Inter,sans-serif" font-size="46" font-weight="810" fill="#fff">In-charge</text>
+    <g id="units-row-1">
+      <rect x="123" y="290" width="1674" height="190" rx="16" fill="#fbf7ee"/>
+      <text id="unit-term-1" x="152" y="366" font-family="Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622">Transit section</text>
+      <text id="unit-hi-1" x="152" y="423" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#2b2622">पारवहन अनुभाग</text>
+      <g id="unit-definition-1">
+      <rect id="moving-office-mark" width="0" height="0" rx="4" fill="#fde9a6" fill-opacity=".84"/>
+      <text id="moving-office" x="672" y="366" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">चलता office, रेल या</text>
+      <text x="672" y="423" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">steamer रास्ता</text>
+      </g>
+      <g id="unit-officer-1">
+      <text x="1410" y="366" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Mail Guard या</text>
+      <text x="1410" y="423" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Mail Agent</text>
+      </g>
+
+    </g>
+    <g id="units-row-2">
+      <rect x="123" y="490" width="1674" height="190" rx="16" fill="#f3ead6"/>
+      <text id="unit-term-2" x="140" y="566" font-family="Inter,sans-serif" font-size="52" font-weight="750" fill="#2b2622" textLength="398" lengthAdjust="spacingAndGlyphs">Transit Mail Office</text>
+      <text id="unit-hi-2" x="152" y="623" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="750" fill="#2b2622">पारवहन डाक कार्यालय</text>
+      <g id="unit-definition-2">
+      <text id="tmo-fixed-location" x="672" y="566" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">टिकी unit</text>
+      <text id="tmo-closed-bags" x="672" y="623" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">, मुख्य रूप से बंद थैले</text>
+      </g>
+      
+      <g id="unit-officer-2">
+      <text id="tmo-agent" x="1410" y="566" font-family="Inter,sans-serif" font-size="44" font-weight="750" fill="#2b2622">Mail Agent</text>
+      <text id="tmo-guard" x="1410" y="623" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="750" fill="#2b2622">(Mail Guard भी)</text>
+      </g>
+      <g id="tmo-short"><rect id="tmo-inline-pill" x="554" y="532" width="72" height="44" rx="16" fill="#9e1b1b"/><text x="590" y="562" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="820" fill="#fff">TMO</text></g>
+    </g>
+    <g id="units-row-3">
+      <rect x="123" y="690" width="1674" height="190" rx="16" fill="#fbf7ee"/>
+    </g>
+    <path d="M640 277V882M1380 277V882" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <text x="152" y="932" font-family="Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">Postal Manual Vol. V</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[5.40,{zoom:1}],[6.20,{x:0,y:0,zoom:1.04}],[10.12,{x:0,y:0,zoom:1.04}],[10.60,{zoom:1,x:0,y:0}]],
+ update(t,section,$){
+   const el=$('#moving-office')[0],mark=$('#moving-office-mark')[0],phrase='चलता',pad=6;
+   if(!el||!mark||!el.getExtentOfChar)return;
+   const at=el.textContent.indexOf(phrase);if(at<0)return;
+   let x0=Infinity,y0=Infinity,x1=-Infinity,y1=-Infinity;
+   for(let k=at;k<at+phrase.length;k++){
+    const b=el.getExtentOfChar(k);
+    x0=Math.min(x0,b.x);y0=Math.min(y0,b.y);x1=Math.max(x1,b.x+b.width);y1=Math.max(y1,b.y+b.height);
+   }
+   if(Number.isFinite(x0))for(const [k,v] of Object.entries({x:x0-pad,y:y0-pad*.5,width:(x1-x0+2*pad).toFixed(2),height:y1-y0+pad}))mark.setAttribute(k,v);
+ },
+ on:[
+   [1.20,'fade','#tmo-closed-bags',{dur:.40}],
+   [4.78,'fade','#tmo-agent',{dur:.36}],
+   [8.06,'fade','#tmo-guard',{dur:.30}],
+   [8.06,'highlight','#tmo-guard',{words:'Mail Guard भी',color:'#fde9a6',opacity:.85,pad:6,dur:.36}]
+ ]
+}
+</script>
+</section>
