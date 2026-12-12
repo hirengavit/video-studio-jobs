@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s025" data-dur="9.31" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="msa">
+    <g id="hsa-card">
+      <rect x="80" y="290" width="792" height="360" rx="40" fill="#9e1b1b"/>
+      <rect x="107" y="317" width="738" height="306" rx="27" fill="none" stroke="#b8403a" stroke-width="4"/>
+      <text x="476" y="466" text-anchor="middle" font-family="Inter,sans-serif" font-size="68" font-weight="800" fill="#fff">Selection grade HSA</text>
+      <text x="476" y="548" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="650" fill="#fff">in-charge</text>
+    </g>
+    <path id="assignment-arrow" d="M886 470H940m-19-19 19 19-19 19" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="msa-card">
+      <rect x="956" y="290" width="884" height="360" rx="40" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+      <g id="msa-name"><text x="1398" y="444" text-anchor="middle" font-family="Inter,sans-serif" font-size="91" font-weight="800" fill="#2b2622">Mail Sorting</text>
+      <text x="1398" y="548" text-anchor="middle" font-family="Inter,sans-serif" font-size="91" font-weight="800" fill="#2b2622">Assistant</text></g>
+    </g>
+    <g id="receipt-chip">
+      <rect x="1249" y="670" width="298" height="70" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1398" y="719" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">डाक लेना</text>
+    </g>
+    <g id="dispatch-chip">
+      <rect x="1273.5" y="750" width="249" height="70" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1398" y="799" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">भेजना</text>
+    </g>
+    <g id="closing-chip">
+      <rect x="1115.5" y="830" width="565" height="70" rx="35" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <text x="1398" y="879" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="720" fill="#2b2622">transit bag बंद करना</text>
+    </g>
+    <g id="who-gets-duty">
+      <rect x="986" y="944" width="824" height="84" rx="40" fill="#fde9a6"/>
+      <text x="1398" y="1000" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="55" font-weight="820" fill="#2b2622">कौन सा काम → किसे?</text>
+    </g>
+  </g>
+   <g id="overtime">
+     <rect x="380" y="300" width="1160" height="220" rx="26" fill="#fff" stroke="#9e1b1b" stroke-width="5"/>
+     <rect x="398" y="318" width="1124" height="184" rx="19" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 13"/>
+     <text x="960" y="407" text-anchor="middle" font-family="Inter,sans-serif" font-size="79" font-weight="820" fill="#2b2622">Overtime duty</text>
+     <text id="overtime-hi" x="960" y="475" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="660" fill="#6f6a63">समयोपरि कार्य</text>
+     <g id="overtime-bar"><g id="overtime-rule"><use href="piece:duty-hours-bar" transform="translate(300 680) scale(.88)"/></g>
+       <text id="overtime-segment-label" x="1492" y="675" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="40" font-weight="700" fill="#8a5d00">तय duty के बाद</text>
+     </g>
+   </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#msa'],[5.47,'#overtime']],
+ update(t,section,$){
+  const ticks=$('#overtime-rule #ticks')[0];
+  if(ticks){ticks.setAttribute('stroke','#6f6a63');ticks.setAttribute('opacity','.5');}
+  const seg=$('#overtime-rule #seg-end')[0];
+  if(seg)seg.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-7.97)/.31))));
+ },
+ on:[
+  [2.08,'fade','#who-gets-duty',{dur:.29}],
+  [5.97,'fade','#overtime-hi',{dur:.28}],
+  [7.03,'draw','#overtime-rule',{dur:.61}],
+  [7.97,'fade','#overtime-segment-label',{dur:.31}]
+ ]
+}
+</script>
+</section>
