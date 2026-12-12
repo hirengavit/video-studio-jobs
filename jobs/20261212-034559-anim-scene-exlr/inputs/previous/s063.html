@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s063" data-dur="12.76" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="fact">
+<g id="platform-quote">
+ <rect x="120" y="190" width="1680" height="770" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <text id="rule-heading" x="220" y="274" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="810" fill="#9e1b1b">सबसे ज़रूरी नियम</text>
+ <path d="M220 316H1470" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+ <g id="quote-body">
+  <rect id="quote-line-1-carry-0" x="872" y="361" width="370" height="79" rx="4" fill="#fde9a6" opacity=".94"/>
+  <text id="quote-line-1" x="220" y="420" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="58" font-weight="500" fill="#2b2622">The Mail Attendant shall be on the platform</text>
+  <rect id="quote-line-2-carry-0" x="215" y="466" width="334" height="80" rx="4" fill="#fde9a6" opacity=".94"/>
+  <rect id="quote-line-2-carry-1" x="552" y="466" width="433" height="80" rx="4" fill="#fde9a6" opacity=".94"/>
+  <text id="quote-line-2" x="220" y="525" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="58" font-weight="500" fill="#2b2622">with the mails at least 10 minutes</text>
+  <text id="quote-line-3" x="220" y="630" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="58" font-weight="500" fill="#2b2622">before the arrival of the train.</text>
+ </g>
+ <g id="clock">
+  <use href="piece:clock-icon" transform="translate(1510 221) scale(.6)"/>
+ </g>
+ <text id="quote-source" x="220" y="709" font-family="Inter,sans-serif" font-size="36" font-weight="580" fill="#6f6a63">Postal Manual Vol. VI Part III</text>
+ <g id="quote-gist">
+  <rect x="184" y="754" width="1552" height="146" rx="22" fill="#f3ead6"/>
+  <text id="gist-label" x="222" y="805" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="720" fill="#9e1b1b">सार (gist)</text>
+  <text id="gist-summary" x="222" y="867" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="680" fill="#2b2622">डाक के साथ platform पर, train आने से कम से कम 10 मिनट पहले।</text>
+ </g>
+ <g id="empty-hands-chip">
+  <rect x="1330" y="906" width="404" height="53" rx="22" fill="#e8eaed"/>
+  <text id="empty-hands-copy" x="1532" y="945" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="42" font-weight="780" fill="#4b4f58">खाली हाथ ✗</text>
+ </g>
+</g>
+<g id="arrival-fact-stamp">
+ <use href="piece:form-number-stamp" transform="translate(1024 420) scale(1.4)"/>
+ <text x="1360" y="607" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="80" font-weight="820" fill="#fff">10 मिनट</text>
+ <text x="1360" y="709" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#fff">arrival से पहले</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1.04}],[1.02,{zoom:1},'inOut'],[9.24,{zoom:1}],[9.94,{zoom:1.05},'inOut']],
+ update(t,section,$){
+  const q=Math.max(0,Math.min(1,(t-9.24)/.40));
+  for(const e of $('#platform-quote'))e.setAttribute('opacity',String(1-.60*q));
+ },
+ on:[
+  [1.78,'underline','#quote-line-3',{words:'arrival',color:'#8a5d00',width:5,dur:.36}],
+  [3.28,'fade','#quote-gist',{dur:.28}],
+  [3.52,'highlight','#gist-summary',{words:'डाक के साथ',color:'#f2b705',opacity:.41,pad:5,dur:.30}],
+  [5.44,'pop','#empty-hands-chip',{from:.96,spring:'soft'}],
+  [6.46,'strike','#empty-hands-copy',{words:'खाली हाथ',color:'#4b4f58',width:5,dur:.36}],
+  [9.24,'stamp','#arrival-fact-stamp',{from:1.1,rot:-4,spring:'soft'}]
+ ]
+}
+</script>
+</section>
