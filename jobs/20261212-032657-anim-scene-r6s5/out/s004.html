@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s004" data-dur="12.44" data-in="cut" data-section="INTRODUCTION · RMS DUTIES" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="timeline">
+  <text x="160" y="223" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="69" font-weight="830" fill="#9e1b1b">एक duty, शुरू से आख़िर तक</text>
+  <rect id="duty-track" x="160" y="411" width="1600" height="18" rx="9" fill="#ead9a8"/>
+  <rect id="duty-progress" x="160" y="411" width="0" height="18" rx="9" fill="#9e1b1b"/>
+  <g id="duty-stage-1">
+   <path d="M352 431V500" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="352" cy="420" r="14" fill="#9e1b1b" stroke="#fff" stroke-width="3"/>
+   <rect x="160" y="500" width="385" height="380" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <circle cx="352" cy="572" r="35" fill="#9e1b1b"/>
+   <text x="352" y="585" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#fff">1</text>
+   <text id="stage-1-line-1" x="352" y="654" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">समय पर पहुँचना</text>
+   <text id="stage-1-line-2" x="352" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">+ charge लेना</text>
+  </g>
+  <g id="duty-stage-2">
+   <path d="M757 431V500" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="757" cy="420" r="14" fill="#9e1b1b" stroke="#fff" stroke-width="3"/>
+   <rect x="565" y="500" width="385" height="380" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <circle cx="757" cy="572" r="35" fill="#9e1b1b"/>
+   <text x="757" y="585" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#fff">2</text>
+   <text id="stage-2-line-1" x="757" y="654" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">थैले लेना,</text>
+   <text id="stage-2-line-2" x="757" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">सँभालना,</text>
+   <text id="stage-2-line-3" x="757" y="778" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">आगे भेजना</text>
+  </g>
+  <g id="duty-stage-3">
+   <path d="M1162 431V500" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="1162" cy="420" r="14" fill="#9e1b1b" stroke="#fff" stroke-width="3"/>
+   <rect x="970" y="500" width="385" height="380" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <circle cx="1162" cy="572" r="35" fill="#9e1b1b"/>
+   <text x="1162" y="585" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#fff">3</text>
+   <text id="stage-3-line-1" x="1162" y="654" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">हर काम का</text>
+   <text id="stage-3-line-2" x="1162" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">record</text>
+  </g>
+  <g id="duty-stage-4">
+   <path d="M1567 431V500" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="1567" cy="420" r="14" fill="#f2b705" stroke="#fff" stroke-width="3"/>
+   <rect x="1375" y="500" width="385" height="380" rx="27" fill="#fff5cf" stroke="#ead9a8" stroke-width="3"/>
+   <circle cx="1567" cy="572" r="35" fill="#9e1b1b"/>
+   <text x="1567" y="585" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="830" fill="#fff">4</text>
+   <text id="stage-4-line-1" x="1567" y="654" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="780" fill="#2b2622">जाँच</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  let w=0;
+  for(const start of [.66,4.36,8.38,10.24]){
+   const p=Math.max(0,Math.min(1,(t-start)/.47));
+   w+=400*p*p*(3-2*p);
+  }
+  for(const n of $('#duty-progress'))n.setAttribute('width',String(w));
+ },
+ on:[
+  [.66,'pop','#duty-stage-1',{from:.95,spring:'soft'}],
+  [4.36,'pop','#duty-stage-2',{from:.95,spring:'soft'}],
+  [8.38,'pop','#duty-stage-3',{from:.95,spring:'soft'}],
+  [10.24,'pop','#duty-stage-4',{from:.95,spring:'soft'}],
+  [11.14,'fade','#stage-4-line-1',{dur:.27}]
+ ]
+}
+</script>
+</section>
