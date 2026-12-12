@@ -4,8 +4,7 @@
 <g id="office-shot">
   <use href="piece:post-office-front" transform="translate(645 230) scale(1.5)"/>
   <text id="mail-office-sign" x="960" y="450" text-anchor="middle" font-family="Inter,sans-serif" font-size="47" font-weight="830" fill="#9e1b1b">Mail office</text>
-  <text id="office-hours" x="366" y="830" font-family="Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622">working hours</text>
-  <text id="office-no-exit" x="794" y="830" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622">में office नहीं छोड़ा जाता</text>
+  <text id="office-hours" x="960" y="830" text-anchor="middle" xml:space="preserve" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622"><tspan font-family="Inter,sans-serif">working hours</tspan><tspan id="office-no-exit" font-family="'Noto Sans Devanagari',Inter,sans-serif"> में office नहीं छोड़ा जाता</tspan></text>
  <path id="office-rule-underline" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round"/>
  <g id="only-hsa">
   <rect x="525" y="160" width="870" height="76" rx="32" fill="#9e1b1b"/>
@@ -29,7 +28,7 @@
  shots:[[0,"#office-shot"],[6.03,"#van-shot2"]],
  camera:[[0,{zoom:1}],[10.87,{zoom:1}],[11.97,{on:"#van-window-shutter",zoom:1.2,x:80,y:110},"inOut"]],
  update(t,section,$){
-  const e=$('#office-no-exit')[0],p=$('#office-rule-underline')[0];if(!e||!p||!e.getExtentOfChar)return;
+  const e=$('#office-hours')[0],p=$('#office-rule-underline')[0];if(!e||!p||!e.getExtentOfChar)return;
   const word="नहीं",i=e.textContent.indexOf(word);if(i<0)return;
   let x=Infinity,z=-Infinity,Y=-Infinity,top=Infinity;
   for(let k=i;k<i+word.length;k++){try{const b=e.getExtentOfChar(k);x=Math.min(x,b.x);z=Math.max(z,b.x+b.width);Y=Math.max(Y,b.y+b.height);top=Math.min(top,b.y);}catch{}}
