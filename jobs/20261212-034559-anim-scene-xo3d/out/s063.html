@@ -1,0 +1,80 @@
+<section class="vs-scene" id="s063" data-dur="12.76" data-in="cut" data-section="PART 3 · MAIL ATTENDANT" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="fact">
+<g id="platform-quote">
+ <rect x="120" y="190" width="1680" height="770" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <text id="rule-heading" x="220" y="274" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="810" fill="#9e1b1b">सबसे ज़रूरी नियम</text>
+ <path d="M220 316H1470" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+ <g id="quote-body">
+  <text id="quote-line-1" x="200" y="389" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="60" font-weight="500" fill="#2b2622">The Mail Attendant shall be</text>
+  <text id="quote-line-2" x="200" y="470" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="60" font-weight="500" fill="#2b2622">on the platform with the mails</text>
+  <text id="quote-line-3" x="200" y="551" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="60" font-weight="500" fill="#2b2622">at least 10 minutes before</text>
+  <text id="quote-line-4" x="200" y="632" font-family="Georgia,serif" style="font-family:Georgia,serif" font-size="60" font-weight="500" fill="#2b2622">the arrival of the train.</text>
+ </g>
+ <g id="clock">
+  <use href="piece:clock-icon" transform="translate(1510 221) scale(.6)"/>
+ </g>
+ <text id="quote-source" x="200" y="720" font-family="Inter,sans-serif" font-size="30" font-weight="580" fill="#6f6a63">Postal Manual Vol. VI Part III</text>
+ <g id="quote-gist">
+  <rect x="160" y="780" width="1240" height="140" rx="22" fill="#f3ead6"/>
+  <text id="gist-label" x="204" y="830" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="720" fill="#9e1b1b">सार (gist)</text>
+  <text id="gist-summary" x="204" y="887" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="680" fill="#2b2622">डाक के साथ platform पर, train आने से कम से कम 10 मिनट पहले।</text>
+ </g>
+ <g id="empty-hands-chip">
+  <rect x="1440" y="842" width="300" height="70" rx="22" fill="#e8eaed"/>
+  <text id="empty-hands-copy" x="1590" y="891" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="780" fill="#4b4f58">खाली हाथ ✗</text>
+ </g>
+</g>
+<g id="arrival-fact-stamp">
+ <use href="piece:form-number-stamp" transform="translate(1024 340) scale(1.4)"/>
+ <text x="1360" y="527" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="80" font-weight="820" fill="#fff">10 मिनट</text>
+ <text x="1360" y="629" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#fff">arrival से पहले</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1.04}],[1.02,{zoom:1},'inOut'],[9.24,{zoom:1}],[9.94,{zoom:1.05},'inOut']],
+ update(t,section,$){
+  const marks=[
+    ['#quote-line-2','on the platform','carry-gold-1','gold','#fde9a6'],
+    ['#quote-line-2','with the mails','carry-gold-2','gold','#fde9a6'],
+    ['#quote-line-3','at least 10 minutes','carry-gold-3','gold','#fde9a6']
+  ];
+   for(const [sel,word,id,kind,color] of marks){
+    const e=$(sel)[0]; if(!e)continue;
+    const start=e.textContent.indexOf(word); if(start<0)continue;
+    let left=Infinity,top=Infinity,right=-Infinity,bottom=-Infinity;
+    for(let i=start;i<start+word.length;i++){
+      try{const b=e.getExtentOfChar(i);left=Math.min(left,b.x);top=Math.min(top,b.y);right=Math.max(right,b.x+b.width);bottom=Math.max(bottom,b.y+b.height);}catch{}
+    }
+    if(!Number.isFinite(left)||right<=left||bottom<=top)continue;
+    const attrs=(n,a)=>{for(const [k,v] of Object.entries(a))n.setAttribute(k,String(v));};
+    let n=$('#'+id)[0]; const highlight=kind==='highlight'||kind==='gold';
+    if(!n){
+      n=document.createElementNS('http://www.w3.org/2000/svg',highlight?'rect':'path');n.id=id;
+      e.parentNode.insertBefore(n,highlight?e:e.nextSibling);
+    }
+    if(highlight)attrs(n,{x:left-5,y:top-2.5,width:right-left+10,height:bottom-top+5,rx:4,fill:color,'fill-opacity':kind==='gold'?.94:.41});
+    else{
+      const ht=bottom-top,wob=ht*(kind==='strike'?.06:.05),mid=(left+right)/2;
+      const y=kind==='strike'?top+ht*.55:bottom+6;
+      const d=kind==='strike'?'M'+(left-6)+' '+y+' Q'+mid+' '+(y+wob)+' '+(right+6)+' '+(y-wob*.5):'M'+left+' '+y+' Q'+mid+' '+(y+wob)+' '+right+' '+(y-wob*.4);
+      attrs(n,{d,fill:'none',stroke:color,'stroke-width':5,'stroke-linecap':'round'});
+    }
+   }
+  const q=Math.max(0,Math.min(1,(t-9.24)/.40));
+  for(const e of $('#platform-quote'))e.setAttribute('opacity',String(1-.60*q));
+ },
+ on:[
+  [1.78,'underline','#quote-line-4',{words:'arrival',color:'#8a5d00',width:5,dur:.36}],
+  [3.28,'fade','#quote-gist',{dur:.28}],
+  [3.52,'highlight','#gist-summary',{words:'डाक के साथ',color:'#f2b705',opacity:.41,pad:5,dur:.30}],
+  [5.44,'pop','#empty-hands-chip',{from:.96,spring:'soft'}],
+  [6.46,'strike','#empty-hands-copy',{words:'खाली हाथ',color:'#4b4f58',width:5,dur:.36}],
+  [9.24,'stamp','#arrival-fact-stamp',{from:1.1,rot:-4,spring:'soft'}]
+ ]
+}
+</script>
+</section>
