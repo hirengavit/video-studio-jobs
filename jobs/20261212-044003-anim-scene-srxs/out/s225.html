@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s225" data-dur="13.70" data-in="cut" data-section="KEY POINTS" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="span">
+ <text x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="820" fill="#9e1b1b">ज़िम्मेदारी कब से कब तक</text>
+ <path id="span-arrow" d="M160 560H1760m-38-25 38 25-38 25" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+ <g id="start-card">
+  <path d="M430 583V620" stroke="#9e1b1b" stroke-width="4"/>
+  <circle cx="430" cy="560" r="12" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="3"/>
+  <rect x="160" y="620" width="600" height="200" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="460" y="708" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="790" fill="#2b2622">letter-box clearance</text>
+  <text x="460" y="773" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">/ बंद डाक मिलना</text>
+ </g>
+ <g id="end-card">
+  <path d="M1490 583V620" stroke="#9e1b1b" stroke-width="4"/>
+  <circle cx="1490" cy="560" r="12" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="3"/>
+  <rect x="1160" y="620" width="600" height="200" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="1460" y="736" text-anchor="middle" font-family="Inter,sans-serif" font-size="49" font-weight="790" fill="#2b2622">delivery / dispatch</text>
+ </g>
+</g>
+
+<g id="bags">
+ <path d="M160 764H1780" fill="none" stroke="#c6ad7d" stroke-width="4" stroke-linecap="round"/>
+ <g id="opened-transit">
+  <use href="piece:parcel-bag" transform="translate(380 232) scale(1.2)"/>
+  <path d="M480 341Q581 313 705 341L696 384Q592 413 493 382Z" fill="#e7c991" stroke="#2b2622" stroke-width="5"/>
+  <ellipse cx="593" cy="341" rx="114" ry="29" fill="#625042" stroke="#2b2622" stroke-width="5"/>
+  <path d="M493 345Q586 366 696 345" fill="none" stroke="#ead9a8" stroke-width="4"/>
+ </g>
+ <path id="mouth-open-arrow" d="M591 340C591 312 601 280 621 250m-23 7 23-7-2 24" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="600" y="862" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="800" fill="#2b2622">transit bag · खुलता है</text>
+ <g id="forward-bags">
+  <use href="piece:special-mail-bag" transform="translate(950 507) scale(.55)"/>
+  <use href="piece:special-mail-bag" transform="translate(1170 507) scale(.55)"/>
+ </g>
+ <path id="forward-arrow" d="M1033 429H1590m-24-18 24 18-24 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="forward-label" x="1460" y="862" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">forward bags · बंद ही आगे</text>
+</g>
+<g id="attendant">
+ <g id="attendant-clock"><use href="piece:clock-icon" transform="translate(168 308) scale(1.26)"/></g>
+ <text id="attendant-line" x="420" y="834" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="760" fill="#2b2622">Mail Attendant · platform पर</text>
+ <g id="arrival-stamp">
+  <use href="piece:form-number-stamp" transform="translate(760 300) scale(1.6)"/>
+  <text id="ten-minutes" x="1144" y="506" text-anchor="middle" display="none" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="89" font-weight="830" fill="#fff">10 मिनट</text>
+  <text x="1144" y="643" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="800" fill="#fff">arrival से पहले</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,"#span"],[1.46,"#bags"],[8.32,"#attendant"]],
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){for(const e of $('#opened-transit #neck, #opened-transit #cord, #opened-transit #label'))e.setAttribute('display','none');},
+ on:[
+  [0,"fade","#end-card",{dur:.28}],
+  [1.90,"draw","#mouth-open-arrow",{dur:.38}],
+  [4.50,"pop","#forward-bags",{from:.95}],
+  [6.80,"move","#forward-bags",{by:[380,0],spring:"soft"}],
+  [6.80,"draw","#forward-arrow",{dur:.38}],
+  [7.00,"fade","#forward-label",{dur:.27}],
+  [8.45,"fade","#attendant-line",{dur:.28}],
+  [12.10,"stamp","#arrival-stamp",{from:1.07,rot:-4}]
+ ]
+}
+</script>
+</section>
