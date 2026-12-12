@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s023" data-dur="9.000" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<text id="term-heading" x="960" y="216" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="830" fill="#9e1b1b">बार-बार आने वाला शब्द</text>
+ <g id="meaning-card">
+  <rect x="200" y="240" width="1520" height="520" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path id="meaning-divider" d="M246 485H1674" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+  <rect id="retained-hsa-mark" width="0" height="0" rx="4" fill="#f2b705" fill-opacity=".40"/>
+  <text id="hsa-term" x="960" y="420" text-anchor="middle" font-family="Inter,sans-serif" font-size="84" font-weight="840" fill="#2b2622">Head Sorting Assistant</text>
+  <text id="in-charge-meaning" x="960" y="580" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="64" font-weight="820" fill="#9e1b1b">= set का in-charge</text>
+ </g>
+ <text id="term-source" x="200" y="820" font-family="Inter,sans-serif" font-size="36" font-weight="650" fill="#6f6a63">Postal Manual Vol. VII, Chapter 2</text>
+
+<text id="any-post" x="960" y="728" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="740" fill="#6f6a63" opacity="1">पद कुछ भी हो</text>
+<g id="post-pill-1"><rect x="200" y="780" width="560" height="106" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="480" y="846" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">Head Sorting Assistant</text></g>
+<g id="post-pill-2"><rect x="900" y="780" width="340" height="106" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1070" y="846" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">Mail Agent</text></g>
+<g id="post-pill-3"><rect x="1380" y="780" width="340" height="106" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1550" y="846" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="790" fill="#2b2622">Mail Guard</text></g>
+<path id="post-arrows" d="M480 778V689m-13 17 13-17 13 17 M1070 778V767Q1070 751 1090 751H1177Q1198 751 1198 731V689m-13 17 13-17 13 17 M1550 778V689m-13 17 13-17 13 17" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const e=$('#hsa-term')[0], r=$('#retained-hsa-mark')[0];if(!e||!r)return;
+  const b=e.getBBox();if(b.width>0)for(const [k,v] of Object.entries({x:b.x-8,y:b.y-4,width:(b.width+16).toFixed(2),height:b.height+8}))r.setAttribute(k,v);
+ },
+ on:[
+ [0,'fade','#meaning-divider',{dur:.34}],
+ [0,'fade','#in-charge-meaning',{dur:.34}],
+ [1.90,'out','#term-heading',{dur:.25}],
+ [1.90,'move','#meaning-card',{by:[0,-82],spring:'soft'}],
+ [1.90,'move','#term-source',{by:[0,156],spring:'soft'}],
+ [2.02,'fade','#any-post',{dur:.14}],
+ [3.22,'pop','#post-pill-1',{from:.90,spring:'soft'}],
+ [5.00,'pop','#post-pill-2',{from:.90,spring:'soft'}],
+ [6.26,'pop','#post-pill-3',{from:.90,spring:'soft'}],
+ [6.26,'draw','#post-arrows',{dur:.52}]
+ ]
+}
+</script>
+</section>
