@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s028" data-dur="8.96" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="both">
+    <text x="960" y="237" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="72" font-weight="820" fill="#9e1b1b">याद रखिए</text>
+    <g transform="translate(160 325)"><g id="duty-condition"><use href="piece:form-number-stamp" transform="scale(1.4)"/><text x="336" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="66" font-weight="810" fill="#fff">duty के बाद</text></g></g>
+    <g transform="translate(1088 325)"><g id="order-condition"><use href="piece:form-number-stamp" transform="scale(1.4)"/><text x="336" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="66" font-weight="810" fill="#fff">आदेश पर</text></g></g>
+    <text id="both-plus" x="960" y="570" text-anchor="middle" font-family="Inter,sans-serif" font-size="104" font-weight="770" fill="#2b2622">+</text>
+    <text id="both-together" x="960" y="897" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="58" font-weight="790" fill="#2b2622">दोनों साथ</text>
+    <path id="both-underline" d="M187 788Q440 802 823 789M1097 789Q1440 803 1739 788" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <g id="rest">
+    <g id="rest-house-icon" transform="translate(140.8 -251.4) scale(1.6)" stroke="#2b2622" stroke-width="6" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M263 432v-91h148v91z" fill="#fff"/>
+      <path d="M238 348l99-72 99 72z" fill="#f3ead6"/>
+      <path d="M320 431v-62h34v62m-74-65h22v24h-22m92-24h22v24h-22" fill="none"/>
+      <path d="M237 432h198" fill="none"/>
+    </g>
+    <g id="terminal-station">
+      <rect x="120" y="532" width="822" height="136" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="531" y="617" text-anchor="middle" font-family="Inter,sans-serif" font-size="50" font-weight="790" fill="#2b2622">Terminal station</text>
+    </g>
+    <g id="changing-station">
+      <rect x="978" y="532" width="822" height="136" rx="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1389" y="587" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="700" fill="#2b2622">Changing station</text>
+      <text x="1389" y="630" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="34" font-weight="630" fill="#6f6a63">बदली स्टेशन</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#both'],[6.20,'#rest']],
+ camera:[[0,{zoom:1}]],
+ on:[
+   [1.16,'stamp','#duty-condition',{from:1.16,rot:-4}],
+   [2.88,'stamp','#order-condition',{from:1.16,rot:4}],
+   [2.88,'fade','#both-plus',{dur:.22}],
+   [3.78,'fade','#both-together',{dur:.34}],
+   [3.78,'draw','#both-underline',{dur:.45}],
+   [6.20,'pop','#terminal-station',{from:.94}],
+   [7.50,'pop','#changing-station',{from:.94}],
+   [8.60,'fade','#rest-house-icon',{dur:.24}]
+ ]
+}
+</script>
+</section>
