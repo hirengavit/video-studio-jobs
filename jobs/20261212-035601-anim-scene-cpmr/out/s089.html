@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s089" data-dur="14.040" data-in="cut" data-section="PART 4 · ATTENDANCE &amp; CHARGE" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="area">
+  <text x="180" y="223" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="63" font-weight="830" fill="#9e1b1b">काम की जगह · 4 काम</text>
+  <g id="area-step-1">
+   <g id="area-step-shell-1"><rect x="180" y="290" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="356" r="34" fill="#9e1b1b"/><text x="250" y="369" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">1</text>
+   </g>
+   <g id="area-icon-1"><use href="piece:handbag-bedding-roll" transform="translate(313 282) scale(.52)"/></g>
+   <text id="area-task-1" x="315" y="372" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">bags और bedding दूर</text>
+  </g>
+  <g id="area-step-2">
+   <g id="area-step-shell-2"><rect x="180" y="466" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="532" r="34" fill="#9e1b1b"/><text x="250" y="545" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">2</text>
+   </g>
+   <g id="area-icon-2"><use href="piece:portfolio-case" transform="translate(324 474) scale(.3)"/></g>
+   <text id="area-task-2" x="315" y="548" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">portfolio खोलकर लगाना</text>
+  </g>
+  <g id="area-step-3">
+   <g id="area-step-shell-3"><rect id="area-row-3-back" x="180" y="642" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="708" r="34" fill="#9e1b1b"/><text x="250" y="721" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">3</text>
+   </g>
+   <g id="area-icon-3"><use href="piece:registered-list-sheet" transform="translate(354 651) scale(.27)"/></g>
+   <text id="area-task-3" x="315" y="724" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">papers: MDW के हिसाब से</text>
+   <text id="area-mdw-gloss" x="630" y="760" font-family="Inter,sans-serif" font-size="44" font-weight="540" fill="#6f6a63">MDW = memorandum of distribution of work</text>
+  </g>
+  <g id="area-step-4">
+   <g id="area-step-shell-4"><rect x="180" y="818" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="884" r="34" fill="#9e1b1b"/><text x="250" y="897" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">4</text>
+   </g>
+   <text id="area-task-4" x="315" y="900" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">खाली थैले तैयार</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+   for(const [n,start,y,to] of [[1,0,372,372],[2,4.84,548,548],[3,8.38,724,704]]){
+    const f=Math.max(0,Math.min(1,(t-start)/.34)), q=f*f*(3-2*f);
+    const label=$('#area-task-'+n)[0];
+    if(label){label.setAttribute('x',String(315+315*q));label.setAttribute('y',String(y+(to-y)*q));}
+    if(n===3){const back=$('#area-row-3-back')[0];if(back)back.setAttribute('height',String(132+28*q));}
+   }
+ },
+ on:[
+  [0,'fade','#area-icon-1',{dur:.34}], [0,'color','#area-task-1',{to:'#2b2622',dur:.34}],
+  [4.84,'fade','#area-icon-2',{dur:.34}], [4.84,'color','#area-task-2',{to:'#2b2622',dur:.34}],
+  [8.38,'fade','#area-icon-3',{dur:.34}], [8.38,'color','#area-task-3',{to:'#2b2622',dur:.34}],
+  [10.12,'fade','#area-mdw-gloss',{dur:.34}]
+ ]
+}
+</script>
+</section>
