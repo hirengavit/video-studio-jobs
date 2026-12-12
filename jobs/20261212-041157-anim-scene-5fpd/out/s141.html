@@ -31,7 +31,10 @@
     <rect x="172" y="798" width="296" height="54" rx="26" fill="#e8eaed"/>
     <text x="320" y="838" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="41" font-weight="760" fill="#6f6a63">terminal के थैले</text>
    </g>
-   <rect id="terminal-boundary" x="162" y="548" width="326" height="320" rx="19" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-dasharray="12 11"/>
+   <defs><mask id="s141-terminal-outline-mask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse" x="155" y="542" width="340" height="334">
+    <rect id="terminal-boundary-reveal" x="162" y="548" width="326" height="320" rx="19" fill="none" stroke="white" stroke-width="10"/>
+   </mask></defs>
+   <rect id="terminal-boundary" x="162" y="548" width="326" height="320" rx="19" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-dasharray="12 11" mask="url(#s141-terminal-outline-mask)"/>
    <text id="terminal-separated" x="181" y="603" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="810" fill="#9e1b1b">अलग</text>
   </g>
   <text id="middle-disposal" x="1070.5" y="970" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="810" fill="#9e1b1b">निपटान</text>
@@ -46,7 +49,7 @@
   [3.76,'move','#middle-bag-group',{by:[560,0],spring:'soft'}],
   [4.52,'fade','#middle-disposal',{dur:.25}],
   [7.80,'move','#terminal-bag-group',{by:[-40,0],spring:'soft'}],
-  [7.80,'draw','#terminal-boundary',{dur:.58}],
+  [7.80,'draw','#terminal-boundary-reveal',{dur:.58}],
   [7.80,'fade','#terminal-separated',{dur:.24}]
  ]
 }
