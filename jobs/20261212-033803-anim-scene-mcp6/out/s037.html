@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s037" data-dur="11.13" data-in="cut" data-section="PART 2 · DUTIES &amp; CUSTODY" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="sortbags">
+<text x="960" y="230" text-anchor="middle" font-family="Inter,sans-serif" font-size="76" font-weight="820" fill="#9e1b1b">Sorting = ?</text>
+<path id="sorting-ground" d="M185 655H1735" fill="none" stroke="#b69371" stroke-width="4" stroke-linecap="round"/>
+<g id="sorting-bag-1"><use href="piece:special-mail-bag" transform="translate(279 335) scale(.7)"/><text x="405" y="310" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="840" fill="#2b2622">A</text></g>
+<path id="sorting-arrow-1" d="M405 681V753m-18-20 18 20 18-20" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="destination-1"><rect x="197" y="780" width="416" height="100" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="405" y="848" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="760" fill="#2b2622">A की मंज़िल</text></g>
+<g id="sorting-bag-2"><use href="piece:special-mail-bag" transform="translate(834 335) scale(.7)"/><text x="960" y="310" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="840" fill="#2b2622">B</text></g>
+<path id="sorting-arrow-2" d="M960 681V753m-18-20 18 20 18-20" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="destination-2"><rect x="752" y="780" width="416" height="100" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="848" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="760" fill="#2b2622">B की मंज़िल</text></g>
+<g id="sorting-bag-3"><use href="piece:special-mail-bag" transform="translate(1389 335) scale(.7)"/><text x="1515" y="310" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="840" fill="#2b2622">C</text></g>
+<path id="sorting-arrow-3" d="M1515 681V753m-18-20 18 20 18-20" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="destination-3"><rect x="1307" y="780" width="416" height="100" rx="40" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1515" y="848" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="760" fill="#2b2622">C की मंज़िल</text></g>
+<g id="transit-note"><text id="transit-official-copy" x="960" y="960" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="690" fill="#6f6a63">→ transit official</text></g>
+ <text id="no-general-opening" x="960" y="930" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="52" font-weight="790" fill="#2b2622">हर थैला खोलकर छाँटने का आम अधिकार नहीं</text>
+</g>
+<g id="begin">
+ <text id="begin-title" x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="68" font-weight="840" fill="#9e1b1b">ज़िम्मेदारी कब शुरू?</text>
+ <g id="two-occasions"><rect x="805" y="265" width="310" height="75" rx="34" fill="#fde9a6"/><text x="960" y="317" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="47" font-weight="800" fill="#2b2622">दो मौके</text></g>
+ <g id="letterbox-clearance">
+  <rect x="160" y="360" width="740" height="500" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <circle cx="247" cy="443" r="38" fill="#9e1b1b"/><text x="247" y="459" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="820" fill="#fff">1</text>
+  <g id="mail-van-letter-slot" transform="translate(530 550) scale(1.3) translate(-530 -560)" fill="none" stroke="#2b2622" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+   <rect x="375" y="448" width="310" height="224" rx="25" fill="#f3ead6"/>
+   <rect x="420" y="492" width="220" height="35" rx="12" fill="#2b2622"/>
+   <path d="M456 571h148v58H456Z" fill="#fff"/><path d="M456 571l74 40 74-40"/>
+  </g>
+  <text x="530" y="753" text-anchor="middle" font-family="Inter,sans-serif" font-size="52" font-weight="820" fill="#2b2622">Letter-box clearance</text>
+  <text x="530" y="815" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="45" font-weight="730" fill="#6f6a63">articles निकाले जाएँ</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#sortbags'],[4.97,'#begin']],
+ update(t,section,$){
+  const q=Math.max(0,Math.min(1,t/.28));
+  for(const n of $('#transit-official-copy'))n.setAttribute('y',String(960+40*q));
+ },
+ on:[
+  [0,'fade','#no-general-opening',{dur:.34}],
+  [2.50,'highlight','#no-general-opening',{words:'आम',color:'#fde9a6',opacity:.94,pad:5,dur:.30}],
+  [6.91,'pop','#two-occasions',{from:.96,spring:'soft'}],
+  [8.19,'slide','#letterbox-clearance',{from:'left',dist:105,spring:'soft'}]
+ ]
+}
+</script>
+</section>
