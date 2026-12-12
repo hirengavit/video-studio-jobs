@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s114" data-dur="8.86" data-in="cut" data-section="PART 5 · VAN ENTRY &amp; SAFETY" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="van-shot">
+  <g id="trip-term">
+   <text x="874" y="215" text-anchor="end" font-family="Inter,sans-serif" font-size="56" font-weight="820" fill="#9e1b1b">Trip</text>
+   <text x="948" y="213" text-anchor="middle" font-family="Inter,sans-serif" font-size="44" font-weight="740" fill="#6f6a63">·</text>
+   <text x="1010" y="214" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="740" fill="#6f6a63">फेरा</text>
+  </g>
+  <path d="M375 584H1545" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+  <use href="piece:rms-mail-van" transform="translate(420 260) scale(.9)"/>
+  <g id="station-line">
+   <path d="M400 700H1520" fill="none" stroke="#a7a09a" stroke-width="5" stroke-linecap="round"/>
+   <circle cx="400" cy="700" r="17" fill="#6f6a63"/>
+   <circle id="mid-station" cx="960" cy="700" r="23" fill="#f2b705" stroke="#8a5d00" stroke-width="4"/>
+   <circle cx="1520" cy="700" r="17" fill="#6f6a63"/>
+  </g>
+  <text id="mid-label" x="960" y="761" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="730" fill="#6f6a63">बीच का station</text>
+  <text id="van-rule" x="960" y="851" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="60" font-weight="820" fill="#9e1b1b">Van नहीं छोड़ता</text>
+  <path id="held-no-exit" d="M895 881 Q940 887 985 881" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+  <text id="special-cases" x="140" y="961" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="680" fill="#6f6a63">सिर्फ खास हालात में +</text>
+  <g id="hsa-chip"><rect x="630" y="902" width="490" height="82" rx="41" fill="#fde9a6"/>
+   <text x="875" y="956" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="820" fill="#2b2622">Head Sorting Assistant</text>
+  </g>
+   <g id="superintendent-chip">
+   <rect x="1141" y="902" width="365" height="82" rx="41" fill="#fde9a6"/>
+   <text x="1323.5" y="956" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="810" fill="#2b2622">Superintendent</text>
+  </g>
+  <g id="inspector-chip">
+   <rect x="1527" y="902" width="253" height="82" rx="41" fill="#fde9a6"/>
+   <text x="1653.5" y="956" text-anchor="middle" font-family="Inter,sans-serif" font-size="38" font-weight="810" fill="#2b2622">Inspector</text>
+  </g>
+ </g>
+ <g id="office-shot">
+  <use href="piece:post-office-front" transform="translate(645 230) scale(1.5)"/>
+  <text id="mail-office-sign" x="960" y="450" text-anchor="middle" font-family="Inter,sans-serif" font-size="47" font-weight="830" fill="#9e1b1b">Mail office</text>
+  <text id="office-hours" x="960" y="830" text-anchor="middle" xml:space="preserve" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622"><tspan font-family="Inter,sans-serif">working hours</tspan><tspan id="office-no-exit" font-family="'Noto Sans Devanagari',Inter,sans-serif"> में office नहीं छोड़ा जाता</tspan></text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+   const tail=$('#office-no-exit')[0];
+   const u=Math.max(0,Math.min(1,(t-7.10)/.24));
+   if(tail)tail.setAttribute('opacity',String(u*u*(3-2*u)));
+ },
+ shots:[[0,'#van-shot'],[3.34,'#office-shot']],
+ on:[
+  [0,'pop','#superintendent-chip',{from:.95,spring:'soft'}],
+  [1.40,'pop','#inspector-chip',{from:.95,spring:'soft'}],
+  [4.50,'fade','#office-hours',{dur:.27}],
+  [7.90,'underline','#office-hours',{words:'नहीं',color:'#9e1b1b',width:5,dur:.35}]
+ ]
+}
+</script>
+</section>
