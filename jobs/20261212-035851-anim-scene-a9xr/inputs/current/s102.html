@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s102" data-dur="12.420" data-in="cut" data-section="PART 5 · VAN ENTRY &amp; SAFETY" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="carrier-hold">
+ <g id="mail-coach" transform="translate(360 300)">
+  <use href="piece:rms-mail-van"/>
+  <g id="door-cross-position" transform="translate(121 104) scale(1.22)">
+   <path id="door-cross" d="M10 10L90 90 M90 10L10 90" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  </g>
+ </g>
+ <path d="M342 660H1578" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+ <text id="carrier-term" x="470" y="250" font-family="Inter,sans-serif" font-size="56" font-weight="830" fill="#2b2622">Carrier</text>
+ <text id="carrier-rule" x="960" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">Carrier, van में नहीं चढ़ता</text>
+ <g id="carrier-hsa">
+  <rect x="160" y="880" width="330" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="325" y="915" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="770" fill="#2b2622">Head Sorting</text>
+  <text x="325" y="952" text-anchor="middle" font-family="Inter,sans-serif" font-size="35" font-weight="770" fill="#2b2622">Assistant</text>
+ </g>
+ <g id="carrier-mail-agent">
+  <rect x="560" y="880" width="330" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="725" y="941" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="770" fill="#2b2622">Mail Agent</text>
+ </g>
+ <g id="carrier-mail-peon">
+  <rect x="960" y="880" width="330" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="1125" y="941" text-anchor="middle" font-family="Inter,sans-serif" font-size="42" font-weight="770" fill="#2b2622">Mail Peon</text>
+ </g>
+</g>
+
+<g id="carrier-any">
+ <rect x="1360" y="880" width="330" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="1525" y="941" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="770" fill="#2b2622">कोई official</text>
+</g>
+<path id="platform-to-door" d="M294 575Q355 569 410 556T497 551m-24-18 24 18-20 20" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="platform-door-label" x="255" y="548" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="810" fill="#9e1b1b">दरवाज़ा</text>
+<path id="platform-to-window" d="M825 289Q802 310 780 340T747 393m1-28-1 28 25-12" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="platform-window-label" x="866" y="261" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="48" font-weight="810" fill="#9e1b1b">खिड़की</text>
+<g id="exchange-office" transform="translate(-20 25)">
+ <use href="piece:post-office-front" transform="translate(1560 164) scale(.7)"/>
+ <text id="exchange-office-sign" x="1707" y="265" text-anchor="middle" font-family="Inter,sans-serif" font-size="23" font-weight="810" fill="#2b2622">Mail office</text>
+ <text id="exchange-office-label" x="1707" y="461" text-anchor="middle" font-family="Inter,sans-serif" font-size="48" font-weight="780" fill="#9e1b1b">exchange</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[5.40,{zoom:1}],[7.24,{zoom:1.06,x:-12,y:11},'inOut']],
+ update(t,section,$){
+   const door=$('#mail-coach #door')[0], cross=$('#door-cross-position')[0];
+   if(!door||!cross)return;
+   const b=door.getBBox(), s=Math.min(b.width,b.height)*.94/100;
+   if(s>0)cross.setAttribute('transform','translate('+(b.x+b.width/2-50*s)+' '+(b.y+b.height/2-50*s)+') scale('+s+')');
+ },
+ on:[
+ [1.94,'pop','#carrier-any',{from:.96}],
+ [5.40,'draw','#platform-to-door',{dur:.46}],
+ [5.40,'fade','#platform-door-label',{dur:.31}],
+ [7.37,'draw','#platform-to-window',{dur:.46}],
+ [7.37,'fade','#platform-window-label',{dur:.31}],
+ [9.48,'slide','#exchange-office',{from:'right',dist:38,spring:'soft'}],
+ [9.48,'type','#exchange-office-sign',{cps:18}],
+ [11.70,'type','#exchange-office-label',{cps:28}]
+ ]
+}
+</script>
+</section>
