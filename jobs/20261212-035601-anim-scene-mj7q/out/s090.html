@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s090" data-in="cut" data-dur="13.440" data-section="PART 4 · ATTENDANCE &amp; CHARGE" data-series="RULES · RMS" lang="hi">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="area">
+  <text x="180" y="223" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="63" font-weight="830" fill="#9e1b1b">काम की जगह · 4 काम</text>
+  <g id="area-step-1">
+   <g id="area-step-shell-1"><rect x="180" y="290" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="356" r="34" fill="#9e1b1b"/><text x="250" y="369" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">1</text>
+   </g>
+   <g id="area-icon-1"><use href="piece:handbag-bedding-roll" transform="translate(313 282) scale(.52)"/></g>
+   <text id="area-task-1" x="630" y="372" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">bags और bedding दूर</text>
+  </g>
+  <g id="area-step-2">
+   <g id="area-step-shell-2"><rect x="180" y="466" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="532" r="34" fill="#9e1b1b"/><text x="250" y="545" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">2</text>
+   </g>
+   <g id="area-icon-2"><use href="piece:portfolio-case" transform="translate(324 474) scale(.3)"/></g>
+   <text id="area-task-2" x="630" y="548" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">portfolio खोलकर लगाना</text>
+  </g>
+  <g id="area-step-3">
+   <g id="area-step-shell-3"><rect id="area-row-3-back" x="180" y="642" width="1560" height="160" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="708" r="34" fill="#9e1b1b"/><text x="250" y="721" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">3</text>
+   </g>
+   <g id="area-icon-3"><use href="piece:registered-list-sheet" transform="translate(354 651) scale(.27)"/></g>
+   <text id="area-task-3" x="630" y="704" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#2b2622">papers: MDW के हिसाब से</text>
+   <text id="area-mdw-gloss" x="630" y="760" font-family="Inter,sans-serif" font-size="44" font-weight="540" fill="#6f6a63">MDW = memorandum of distribution of work</text>
+  </g>
+  <g id="area-step-4">
+   <g id="area-step-shell-4"><rect x="180" y="818" width="1560" height="132" rx="22" fill="#fff" stroke="#8a5d00" stroke-width="3"/>
+    <circle cx="250" cy="884" r="34" fill="#9e1b1b"/><text x="250" y="897" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="830" fill="#fff">4</text>
+   </g>
+   <g id="task4-ink"><use href="piece:parcel-bag" transform="translate(351 829) scale(.25)"/></g>
+   <text id="area-task-4" x="315" y="900" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="44" font-weight="700" fill="#6f6a63">खाली थैले तैयार</text>
+  </g>
+ <g id="office-strip"><rect x="180" y="965" width="1560" height="70" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="960" y="1014" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="46" font-weight="740" fill="#2b2622">office में भी: खाली थैले और सामान सही जगह</text></g>
+</g>
+<g id="mdw">
+<g id="mdw-card">
+<rect x="300" y="280" width="1320" height="480" rx="22" fill="#fff" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="11 8"/>
+<text x="960" y="429" text-anchor="middle" font-family="Inter,sans-serif" font-size="80" font-weight="830" fill="#2b2622">Memorandum of</text>
+<text x="960" y="538" text-anchor="middle" font-family="Inter,sans-serif" font-size="80" font-weight="830" fill="#2b2622">Distribution of Work</text>
+</g>
+<text id="mdw-hi" x="960" y="659" text-anchor="middle" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="650" fill="#6f6a63">कार्य-वितरण ज्ञापन</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0,{zoom:1}]],
+  shots: [[0,'#area'],[10.72,'#mdw']],
+  update(t,section,$){
+    const f=Math.max(0,Math.min(1,(t-.26)/.34)), q=f*f*(3-2*f);
+    const label=$('#area-task-4')[0]; if(label)label.setAttribute('x',String(315+315*q));
+  },
+  on: [
+    [0.26,'pop','#task4-ink',{spring:'snap'}],
+    [0.26,'color','#area-task-4',{to:'#2b2622',dur:.34}],
+    [3.94,'fade','#office-strip',{dur:.30}],
+    [10.72,'pop','#mdw-card',{spring:'snap'}],
+    [11.22,'fade','#mdw-hi',{dur:.30}]
+  ]
+}
+</script>
+</section>
