@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s013" data-in="cut" data-section="PART 1 · RMS UNITS" data-series="RULES · RMS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="closed-term" x="960" y="230" text-anchor="middle" font-family="Inter,sans-serif" font-size="80" font-weight="800" fill="#9e1b1b">Closed forward bag</text>
+  <text id="closed-gloss" x="960" y="307" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-family="'Noto Sans Devanagari',Inter,sans-serif" text-anchor="middle" font-size="54" font-weight="650" fill="#6f6a63">बंद आगे जाने वाला थैला</text>
+  <g id="office">
+    <use href="piece:post-office-front" transform="translate(687 378) scale(1.3)"/>
+    <rect x="874" y="505" width="172" height="64" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="960" y="551" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="800" fill="#2b2622">TMO</text>
+  </g>
+  <path id="route" d="M160 760H1760" fill="none" stroke="#2b2622" stroke-width="5" stroke-dasharray="14 15" stroke-linecap="round"/>
+  <path id="route-head" d="M1734 740l26 20-26 20" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="bag-entrance">
+    <g id="to-door">
+      <g id="onward">
+        <use href="piece:special-mail-bag" transform="translate(179 553) scale(.45)"/>
+      </g>
+    </g>
+  </g>
+  <text id="no-sorting" x="960" y="930" class="hi" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" font-family="'Noto Sans Devanagari',Inter,sans-serif" text-anchor="middle" font-size="62" font-weight="760" fill="#2b2622">डाक वहाँ नहीं छँटती</text>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [0.50,'fade','#closed-gloss',{dur:.34}],
+    [3.26,'fade','#bag-entrance',{dur:.25}],
+    [3.26,'move','#to-door',{by:[700,0],spring:'soft'}],
+    [4.58,'move','#onward',{by:[700,0],spring:'soft'}],
+    [4.58,'draw','#route-head',{dur:.48}],
+    [6.90,'fade','#no-sorting',{dur:.30}],
+    [7.86,'underline','#no-sorting',{words:'नहीं',color:'#4b4f58',width:6,gap:7,dur:.42}]
+  ]
+}
+</script>
+</section>
