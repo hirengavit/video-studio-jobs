@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s115" data-dur="12.09" data-in="cut" data-section="PART 5 · VAN ENTRY &amp; SAFETY" data-series="RULES · RMS" lang="hi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="office-shot">
+  <use href="piece:post-office-front" transform="translate(645 230) scale(1.5)"/>
+  <text id="mail-office-sign" x="960" y="450" text-anchor="middle" font-family="Inter,sans-serif" font-size="47" font-weight="830" fill="#9e1b1b">Mail office</text>
+  <text id="office-hours" x="366" y="830" font-family="Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622">working hours</text>
+  <text id="office-no-exit" x="794" y="830" font-family="'Noto Sans Devanagari',Inter,sans-serif" font-size="56" font-weight="790" fill="#2b2622">में office नहीं छोड़ा जाता</text>
+ <path id="office-rule-underline" stroke="#9e1b1b" stroke-width="5" fill="none" stroke-linecap="round"/>
+ <g id="only-hsa">
+  <rect x="525" y="160" width="870" height="76" rx="32" fill="#9e1b1b"/>
+  <text x="960" y="213" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="800" fill="#fff">बस Head Sorting Assistant</text>
+ </g>
+ <path id="step-out" d="M1003 710Q1145 716 1214 662Q1244 639 1333 639m-22-18 22 18-22 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="exchange-purpose" x="1425" y="607" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="770" fill="#2b2622">डाक बदलने</text>
+</g>
+<g id="van-shot2">
+ <use href="piece:rms-mail-van" transform="translate(360 320)"/>
+ <path d="M344 679H1576" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+ <rect x="282" y="683" width="1356" height="77" rx="21" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+ <text x="960" y="736" text-anchor="middle" font-family="Inter,sans-serif" font-size="46" font-weight="795" fill="#2b2622">Platform</text>
+ <g id="van-window-shutter"><use href="piece:van-window-shutter" transform="translate(689 405) scale(.65)"/></g>
+ <text id="after-exchange" x="518" y="844" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#6f6a63">exchange के बाद</text>
+ <text id="window-closed" x="518" y="934" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="820" fill="#9e1b1b">खिड़की बंद</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,"#office-shot"],[6.03,"#van-shot2"]],
+ camera:[[0,{zoom:1}],[10.87,{zoom:1}],[11.97,{on:"#van-window-shutter",zoom:1.2,x:80,y:110},"inOut"]],
+ update(t,section,$){
+  const e=$('#office-no-exit')[0],p=$('#office-rule-underline')[0];if(!e||!p||!e.getExtentOfChar)return;
+  const word="नहीं",i=e.textContent.indexOf(word);if(i<0)return;
+  let x=Infinity,z=-Infinity,Y=-Infinity,top=Infinity;
+  for(let k=i;k<i+word.length;k++){try{const b=e.getExtentOfChar(k);x=Math.min(x,b.x);z=Math.max(z,b.x+b.width);Y=Math.max(Y,b.y+b.height);top=Math.min(top,b.y);}catch{}}
+  if(Number.isFinite(x)&&z>x){const y=Y+6,w=(Y-top)*.05;p.setAttribute('d','M'+x+' '+y+' Q'+((x+z)/2)+' '+(y+w)+' '+z+' '+(y-w*.4));}
+ },
+ on:[
+  [0,"fade","#only-hsa",{dur:.28}],
+  [1.88,"draw","#step-out",{dur:.50}],
+  [1.88,"fade","#exchange-purpose",{dur:.28}],
+  [7.92,"fade","#after-exchange",{dur:.28}],
+  [10.87,"slide","#van-window-shutter",{from:"up",dist:120,spring:"soft"}],
+  [10.87,"fade","#window-closed",{dur:.28}]
+ ]
+}
+</script>
+</section>
