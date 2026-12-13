@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s253" data-in="cut" data-section="PART 12 · TREASURY &amp; BANK TRANSACTIONS" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:form-register" transform="translate(960 260) scale(1.6)"/>
+    <g id="term">
+      <rect x="120" y="220" width="740" height="400" rx="18" fill="#9e1b1b"/>
+      <rect x="140" y="240" width="700" height="360" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="4 10"/>
+      <text x="490" y="370" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Treasury</text>
+      <text x="490" y="455" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Passbook</text>
+      <text x="490" y="540" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#fde9a6">कोषागार पासबुक</text>
+    </g>
+    <g id="form">
+      <use href="piece:form-number-stamp" transform="translate(298 665) scale(0.8)"/>
+      <text x="490" y="815" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#ffffff">ACG-8</text>
+    </g>
+    <text id="drawn" x="1208" y="390" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">लिया</text>
+    <text id="paid" x="1608" y="390" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">जमा</text>
+    <g id="cash">
+      <rect x="1325" y="180" width="180" height="70" rx="35" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="1415" y="230" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">cash</text>
+    </g>
+    <g id="transfer-chip">
+      <rect x="930" y="180" width="375" height="70" rx="35" fill="#ece9e5" stroke="#4b4f58" stroke-width="3"/>
+      <text id="transfer-text" x="1117" y="229" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">book transfers</text>
+    </g>
+    <g id="officer">
+      <rect x="970" y="888" width="475" height="105" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:treasury-bank-icon" transform="translate(985 897) scale(0.34)"/>
+      <text x="1090" y="931" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Treasury / bank</text>
+      <text x="1090" y="973" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">officer · अधिकारी</text>
+    </g>
+    <g id="attestation">
+      <rect x="1120" y="465" width="510" height="95" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1150 527 C1170 487 1184 541 1204 507 S1230 532 1250 508" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+      <circle cx="1290" cy="513" r="27" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+      <text x="1330" y="526" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">attest, तुरंत</text>
+    </g>
+    <g id="spm">
+      <rect x="1470" y="888" width="370" height="105" rx="14" fill="#9e1b1b"/>
+      <text x="1655" y="953" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">entries: SPM ख़ुद</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.16, 'fade', '#transfer-chip', {dur: 0.25}],
+      [1.06, 'strike', '#transfer-text', {color: '#4b4f58', width: 4}],
+      [1.68, 'pop', '#officer'],
+      [4.84, 'fade', '#attestation', {dur: 0.35}],
+      [6.84, 'pop', '#spm']
+    ]
+  }
+  </script>
+</section>
