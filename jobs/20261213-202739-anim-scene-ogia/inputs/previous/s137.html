@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s137" data-in="fade" data-in-dur="0.4" data-section="PART 7 · RECEIVING &amp; OPENING THE CASH BAG" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="250" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">Cash bag</text>
+  <text x="960" y="305" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">नकदी थैला</text>
+  <g id="saa">
+    <circle cx="310" cy="465" r="80" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect x="275" y="423" width="70" height="84" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M290 445h40 M290 462h40 M290 479h30" stroke="#2b2622" stroke-width="3"/>
+    <text x="310" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#2b2622">Sub Account</text>
+    <text x="310" y="634" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#2b2622">Assistant</text>
+    <text x="310" y="685" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">उप-लेखा सहायक</text>
+  </g>
+  <path id="sight" d="M430 460 C520 450 600 450 690 460" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 10"/>
+  <use href="piece:weighing-scale" transform="translate(730 490) scale(1.15)"/>
+  <use href="piece:leather-cash-bag" transform="translate(815 313) scale(0.72)"/>
+  <circle id="inner-seal" cx="999.3" cy="403.7" r="9.4" fill="#2b2622" stroke="#2b2622" stroke-width="2"/>
+  <g id="readout">
+    <rect x="845" y="737" width="220" height="64" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+    <text x="955" y="782" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2e7d4f">वज़न ✓</text>
+  </g>
+  <g id="docs">
+    <use href="piece:invoice-sheet" transform="translate(1300 333) scale(0.65)"/>
+    <use href="piece:receipt-slip" transform="translate(1545 333) scale(0.65)"/>
+    <text x="1397" y="650" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">SO slip</text>
+    <text x="1629" y="650" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">Remittance</text>
+    <text x="1629" y="692" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">memo</text>
+  </g>
+  <path id="link" d="M1090 760 C1170 760 1190 670 1260 625" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 10"/>
+  <g id="note">
+    <rect x="1260" y="720" width="505" height="115" rx="16" fill="#f3ead6"/>
+    <text x="1512" y="765" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="700" fill="#2b2622">Treasurer = Sub Account Assistant?</text>
+    <text x="1512" y="812" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" fill="#6f6a63">एक ही व्यक्ति हो तो…</text>
+  </g>
+  <rect x="185" y="900" width="1550" height="115" rx="20" fill="#f3ead6"/>
+  <text id="step1" x="500" y="975" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">तौलना</text>
+  <text x="720" y="975" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" fill="#6f6a63">→</text>
+  <text id="step2" x="960" y="975" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">मिलाना</text>
+  <text x="1200" y="975" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" fill="#6f6a63">→</text>
+  <text id="step3" x="1420" y="975" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">खोलना</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.26, 'pop', '#saa'],
+    [2.62, 'draw', '#sight', {dur: 0.45}],
+    [3.08, 'fade', '#readout', {dur: 0.35}],
+    [3.08, 'fade', '#step1', {dur: 0.35}],
+    [5.12, 'slide', '#docs', {from: 'right', dist: 180}],
+    [5.12, 'fade', '#step2', {dur: 0.35}],
+    [7.34, 'draw', '#link', {dur: 0.5}],
+    [9.20, 'fade', '#step3', {dur: 0.35}],
+    [9.20, 'color', '#inner-seal', {to: '#6f6a63', dur: 0.4}],
+    [10.30, 'fade', '#note', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
