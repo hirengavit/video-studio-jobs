@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s085" data-in="cut" data-section="PART 4 · SUPPLYING FUNDS &amp; REMOVING EXCESS" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- The regular dispatches frame the urgent supply. -->
+  <line x1="250" y1="330" x2="1670" y2="330" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="315" cy="330" r="13" fill="#6f6a63"/>
+  <line x1="315" y1="330" x2="315" y2="285" stroke="#6f6a63" stroke-width="4"/>
+  <text x="315" y="245" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#6f6a63">regular bag ✓ गया</text>
+  <g id="next">
+    <circle cx="1605" cy="330" r="13" fill="#9e1b1b"/>
+    <line x1="1605" y1="330" x2="1605" y2="285" stroke="#9e1b1b" stroke-width="4"/>
+    <text x="1605" y="245" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">अगला regular bag</text>
+  </g>
+  <g id="urgent">
+    <path d="M960 275 L976 307 L1012 312 L986 337 L992 373 L960 356 L928 373 L934 337 L908 312 L944 307 Z" fill="#f2b705" stroke="#8a5d00" stroke-width="3"/>
+    <text x="960" y="435" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">तुरंत supply</text>
+  </g>
+  <g id="carrier-card">
+    <rect x="140" y="520" width="760" height="440" rx="24" fill="#ffffff" stroke="#f2b705" stroke-width="7"/>
+    <text x="520" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">Special carrier</text>
+    <text x="520" y="695" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">विशेष वाहक</text>
+    <g transform="translate(200 730)">
+      <circle cx="60" cy="60" r="56" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <path d="M43 49 Q60 42 77 49 L82 82 Q60 92 38 82 Z M43 49 L47 35 L73 35 L77 49 M45 48 Q60 54 75 48" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="60" cy="50" r="4" fill="#9e1b1b"/>
+    </g>
+    <text x="330" y="782" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Carrier</text>
+    <text x="330" y="835" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">वाहक</text>
+    <g id="large-sum">
+      <rect x="520" y="768" width="310" height="70" rx="12" fill="#fde9a6"/>
+      <text x="675" y="816" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">खासकर बड़ी रकम</text>
+    </g>
+  </g>
+  <g id="dispatch-card">
+    <rect x="1020" y="520" width="760" height="440" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+    <text x="1400" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">दूसरी mail dispatch</text>
+    <g id="limit">
+      <rect x="1130" y="617" width="540" height="62" rx="12" fill="#fde9a6"/>
+      <text x="1400" y="662" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">transit limit के अंदर</text>
+    </g>
+    <g id="account">
+      <use id="outer-bag" href="piece:insured-letter-bag" transform="translate(1450 700) scale(0.52)"/>
+      <text x="1545" y="945" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">extra account bag</text>
+    </g>
+    <g id="cash">
+      <use id="cash-bag" href="piece:cash-bag-icon" transform="translate(1495 685) scale(0.55)"/>
+      <text x="1240" y="830" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">cash bag</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'slide', '#dispatch-card', {from: 'right', dist: 120}],
+    [2.32, 'fade', '#limit', {dur: 0.4}],
+    [4.40, 'pop', '#cash'],
+    [7.62, 'pop', '#account'],
+    [8.40, 'fall', '#cash-bag', {by: 100, bounce: 0.1}]
+  ]
+}
+</script>
+</section>
