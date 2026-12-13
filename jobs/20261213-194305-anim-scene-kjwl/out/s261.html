@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s261" data-in="fade" data-in-dur="0.4" data-section="PART 12 · TREASURY &amp; BANK TRANSACTIONS" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="reg">
+    <rect x="120" y="190" width="1680" height="780" rx="24" fill="#f3ead6"/>
+    <use href="piece:register-book" transform="translate(260 225) scale(1.05)"/>
+    <text x="575" y="397" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="26" font-weight="700" fill="#2b2622">रद्द receipts</text>
+    <text id="serial" x="575" y="433" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="25" font-weight="700" fill="#2b2622">serial numbers</text>
+    <text x="870" y="447" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">रद्द receipts</text>
+    <text id="serial-large" x="870" y="535" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" fill="#2b2622">के serial numbers का</text>
+    <text x="870" y="618" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="66" font-weight="700" fill="#2b2622">register</text>
+  </g>
+  <g id="big">
+    <rect x="120" y="190" width="1680" height="780" rx="24" fill="#f3ead6"/>
+    <g>
+      <rect x="180" y="254" width="555" height="132" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="457" y="309" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Head of Circle</text>
+      <text x="457" y="361" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#6f6a63">सर्कल प्रमुख</text>
+    </g>
+    <line x1="215" y1="671" x2="810" y2="671" stroke="#6f6a63" stroke-width="5"/>
+    <text x="225" y="733" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" fill="#6f6a63">तय सीमा</text>
+    <g id="notes"><use href="piece:cash-notes-icon" transform="translate(385 413) scale(0.9)"/></g>
+    <text x="770" y="510" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">बड़ी रकम</text>
+    <g id="more"><rect x="750" y="540" width="170" height="70" rx="35" fill="#ffffff"/><text id="moretext" x="835" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">ज़्यादा</text></g>
+    <g id="spm"><rect x="1010" y="430" width="290" height="150" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1155" y="492" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">SPM</text><text x="1155" y="548" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#6f6a63">उप डाकपाल</text></g>
+    <path id="arrow" d="M 1320 510 L 1425 510 M 1395 486 L 1425 510 L 1395 534" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="treasury"><use href="piece:treasury-bank-icon" transform="translate(1450 376) scale(1.1)"/><text x="1593" y="685" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Treasury / Bank</text></g>
+    <text id="caption" x="1280" y="790" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">SPM ख़ुद (हो सके तो)</text>
+    <text x="960" y="922" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#reg'], [4.15, '#big']],
+  on: [
+    [1.4, 'fade', '#serial', {dur: 0.4}],
+    [1.4, 'fade', '#serial-large', {dur: 0.4}],
+    [4.51, 'grow', '#notes', {axis: 'y', origin: 'bottom'}],
+    [7.53, 'highlight', '#moretext', {color: '#f2b705', dur: 0.4}],
+    [8.51, 'pop', '#spm'],
+    [10.53, 'draw', '#arrow', {dur: 0.5}],
+    [10.53, 'pop', '#treasury'],
+    [10.53, 'fade', '#caption', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
