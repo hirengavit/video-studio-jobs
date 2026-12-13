@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s172" data-in="fade" data-in-dur="0.4" data-section="PART 8 · SPECIAL CARRIER" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="180" width="1680" height="810" rx="24" fill="#ffffff" stroke="#e4ddcf" stroke-width="3"/>
+    <!-- The route remains visible as the running total builds. -->
+    <path d="M340 378 H1570" fill="none" stroke="#b6afa2" stroke-width="6"/>
+    <path d="M600 367 l18 11 -18 11 M1040 367 l18 11 -18 11 M1480 367 l18 11 -18 11" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <use href="piece:post-office-building-icon" transform="translate(200 250) scale(0.48)"/>
+    <use href="piece:post-office-building-icon" transform="translate(640 250) scale(0.48)"/>
+    <use href="piece:post-office-building-icon" transform="translate(1080 250) scale(0.48)"/>
+    <use href="piece:post-office-building-icon" transform="translate(1520 250) scale(0.48)"/>
+    <g fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" text-anchor="middle">
+      <text x="301" y="490" font-family="Noto Sans Devanagari, Inter, sans-serif">HQ</text>
+      <text x="741" y="490" font-family="Noto Sans Devanagari, Inter, sans-serif">SO 1</text>
+      <text x="1181" y="490" font-family="Noto Sans Devanagari, Inter, sans-serif">SO 2</text>
+      <text x="1621" y="490" font-family="Noto Sans Devanagari, Inter, sans-serif">SO 3</text>
+    </g>
+    <text x="200" y="585" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">कुल cash</text>
+    <rect x="200" y="640" width="1500" height="80" rx="14" fill="#f3ead6" stroke="#b6afa2" stroke-width="3"/>
+    <rect id="total-one" x="202" y="642" width="525" height="76" rx="12" fill="#4b4f58"/>
+    <rect id="total-two" x="727" y="642" width="525" height="76" fill="#4b4f58"/>
+    <g id="limit">
+      <line x1="1500" y1="598" x2="1500" y2="747" stroke="#9e1b1b" stroke-width="6" stroke-dasharray="13 9"/>
+      <text x="1520" y="598" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700">लागू limit</text>
+    </g>
+    <text id="stay-below" x="1500" y="830" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" text-anchor="middle">ऊपर न जाए</text>
+    <g id="whole">
+      <path d="M200 752 v26 H1700 v-26" fill="none" stroke="#2b2622" stroke-width="4"/>
+      <text x="950" y="830" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" text-anchor="middle">पूरे सफ़र का कुल cash</text>
+    </g>
+    <g id="reset">
+      <rect x="200" y="865" width="680" height="76" rx="12" fill="#4b4f58"/>
+      <text id="reset-text" x="540" y="917" fill="#ffffff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" text-anchor="middle">हर SO पर नए सिरे से</text>
+    </g>
+    <text id="not-new" x="1000" y="917" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">नहीं — पूरे सफ़र का कुल</text>
+    <text x="960" y="975" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" text-anchor="middle">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.82, 'grow', '#total-one', {axis: 'x', origin: 'left'}],
+      [1.52, 'pulse', '#limit', {amount: 0.06}],
+      [2.92, 'fade', '#stay-below', {dur: 0.3}],
+      [3.94, 'grow', '#total-two', {axis: 'x', origin: 'left'}],
+      [4.86, 'fade', '#reset', {dur: 0.3}],
+      [7.34, 'strike', '#reset-text', {color: '#f2b705', width: 5}],
+      [7.34, 'fade', '#not-new', {dur: 0.3}],
+      [8.20, 'fade', '#whole', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
