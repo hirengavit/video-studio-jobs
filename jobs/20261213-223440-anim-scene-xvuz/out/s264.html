@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s264" data-in="cut" data-section="PART 12 · TREASURY &amp; BANK TRANSACTIONS" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="ho">
+    <use href="piece:computer-screen-panel" transform="translate(375 190) scale(1.3)"/>
+    <text id="title" x="960" y="288" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">HO · Bank का काम</text>
+    <g id="old-rows">
+      <g id="row"><rect x="470" y="325" width="980" height="48" rx="10" fill="#f3ead6"/><text x="490" y="360" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63">Bank से निकासी</text></g>
+      <g id="operator"><rect x="480" y="382" width="220" height="42" rx="9" fill="#f3ead6"/><text x="590" y="413" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">Operator</text></g>
+      <text id="drawl" x="725" y="413" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63">Bank Drawl शुरू</text>
+      <g id="supervisor"><rect x="480" y="432" width="220" height="42" rx="9" fill="#f3ead6"/><text x="590" y="463" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">Supervisor</text></g>
+      <text id="approval" x="725" y="463" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63">मंज़ूरी + cheque issue</text>
+      <g id="process"><rect x="480" y="482" width="950" height="42" rx="9" fill="#f3ead6"/><text x="500" y="513" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63">Cheque → treasury process</text></g>
+    </g>
+    <g id="new-heading"><rect x="470" y="545" width="980" height="72" rx="14" fill="#f3ead6"/><text x="510" y="598" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Bank में पैसा भेजना</text></g>
+    <g id="operator2"><rect x="480" y="635" width="270" height="64" rx="14" fill="#f3ead6"/><text x="615" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Operator</text></g>
+    <rect id="remit-highlight" x="770" y="642" width="390" height="49" rx="4" fill="#fde9a6"/>
+    <text id="remittance" x="775" y="680" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">Bank Remittance शुरू</text>
+    <g id="supervisor2"><rect x="480" y="710" width="270" height="64" rx="14" fill="#f3ead6"/><text x="615" y="755" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Supervisor</text></g>
+    <text id="source" x="775" y="755" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">source approval</text>
+  </g>
+  <g id="cash"><use href="piece:cash-notes-icon" transform="translate(490 902) scale(0.4)"/></g>
+  <g id="system"><rect x="1280" y="902" width="145" height="87" rx="8" fill="#4b4f58"/><rect x="1290" y="912" width="125" height="62" rx="3" fill="#ffffff"/><path d="M1338 989 v12 h30 v-12" fill="none" stroke="#4b4f58" stroke-width="5"/></g>
+  <path id="compare" d="M650 1000 H1240 M650 1000 l20 -12 M650 1000 l20 12 M1240 1000 l-20 -12 M1240 1000 l-20 12" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="caption" x="950" y="1050" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">साथ-साथ जाँच</text>
+</svg>
+<script type="text/scene">
+{ on: [
+  [1.86, 'pop', '#operator2'],
+  [2.22, 'type', '#remittance', {cps: 18}],
+  [2.70, 'fade', '#remit-highlight', {dur: 0.25}],
+  [4.78, 'pop', '#supervisor2'],
+  [5.36, 'type', '#source', {cps: 20}],
+  [7.82, 'pop', '#cash'],
+  [8.64, 'pop', '#system'],
+  [8.64, 'draw', '#compare', {dur: 0.5}],
+  [10.32, 'type', '#caption', {cps: 20}]
+] }
+</script>
+</section>
