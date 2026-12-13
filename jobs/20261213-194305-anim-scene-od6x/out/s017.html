@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s017" data-in="fade" data-in-dur="0.4" data-section="PART 1 · CASH REMITTANCE &amp; CASH OFFICE" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="450" y="230" width="1020" height="470" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="960" y="318" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Monthly Drawing Limit</text>
+  <text x="960" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">इस महीने की निकासी</text>
+  <rect x="565" y="470" width="670" height="52" rx="26" fill="#f3ead6"/>
+  <rect id="bar" x="565" y="470" width="670" height="52" rx="26" fill="#9e1b1b"/>
+  <line x1="1235" y1="445" x2="1235" y2="550" stroke="#2b2622" stroke-width="4"/>
+  <text x="1235" y="595" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">सीमा</text>
+  <line id="extension" x1="1255" y1="496" x2="1390" y2="496" stroke="#6f6a63" stroke-width="7" stroke-dasharray="14 12" stroke-linecap="round"/>
+  <g id="superintendent">
+    <rect x="90" y="300" width="320" height="295" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="250" cy="361" r="25" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M235 361h30 M250 346v30" stroke="#2b2622" stroke-width="3"/>
+    <text x="250" y="433" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="38" fill="#9e1b1b">Superintendent</text>
+    <text x="250" y="479" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">अधीक्षक</text>
+    <text x="250" y="533" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#2b2622">तय करते हैं</text>
+    <text x="250" y="575" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#2b2622">हर office की अलग</text>
+  </g>
+  <g id="ho">
+    <rect x="1510" y="300" width="320" height="295" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="1670" cy="361" r="25" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M1656 364h28 M1661 364v-13h18v13 M1655 370h30" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <text x="1670" y="435" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">HO</text>
+    <text x="1670" y="485" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">प्रधान डाकघर</text>
+    <text x="1670" y="540" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#2b2622">आगे की निकासी:</text>
+    <text x="1670" y="580" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#2b2622">HO की मंज़ूरी</text>
+  </g>
+  <g id="record">
+    <rect x="90" y="760" width="1740" height="220" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="160" y="850" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Cash Office</text>
+    <text x="160" y="922" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">हर SO को भेजे पैसे का record</text>
+    <use href="piece:register-book" transform="translate(1570 775) scale(0.27)"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.5, 'pop', '#superintendent'],
+    [3.92, 'grow', '#bar', {axis: 'x', origin: 'left'}],
+    [5.3, 'draw', '#extension', {dur: 0.6}],
+    [8, 'pop', '#ho'],
+    [10.14, 'fade', '#record', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
