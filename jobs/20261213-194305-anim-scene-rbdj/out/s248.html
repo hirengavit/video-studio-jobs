@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s248" data-in="fade" data-in-dur="0.4" data-section="PART 12 · TREASURY &amp; BANK TRANSACTIONS" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="neq">
+      <g id="credit-card">
+        <rect x="120" y="300" width="720" height="480" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="120" y="300" width="720" height="18" rx="9" fill="#9e1b1b"/>
+        <text x="480" y="478" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">Treasury credit</text>
+        <text x="480" y="566" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">कोषागार क्रेडिट</text>
+      </g>
+      <g id="maximum-card">
+        <rect x="1080" y="300" width="720" height="480" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="1080" y="300" width="720" height="18" rx="9" fill="#9e1b1b"/>
+        <text x="1440" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="61" font-weight="700" fill="#9e1b1b">Authorised maximum</text>
+        <text x="1440" y="554" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" fill="#2b2622">अधिकृत अधिकतम शेष</text>
+      </g>
+      <g id="difference">
+        <circle cx="960" cy="510" r="88" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+        <text x="960" y="552" text-anchor="middle" font-family="Inter, sans-serif" font-size="128" font-weight="700" fill="#9e1b1b">≠</text>
+        <text x="960" y="676" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">अलग चीज़</text>
+      </g>
+    </g>
+    <g id="statement">
+      <rect x="260" y="200" width="1400" height="760" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="260" y="200" width="1400" height="130" rx="14" fill="#f3ead6"/>
+      <text id="statement-title" x="340" y="282" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Manual daily account · statement</text>
+      <line x1="340" y1="500" x2="1580" y2="500" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="650" x2="1580" y2="650" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="800" x2="1580" y2="800" stroke="#ead9a8" stroke-width="3"/>
+      <text id="row-one" x="390" y="457" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" fill="#2b2622">credit में रखी रकम</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#neq'], [6.03, '#statement']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.12, 'pop', '#maximum-card'],
+      [4.56, 'stamp', '#difference'],
+      [6.03, 'type', '#statement-title', {cps: 60}],
+      [8.71, 'words', '#row-one', {gap: 0.12}]
+    ]
+  }
+  </script>
+</section>
