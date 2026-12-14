@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s094" data-in="wipe" data-in-dur="0.4" data-in-opts='{"from":"right"}' data-section="PART 5 · CASH BAG, ACCOUNT BAG &amp; BO BAG" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="900" y="200" width="900" height="740" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <use id="bag" href="piece:leather-cash-bag" transform="translate(160 265) scale(1.6)"/>
+  <g id="term">
+    <rect x="960" y="250" width="780" height="220" rx="20" fill="#9e1b1b"/>
+    <rect x="978" y="268" width="744" height="184" rx="12" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="8 8"/>
+    <text x="1350" y="347" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="700" fill="#ffffff">Cash Bag</text>
+    <text x="1350" y="418" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#fde9a6">नकदी थैला</text>
+  </g>
+  <g id="notes"><use href="piece:cash-notes-icon" transform="translate(305 190) scale(0.7)"/></g>
+  <path id="arrow" d="M 540 335 L 540 410 M 525 394 L 540 410 L 555 394" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="closed"><rect x="570" y="500" width="145" height="64" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="642" y="545" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">बंद</text></g>
+  <text id="first-line" x="980" y="555" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">offices के बीच भेजा पैसा</text>
+  <g id="due"><rect x="970" y="630" width="700" height="130" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text id="dueText" x="1010" y="710" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#4b4f58">Due Bag · नियत थैला</text></g>
+  <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"><path d="M 1690 675 l 38 38 M 1728 675 l -38 38"/></g>
+  <text id="explain" x="980" y="850" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#4b4f58">सिर्फ dispatch है, इसलिए…</text>
+</svg>
+<script type="text/scene">
+({ on: [
+  [2.38, 'fade', '#notes', {dur: 0.35}],
+  [2.38, 'fade', '#first-line', {dur: 0.35}],
+  [2.38, 'draw', '#arrow', {dur: 0.6}],
+  [3.20, 'pop', '#bag #seal'],
+  [3.20, 'pop', '#closed'],
+  [5.22, 'fade', '#due', {dur: 0.4}],
+  [5.80, 'strike', '#dueText', {color: '#4b4f58', dim: 1}],
+  [5.80, 'pop', '#cross'],
+  [7.38, 'type', '#explain', {cps: 18}]
+] })
+</script>
+</section>
