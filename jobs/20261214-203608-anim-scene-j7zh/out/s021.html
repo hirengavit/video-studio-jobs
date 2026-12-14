@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s021" data-in="cut" data-section="PART 1 · APPROVAL, COVERAGE, OBJECTIVES" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<g id="g2">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <text x="120" y="218" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">6 objectives · 3 groups</text>
+ <rect x="725" y="165" width="370" height="68" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="910" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" fill="#6f6a63">system खड़ा करना</text>
+ <rect x="1115" y="165" width="240" height="68" rx="34" fill="#9e1b1b"/>
+ <text x="1235" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" font-weight="700" fill="#fff">पहुँच</text>
+ <rect x="1375" y="165" width="220" height="68" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="1485" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" fill="#6f6a63">लोग</text>
+ <rect x="120" y="260" width="1680" height="740" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <text id="reach" x="960" y="810" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">पहुँच बढ़ाना</text>
+ <g id="rural-title">
+  <circle cx="205" cy="352" r="31" fill="#9e1b1b"/><text x="205" y="367" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">4</text>
+  <text x="265" y="372" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Rural ICT</text>
+  <use href="piece:village-hut-solar-icon" transform="translate(265 410) scale(0.72)"/>
+ </g>
+ <g id="bo-chip"><rect x="490" y="458" width="590" height="90" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="785" y="518" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">~1,30,000 rural BOs</text></g>
+ <g id="photo"><rect x="1480" y="310" width="285" height="190" rx="4" fill="#fff" stroke="#ead9a8" stroke-width="3"/><image href="photo:branch-post-office-india-cutout" x="1492" y="320" width="260" height="145" preserveAspectRatio="xMidYMid meet"/><text x="1622" y="488" text-anchor="middle" font-family="Inter, sans-serif" font-size="19" fill="#6f6a63">Cauvery Peak · Yercaud</text></g>
+ <g id="hardware"><rect x="490" y="565" width="260" height="54" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="620" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">hardware</text></g>
+ <g id="solar"><rect x="770" y="565" width="470" height="54" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1005" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">solar charging devices</text></g>
+ <g id="network"><rect x="1260" y="565" width="490" height="54" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1505" y="603" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">network connectivity</text></g>
+ <path d="M170 640 H1750" stroke="#ead9a8" stroke-width="2"/>
+ <g id="many"><circle cx="205" cy="710" r="31" fill="#9e1b1b"/><text x="205" y="725" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">5</text><text x="265" y="730" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Many channels</text></g>
+ <g id="counter"><rect x="265" y="770" width="300" height="60" rx="16" fill="#fff" stroke="#9e1b1b" stroke-width="3"/><text x="415" y="812" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Counter</text></g>
+ <g id="plus"><rect x="590" y="770" width="120" height="60" rx="30" fill="#9e1b1b"/><text x="650" y="812" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">+6</text></g>
+ <g id="web"><rect x="735" y="770" width="340" height="60" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="905" y="812" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">web portal</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'pop', '#hardware'],
+  [2.94, 'pop', '#network'],
+  [4.74, 'fade', '#many', {dur: 0.3}],
+  [6.78, 'pop', '#counter'],
+  [8.00, 'pop', '#plus'],
+  [9.92, 'pop', '#web']
+ ],
+ update(t, section, $) {
+  $('#solar').forEach(el => { el.style.opacity = String(Math.max(0, Math.min(1, (t - 0.90) / 0.12))); });
+  $('#reach').forEach(el => { el.style.opacity = String(Math.max(0, Math.min(1, (4.65 - t) / 0.3))); });
+ }
+}
+</script>
+</section>
