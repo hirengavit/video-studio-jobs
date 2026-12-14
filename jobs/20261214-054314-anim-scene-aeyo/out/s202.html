@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s202" data-in="fade" data-in-dur="0.4" data-section="PART 10 · REMITTANCES TO AND FROM BOs" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="195" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Special carrier</text>
+    <use href="piece:register-book" transform="translate(160 175) scale(0.93)"/>
+    <rect x="145" y="780" width="535" height="168" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="412" y="829" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Hand-to-hand</text>
+    <text x="412" y="880" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">receipt book</text>
+    <text x="412" y="928" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">हाथों-हाथ रसीद बही</text>
+    <path id="tick" d="M695 844 l20 20 l37 -43" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="slip">
+      <use href="piece:delivery-slip" transform="translate(760 245)"/>
+      <text x="800" y="299" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">BO slip</text>
+      <!-- Give the two entries room to read while retaining the slip's document frame. -->
+      <rect x="844" y="385" width="617" height="334" fill="#fff"/>
+      <line x1="844" y1="465" x2="1461" y2="465" stroke="#6f6a63" stroke-width="2"/>
+      <text id="method" x="865" y="441" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">तरीका: special carrier</text>
+      <g id="bag"><use href="piece:leather-cash-bag" transform="translate(810 440) scale(0.84)"/></g>
+      <text id="bag-label" x="1090" y="615" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">बंद cash bag</text>
+    </g>
+    <g id="chip">
+      <rect x="760" y="865" width="920" height="94" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1220" y="927" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">रकम + वज़न: लिखा और जाँचा</text>
+    </g>
+    <text x="960" y="1007" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.26, 'draw', '#tick', {dur: 0.5}],
+      [2.14, 'slide', '#slip', {from: 'right', dist: 180}],
+      [2.38, 'type', '#method', {cps: 30}],
+      [4.50, 'pop', '#bag'],
+      [4.80, 'fade', '#bag-label', {dur: 0.3}],
+      [6.00, 'fade', '#chip', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
