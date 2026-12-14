@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s024" data-in="cut" data-section="PART 1 · APPROVAL, COVERAGE, OBJECTIVES" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<g id="words">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="card1">
+  <rect x="120" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M140 280 H640 Q660 280 660 300 V410 H120 V300 Q120 280 140 280Z" fill="#9e1b1b"/>
+  <g id="scalable"><text x="390" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Scalable</text><text x="390" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">विस्तार-योग्य</text></g>
+  <g id="meaning"><text id="meaning1" x="390" y="595" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">users और</text><text id="meaning2" x="390" y="660" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">transactions बढ़ें,</text><text id="meaning3" x="390" y="725" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">तो भी संभाल ले</text></g>
+ </g>
+ <g id="card2">
+  <rect x="690" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M710 280 H1210 Q1230 280 1230 300 V410 H690 V300 Q690 280 710 280Z" fill="#9e1b1b"/>
+  <g id="integrated"><text x="960" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Integrated</text><text x="960" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">एकीकृत</text></g>
+  <text id="integrated1" x="960" y="560" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">applications आपस में</text>
+  <text id="integrated2" x="960" y="622" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">जानकारी बाँटें</text>
+ </g>
+ <g id="card3">
+  <rect x="1260" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M1280 280 H1780 Q1800 280 1800 300 V410 H1260 V300 Q1260 280 1280 280Z" fill="#9e1b1b"/>
+  <g id="modular"><text x="1530" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Modular</text><text x="1530" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">मॉड्यूलर</text></g>
+  <text id="modular1" x="1530" y="560" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">काम जुड़े हिस्सों में</text>
+  <text id="modular2" x="1530" y="622" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">बँटा हो</text>
+  <g id="mail"><rect x="1440" y="720" width="180" height="60" rx="30" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1530" y="763" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">mail</text></g>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'fade', '#integrated', {dur: 0.25}],
+  [2.00, 'fade', '#integrated1', {dur: 0.3}],
+  [3.66, 'fade', '#integrated2', {dur: 0.3}],
+  [5.52, 'fade', '#modular', {dur: 0.3}],
+  [6.68, 'fade', '#modular1', {dur: 0.3}],
+  [8.32, 'fade', '#modular2', {dur: 0.3}],
+  [9.42, 'fade', '#mail', {dur: 0.25}]
+ ],
+ update(t, section, $) {
+  for (const el of $('#card1')) el.style.opacity = '0.7';
+  for (const el of $('#card2')) el.style.opacity = t >= 5.52 ? '0.7' : '1';
+  for (const el of $('#card3')) el.style.opacity = t >= 5.52 ? '1' : '0.7';
+ }
+}
+</script>
+</section>
