@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s070" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 3 · FSI" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:stamp-frame-red" transform="translate(120 220)"/>
+    <text x="570" y="390" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#ffffff">FSI</text>
+    <g id="names">
+      <text x="570" y="488" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="44" fill="#ffffff">Financial System Integrator</text>
+      <text x="570" y="563" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">वित्तीय प्रणाली एकीकरणकर्ता</text>
+    </g>
+    <g id="bank">
+      <use href="piece:passbook-icon" transform="translate(1100 235) scale(0.48)"/>
+      <text x="1245" y="320" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Savings Bank</text>
+    </g>
+    <g id="insurance">
+      <use href="piece:insurance-umbrella-icon" transform="translate(1100 425) scale(0.56)"/>
+      <text x="1245" y="510" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Postal Life Insurance</text>
+    </g>
+    <g id="links" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M 1100 305 L 1065 305 L 1065 680 L 1370 680"/>
+      <path d="M 1100 490 L 1090 490 L 1090 720 L 1370 720"/>
+      <path d="M 1355 668 L 1370 680 L 1355 692 M 1355 708 L 1370 720 L 1355 732"/>
+    </g>
+    <g id="central">
+      <rect x="1380" y="660" width="420" height="80" rx="40" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1404" y="675" width="46" height="50" rx="3"/>
+        <path d="M1410 683h34v14h-34z M1410 702h34v14h-34z M1416 690h1 M1416 709h1 M1423 690h15 M1423 709h15"/>
+      </g>
+      <text x="1464" y="714" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">central systems</text>
+    </g>
+    <g id="slots">
+      <rect x="120" y="840" width="780" height="120" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1020" y="840" width="780" height="120" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="cbs">
+      <rect x="120" y="840" width="780" height="120" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="160" y="916" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">CBS</text>
+      <text id="core" x="310" y="915" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Core Banking Solution</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.30, 'fade', '#names', {dur: 0.5}],
+      [1.72, 'pop', '#bank'],
+      [3.22, 'pop', '#insurance'],
+      [5.42, 'draw', '#links', {dur: 0.7}],
+      [5.42, 'pop', '#central'],
+      [9.3, 'fade', '#slots', {dur: 0.5}],
+      [10.58, 'slide', '#cbs', {from: 'down', dist: 80}],
+      [12.04, 'highlight', '#core', {color: '#fde9a6', opacity: 0.8, dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
