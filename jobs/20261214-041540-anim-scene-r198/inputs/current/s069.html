@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s069" data-in="cut" data-section="PART 4 · SUPPLYING FUNDS &amp; REMOVING EXCESS" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="badge">
+      <rect x="120" y="200" width="480" height="700" rx="28" fill="#9e1b1b"/>
+      <rect x="134" y="214" width="452" height="672" rx="22" fill="none" stroke="#f3ead6" stroke-width="8" stroke-dasharray="1 25" stroke-linecap="round"/>
+      <text x="360" y="316" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#fde9a6">RULE · नियम</text>
+      <use href="piece:calendar-page" transform="translate(230 380) scale(1)"/>
+      <text x="360" y="767" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">पहुँचने का दिन</text>
+      <g id="arrival-chip">
+        <rect x="160" y="786" width="400" height="45" rx="22" fill="#fde9a6"/>
+        <text x="360" y="818" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">पहुँचने का दिन</text>
+      </g>
+      <g id="dispatch-chip">
+        <rect x="145" y="840" width="430" height="45" rx="22" fill="#e4ded4"/>
+        <text id="dispatch-text" x="360" y="872" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#4b4f58">सिर्फ भेजने का दिन नहीं</text>
+      </g>
+    </g>
+    <g id="doc">
+      <rect x="660" y="200" width="1140" height="700" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M688 200 H1772 Q1800 200 1800 228 V237 H660 V228 Q660 200 688 200Z" fill="#9e1b1b"/>
+      <text x="730" y="325" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">Check the day of arrival</text>
+      <path d="M730 360 H1730" stroke="#ead9a8" stroke-width="3"/>
+      <text id="line1a" x="730" y="445" font-family="Georgia, serif" font-size="48" fill="#2b2622">Excess cash is not sent to the</text>
+      <text id="line1b" x="730" y="510" font-family="Georgia, serif" font-size="48" fill="#2b2622">HO or cash office SO</text>
+      <text id="line2a" x="730" y="592" font-family="Georgia, serif" font-size="48" fill="#2b2622">if it would arrive there on a</text>
+      <rect x="724" y="616" width="662" height="52" rx="6" fill="#f2b705" opacity="0.4"/>
+      <text id="phrase" x="730" y="657" font-family="Georgia, serif" font-size="48" fill="#2b2622">Sunday or Post Office holiday.</text>
+      <g id="gist">
+        <rect x="710" y="720" width="1040" height="126" rx="18" fill="#f3ead6"/>
+        <rect x="738" y="744" width="8" height="75" rx="4" fill="#f2b705"/>
+        <text x="768" y="773" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63">सार</text>
+        <text x="768" y="826" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">रविवार या holiday को पहुँचे, तो नहीं भेजा जाता</text>
+      </g>
+    </g>
+    <g id="postmark">
+      <use href="piece:round-postmark" transform="translate(1480 450) scale(0.75)"/>
+      <rect x="1497" y="570" width="200" height="65" rx="5" fill="#ffffff"/>
+      <text x="1597" y="596" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="700" fill="#9e1b1b">रविवार या holiday:</text>
+      <text x="1597" y="626" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="28" font-weight="700" fill="#9e1b1b">पहुँचने का दिन</text>
+    </g>
+    <text id="source" x="660" y="960" font-family="Inter, sans-serif" font-size="31" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+    <g id="next-bar">
+      <rect x="660" y="987" width="1140" height="70" rx="18" fill="#fde9a6"/>
+      <text x="1230" y="1037" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">अब: कितना रखें, कितना मँगाएँ?</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.84, 'stamp', '#postmark'],
+      [1.36, 'pop', '#arrival-chip'],
+      [2.52, 'pop', '#dispatch-chip'],
+      [4.20, 'underline', '#dispatch-text', {words: 'नहीं', color: '#4b4f58', dur: 0.4}],
+      [5.07, 'fade', '#next-bar', {dur: 0.4}],
+      [7.53, 'pulse', '#next-bar', {amount: 0.03}],
+    ],
+  }
+  </script>
+</section>
