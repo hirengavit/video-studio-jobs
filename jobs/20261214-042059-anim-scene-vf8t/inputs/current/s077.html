@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s077" data-in="cut" data-section="PART 4 · SUPPLYING FUNDS &amp; REMOVING EXCESS" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="140" y="190" width="1640" height="790" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="205" y="263" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">तीन examples</text>
+    <rect x="195" y="295" width="1530" height="108" rx="12" fill="#f3ead6"/>
+    <text id="minimum" x="225" y="363" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Minimum ₹10,000</text>
+    <text id="maximum" x="650" y="363" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Maximum ₹40,000</text>
+    <text id="liability" x="1115" y="363" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">कोई खास liability नहीं</text>
+    <line x1="205" y1="607" x2="1715" y2="607" stroke="#ead9a8" stroke-width="2"/>
+    <line x1="205" y1="778" x2="1715" y2="778" stroke="#ead9a8" stroke-width="2"/>
+    <g id="first">
+      <circle cx="260" cy="497" r="43" fill="#9e1b1b"/>
+      <text x="260" y="512" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">1</text>
+      <text x="335" y="513" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">कमाने वाला office</text>
+    </g>
+    <text id="cash" x="1040" y="513" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">हाथ में ₹45,000</text>
+    <text id="send" x="335" y="581" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">→ भेजो ₹35,000</text>
+    <text id="keep" x="850" y="581" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">, रखो ₹10,000</text>
+    <g id="second">
+      <circle cx="260" cy="686" r="43" fill="#9e1b1b"/>
+      <text x="260" y="701" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">2</text>
+      <text x="335" y="702" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">भुगतान वाला office</text>
+    </g>
+    <text id="second-cash" x="1040" y="702" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">₹10,000 (minimum पर)</text>
+    <text id="request" x="335" y="758" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">→ मँगाओ ₹30,000</text>
+    <text id="result" x="850" y="758" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">→ ₹40,000</text>
+    <g id="third">
+      <circle cx="260" cy="850" r="43" fill="#9e1b1b"/>
+      <text x="260" y="865" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">3</text>
+      <text x="335" y="866" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">आम तौर पर कमाने वाला</text>
+    </g>
+    <text id="third-cash" x="1120" y="866" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">गिरकर ₹8,000</text>
+    <text id="source" x="205" y="943" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+    <text id="third-request" x="335" y="916" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">→ मँगाओ ₹2,000</text>
+    <text id="third-result" x="850" y="916" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">→ ₹10,000</text>
+    <g id="note">
+      <rect x="195" y="925" width="1530" height="52" rx="10" fill="#fff9e9" stroke="#f2b705" stroke-width="3"/>
+      <text id="note-text" x="225" y="963" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">बदलता है: सिर्फ असली, मौजूदा liabilities से</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'highlight', '#keep', {words: '₹10,000', color: '#f2b705', dur: 0.01}],
+      [0, 'highlight', '#result', {words: '₹40,000', color: '#f2b705', dur: 0.01}],
+      [0.38, 'words', '#third-request', {gap: 0.12}],
+      [2.82, 'words', '#third-result', {gap: 0.12}],
+      [2.82, 'highlight', '#third-result', {words: '₹10,000', color: '#f2b705'}],
+      [0.10, 'out', '#source', {dur: 0.15}],
+      [5.86, 'fade', '#note', {dur: 0.3}],
+      [6.90, 'underline', '#note-text', {words: 'असली, मौजूदा'}]
+    ]
+  }
+  </script>
+</section>
