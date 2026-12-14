@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s266" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 13 · CASH ACCOUNTING IN APT" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="175" width="1680" height="830" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="155" y="208" width="11" height="49" rx="5" fill="#f2b705"/>
+    <text id="kicker" x="188" y="250" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">PART 13 · भाग 13</text>
+    <text x="155" y="350" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#2b2622">Cash accounting in APT</text>
+    <text x="155" y="425" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">APT में cash का हिसाब</text>
+    <path d="M158 454 H1050" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+    <g>
+      <rect x="1440" y="205" width="310" height="250" rx="18" fill="#9e1b1b"/>
+      <rect x="1453" y="218" width="284" height="224" rx="12" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-dasharray="1 20" stroke-linecap="round"/>
+      <path d="M1545 295 Q1556 278 1567 270 L1560 249 H1630 L1623 270 Q1634 278 1645 295 Q1660 321 1653 360 Q1648 381 1595 382 Q1542 381 1537 360 Q1530 321 1545 295Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <path d="M1562 270 H1628" stroke="#2b2622" stroke-width="5"/>
+      <text x="1595" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="700" fill="#2b2622">₹</text>
+      <text x="1718" y="422" text-anchor="end" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#fde9a6">13 / 13</text>
+    </g>
+    <path d="M155 488 H1765" stroke="#ead9a8" stroke-width="3"/>
+    <g id="left-office">
+      <use href="piece:post-office-building-icon" transform="translate(210 560) scale(0.58)"/>
+      <text x="332" y="574" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="800" fill="#2b2622">SO</text>
+    </g>
+    <g id="right-office">
+      <use href="piece:post-office-building-icon" transform="translate(1460 560) scale(0.58)"/>
+      <text x="1582" y="574" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="800" fill="#2b2622">HO</text>
+    </g>
+    <path id="arrow" d="M500 670 H1405 M1375 646 L1405 670 L1375 694" fill="none" stroke="#6f6a63" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="bag"><use href="piece:cash-bag" transform="translate(858 540) scale(0.72)"/></g>
+    <g id="ack">
+      <rect x="1330" y="800" width="425" height="87" rx="18" fill="#e5f2e9" stroke="#2e7d4f" stroke-width="3"/>
+      <text id="acktext" x="1542" y="858" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">पैसा मिला → पावती</text>
+    </g>
+    <g id="daily">
+      <rect x="480" y="822" width="385" height="126" rx="16" fill="#f3ead6"/>
+      <use href="piece:invoice-sheet" transform="translate(502 836) scale(0.23)"/>
+      <text x="594" y="897" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">daily account</text>
+    </g>
+    <g id="report">
+      <rect x="890" y="822" width="410" height="126" rx="16" fill="#f3ead6"/>
+      <use href="piece:computer-screen-panel" transform="translate(905 842) scale(0.14)"/>
+      <text x="1040" y="878" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">transaction</text>
+      <text x="1040" y="919" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">report</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'type', '#kicker', {cps: 35}],
+      [0.96, 'fade', '#left-office', {dur: 0.8}],
+      [0.96, 'fade', '#right-office', {dur: 0.8}],
+      [0.96, 'draw', '#arrow', {dur: 1}],
+      [1.80, 'slide', '#bag', {from: 'left', dist: 300, spring: 'soft'}],
+      [4.60, 'pop', '#ack'],
+      [6.86, 'underline', '#acktext', {words: 'पावती', color: '#2e7d4f', width: 4}],
+      [10.38, 'fade', '#daily', {dur: 0.5}],
+      [12.32, 'fade', '#report', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
