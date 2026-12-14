@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s220" data-in="wipe" data-in-opts='{"from":"right"}' data-section="PART 11 · SAFE, JOINT CUSTODY &amp; EVENING CHECK" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title" transform="translate(0 -20)">
+      <rect x="120" y="180" width="325" height="66" rx="8" fill="#9e1b1b"/>
+      <text x="145" y="226" fill="#fff" font-size="36" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">PART 11 · भाग 11</text>
+      <text x="120" y="325" fill="#9e1b1b" font-size="70" font-weight="700" font-family="Inter, sans-serif">Safe, Joint Custody</text>
+      <text x="120" y="392" fill="#2b2622" font-size="46" font-family="Noto Sans Devanagari, Inter, sans-serif">सेफ़, संयुक्त अभिरक्षा और शाम की जाँच</text>
+    </g>
+    <g id="photo" transform="rotate(-1.5 1430 520)">
+      <rect x="1180" y="205" width="500" height="610" rx="8" fill="#d9d1c1" opacity="0.45" transform="translate(9 12)"/>
+      <rect x="1180" y="205" width="500" height="610" rx="8" fill="#fff"/>
+      <image href="photo:iron-cash-chest-safe-cutout" x="1200" y="220" width="460" height="550" preserveAspectRatio="xMidYMid meet"/>
+      <text x="1430" y="798" text-anchor="middle" fill="#2b2622" font-size="38" font-family="Noto Sans Devanagari, Inter, sans-serif">लोहे का safe</text>
+    </g>
+    <text x="1430" y="870" text-anchor="middle" fill="#6f6a63" font-size="25" font-family="Inter, sans-serif">Old Colony History Museum · Taunton, Massachusetts</text>
+    <g id="reserve">
+      <use href="piece:office-safe-two-locks" transform="translate(105 377) scale(0.75)"/>
+      <text x="300" y="865" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="Inter, sans-serif">Reserve safe</text>
+      <text x="300" y="919" text-anchor="middle" fill="#6f6a63" font-size="36" font-family="Noto Sans Devanagari, Inter, sans-serif">आरक्षित सेफ़</text>
+    </g>
+    <g id="daily">
+      <use href="piece:office-safe-two-locks" transform="translate(525 377) scale(0.75)"/>
+      <text x="720" y="865" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="Inter, sans-serif">Daily safe</text>
+      <text x="720" y="919" text-anchor="middle" fill="#6f6a63" font-size="36" font-family="Noto Sans Devanagari, Inter, sans-serif">रोज़ का सेफ़</text>
+    </g>
+    <g id="strip"><rect x="110" y="928" width="1700" height="72" rx="16" fill="#f3ead6"/></g>
+    <g id="chip1"><rect x="130" y="932" width="350" height="64" rx="12" fill="#fff"/><text x="305" y="980" text-anchor="middle" fill="#2b2622" font-size="44" font-family="Noto Sans Devanagari, Inter, sans-serif">सरकारी पैसा</text></g>
+    <g id="chip2"><rect x="500" y="932" width="280" height="64" rx="12" fill="#fff"/><text x="640" y="980" text-anchor="middle" fill="#2b2622" font-size="44" font-family="Noto Sans Devanagari, Inter, sans-serif">नोट</text></g>
+    <g id="chip3"><rect x="800" y="932" width="350" height="64" rx="12" fill="#fff"/><text x="975" y="980" text-anchor="middle" fill="#2b2622" font-size="44" font-family="Inter, sans-serif">stamps</text></g>
+    <g id="chip4"><rect x="1170" y="932" width="620" height="64" rx="12" fill="#fff"/><text x="1480" y="980" text-anchor="middle" fill="#2b2622" font-size="44" font-family="Inter, sans-serif">cash receipts</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    update(t, section, $) {
+      $('#inside').forEach(el => el.style.display = 'none');
+      $('#door').forEach(el => el.style.display = 'inline');
+      $('#lock-1').forEach(el => el.style.display = 'inline');
+      $('#lock-2').forEach(el => el.style.display = 'inline');
+    },
+    on: [
+      [0.96, 'pulse', '#photo', {amount: 0.04}],
+      [2.08, 'pop', '#reserve'],
+      [3.10, 'pop', '#daily'],
+      [3.76, 'fade', '#strip', {dur: 0.4}],
+      [5.45, 'pop', '#chip1'],
+      [6.90, 'pop', '#chip2'],
+      [8.11, 'pop', '#chip3'],
+      [10.04, 'pop', '#chip4']
+    ]
+  }
+  </script>
+</section>
