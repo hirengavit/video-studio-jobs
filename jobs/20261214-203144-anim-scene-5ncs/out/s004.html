@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s004" data-in="cut" data-section="TODAY'S TOPIC" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="links-shot">
+      <g id="computers">
+        <use href="piece:system-screen-icon" transform="translate(280 300) scale(1)"/>
+        <text x="480" y="756" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">computers</text>
+      </g>
+      <path id="link1" d="M660 510 H810" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/>
+      <path id="link2" d="M1110 510 H1260" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/>
+      <g id="network">
+        <use href="piece:network-links-icon" transform="translate(840 390) scale(1)"/>
+        <text x="960" y="756" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">network</text>
+      </g>
+      <g id="software">
+        <use href="piece:computer-screen-panel" transform="translate(1305 405) scale(0.3)"/>
+        <text x="1440" y="756" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">software</text>
+      </g>
+    </g>
+    <g id="tiles-shot">
+      <text x="960" y="238" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">8 segments</text>
+      <use href="piece:segment-tiles-8" transform="translate(140 330)"/>
+      <g id="groups" fill="#6f6a63" font-size="40" font-weight="600" text-anchor="middle">
+        <text x="310" y="386" font-family="Noto Sans Devanagari, Inter, sans-serif">नींव</text>
+        <text x="730" y="386" font-family="Inter, sans-serif">software</text>
+        <text x="1150" y="386" font-family="Inter, sans-serif">hardware</text>
+        <text x="1570" y="386" font-family="Noto Sans Devanagari, Inter, sans-serif">लोग</text>
+      </g>
+      <text id="agency" x="1330" y="800" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">हर segment: अपना काम, अपनी agency</text>
+      <g id="committees"><rect x="200" y="880" width="410" height="80" rx="40" fill="#f3ead6"/><text x="405" y="932" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Committees</text></g>
+      <g id="pmu"><rect x="650" y="880" width="620" height="80" rx="40" fill="#f3ead6"/><text x="960" y="932" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">PMU (monitoring unit)</text></g>
+      <g id="consultants"><rect x="1310" y="880" width="410" height="80" rx="40" fill="#f3ead6"/><text x="1515" y="932" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">Consultants</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#links-shot'], [3.24, '#tiles-shot']],
+    on: [
+      [0.96, 'draw', '#network', {dur: 0.7}],
+      [0.96, 'draw', '#link1', {dur: 0.7}],
+      [1.30, 'draw', '#link2', {dur: 0.7}],
+      [1.86, 'pop', '#software'],
+      [4.30, 'pop', '#tile-dcf'], [4.45, 'pop', '#tile-ni'],
+      [4.60, 'pop', '#tile-fsi'], [4.75, 'pop', '#tile-csi'], [4.90, 'pop', '#tile-rsi'],
+      [5.05, 'pop', '#tile-rh'], [5.20, 'pop', '#tile-moh'], [5.35, 'pop', '#tile-cm'],
+      [4.30, 'fade', '#groups', {dur: 0.5}],
+      [5.80, 'fade', '#agency', {dur: 0.5}],
+      [9.00, 'slide', '#committees', {from: 'down', dist: 60}],
+      [10.40, 'slide', '#pmu', {from: 'down', dist: 60}],
+      [11.80, 'slide', '#consultants', {from: 'down', dist: 60}]
+    ]
+  }
+  </script>
+</section>
