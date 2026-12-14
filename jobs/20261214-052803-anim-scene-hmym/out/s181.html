@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s181" data-in="cut" data-section="PART 9 · REMITTANCES BETWEEN SOs" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="180" width="1680" height="800" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M960 350 V930" stroke="#c8bda9" stroke-width="3" stroke-dasharray="12 12"/>
+  <text id="heading" x="960" y="250" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">अलग-अलग HOs</text>
+  <g id="superintendent">
+    <rect x="700" y="275" width="520" height="124" rx="62" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="765" cy="337" r="42" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M765 310 V360 M744 324 H786 M750 324 L740 346 H760 Z M780 324 L770 346 H790 Z M751 362 H779" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    <text x="982" y="328" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Superintendent</text>
+    <text x="982" y="374" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">अधीक्षक</text>
+  </g>
+  <text id="request" x="960" y="455" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">माँग</text>
+  <g id="hoa">
+    <use href="piece:post-office-building-icon" transform="translate(230 335) scale(0.64)"/>
+    <text x="364" y="624" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">HO A</text>
+  </g>
+  <g id="hob">
+    <use href="piece:post-office-building-icon" transform="translate(1420 335) scale(0.64)"/>
+    <text x="1554" y="624" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">HO B</text>
+  </g>
+  <g id="soa">
+    <use href="piece:post-office-building-icon" transform="translate(230 650) scale(0.64)"/>
+    <text x="364" y="940" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">SO A</text>
+  </g>
+  <g id="sob">
+    <use href="piece:post-office-building-icon" transform="translate(1420 650) scale(0.64)"/>
+    <text x="1554" y="940" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">SO B</text>
+  </g>
+  <path id="arrow" d="M540 555 V795 M540 795 l-16 -22 M540 795 l16 -22" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="says" x="590" y="710" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">कह सकता है</text>
+  <path id="send" d="M650 755 H1350" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="send-head" d="M1350 755 l-22 -16 M1350 755 l-22 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="cash"><use href="piece:cash-bag" transform="translate(820 657) scale(0.42)"/></g>
+  <path id="return" d="M1350 820 H650" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="return-head" d="M650 820 l22 -16 M650 820 l22 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="accounting">
+    <rect x="640" y="860" width="640" height="140" rx="20" fill="#f3ead6"/>
+    <text x="960" y="916" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">हिसाब: <tspan font-weight="700">Cash in Transit</tspan></text>
+    <text x="960" y="968" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">मार्गस्थ नकदी</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.72, 'draw', '#send', {dur: 0.7}],
+    [2.42, 'pop', '#send-head'],
+    [2.54, 'pop', '#cash'],
+    [3.98, 'draw', '#return', {dur: 0.7}],
+    [4.6, 'pop', '#return-head'],
+    [4.86, 'pulse', '#soa'],
+    [4.86, 'pulse', '#sob'],
+    [7.60, 'fade', '#accounting', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
