@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s023" data-in="cut" data-section="PART 1 · APPROVAL, COVERAGE, OBJECTIVES" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<g id="g3">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <text x="120" y="218" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">6 objectives · 3 groups</text>
+ <rect x="725" y="165" width="370" height="68" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="910" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" fill="#6f6a63">system खड़ा करना</text>
+ <rect x="1115" y="165" width="240" height="68" rx="34" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+ <text x="1235" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" fill="#6f6a63">पहुँच</text>
+ <rect x="1375" y="165" width="220" height="68" rx="34" fill="#9e1b1b"/>
+ <text x="1485" y="211" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" font-weight="700" fill="#fff">लोग</text>
+ <rect x="120" y="260" width="1680" height="740" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g id="training"><use href="piece:training-board-icon" transform="translate(180 340) scale(1.42)"/><circle cx="635" cy="435" r="40" fill="#9e1b1b"/><text x="635" y="451" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#fff">6</text><text x="705" y="455" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Train employees and GDS</text></g>
+ <text id="caption" x="960" y="830" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">ताकि नई technology और बदली procedures के साथ</text>
+ <text id="caption-end" x="960" y="900" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">ठीक से काम कर सकें।</text>
+</g>
+<g id="words">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="card1">
+  <rect x="120" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M140 280 H640 Q660 280 660 300 V410 H120 V300 Q120 280 140 280Z" fill="#9e1b1b"/>
+  <g id="scalable"><text x="390" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#fff">Scalable</text><text x="390" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">विस्तार-योग्य</text></g>
+  <g id="meaning"><text id="meaning1" x="390" y="595" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">users और</text><text id="meaning2" x="390" y="660" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">transactions बढ़ें,</text><text id="meaning3" x="390" y="725" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">तो भी संभाल ले</text></g>
+ </g>
+ <g id="card2"><rect x="690" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><path d="M710 280 H1210 Q1230 280 1230 300 V410 H690 V300 Q690 280 710 280Z" fill="#9e1b1b"/></g>
+ <g id="card3"><rect x="1260" y="280" width="540" height="680" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><path d="M1280 280 H1780 Q1800 280 1800 300 V410 H1260 V300 Q1260 280 1280 280Z" fill="#9e1b1b"/></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#g3'], [2.02, '#words']],
+ on: [
+  [0, 'words', '#caption-end', {gap: 0.25}],
+  [2.02, 'pop', '#card1'], [2.02, 'pop', '#card2'], [2.02, 'pop', '#card3'],
+  [4.74, 'fade', '#scalable', {dur: 0.3}],
+  [6.06, 'fade', '#meaning1', {dur: 0.3}], [7.08, 'fade', '#meaning2', {dur: 0.3}],
+  [8.44, 'fade', '#meaning3', {dur: 0.3}]
+ ],
+ update(t, section, $) { for (const el of [...$('#card2'), ...$('#card3')]) el.style.opacity = t >= 6.06 ? '0.5' : '1'; }
+}
+</script>
+</section>
