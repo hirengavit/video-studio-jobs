@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s067" data-in="cut" data-section="PART 4 · SUPPLYING FUNDS &amp; REMOVING EXCESS" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<rect x="120" y="180" width="1680" height="800" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<g id="diagram">
+ <g id="slots" fill="#f3ead6" stroke="#b8ada0" stroke-width="3" stroke-dasharray="12 10">
+  <rect x="220" y="470" width="310" height="260" rx="28"/><rect x="1390" y="250" width="310" height="260" rx="28"/><rect x="1390" y="680" width="310" height="260" rx="28"/>
+ </g>
+ <g id="office"><use href="piece:post-office-building-icon" transform="translate(810 440) scale(0.72)"/><text x="960" y="760" text-anchor="middle" font-size="58" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">SO</text></g>
+ <g id="incoming" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path id="in1" d="M550 570 H780 M750 548 L780 570 L750 592"/><path id="in2" d="M1370 390 L1150 500 M1170 468 L1150 500 L1187 503"/><path id="in3" d="M1370 800 L1150 680 M1187 677 L1150 680 L1170 712"/>
+ </g>
+ <g id="outgoing" fill="none" stroke="#6f6a63" stroke-width="7" stroke-dasharray="15 11" stroke-linecap="round" stroke-linejoin="round">
+  <path id="out1" d="M780 630 H550 M580 608 L550 630 L580 652"/><path id="out2" d="M1160 550 L1380 440 M1343 437 L1380 440 L1360 472"/><path id="out3" d="M1160 640 L1380 760 M1360 728 L1380 760 L1343 763"/>
+   <path id="out4" d="M550 825 L790 690 M580 805 L550 825 L586 828 M754 687 L790 690 L770 720"/>
+ </g>
+ <g id="inlabel"><rect x="615" y="220" width="690" height="90" rx="18" fill="#f3ead6"/><text x="960" y="280" text-anchor="middle" font-size="50" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">तीन जगह से आता</text></g>
+ <g id="outlabel"><rect x="625" y="870" width="670" height="86" rx="18" fill="#f3ead6"/><text x="960" y="928" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">इन्हीं तीन जगह जाता</text></g>
+ <g id="treasury"><use href="piece:treasury-bank-icon" transform="translate(270 495) scale(0.8)"/><text x="375" y="718" text-anchor="middle" font-size="40" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Treasury या bank</text></g>
+ <g id="other-so"><use href="piece:post-office-building-icon" transform="translate(1450 270) scale(0.45)"/><text x="1545" y="488" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">दूसरा SO</text></g>
+ <g id="own-ho"><use href="piece:post-office-building-icon" transform="translate(1450 700) scale(0.45)"/><text x="1545" y="918" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">अपना HO</text></g>
+ <g id="fourth"><rect x="220" y="745" width="310" height="200" rx="25" fill="#f3ead6" stroke="#b8ada0" stroke-width="3" stroke-dasharray="12 10"/><g id="fourth-icon" opacity="0.45"><use href="piece:post-office-building-icon" transform="translate(284 750) scale(0.43)"/></g><g id="fourth-ink"><use href="piece:post-office-building-icon" transform="translate(284 750) scale(0.43)"/></g><text id="fourth-label" x="375" y="935" text-anchor="middle" font-size="44" font-weight="700" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif">दूसरा HO</text></g>
+ <g id="caption"><rect x="130" y="954" width="590" height="68" rx="18" fill="#f3ead6"/><text x="425" y="1002" text-anchor="middle" font-size="44" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">मंज़ूर व्यवस्था से: दूसरा HO भी</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{ on: [
+ [1.90, 'pop', '#other-so'],
+ [3.74, 'pop', '#own-ho'],
+ [5.38, 'fade', '#fourth', {dur: 0.4}],
+ [5.6, 'fade', '#out4', {dur: 0.4}],
+ [7.02, 'fade', '#caption', {dur: 0.4}],
+ [11.0, 'fade', '#fourth-ink', {dur: 0.25}],
+ [11.0, 'color', '#fourth-label', {to: '#2b2622', dur: 0.25}],
+ [11.0, 'color', '#out4', {to: '#2b2622', prop: 'stroke', dur: 0.25}]
+] }
+</script>
+</section>
