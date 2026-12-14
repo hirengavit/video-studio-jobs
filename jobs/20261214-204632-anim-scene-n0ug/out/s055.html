@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s055" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>rect[id$="tile-dcf-lit"], rect[id$="tile-ni-lit"], rect[id$="tile-fsi-lit"], rect[id$="tile-csi-lit"], rect[id$="tile-rsi-lit"] { opacity: 1; } rect[id$="tile-rh-lit"], rect[id$="tile-moh-lit"], rect[id$="tile-cm-lit"] { opacity: 0; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-tiles-8" transform="translate(140 200)"/>
+    <text x="330" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">नींव</text>
+    <text x="750" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">software</text>
+    <text x="1170" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">hardware</text>
+    <text x="1590" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">लोग</text>
+    <path id="csi-rsi-arrow" d="M 900 505 C 980 505 980 655 900 655 M 918 646 L 900 655 L 918 664" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="role-card">
+      <rect x="140" y="800" width="1640" height="180" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="role-ni" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">NI → communication network</text>
+      <text id="role-apps" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">FSI, CSI → मुख्य business applications</text>
+      <text id="role-rsi" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">RSI → applications को rural BOs तक</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#tile-fsi-lit'],
+      [0, 'out', '#role-ni', {dur: 0.2, scale: 1}],
+      [0.2, 'fade', '#role-apps', {dur: 0.2}],
+      [1.08, 'fade', '#tile-csi-lit'],
+      [4.58, 'fade', '#tile-rsi-lit'],
+      [4.58, 'draw', '#csi-rsi-arrow'],
+      [5.78, 'swap', '#role-apps', {to: '#role-rsi'}]
+    ]
+  }
+  </script>
+</section>
