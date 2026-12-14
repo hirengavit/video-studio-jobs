@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s187" data-in="cut" data-section="PART 8 · IT 2.0 AND APT" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="card1">
+      <rect x="140" y="220" width="480" height="580" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:barcode-article-icon" transform="translate(260 290) scale(1)"/>
+      <text x="380" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Barcode</text>
+    </g>
+    <path id="arrow1" d="M630 510 H690 M674 494 L690 510 L674 526" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="card2">
+      <rect x="700" y="220" width="480" height="580" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:network-links-icon" transform="translate(820 290) scale(1)"/>
+      <text x="940" y="682" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">आवाजाही + delivery</text>
+    </g>
+    <text id="record" x="940" y="609" text-anchor="middle" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#9e1b1b">Digital record</text>
+    <path id="arrow2" d="M1190 510 H1250 M1234 494 L1250 510 L1234 526" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="card3">
+      <rect x="1260" y="220" width="520" height="580" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+      <g stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M1390 500 H1650" fill="none"/>
+        <rect x="1410" y="420" width="52" height="80" rx="4" fill="#f3ead6"/>
+        <rect x="1494" y="365" width="52" height="135" rx="4" fill="#b8403a"/>
+        <rect x="1578" y="320" width="52" height="180" rx="4" fill="#f3ead6"/>
+      </g>
+      <text x="1520" y="610" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Traffic आँकड़े</text>
+    </g>
+    <text id="planning" x="1520" y="682" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#6f6a63">planning · monitoring</text>
+    <g id="note">
+      <rect x="140" y="840" width="1640" height="120" rx="24" fill="#f3ead6"/>
+      <text id="reliable" x="960" y="918" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">भरोसेमंद</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.38, 'draw', '#arrow1', {dur: 0.6}],
+      [2.88, 'pop', '#card2', {from: 0.9, spring: 'soft'}],
+      [5.36, 'fade', '#record', {dur: 0.4}],
+      [7.04, 'draw', '#arrow2', {dur: 0.5}],
+      [7.04, 'pop', '#card3', {from: 0.9, spring: 'soft'}],
+      [8.70, 'fade', '#planning', {dur: 0.4}],
+      [11.06, 'fade', '#note', {dur: 0.3}],
+      [11.06, 'highlight', '#reliable', {color: '#f2b705', opacity: 0.4, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
