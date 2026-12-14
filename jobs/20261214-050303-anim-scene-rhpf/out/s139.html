@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s139" data-in="cut" data-section="PART 7 · RECEIVING &amp; OPENING THE CASH BAG" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="105" y="190" width="1710" height="790" rx="24" fill="#fffefa" stroke="#ded5c5" stroke-width="3"/>
+  <path id="divider-b" d="M685 240 V900" stroke="#e5ddce" stroke-width="3"/>
+  <path id="divider-c" d="M1220 240 V900" stroke="#e5ddce" stroke-width="3"/>
+  <use id="nest" href="piece:account-bag-nest" transform="translate(165 265) scale(0.78)"/>
+  <circle id="red-seal" cx="268" cy="424" r="19" fill="#9e1b1b" stroke="#2b2622" stroke-width="2"/>
+  <text id="seal-label" x="360" y="770" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">cash seal · लाल wax</text>
+  <g id="stamps" transform="translate(550 620)">
+    <rect x="0" y="0" width="125" height="90" rx="4" fill="#fffefa" stroke="#9e1b1b" stroke-width="4" stroke-dasharray="7 5"/>
+    <rect x="13" y="13" width="42" height="27" fill="#f2b705"/><rect x="68" y="13" width="42" height="27" fill="#9e1b1b"/>
+    <rect x="13" y="50" width="42" height="27" fill="#9e1b1b"/><rect x="68" y="50" width="42" height="27" fill="#f2b705"/>
+  </g>
+  <text id="advice" x="395" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622">advice से मिलाकर</text>
+  <g id="safe-reveal"><use id="safe" href="piece:office-safe-two-locks" transform="translate(860 450) scale(0.66)"/></g>
+  <g id="money" transform="translate(410 610)">
+    <use href="piece:cash-notes-icon" transform="scale(0.43)"/>
+  </g>
+  <text id="safe-label" x="1030" y="890" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">तुरंत safe में</text>
+  <g id="screen-group">
+    <use href="piece:computer-screen-panel" transform="translate(1235 350) scale(0.66)"/>
+  </g>
+  <text id="row1" x="1280" y="480" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">पावती: असल में मिला cash</text>
+  <text id="row2" x="1280" y="570" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">दिन की report की जाँच</text>
+  <path id="tick" d="M1732 552 l12 12 l24 -30" fill="none" stroke="#43834d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="960" y="942" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.96, 'fade', '#red-seal', {dur: 0.2}],
+    [0.96, 'fade', '#seal-label', {dur: 0.3}],
+    [1.38, 'underline', '#seal-label', {words: 'लाल', color: '#9e1b1b', dur: 0.4}],
+    [2.52, 'pop', '#money'], [2.52, 'pop', '#stamps'],
+    [4.02, 'fade', '#advice', {dur: 0.3}],
+    [5.40, 'draw', '#divider-b', {dur: 0.6}],
+    [5.40, 'draw', '#safe', {dur: 0.6}],
+    [5.70, 'fade', '#safe-reveal', {dur: 0.3}],
+    [5.60, 'move', '#money', {by: [600, 0], spring: 'slow'}],
+    [6.20, 'fade', '#safe-label', {dur: 0.4}],
+    [7.64, 'draw', '#divider-c', {dur: 0.6}],
+    [7.64, 'draw', '#screen-group', {dur: 0.6}],
+    [8.38, 'type', '#row1', {cps: 30}],
+    [10.74, 'type', '#row2', {cps: 30}],
+    [12.32, 'draw', '#tick', {dur: 0.4}]
+  ],
+  update(t, section, $) { $('#door').forEach(el => el.style.display = 'none'); }
+}
+</script>
+</section>
