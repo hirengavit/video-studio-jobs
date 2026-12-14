@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s282" data-in="cut" data-section="PART 13 · CASH ACCOUNTING IN APT" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="report">
+    <use href="piece:invoice-sheet" transform="translate(1160 180) scale(2)"/>
+    <text id="report-title" x="1460" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">daily transaction report</text>
+    <text id="order" x="1460" y="470" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">आदेश: cash / stamps</text>
+    <g id="head-badge">
+      <rect x="180" y="415" width="620" height="200" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <rect x="180" y="415" width="18" height="200" rx="9" fill="#9e1b1b"/>
+      <text x="490" y="495" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">Head Postmaster</text>
+      <text x="490" y="560" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">प्रधान डाकपाल</text>
+    </g>
+    <path id="arrow" d="M840 515 H1090 M1060 490 L1090 515 L1060 540" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="assistant-badge">
+    <rect x="110" y="725" width="440" height="190" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect x="110" y="725" width="16" height="190" rx="8" fill="#9e1b1b"/>
+    <text x="330" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#9e1b1b">Sub Account Assistant</text>
+    <text x="330" y="858" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">उप-लेखा सहायक</text>
+  </g>
+  <g id="treasurer-badge">
+    <rect x="710" y="725" width="440" height="190" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect x="710" y="725" width="16" height="190" rx="8" fill="#9e1b1b"/>
+    <text x="930" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Treasurer</text>
+    <text x="930" y="858" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">ख़ज़ांची</text>
+  </g>
+  <g id="show-arrow">
+    <path d="M570 825 H690 M668 805 L690 825 L668 845" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="630" y="785" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">दिखाता</text>
+  </g>
+  <path id="initial" d="M1370 615 q18 -48 23 -2 q4 22 21 -19 q-9 41 8 20 q11 -14 20 -7 q-3 21 18 6 m-92 25 q64 -12 113 -5" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="system-chip">
+    <rect x="1260" y="710" width="540" height="230" rx="18" fill="#4b4f58" stroke="#2b2622" stroke-width="3"/>
+    <text x="1530" y="765" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#fde9a6">system</text>
+    <text id="remittance" x="1530" y="835" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="700" fill="#fff">remittance process</text>
+    <text id="memo" x="1530" y="905" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">+ memo</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'pop', '#assistant-badge'],
+  [1.68, 'pop', '#treasurer-badge'],
+  [1.68, 'fade', '#show-arrow', {dur: 0.5}],
+  [3.82, 'write', '#initial', {dur: 0.8}],
+  [5.90, 'slide', '#system-chip', {from: 'down', dist: 100}],
+  [7.10, 'type', '#remittance', {cps: 30}],
+  [8.70, 'type', '#memo', {cps: 30}]
+ ]
+}
+</script>
+</section>
