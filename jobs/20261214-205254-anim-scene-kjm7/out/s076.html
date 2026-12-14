@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="PART 3 · FSI" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="finacle-card">
+ <rect x="120" y="200" width="820" height="270" rx="16" fill="#9e1b1b" stroke="#b8403a" stroke-width="8" stroke-dasharray="18 7"/>
+ <use href="piece:passbook-icon" transform="translate(165 242) scale(0.58)"/>
+ <text x="350" y="350" fill="white" font-family="Inter, sans-serif" font-size="56" font-weight="700">Finacle = banking</text>
+</g>
+<g id="mccard">
+ <rect x="980" y="200" width="820" height="270" rx="16" fill="#9e1b1b" stroke="#b8403a" stroke-width="8" stroke-dasharray="18 7"/>
+ <use href="piece:insurance-umbrella-icon" transform="translate(1005 270) scale(0.48)"/>
+ <text x="1135" y="350" fill="white" font-family="Inter, sans-serif" font-size="56" font-weight="700">McCamish = insurance</text>
+</g>
+<g id="bank">
+ <use href="piece:finacle-screen" transform="translate(577.5 532) scale(0.85)"/>
+ <text x="960" y="525" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Core banking</text>
+</g>
+<text id="account" x="720" y="710" fill="#2b2622" font-family="Inter, sans-serif" font-size="44">account</text>
+<text id="transactions" x="720" y="795" fill="#2b2622" font-family="Inter, sans-serif" font-size="44">transactions</text>
+<g id="offices">
+ <use href="piece:post-office-building-icon" transform="translate(100 720) scale(0.5)"/>
+ <use href="piece:post-office-building-icon" transform="translate(330 720) scale(0.5)"/>
+ <use href="piece:post-office-building-icon" transform="translate(1380 720) scale(0.5)"/>
+ <use href="piece:post-office-building-icon" transform="translate(1610 720) scale(0.5)"/>
+</g>
+<g id="links" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+ <path d="M310 810 H330"/>
+ <path d="M540 810 H577"/>
+ <path d="M1343 810 H1380"/>
+ <path d="M1590 810 H1610"/>
+</g>
+<text id="cbs" x="320" y="975" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="44" font-weight="700">CBS offices</text>
+</svg>
+<script type="text/scene">
+({on: [
+ [1.98, 'slide', '#mccard', {from:'right', dist:240}],
+ [4.67, 'fade', '#bank', {dur:0.5}],
+ [6.15, 'fade', '#account', {dur:0.3}],
+ [7.73, 'fade', '#transactions', {dur:0.3}],
+ [8.41, 'pop', '#offices'],
+ [8.65, 'draw', '#links path', {dur:0.6, stagger:0.15}],
+ [9.73, 'pop', '#cbs']
+]})
+</script>
+</section>
