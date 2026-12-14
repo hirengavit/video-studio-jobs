@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s104" data-in="cut" data-section="PART 5 · CASH BAG, ACCOUNT BAG &amp; BO BAG" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="s104-a">
+      <g id="list">
+        <use href="piece:registered-list-sheet" transform="translate(160 190) scale(1.9)"/>
+        <text x="464" y="279" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="52" font-weight="700">Registered List</text>
+      </g>
+      <g id="bag"><use href="piece:cash-bag-icon" transform="translate(605 280) scale(0.62)"/></g>
+      <text x="900" y="222" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">जिस थैले में cash bag जाना तय हो</text>
+      <g id="first-stamp">
+        <use href="piece:round-postmark" transform="translate(860 280) scale(0.9)"/>
+        <rect x="1190" y="352" width="610" height="154" rx="18" fill="#ffffff" stroke="#d8cdbb" stroke-width="3"/>
+        <text x="1220" y="414" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="47" font-weight="700">Registration Date-stamp</text>
+        <text x="1220" y="474" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42">पंजीकरण तारीख़ मुहर</text>
+      </g>
+      <g id="second-stamp">
+        <use href="piece:round-postmark" transform="translate(860 630) scale(0.9)"/>
+        <rect x="1190" y="702" width="610" height="154" rx="18" fill="#ffffff" stroke="#d8cdbb" stroke-width="3"/>
+        <text x="1220" y="764" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="47" font-weight="700">Treasury Date-stamp</text>
+        <text x="1220" y="824" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42">कोषागार तारीख़ मुहर</text>
+      </g>
+      <g id="mo-stamp">
+        <use href="piece:round-postmark" transform="translate(860 700) scale(0.9)"/>
+        <rect x="1190" y="800" width="610" height="154" rx="18" fill="#ffffff" stroke="#d8cdbb" stroke-width="3"/>
+        <text x="1220" y="861" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="40" font-weight="700">Money Order Stamp</text>
+        <text x="1220" y="916" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32">SPM की गोल मनीऑर्डर मुहर</text>
+      </g>
+    </g>
+    <g id="s104-b">
+      <text x="960" y="222" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700">थैलों के साथ कागज़</text>
+      <g id="ho">
+        <use href="piece:post-office-building-icon" transform="translate(160 300) scale(0.75)"/>
+        <text x="317" y="625" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="700">HO</text>
+      </g>
+      <g id="so">
+        <use href="piece:post-office-building-icon" transform="translate(1440 300) scale(0.75)"/>
+        <text x="1597" y="625" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="56" font-weight="700">SO</text>
+      </g>
+      <path id="route" d="M 525 470 H 1395 M 1355 435 L 1395 470 L 1355 505" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="account-bag">
+        <use href="piece:insured-letter-bag" transform="translate(845 278) scale(0.72)"/>
+        <rect x="790" y="605" width="330" height="98" rx="10" fill="#fbf7ee"/>
+        <text x="955" y="646" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="43" font-weight="700">Account Bag</text>
+        <text x="955" y="688" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32">लेखा थैला</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#s104-a'], [5.33, '#s104-b']],
+    on: [
+      [1.16, 'move', '#first-stamp', {by: [0, -80], spring: [12, 1]}],
+      [1.16, 'move', '#second-stamp', {by: [0, -80], spring: [12, 1]}],
+      [1.16, 'strike', '#second-stamp', {color: '#4b4f58'}],
+      [2.32, 'stamp', '#mo-stamp'],
+      [8.95, 'pop', '#ho'],
+      [9.6, 'pop', '#so'],
+      [9.6, 'draw', '#route', {dur: 0.7}],
+      [10.4, 'pop', '#account-bag']
+    ]
+  }
+  </script>
+</section>
