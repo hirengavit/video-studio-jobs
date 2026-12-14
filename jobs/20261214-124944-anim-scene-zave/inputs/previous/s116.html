@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s116" data-in="cut" data-section="PART 5 · RURAL ICT, DARPAN, MOH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="fact">
+      <text x="120" y="235" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="700">DARPAN</text>
+      <g id="postmark">
+        <use href="piece:postmark-round" transform="translate(248 260) scale(1.5)"/>
+        <text x="470" y="540" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44">National launch</text>
+      </g>
+      <g id="date" fill="#2b2622" font-family="Inter, sans-serif" text-anchor="middle" font-size="44" font-weight="600">
+        <text x="470" y="600">21 December</text>
+        <text x="470" y="655">2017</text>
+      </g>
+      <g id="fact-card">
+        <rect x="1080" y="320" width="720" height="500" fill="#9e1b1b"/>
+        <rect x="1080" y="320" width="720" height="500" fill="none" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="0 34"/>
+        <rect x="1112" y="352" width="656" height="436" rx="5" fill="none" stroke="#b8403a" stroke-width="3"/>
+        <text x="1440" y="655" text-anchor="middle" fill="#fde9a6" font-family="Inter, sans-serif" font-size="40">headline outlay</text>
+        <text id="amount" x="1440" y="555" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="86" font-weight="700">₹1,400 crore</text>
+      </g>
+      <text id="bpm" x="1440" y="886" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">Branch Postmasters के लिए</text>
+      <text id="solution" x="1440" y="966" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="700">low power solution</text>
+    </g>
+    <g id="circles">
+      <rect x="120" y="200" width="780" height="760" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M136 200 H884 Q900 200 900 216 V300 H120 V216 Q120 200 136 200Z" fill="#9e1b1b"/>
+      <g id="pilot-header" fill="#ffffff" font-family="Inter, sans-serif" font-size="50" font-weight="700">
+        <text x="180" y="269">Pilot ·</text>
+        <text id="six" x="354" y="269">6</text>
+        <text x="397" y="269">Circles</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#fact'], [5.70, '#circles']],
+    on: [
+      [0.24, 'fade', '#bpm', {dur: 0.5}],
+      [2.08, 'words', '#solution', {gap: 0.12}],
+      [2.72, 'underline', '#solution', {words: 'low power', color: '#f2b705'}],
+      [7.26, 'fade', '#pilot-header', {dur: 0.4}],
+      [7.26, 'pulse', '#six']
+    ]
+  }
+  </script>
+</section>
