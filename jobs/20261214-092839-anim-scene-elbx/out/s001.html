@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s001" data-in="fade" data-in-dur="0.3" data-section="TODAY'S TOPIC" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="120" y="300" font-family="Inter, sans-serif" font-size="56" font-weight="600" fill="#2b2622">Department of Posts</text>
+<path id="underline" d="M120 322 H680" fill="none" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+<rect id="highlight" x="108" y="365" width="1035" height="220" rx="12" fill="#fde9a6"/>
+<text x="120" y="452" font-family="Inter, sans-serif" font-size="88" font-weight="800" fill="#2b2622">IT Modernisation</text>
+<text x="120" y="565" font-family="Inter, sans-serif" font-size="88" font-weight="800" fill="#2b2622">Project 2012</text>
+<g id="stamp">
+<rect x="1240" y="230" width="520" height="540" rx="18" fill="#9e1b1b"/>
+<rect x="1240" y="230" width="520" height="540" rx="18" fill="none" stroke="#fbf7ee" stroke-width="16" stroke-dasharray="0 28" stroke-linecap="round"/>
+<rect x="1280" y="270" width="440" height="350" rx="10" fill="#fbf7ee"/>
+<g id="icon" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><rect x="1350" y="320" width="300" height="200" rx="14"/><path d="M1365 500 H1635 M1500 520 V560 M1435 560 H1565"/><path d="M1400 365 H1600 M1400 400 H1530 M1400 435 H1570" stroke="#9e1b1b"/></g>
+<text id="value" x="1500" y="718" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">2012</text>
+</g>
+<g id="pill" transform="rotate(-4 370 760)"><rect x="120" y="700" width="500" height="120" rx="20" fill="#9e1b1b"/><text x="370" y="782" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#ffffff">DoP IT 1.0</text></g>
+<text id="hindi" x="120" y="905" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">डाक विभाग IT 1.0</text>
+</svg>
+<script type="text/scene">
+{ camera: [[0, {zoom: 1}], [10, {zoom: 1.04}]], on: [
+[0, 'draw', '#icon', {dur: 0.6}],
+[1.18, 'draw', '#underline', {dur: 0.6}],
+[3.10, 'fade', '#highlight', {dur: 0.4}],
+[5.00, 'pop', '#value'],
+[7.08, 'pop', '#pill'],
+[8.62, 'pulse', '#pill', {amount: 0.06}],
+[9.10, 'fade', '#hindi', {dur: 0.4}]
+] }
+</script>
+</section>
