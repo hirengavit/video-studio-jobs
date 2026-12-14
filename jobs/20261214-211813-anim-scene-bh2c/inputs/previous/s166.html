@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s166" data-in="cut" data-section="PART 7 · PHASES AND MILESTONES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="primary">
+      <rect x="120" y="220" width="780" height="540" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="510" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Primary Data Centre</text>
+      <g transform="rotate(-1 510 470)">
+        <rect x="300" y="322" width="420" height="300" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <image href="photo:data-centre-server-room" x="310" y="332" width="400" height="280" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+      <text x="510" y="649" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" fill="#6f6a63">Server room · NOIRLab</text>
+      <text id="apps" x="455" y="706" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">central applications</text>
+      <text id="data" x="680" y="706" text-anchor="start" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">+ data</text>
+    </g>
+    <g id="recovery">
+      <rect x="1020" y="220" width="780" height="540" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1410" y="290" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Disaster Recovery Centre</text>
+      <use href="piece:data-centre-icon" transform="translate(1245 330) scale(1.2)"/>
+      <path d="M1550 425 L1608 445 L1608 500 Q1608 548 1550 574 Q1492 548 1492 500 L1492 445 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M1525 497 l18 19 35 -39" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect id="backup-band" x="1230" y="657" width="360" height="67" rx="8" fill="#fde9a6"/>
+      <text x="1410" y="704" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">emergency backup</text>
+    </g>
+    <g id="connection" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M400 812 C650 890 1250 890 1500 812"/>
+      <path d="M1474 810 L1500 812 L1488 835"/>
+    </g>
+    <text id="arrow-label" x="960" y="837" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">रुकावट → यहाँ से फिर चालू</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.52, 'fade', '#apps', {dur: 0.35}],
+      [3.26, 'fade', '#data', {dur: 0.35}],
+      [4.60, 'slide', '#recovery', {from: 'right', dist: 180}],
+      [6.36, 'fade', '#backup-band', {dur: 0.35}],
+      [9.18, 'draw', '#connection', {dur: 0.8}],
+      [9.18, 'fade', '#arrow-label', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
