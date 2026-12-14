@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s057" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>rect[id$="tile-dcf-lit"], rect[id$="tile-ni-lit"], rect[id$="tile-fsi-lit"], rect[id$="tile-csi-lit"], rect[id$="tile-rsi-lit"], rect[id$="tile-rh-lit"], rect[id$="tile-moh-lit"], rect[id$="tile-cm-lit"] { opacity: 1; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-tiles-8" transform="translate(140 200)"/>
+    <text x="330" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">नींव</text>
+    <text x="750" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">software</text>
+    <text x="1170" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">hardware</text>
+    <text x="1590" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">लोग</text>
+    <path id="csi-rsi-arrow" d="M 940 520 L 940 576 M 928 564 L 940 576 L 952 564" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="role-card">
+      <rect x="140" y="800" width="1640" height="180" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="role-moh" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">MOH → mail offices + Postmen का equipment</text>
+      <text id="role-cm" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">CM → लोगों को तैयार करना</text>
+      <text id="role-ni" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">NI: 2 Network Service Providers</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [4.92, {zoom: 1}], [6.5, {zoom: 1.15}]],
+    on: [
+      [0.32, 'fade', '#tile-cm-lit'],
+      [0.32, 'out', '#role-moh', {dur: 0.15}],
+      [0.48, 'fade', '#role-cm', {dur: 0.15}],
+      [4.92, 'pulse', '#tile-ni'],
+      [7.58, 'out', '#role-cm', {dur: 0.15}],
+      [7.74, 'fade', '#role-ni', {dur: 0.15}]
+    ]
+  }
+  </script>
+</section>
