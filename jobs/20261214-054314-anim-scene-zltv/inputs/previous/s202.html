@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s202" data-in="fade" data-in-dur="0.4" data-section="PART 10 · REMITTANCES TO AND FROM BOs" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="200" y="205" font-family="Inter, sans-serif" font-size="66" font-weight="700" fill="#9e1b1b">Special carrier</text>
+    <use href="piece:register-book" transform="translate(200 245) scale(0.82)"/>
+    <rect x="270" y="397" width="245" height="120" rx="5" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="392" y="438" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="700" fill="#2b2622">Hand-to-hand</text>
+    <text x="392" y="476" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="700" fill="#2b2622">receipt book</text>
+    <path id="tick" d="M335 550 l30 30 l60 -68" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="slip">
+      <use href="piece:delivery-slip" transform="translate(760 245)"/>
+      <text x="800" y="299" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">BO slip</text>
+      <text id="method" x="865" y="432" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#2b2622">तरीका: special carrier</text>
+    </g>
+    <g id="bag"><use href="piece:leather-cash-bag" transform="translate(1325 455) scale(0.7)"/></g>
+    <g id="chip">
+      <rect x="500" y="865" width="920" height="94" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="927" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">रकम + वज़न: लिखा और जाँचा</text>
+    </g>
+    <text x="960" y="1007" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.26, 'draw', '#tick', {dur: 0.5}],
+      [2.14, 'slide', '#slip', {from: 'right', dist: 180}],
+      [2.38, 'type', '#method', {cps: 30}],
+      [4.50, 'pop', '#bag'],
+      [6.54, 'fade', '#chip', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
