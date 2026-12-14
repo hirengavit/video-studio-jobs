@@ -1,0 +1,27 @@
+<section class="vs-scene" id="s037" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-tiles-8" transform="translate(140 330)"/>
+    <text id="label-foundation" x="310" y="385" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">नींव</text>
+    <text id="label-software" x="730" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">software</text>
+    <text id="label-hardware" x="1150" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" fill="#6f6a63">hardware</text>
+    <text id="label-people" x="1570" y="385" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">लोग</text>
+    <path id="bracket" d="M 170 900 L 170 920 L 1750 920 L 1750 900 M 960 920 L 960 935" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="together" x="960" y="992" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">सब मिलकर एक project</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.72, 'pop', '#label-software'],
+      [0.72, 'pop', '#tile-fsi, #tile-csi, #tile-rsi', {stagger: 0.12}],
+      [1.74, 'pop', '#label-foundation'],
+      [1.74, 'pop', '#tile-dcf, #tile-ni'],
+      [2.92, 'pop', '#label-people'],
+      [2.92, 'pop', '#tile-cm'],
+      [5.00, 'pulse', '#label-foundation, #label-software, #label-hardware, #label-people', {stagger: 0.1}],
+      [7.06, 'draw', '#bracket', {dur: 0.8}],
+      [7.06, 'fade', '#together']
+    ]
+  }
+  </script>
+</section>
