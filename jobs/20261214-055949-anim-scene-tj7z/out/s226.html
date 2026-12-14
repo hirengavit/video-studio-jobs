@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s226" data-in="fade" data-in-dur="0.4" data-section="PART 11 · SAFE, JOINT CUSTODY &amp; EVENING CHECK" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:office-safe-two-locks" transform="translate(700 290) scale(1)"/>
+    <!-- Cover the library's ornamental plates so this scene starts with matching plain keyholes. -->
+    <rect x="840" y="535" width="220" height="90" fill="#4b4f58"/>
+    <g id="locks" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+      <path id="lock-1" d="M 870 572 a 15 15 0 1 1 20 0 l 7 25 h -34 z"/>
+      <path id="lock-2" d="M 1012 572 a 15 15 0 1 1 20 0 l 7 25 h -34 z"/>
+    </g>
+    <g id="tag1"><rect x="180" y="780" width="300" height="72" rx="16" fill="#f3ead6"/><text x="330" y="828" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">एक चाबी</text></g>
+    <g id="tag2"><rect x="1440" y="780" width="300" height="72" rx="16" fill="#f3ead6"/><text x="1590" y="828" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">दूसरी चाबी</text></g>
+    <g id="left-role"><rect x="95" y="392" width="470" height="150" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="330" y="455" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">Postmaster</text><text x="330" y="516" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">डाकपाल</text></g>
+    <g id="right-role"><rect x="1320" y="392" width="510" height="150" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1575" y="452" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Treasurer / Assistant</text><text x="1575" y="511" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">ख़ज़ांची / तय सहायक</text></g>
+    <g id="key1"><use href="piece:safe-key" transform="translate(130 545) scale(1)"/></g>
+    <g id="key2"><use href="piece:safe-key" transform="translate(1390 545) scale(1)"/></g>
+    <path id="line1" d="M 475 735 H 620 V 580 H 860" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 12"/>
+    <path id="line2" d="M 1445 735 H 1300 V 580 H 1042" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 12"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [2.2, {on: '#locks', zoom: 1.08}]],
+    on: [
+      [0.42, 'pulse', '#lock-1', {amount: 0.18}],
+      [0.82, 'pulse', '#lock-2', {amount: 0.18}],
+      [3.92, 'fade', '#tag1', {dur: 0.4}],
+      [5.3, 'fade', '#tag2', {dur: 0.4}],
+      [3.92, 'pop', '#left-role'],
+      [3.92, 'slide', '#key1', {from: 'left', dist: 140}],
+      [4.15, 'draw', '#line1', {dur: 0.8}],
+      [5.3, 'pop', '#right-role'],
+      [5.3, 'slide', '#key2', {from: 'right', dist: 140}],
+      [5.53, 'draw', '#line2', {dur: 0.8}]
+    ]
+  }
+  </script>
+</section>
