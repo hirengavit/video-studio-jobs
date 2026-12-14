@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s044" data-in="fade" data-in-dur="0.4" data-section="PART 3 · AUTHORISED BALANCES &amp; EXCESS CASH" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The three offices have distinct, deliberately unnumbered amounts. -->
+    <g id="office1"><use href="piece:post-office-building-icon" transform="translate(80 365) scale(0.7)"/><text x="227" y="454" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">SO</text></g>
+    <g id="office2"><use href="piece:post-office-building-icon" transform="translate(350 365) scale(0.7)"/><text x="497" y="454" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">SO</text></g>
+    <g id="office3"><use href="piece:post-office-building-icon" transform="translate(620 365) scale(0.7)"/><text x="767" y="454" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">SO</text></g>
+    <text id="amount-caption" x="475" y="300" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">हर office की अपनी मंज़ूर रकम</text>
+    <g id="bar1"><rect x="147" y="640" width="160" height="22" rx="11" fill="#9e1b1b"/></g>
+    <g id="bar2"><rect x="367" y="640" width="260" height="22" rx="11" fill="#9e1b1b"/></g>
+    <g id="bar3"><rect x="712" y="640" width="110" height="22" rx="11" fill="#9e1b1b"/></g>
+    <g id="wrong"><rect x="180" y="760" width="590" height="100" rx="50" fill="#e5e3df"/><text id="wrong-text" x="455" y="825" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#4b4f58">सब SOs के लिए एक अंक</text><path id="wrong-cross" d="M706 795 L734 825 M734 795 L706 825" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/></g>
+    <!-- Perforated key-term stamp. -->
+    <rect x="960" y="220" width="800" height="285" rx="12" fill="#9e1b1b" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 10"/>
+    <rect x="980" y="240" width="760" height="245" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+    <text x="1360" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#ffffff">Authorised Balance</text>
+    <text x="1360" y="425" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" fill="#fde9a6">अधिकृत शेष</text>
+    <text id="memo-en" x="1360" y="575" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Memo of Authorised Balances</text>
+    <text id="memo-hi" x="1360" y="625" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" fill="#6f6a63">अधिकृत शेष ज्ञापन</text>
+    <use id="pa14" href="piece:form-number-stamp" transform="translate(1072 650) scale(1.2)"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [9.56, {zoom: 1}], [10.42, {zoom: 1.1, x: -25, y: 0}]],
+    on: [
+      [0.90, 'draw', '#office1', {dur: 0.6}],
+      [1.10, 'draw', '#office2', {dur: 0.6}],
+      [1.30, 'draw', '#office3', {dur: 0.6}],
+      [1.88, 'fade', '#amount-caption', {dur: 0.4}],
+      [1.88, 'grow', '#bar1', {axis: 'x', origin: 'left'}],
+      [2.05, 'grow', '#bar2', {axis: 'x', origin: 'left'}],
+      [2.22, 'grow', '#bar3', {axis: 'x', origin: 'left'}],
+      [4.78, 'fade', '#wrong', {dur: 0.35}],
+      [5.34, 'strike', '#wrong-text', {color: '#4b4f58', width: 5, dim: 1}],
+      [5.34, 'fade', '#wrong-cross', {dur: 0.2}],
+      [6.60, 'type', '#memo-en', {cps: 22}],
+      [7.10, 'fade', '#memo-hi', {dur: 0.5}],
+      [9.56, 'pop', '#pa14']
+    ]
+  }
+  </script>
+</section>
