@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s011" data-in="cut" data-section="PART 1 · CASH REMITTANCE &amp; CASH OFFICE" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:post-office-building-icon" transform="translate(245 205) scale(0.75)"/>
+  <use href="piece:post-office-building-icon" transform="translate(1360 205) scale(0.75)"/>
+  <text x="402" y="585" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">ज़्यादा cash</text>
+  <text id="short" x="1518" y="585" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">भुगतान के लिए कम</text>
+  <g id="arrow" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M650 520 H1260 M1230 496 L1260 520 L1230 544"/>
+  </g>
+  <text id="sends" x="955" y="490" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">भेजता है</text>
+  <g id="asks">
+    <rect x="827" y="255" width="258" height="72" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+    <text x="956" y="305" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">मँगाता है</text>
+  </g>
+  <g id="work-chip">
+    <rect x="615" y="355" width="300" height="76" rx="20" fill="#f3ead6" stroke="#6f6a63" stroke-width="3"/>
+    <text x="765" y="408" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">काम बढ़ता है</text>
+  </g>
+  <g id="risk-chip">
+    <rect x="940" y="355" width="440" height="76" rx="20" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+    <text x="1160" y="408" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">सरकारी पैसा ख़तरे में</text>
+  </g>
+  <g id="rule">
+    <rect x="120" y="700" width="1680" height="260" rx="20" fill="#ffffff" stroke="#d7cdbb" stroke-width="3"/>
+    <rect x="120" y="700" width="14" height="260" rx="7" fill="#9e1b1b"/>
+    <text x="175" y="775" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">मूल नियम</text>
+    <text id="rule-start" x="175" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">post offices के बीच</text>
+    <rect x="614" y="808" width="145" height="58" fill="#f2b705" opacity="0.4"/>
+    <text id="rule-key" x="620" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">बेवजह</text>
+    <text id="rule-end" x="765" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">cash न भेजा जाए</text>
+    <g id="aim-heading"><text x="1230" y="775" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">मकसद:</text></g>
+    <g id="aim-line">
+      <path id="aim-tick" d="M1230 838 l14 14 l28 -31" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="aim-first" x="1290" y="848" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">मंज़ूर भुगतान के लिए</text>
+      <text id="aim-second" x="1290" y="905" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">काफ़ी पैसा</text>
+    </g>
+    <text x="175" y="925" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.28, 'pulse', '#arrow'],
+    [0.88, 'pop', '#work-chip'],
+    [2.78, 'pop', '#risk-chip'],
+    [5.78, 'color', '#rule-start', {to: '#6f6a63', dur: 0.3}],
+    [5.78, 'color', '#rule-key', {to: '#6f6a63', dur: 0.3}],
+    [5.78, 'color', '#rule-end', {to: '#6f6a63', dur: 0.3}],
+    [5.78, 'fade', '#aim-heading', {dur: 0.35}],
+    [6.86, 'type', '#aim-first', {cps: 20}],
+    [8.44, 'type', '#aim-second', {cps: 15}],
+    [8.44, 'fade', '#aim-tick', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
