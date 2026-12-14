@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s065" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="alloc">
+      <text id="allocation-title" x="960" y="260" text-anchor="middle" font-size="52" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">Original approved allocation</text>
+      <text id="caption" x="960" y="310" text-anchor="middle" font-size="40" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif">सवाल पढ़िए: तुलना किन segments के बीच?</text>
+      <rect x="140" y="330" width="760" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1020" y="330" width="760" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="520" y="420" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">सभी 8 में</text>
+      <text id="right-header" x="1400" y="420" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">CSI, FSI, NI, DCF में</text>
+      <path d="M180 455 H860 M1060 455 H1740" stroke="#ead9a8" stroke-width="3"/>
+      <text id="largest" x="230" y="600" font-size="52" font-weight="600" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">सबसे बड़ा:</text>
+      <text id="rh" x="655" y="600" font-size="64" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">RH</text>
+      <text id="smallest" x="230" y="760" font-size="52" font-weight="600" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">सबसे छोटा:</text>
+      <text id="cm" x="655" y="760" font-size="64" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">CM</text>
+      <g id="csi-chip">
+        <rect x="1100" y="510" width="270" height="130" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1235" y="596" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">CSI</text>
+      </g>
+      <g id="fsi-chip"><rect x="1430" y="510" width="270" height="130" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1565" y="596" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">FSI</text></g>
+      <g id="ni-chip"><rect x="1100" y="660" width="270" height="130" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1235" y="746" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">NI</text></g>
+      <g id="dcf-chip"><rect x="1430" y="660" width="270" height="130" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1565" y="746" text-anchor="middle" font-size="52" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">DCF</text></g>
+      <text id="four-largest" x="1130" y="887" font-size="44" font-weight="600" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">सबसे बड़ा:</text>
+      <text id="answer-csi" x="1510" y="887" font-size="64" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">CSI</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'highlight', '#allocation-title', {words: 'allocation', color: '#f2b705', dur: 0.01}],
+      [0, 'highlight', '#rh', {color: '#f2b705', dur: 0.01}],
+      [0, 'pop', '#fsi-chip'],
+      [1.24, 'pop', '#ni-chip'],
+      [2.02, 'pop', '#dcf-chip'],
+      [4.50, 'words', '#four-largest'],
+      [5.34, 'pop', '#answer-csi'],
+      [5.34, 'highlight', '#answer-csi', {color: '#f2b705'}],
+      [6.40, 'fade', '#caption'],
+      [8.92, 'underline', '#caption', {words: 'किन segments', color: '#9e1b1b'}]
+    ]
+  }
+  </script>
+</section>
