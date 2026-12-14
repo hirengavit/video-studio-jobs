@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="TODAY'S TOPIC" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="name">
+      <use href="piece:postmark-round" transform="translate(170 175) scale(1.8)"/>
+      <text x="436" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">CCEA</text>
+      <text id="date" x="436" y="586" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="600" fill="#2b2622">November 2012</text>
+      <g id="approval">
+        <rect x="305" y="805" width="262" height="74" rx="37" fill="#2e7d4f"/>
+        <text x="436" y="855" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">approve</text>
+      </g>
+      <g id="name-card">
+        <rect x="1060" y="260" width="740" height="500" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1120" y="370" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#9e1b1b">CCEA</text>
+        <text id="cabinet" x="1120" y="440" font-family="Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">Cabinet Committee</text>
+        <text id="economic" x="1120" y="505" font-family="Inter, sans-serif" font-size="52" font-weight="600" fill="#2b2622">on Economic Affairs</text>
+        <text id="full-hindi" x="1120" y="610" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">मंत्रिमंडल की आर्थिक मामलों की समिति</text>
+      </g>
+    </g>
+    <g id="outlay">
+      <use href="piece:stamp-frame-red" transform="translate(510 300)"/>
+      <text id="outlay-label" x="960" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#ffffff">Approved outlay</text>
+      <text id="figure" x="960" y="585" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#ffffff">₹4,909 crore</text>
+      <text id="outlay-hindi" x="960" y="690" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">स्वीकृत व्यय</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#name'], [2.34, '#outlay']],
+    camera: [[0, {zoom: 1}], [4.46, {zoom: 1}], [6.2, {zoom: 1.06}]],
+    on: [
+      [0, 'fade', '#economic', {dur: 0.3}],
+      [0.6, 'fade', '#full-hindi', {dur: 0.2}],
+      [2.4, 'fade', '#outlay-label', {dur: 0.2}],
+      [4.46, 'pop', '#figure', {spring: 'snap'}],
+      [5.64, 'underline', '#figure', {color: '#fde9a6', dur: 0.5}],
+      [4.6, 'fade', '#outlay-hindi', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
