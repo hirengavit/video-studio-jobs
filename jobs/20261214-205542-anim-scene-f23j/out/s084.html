@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s084" data-in="cut" data-section="PART 3 · FSI" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="interop">
+  <text id="term" x="960" y="260" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">Interoperable</text>
+  <text id="meaning" x="960" y="335" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">दोनों तरफ़ से लेन-देन</text>
+  <use href="piece:post-office-building-icon" transform="translate(200 505) scale(0.9)"/>
+  <g id="post-atm"><rect x="510" y="565" width="110" height="200" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><rect x="527" y="587" width="76" height="52" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M530 662h70 M542 684h46" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="bank" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"><path d="M1300 555 L1510 450 L1720 555 Z"/><path d="M1320 555 H1700 V585 H1320 Z M1335 585 H1375 V740 H1335 Z M1445 585 H1485 V740 H1445 Z M1555 585 H1595 V740 H1555 Z M1665 585 H1700 V740 H1665 Z M1310 740 H1710 V775 H1310 Z"/></g>
+  <path id="arrow-right" d="M700 555 H1205 M1180 530 L1205 555 L1180 580" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="arrow-left" d="M1205 670 H700 M725 645 L700 670 L725 695" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="bank-atm"><rect x="1600" y="585" width="100" height="180" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><rect x="1616" y="604" width="68" height="46" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M1618 672h64 M1630 694h40" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="post-card"><use href="piece:atm-card" transform="translate(490 510) scale(0.25)"/></g>
+  <text id="post-label" x="960" y="495" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="44">India Post card →</text>
+  <g id="bank-tick" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M1730 690 l22 22 40 -48"/></g>
+  <g id="other-card" transform="translate(1575 670) scale(0.714)"><rect width="210" height="133" rx="15" fill="#4b4f58" stroke="#2b2622" stroke-width="3"/><rect x="9" y="9" width="192" height="115" rx="10" fill="none" stroke="#6f6a63" stroke-width="2"/><rect x="22" y="38" width="30" height="25" rx="4" fill="#f3ead6"/><path d="M23 92h45 M77 92h45 M131 92h45" stroke="#f3ead6" stroke-width="7" stroke-linecap="round"/></g>
+  <text id="other-label" x="960" y="830" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">← दूसरे bank का card</text>
+  <g id="post-tick" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M650 730 l22 22 40 -48"/></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.42, 'fade', '#post-label', {dur: 0.35}],
+    [1.84, 'move', '#post-card', {by: [1085, 100], spring: 'soft'}],
+    [3.44, 'pulse', '#bank-atm'],
+    [3.44, 'pop', '#bank-tick'],
+    [6.10, 'pop', '#other-card'],
+    [6.10, 'fade', '#other-label', {dur: 0.35}],
+    [7.70, 'move', '#other-card', {by: [-1085, 0], spring: 'soft'}],
+    [8.78, 'pop', '#post-tick']
+  ]
+}
+</script>
+</section>
