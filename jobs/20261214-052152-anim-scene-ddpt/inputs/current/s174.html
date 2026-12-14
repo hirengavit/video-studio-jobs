@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s174" data-in="cut" data-section="PART 8 · SPECIAL CARRIER" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="120" y="180" width="1680" height="810" rx="24" fill="#ffffff" stroke="#e4ddcf" stroke-width="3"/>
+    <text x="220" y="310" fill="#9e1b1b" font-size="72" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">एक छूट</text>
+    <path d="M200 835 H920" stroke="#b6afa2" stroke-width="4"/>
+    <g id="office">
+      <use href="piece:post-office-building-icon" transform="translate(742 450) scale(0.48)"/>
+      <text x="844" y="542" text-anchor="middle" fill="#2b2622" font-size="44" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">SO</text>
+    </g>
+    <use id="van" href="piece:mail-van-icon" transform="translate(220 390) scale(1.7)"/>
+    <g id="mms-label">
+      <rect x="1000" y="410" width="700" height="340" rx="22" fill="#f3ead6"/>
+      <text x="1055" y="510" font-size="52" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Mail Motor Service</text>
+      <text x="1055" y="585" font-size="60" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">MMS</text>
+      <text x="1055" y="670" font-size="50" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">वाला शहर</text>
+    </g>
+    <g id="authority">
+      <rect x="1000" y="360" width="700" height="120" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <circle cx="1065" cy="420" r="30" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <path d="M1048 428 h34 M1052 418 h26 M1065 400 v28" stroke="#2b2622" stroke-width="3" fill="none"/>
+      <text x="1120" y="437" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Head of Circle / Region</text>
+    </g>
+    <g id="rule">
+      <rect x="1000" y="510" width="700" height="105" rx="18" fill="#f3ead6"/>
+      <text id="rule-text" x="1030" y="578" font-size="46" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Carrier के सामने बंद करना</text>
+    </g>
+    <g id="bag-scale">
+      <use href="piece:weighing-scale" transform="translate(1180 690) scale(0.62)"/>
+      <use href="piece:leather-cash-bag" transform="translate(1205 595) scale(0.48)"/>
+      <text x="1470" y="765" fill="#2b2622" font-size="48" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">SPM</text>
+      <text x="1470" y="825" fill="#6f6a63" font-size="42" font-family="Noto Sans Devanagari, Inter, sans-serif">पहले से बंद</text>
+      <text id="weight" x="1470" y="890" fill="#2b2622" font-size="44" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">वज़न</text>
+    </g>
+    <text x="960" y="970" fill="#6f6a63" font-size="30" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.38, 'move', '#van', {by: [200, 0], spring: 'slow'}],
+      [1.58, 'pop', '#office'],
+      [1.30, 'out', '#mms-label', {dur: 0.25}],
+      [3.66, 'pop', '#authority'],
+      [5.48, 'fade', '#rule', {dur: 0.4}],
+      [8.38, 'strike', '#rule-text', {color: '#4b4f58', width: 5}],
+      [9.52, 'pop', '#bag-scale'],
+      [12.86, 'fade', '#weight', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
