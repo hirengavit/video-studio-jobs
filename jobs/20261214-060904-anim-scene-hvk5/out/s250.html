@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s250" data-in="cut" data-section="PART 12 · TREASURY &amp; BANK TRANSACTIONS" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="stmt1">
+    <g id="statement">
+      <rect x="260" y="200" width="1400" height="760" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="260" y="200" width="1400" height="130" rx="14" fill="#f3ead6"/>
+      <text id="statement-title" x="340" y="282" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Manual daily account · statement</text>
+      <line x1="340" y1="500" x2="1580" y2="500" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="650" x2="1580" y2="650" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="800" x2="1580" y2="800" stroke="#ead9a8" stroke-width="3"/>
+      <text id="row-one" x="390" y="457" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" fill="#2b2622">credit में रखी रकम</text>
+      <text id="row-two" x="390" y="607" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" fill="#2b2622">अब तक की निकासी</text>
+      <text id="row-three" x="390" y="757" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" fill="#2b2622">बाकी रकम</text>
+      <g id="bag-note">
+        <use href="piece:insured-letter-bag" transform="translate(340 817) scale(0.25)"/>
+        <text x="455" y="895" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">office के समय में</text>
+      </g>
+      <g id="clock-chip">
+        <rect x="1020" y="824" width="560" height="92" rx="46" fill="#f3ead6"/>
+        <circle cx="1075" cy="870" r="28" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+        <path d="M1075 851 V870 L1089 879" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+        <text id="clock-label" x="1120" y="886" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">dispatch से 15 मिनट पहले</text>
+      </g>
+    </g>
+    <text id="system-note" x="340" y="1015" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">system वाला ब्योरा:</text>
+    <text id="no-repeat" x="675" y="1015" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">दोबारा manual entry नहीं</text>
+    </g>
+    <g id="stmt2">
+      <rect x="260" y="200" width="1400" height="760" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="260" y="200" width="1400" height="130" rx="14" fill="#f3ead6"/>
+      <text id="statement-title-2" x="340" y="282" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Cash office से लेने वाला SO · statement</text>
+      <g id="stmt2-rows">
+      <line x1="340" y1="500" x2="1580" y2="500" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="650" x2="1580" y2="650" stroke="#ead9a8" stroke-width="3"/>
+      <line x1="340" y1="800" x2="1580" y2="800" stroke="#ead9a8" stroke-width="3"/>
+      </g>
+      <text id="authority" x="390" y="457" font-family="Inter, sans-serif" font-size="56" fill="#2b2622">monthly authority</text>
+      <text id="credit" x="390" y="607" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" fill="#2b2622">HO के दिए extra credit</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#stmt1'], [2.42, '#stmt2']],
+    on: [
+      [0, 'highlight', '#clock-label', {words: '15 मिनट पहले', color: '#f2b705', dur: 0}],
+      [0.38, 'type', '#no-repeat', {cps: 30}],
+      [1.5, 'strike', '#no-repeat', {words: 'manual entry', color: '#4b4f58'}],
+      [5.4, 'fade', '#stmt2-rows', {dur: 0.4}],
+      [7.26, 'words', '#authority', {gap: 0.12}],
+      [8.82, 'words', '#credit', {gap: 0.12}]
+    ]
+  }
+  </script>
+</section>
