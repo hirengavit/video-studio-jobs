@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s272" data-section="PART 13 · CASH ACCOUNTING IN APT" data-series="ACCOUNTS" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The physical and system context carries over from the previous scene. -->
+    <rect x="210" y="175" width="690" height="150" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:account-bag-nest" transform="translate(235 184) scale(0.22)"/>
+    <text x="380" y="233" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">physical: cash bag बंद करना</text>
+    <text x="380" y="286" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#6f6a63">mail dispatch</text>
+    <text x="960" y="268" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" fill="#6f6a63">+</text>
+    <rect x="1020" y="175" width="690" height="150" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:computer-screen-panel" transform="translate(1044 191) scale(0.17)"/>
+    <text x="1220" y="264" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">system: workflow के कदम</text>
+    <!-- Wide monitor with a title bar and six consistent row positions. -->
+    <rect x="210" y="365" width="1500" height="640" rx="24" fill="#4b4f58" stroke="#2b2622" stroke-width="4"/>
+    <rect x="230" y="385" width="1460" height="595" rx="9" fill="#ffffff"/>
+    <path d="M230 394 Q230 385 239 385 H1681 Q1690 385 1690 394 V471 H230Z" fill="#f3ead6"/>
+    <circle cx="262" cy="428" r="8" fill="#9e1b1b"/><circle cx="288" cy="428" r="8" fill="#6f6a63"/><circle cx="314" cy="428" r="8" fill="#6f6a63"/>
+    <text x="354" y="444" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">SO → HO: Cash request · 6 कदम</text>
+    <rect id="band2" x="265" y="558" width="1390" height="67" rx="10" fill="#fde9a6"/>
+    <rect id="band3" x="265" y="634" width="1390" height="67" rx="10" fill="#fde9a6"/>
+    <rect id="band4" x="265" y="710" width="1390" height="67" rx="10" fill="#fde9a6"/>
+    <g fill="#f3ead6" stroke="#ead9a8" stroke-width="2">
+      <circle cx="309" cy="515" r="26"/><circle cx="309" cy="591" r="26"/><circle cx="309" cy="667" r="26"/><circle cx="309" cy="743" r="26"/><circle cx="309" cy="819" r="26"/><circle cx="309" cy="895" r="26"/>
+    </g>
+    <g text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">
+      <text x="309" y="526">1</text><text x="309" y="602">2</text><text x="309" y="678">3</text><text x="309" y="754">4</text><text x="309" y="830">5</text><text x="309" y="906">6</text>
+    </g>
+    <g stroke="#ead9a8" stroke-width="2">
+      <path d="M360 550 H1630"/><path d="M360 626 H1630"/><path d="M360 702 H1630"/><path d="M360 778 H1630"/><path d="M360 854 H1630"/>
+    </g>
+    <text id="row1" x="378" y="531" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">SO operator — cash request बनाता है</text>
+    <text id="row2" x="378" y="607" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">SO supervisor — source approval</text>
+    <text id="row3" x="378" y="683" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">HO operator —</text>
+    <text id="action3" x="730" y="683" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">request process करता है</text>
+    <text id="row4" x="378" y="759" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">HO supervisor —</text>
+    <text id="action4" x="800" y="759" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">approve करता है</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.30, 'out', '#band2', {dur: 0.3, scale: 1}],
+      [0.30, 'type', '#row3', {cps: 25}],
+      [2.10, 'type', '#action3', {cps: 25}],
+      [2.40, 'fade', '#band3', {dur: 0.3}],
+      [4.06, 'out', '#band3', {dur: 0.3, scale: 1}],
+      [4.06, 'type', '#row4', {cps: 25}],
+      [7.00, 'type', '#action4', {cps: 25}],
+      [7.00, 'fade', '#band4', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
