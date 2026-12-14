@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s224" data-in="fade" data-in-dur="0.4" data-section="PART 11 · SAFE, JOINT CUSTODY &amp; EVENING CHECK" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="190" width="1680" height="800" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <line x1="940" y1="245" x2="940" y2="915" stroke="#ead9a8" stroke-width="3"/>
+  <!-- tied paper packet -->
+  <g id="packet">
+    <rect x="235" y="406" width="530" height="350" rx="10" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+    <path d="M235 466 L500 605 L765 466 M500 406 V756 M235 582 H765" fill="none" stroke="#6f6a63" stroke-width="4"/>
+    <rect x="320" y="500" width="245" height="102" rx="5" fill="#fff" stroke="#6f6a63" stroke-width="3"/>
+    <text id="old-label" x="442" y="568" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" fill="#6f6a63">stamps</text>
+  </g>
+  <g id="arrow" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M400 374 C400 315 600 300 700 330"/>
+    <path d="M675 307 L700 330 L667 336"/>
+  </g>
+  <text id="withdrawn" x="515" y="280" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="46" fill="#2b2622">निकाला → फिर seal</text>
+  <circle id="seal" cx="625" cy="582" r="26" fill="#6f6a63" stroke="#2b2622" stroke-width="3"/>
+  <g id="new-label">
+    <rect x="425" y="671" width="270" height="72" rx="7" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+    <text x="560" y="721" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">नया label</text>
+  </g>
+  <g id="safe-title">
+    <text x="1375" y="265" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Daily safe</text>
+    <text x="1375" y="320" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="42" fill="#6f6a63">रोज़ का सेफ़</text>
+  </g>
+  <use href="piece:office-safe-two-locks" transform="translate(1154 345) scale(0.85)"/>
+  <g id="cash-tag"><rect x="1060" y="840" width="300" height="70" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1210" y="888" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">आज का cash</text></g>
+  <g id="stamps-tag"><rect x="1390" y="840" width="255" height="70" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1517" y="888" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">stamps</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.30, 'draw', '#arrow', {dur: 0.7}],
+    [0.30, 'fade', '#withdrawn', {dur: 0.4}],
+    [2.74, 'pop', '#seal'],
+    [3.60, 'strike', '#old-label', {color: '#4b4f58'}],
+    [3.60, 'pop', '#new-label'],
+    [5.32, 'pulse', '#safe-title', {amount: 0.06}],
+    [7.36, 'pop', '#cash-tag'],
+    [8.36, 'pop', '#stamps-tag']
+  ]
+}
+</script>
+</section>
