@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="PART 3 · AUTHORISED BALANCES &amp; EXCESS CASH" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="board">
+      <path d="M260 315 L470 230 L680 315" fill="none" stroke="#6f6a63" stroke-width="5"/>
+      <circle cx="470" cy="230" r="9" fill="#2b2622"/>
+      <rect x="220" y="315" width="500" height="390" rx="8" fill="#d9c5a2" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:invoice-sheet" transform="translate(349 340) scale(0.78)"/>
+    </g>
+    <text id="board-label" x="470" y="777" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">board / cardboard पर</text>
+    <text id="inside-label" x="470" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">SO के अंदर टाँगा जाता है</text>
+    <g id="previous-stamp">
+      <rect x="960" y="220" width="800" height="285" rx="12" fill="#9e1b1b" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 10"/>
+      <rect x="980" y="240" width="760" height="245" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="1360" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#ffffff">Authorised Balance</text>
+      <text x="1360" y="425" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" fill="#fde9a6">अधिकृत शेष</text>
+      <text x="1360" y="575" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Memo of Authorised Balances</text>
+      <text x="1360" y="640" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">अधिकृत शेष ज्ञापन</text>
+    </g>
+    <g id="minimum-card">
+      <rect x="960" y="760" width="800" height="200" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1000" y="833" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Minimum</text>
+      <text x="1000" y="908" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">रोज़ के काम का balance</text>
+    </g>
+    <g id="maximum-card">
+      <rect x="960" y="440" width="800" height="180" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1000" y="510" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Maximum</text>
+      <text x="1000" y="580" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">बेवजह cash जमा होने से रोकता</text>
+    </g>
+    <g id="spm">
+      <use href="piece:role-badge" transform="translate(980 690) scale(0.8)"/>
+      <text x="1160" y="730" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">SPM</text>
+      <text x="1160" y="772" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">उप डाकपाल</text>
+    </g>
+    <text id="limits" x="1120" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="600" fill="#2b2622">इन सीमाओं में रहता है</text>
+    <path id="arrow" d="M1260 760 L1420 760 M1400 744 L1420 760 L1400 776" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="bos">
+      <use href="piece:icon-village-post-office" transform="translate(1370 650) scale(0.648)"/>
+      <use href="piece:icon-village-post-office" transform="translate(1600 650) scale(0.648)"/>
+      <text x="1499" y="895" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">BO</text>
+      <text x="1729" y="895" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">BO</text>
+    </g>
+    <text id="bo-note" x="1610" y="940" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#2b2622">बिना ठोस वजह ज़्यादा नहीं</text>
+    <path id="note-underline" d="M1635 953 L1775 953" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'out', '#previous-stamp', {dur: 0.3, scale: 1}],
+      [0, 'move', '#minimum-card', {by: [0, -540], spring: 'fast'}],
+      [0.4, 'slide', '#maximum-card', {from: 'down', dist: 90}],
+      [3.42, 'pop', '#spm'],
+      [4.42, 'fade', '#limits', {dur: 0.35}],
+      [7.1, 'draw', '#arrow', {dur: 0.5}],
+      [7.1, 'pop', '#bos'],
+      [8.34, 'type', '#bo-note', {cps: 24}],
+      [9.9, 'draw', '#note-underline', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
