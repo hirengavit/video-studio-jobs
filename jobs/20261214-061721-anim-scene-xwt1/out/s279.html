@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s279" data-in="cut" data-section="PART 13 · CASH ACCOUNTING IN APT" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="left-content">
+    <g id="monitor-layout">
+      <g id="screen"><use href="piece:computer-screen-panel" transform="translate(360 200) scale(1.3333)"/></g>
+      <text id="title" x="960" y="450" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Special request / Special remittance</text>
+      <text id="training" x="960" y="374" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" fill="#6f6a63">training workflow</text>
+      <g id="field1"><rect x="470" y="502" width="980" height="105" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="510" y="570" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">Line limit category:</text><rect x="1330" y="530" width="45" height="45" fill="#fff" stroke="#6f6a63" stroke-width="3"/></g>
+      <g id="field2"><rect x="470" y="635" width="980" height="105" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="510" y="705" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">कर्मचारी की पहचान:</text><rect x="1330" y="663" width="45" height="45" fill="#fff" stroke="#6f6a63" stroke-width="3"/></g>
+    </g>
+    <g id="rule">
+      <rect x="510" y="790" width="900" height="260" rx="20" fill="#4b4f58"/>
+      <text x="960" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#fff">category चुनना ≠</text>
+      <text id="permission" x="960" y="920" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#fff">ज़्यादा ले जाने की इजाज़त</text>
+      <text id="limit" x="960" y="995" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" fill="#f3ead6">line limit / local limit</text>
+    </g>
+  </g>
+  <g id="dak-card">
+    <rect x="1100" y="220" width="680" height="400" rx="12" fill="#9e1b1b"/>
+    <rect x="1120" y="240" width="640" height="360" rx="5" fill="none" stroke="#f3ead6" stroke-width="4" stroke-dasharray="3 14"/>
+    <text id="dak-title" x="1440" y="385" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="76" fill="#fff">Dak MITRA</text>
+    <text x="1440" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#fde9a6">BO का operational application</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'pulse', '#field1', {amount: 0.03}],
+    [2.14, 'reveal', '#rule', {from: 'left', dur: 0.5}],
+    [3.00, 'highlight', '#limit', {words: 'line limit', color: '#f2b705', opacity: 0.4}],
+    [6.84, 'strike', '#permission', {words: 'इजाज़त', color: '#f3ead6', dim: 0.7}],
+    [8.11, 'move', '#left-content', {by: [-420, 0], spring: 'soft'}],
+    [8.76, 'pop', '#dak-card'],
+    [10.35, 'tracking', '#dak-title', {from: 20, dur: 0.6}]
+  ],
+  update(t, section, $) {
+    const k = S.kf(t, [[2.14, 0], [2.64, 1, 'inOut']]);
+    $('#monitor-layout')[0].setAttribute('transform', `translate(${240 * k} ${30 * k}) scale(${1 - 0.25 * k})`);
+  }
+}
+</script>
+</section>
