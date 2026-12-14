@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s304" data-section="KEY POINTS" data-series="ACCOUNTS" data-in="fade" data-in-dur="0.4">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- The recap envelope -->
+  <rect x="140" y="180" width="1640" height="800" rx="24" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+  <path d="M142 182 L960 405 L1778 182" fill="none" stroke="#d7c7a5" stroke-width="3"/>
+  <path d="M180 598 H1740" stroke="#d7c7a5" stroke-width="3"/>
+  <use href="piece:weighing-scale" transform="translate(260 300) scale(0.72)"/>
+  <use href="piece:leather-cash-bag" transform="translate(298 200) scale(0.48)"/>
+  <text id="different" x="405" y="493" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">≠</text>
+  <g id="unopened">
+    <rect x="600" y="326" width="260" height="90" rx="45" fill="#fde9a6"/>
+    <text x="730" y="387" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">बिना खोले</text>
+  </g>
+  <path id="arrow" d="M890 370 H1050 M1020 346 L1050 370 L1020 394" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="postmaster">
+    <circle cx="1180" cy="369" r="76" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+    <path d="M1135 357 L1180 328 L1225 357 V409 H1135 Z M1168 409 V379 H1192 V409 M1128 357 H1232" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <text x="1290" y="361" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#2b2622">Head Postmaster</text>
+    <text x="1290" y="423" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">प्रधान डाकपाल</text>
+    <path d="M1630 435 l15 15 28 -32" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="calendar">
+    <use href="piece:calendar-page" transform="translate(260 645) scale(0.72)"/>
+  </g>
+  <text id="arrival" x="575" y="755" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">मिलने का दिन</text>
+  <g id="account">
+    <rect x="560" y="790" width="860" height="90" rx="45" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="605" y="851" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">हिसाब उसी तारीख़ को</text>
+    <path d="M1460 810 l17 17 30 -35" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="190" y="946" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.74, 'type', '#different', {cps: 10}],
+    [2.38, 'pop', '#unopened'],
+    [3.18, 'draw', '#arrow', {dur: 0.45}],
+    [3.18, 'pop', '#postmaster'],
+    [4.66, 'pop', '#calendar'],
+    [6.34, 'type', '#arrival', {cps: 20}],
+    [7.70, 'fade', '#account', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
