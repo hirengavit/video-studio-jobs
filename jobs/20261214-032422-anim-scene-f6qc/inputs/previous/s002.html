@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="CASH REMITTANCES · OVERVIEW" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="285" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">ACCOUNTS · लेक्चर</text>
+    <rect x="136" y="327" width="938" height="97" rx="5" fill="#fde9a6" opacity="0.8"/>
+    <text id="title" x="140" y="410" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#2b2622">Cash Remittances</text>
+    <text id="subtitle" x="140" y="520" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Cash Bags · Custody Limits</text>
+    <text id="hindi" x="140" y="610" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#9e1b1b">नकदी प्रेषण, cash bags और custody limits</text>
+    <use id="nest" href="piece:account-bag-nest" transform="translate(1068 224) scale(1.2)"/>
+    <g id="source">
+      <rect x="140" y="875" width="880" height="100" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="source-text" x="175" y="939" font-family="Georgia, serif" font-size="44" fill="#2b2622">Postal Manual Vol. VI, Part III</text>
+      <path d="M 604 947 L 701 947" stroke="#9e1b1b" stroke-width="3"/>
+    </g>
+    <g id="apt">
+      <use href="piece:computer-screen-panel" transform="translate(1510 785) scale(0.3333)"/>
+      <text x="1660" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">APT</text>
+      <text x="1660" y="1020" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">हिसाब · APT में</text>
+    </g>
+    <g id="panel">
+      <rect x="140" y="645" width="940" height="330" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="178" y="710" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">पूरी तस्वीर · दो बातें</text>
+      <circle cx="934" cy="690" r="29" fill="#9e1b1b"/>
+      <text x="934" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">1</text>
+      <circle cx="1017" cy="690" r="29" fill="#6f6a63"/>
+      <text x="1017" y="705" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">2</text>
+      <text id="point1a" x="178" y="788" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">हर office के पास भुगतान के लिए</text>
+      <text id="point1b" x="178" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">काफ़ी cash</text>
+      <text id="point1c" x="178" y="925" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">…पर बेवजह ज़्यादा नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.05}], [3, {zoom: 1.05}], [4, {zoom: 1}]],
+    on: [
+      [1.20, 'pop', '#apt'],
+      [3.40, 'out', '#source', {dur: 0.3}],
+      [3.89, 'fade', '#panel', {dur: 0.3}],
+      [5.11, 'type', '#point1a', {cps: 24}],
+      [7.59, 'type', '#point1b', {cps: 16}],
+      [9.09, 'words', '#point1c', {gap: 0.18, from: 'none'}],
+      [9.35, 'underline', '#point1c', {words: 'बेवजह ज़्यादा नहीं', color: '#9e1b1b'}]
+    ]
+  }
+  </script>
+</section>
