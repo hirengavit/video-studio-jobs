@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s053" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="ricoh">
+      <rect x="160" y="240" width="1600" height="600" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="220" y="486" fill="#2b2622" font-family="Inter, sans-serif" font-size="54" font-weight="700">Ricoh India Limited</text>
+      <path id="arrow" d="M 800 463 L 880 463 M 855 440 L 880 463 L 855 486" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="minosha" x="930" y="486" fill="#2b2622" font-family="Inter, sans-serif" font-size="54" font-weight="700">Minosha</text>
+      <text id="india" x="1171" y="486" fill="#2b2622" font-family="Inter, sans-serif" font-size="54" font-weight="700">India Limited</text>
+      <g id="date">
+        <use href="piece:postmark-round" transform="translate(1170 525) scale(0.8)"/>
+        <text x="1288.4" y="660" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="26" font-weight="700">3 March</text>
+        <text x="1288.4" y="710" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="26" font-weight="700">2020</text>
+      </g>
+    </g>
+    <g id="wrong-chip">
+      <rect x="160" y="870" width="600" height="120" rx="22" fill="#eef0f1" stroke="#4b4f58" stroke-width="4"/>
+      <text id="wrong-text" x="460" y="946" text-anchor="middle" fill="#4b4f58" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600">नया segment</text>
+    </g>
+    <path id="cross" d="M 205 913 L 239 947 M 239 913 L 205 947" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+    <g id="right-chip">
+      <rect x="800" y="870" width="960" height="120" rx="22" fill="#ffffff" stroke="#2e7d4f" stroke-width="4"/>
+      <text id="right-text" x="1280" y="946" text-anchor="middle" fill="#2e7d4f" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="600">उसी company का बाद का नाम</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'type', '#india', {cps: 26}],
+      [2.54, 'highlight', '#minosha', {color: '#fde9a6', opacity: 0.75, dur: 0.45}],
+      [2.54, 'highlight', '#india', {color: '#fde9a6', opacity: 0.75, dur: 0.45}],
+      [4.50, 'pop', '#wrong-chip'],
+      [5.20, 'strike', '#wrong-text', {color: '#4b4f58', width: 5, dim: 0.65}],
+      [5.20, 'draw', '#cross', {dur: 0.35}],
+      [6.72, 'pop', '#right-chip'],
+      [7.46, 'underline', '#right-text', {words: 'उसी company', color: '#2e7d4f', width: 4}]
+    ]
+  }
+  </script>
+</section>
