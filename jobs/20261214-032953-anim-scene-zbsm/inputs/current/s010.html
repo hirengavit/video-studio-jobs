@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s010" data-in="fade" data-in-dur="0.4" data-section="PART 1 · CASH REMITTANCE &amp; CASH OFFICE" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:post-office-building-icon" transform="translate(245 205) scale(0.75)"/>
+  <use href="piece:post-office-building-icon" transform="translate(1360 205) scale(0.75)"/>
+  <text x="402" y="585" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">ज़्यादा cash</text>
+  <text id="short" x="1518" y="585" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">भुगतान के लिए कम</text>
+  <g id="arrow" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M650 520 H1260 M1230 496 L1260 520 L1230 544"/>
+  </g>
+  <text id="sends" x="955" y="490" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">भेजता है</text>
+  <g id="asks">
+    <rect x="827" y="255" width="258" height="72" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+    <text x="956" y="305" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">मँगाता है</text>
+  </g>
+  <g id="rule">
+    <rect x="120" y="700" width="1680" height="260" rx="20" fill="#ffffff" stroke="#d7cdbb" stroke-width="3"/>
+    <rect x="120" y="700" width="14" height="260" rx="7" fill="#9e1b1b"/>
+    <text x="175" y="775" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">मूल नियम</text>
+    <text id="rule-start" x="175" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">post offices के बीच</text>
+    <text id="rule-key" x="620" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">बेवजह</text>
+    <text id="rule-end" x="765" y="855" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">cash न भेजा जाए</text>
+    <text x="175" y="925" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.32, 'draw', '#arrow', {dur: 0.7}],
+    [0.32, 'fade', '#sends', {dur: 0.4}],
+    [1.4, 'highlight', '#short', {color: '#f2b705', opacity: 0.35, dur: 0.45}],
+    [4.04, 'pop', '#asks'],
+    [5.3, 'fade', '#rule', {dur: 0.4}],
+    [6.32, 'type', '#rule-start', {cps: 15}],
+    [7.76, 'fade', '#rule-key', {dur: 0.2}],
+    [7.76, 'highlight', '#rule-key', {color: '#f2b705', opacity: 0.4, dur: 0.45}],
+    [8.64, 'type', '#rule-end', {cps: 13}]
+  ]
+}
+</script>
+</section>
