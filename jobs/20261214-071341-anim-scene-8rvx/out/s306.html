@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s306" data-in="fade" data-in-dur="0.6" data-section="CLOSE" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="150" y="180" width="1620" height="820" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="heading" x="270" y="265" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">हर रुपये का रास्ता</text>
+  <use id="nest" href="piece:account-bag-nest" transform="translate(400 300) scale(0.95)"/>
+  <!-- Seal dots overlay the library piece's blank outer disc and inner knot. -->
+  <circle cx="525.4" cy="493.8" r="14" fill="#9e1b1b"/>
+  <circle cx="700.2" cy="579.3" r="13" fill="#2b2622"/>
+  <g id="approval">
+    <path d="M1100 350 l15 15 29 -34" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1180" y="374" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">मंज़ूरी</text>
+    <path d="M1390 349 l18 18 34 -42" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="bag">
+    <path d="M1106 469 Q1100 450 1109 442 L1136 442 Q1145 450 1138 469 Q1157 488 1148 509 Q1122 521 1096 509 Q1087 488 1106 469 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <path d="M1103 468 H1141" stroke="#2b2622" stroke-width="3"/><circle cx="1122" cy="470" r="5" fill="#2b2622"/>
+    <text x="1180" y="494" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">बंद थैला</text>
+    <path d="M1460 469 l18 18 34 -42" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="counting">
+    <rect x="1091" y="565" width="58" height="38" rx="4" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect x="1099" y="557" width="58" height="38" rx="4" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+    <text x="1128" y="585" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="24" fill="#2b2622">₹</text>
+    <text x="1180" y="614" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">गिनती</text>
+    <path d="M1390 589 l18 18 34 -42" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="lock">
+    <path d="M1107 684 v-15 a15 15 0 0 1 30 0 v15" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <rect x="1099" y="683" width="46" height="39" rx="5" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="1122" cy="700" r="4" fill="#2b2622"/><path d="M1122 703 v8" stroke="#2b2622" stroke-width="3"/>
+    <text x="1180" y="734" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">ताला</text>
+    <path d="M1360 709 l18 18 34 -42" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <path id="line" d="M1065 318 V740" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round"/>
+  <text id="closing" x="960" y="910" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">counter पर हर थैला — भरोसे से</text>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}], [6, {zoom: 1.06}], [11.44, {zoom: 1.06}]],
+ on: [
+  [0, 'fade', '#heading', {dur: 0.4}],
+  [2, 'pop', '#approval'],
+  [2.94, 'pop', '#bag'],
+  [4.16, 'pop', '#counting'],
+  [5.22, 'pop', '#lock'],
+  [7.02, 'draw', '#line', {dur: 0.6}],
+  [8.52, 'fade', '#closing', {dur: 0.4}],
+  [9.98, 'highlight', '#closing', {words: 'भरोसे से', color: '#f2b705', opacity: 0.35}]
+ ]
+}
+</script>
+</section>
