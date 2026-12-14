@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s127" data-in="cut" data-section="PART 5 · RURAL ICT, DARPAN, MOH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cards">
+      <text id="both" x="928" y="225" text-anchor="end" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">दोनों hardware</text>
+      <text id="difference" x="962" y="225" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">· फ़र्क: किसके लिए</text>
+      <g id="rh-card">
+        <rect x="120" y="320" width="780" height="640" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M138 320 H882 Q900 320 900 338 V438 H120 V338 Q120 320 138 320Z" fill="#9e1b1b"/>
+        <text x="510" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">RH</text>
+        <use href="piece:village-hut-solar-icon" transform="translate(366 470) scale(1.2)"/>
+        <g id="rh-for">
+          <text x="510" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">rural Branch Post Offices</text>
+          <text x="510" y="912" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">के लिए</text>
+        </g>
+      </g>
+      <g id="moh-card">
+        <rect x="1020" y="320" width="780" height="640" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M1038 320 H1782 Q1800 320 1800 338 V438 H1020 V338 Q1020 320 1038 320Z" fill="#9e1b1b"/>
+        <text x="1410" y="402" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">MOH</text>
+        <use href="piece:mailbag-handheld-icon" transform="translate(1314 440) scale(0.8)"/>
+        <text id="mail-offices" x="1410" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">mail offices</text>
+        <text id="postmen" x="1410" y="912" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">+ Postmen</text>
+        <g id="tmo-chip">
+          <rect x="1198" y="690" width="424" height="64" rx="32" fill="#fde9a6"/>
+          <text x="1410" y="735" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#8a5d00">सिर्फ TMOs नहीं</text>
+        </g>
+      </g>
+    </g>
+    <g id="trap">
+      <g id="flag">
+        <rect x="160" y="200" width="1600" height="186" rx="28" fill="#9e1b1b"/>
+        <path d="M250 334 L290 258 L330 334 Z" fill="#f2b705" stroke="#f2b705" stroke-width="10" stroke-linejoin="round"/>
+        <rect x="286" y="280" width="8" height="30" rx="4" fill="#9e1b1b"/><circle cx="290" cy="322" r="5" fill="#9e1b1b"/>
+        <text x="380" y="266" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+        <text id="trap-line" x="380" y="342" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="800" fill="#ffffff">Postman की beat गाँव में</text>
+      </g>
+      <g id="left">
+        <rect x="160" y="418" width="780" height="392" rx="28" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+        <text x="550" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#9e1b1b">RH</text>
+        <use href="piece:village-hut-solar-icon" transform="translate(454 552) scale(0.8)"/>
+      </g>
+      <g id="right">
+        <rect x="980" y="418" width="780" height="392" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1370" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#9e1b1b">MOH</text>
+        <use href="piece:mailbag-handheld-icon" transform="translate(1274 552) scale(0.8)"/>
+      </g>
+      <g id="remember" opacity="0"><rect x="160" y="840" width="1600" height="140" rx="28" fill="#f3ead6"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#cards'], [7.90, '#trap']],
+    on: [
+      [0, 'fade', '#mail-offices', {dur: 0.4}],
+      [2.26, 'fade', '#postmen', {dur: 0.4}],
+      [5.82, 'pop', '#tmo-chip'],
+      [9.26, 'fade', '#trap-line', {dur: 0.4}],
+      [9.26, 'slide', '#left', {from: 'down', dist: 40, spring: 'soft'}],
+      [9.26, 'slide', '#right', {from: 'down', dist: 40, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
