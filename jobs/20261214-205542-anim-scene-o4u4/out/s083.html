@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s083" data-in="cut" data-section="PART 3 · FSI" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="dates">
+  <rect x="120" y="190" width="1680" height="610" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M138 190 H1782 Q1800 190 1800 208 V290 H120 V208 Q120 190 138 190Z" fill="#9e1b1b"/>
+  <text x="220" y="258" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">काम</text>
+  <text x="1320" y="258" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">तारीख</text>
+  <rect x="122" y="460" width="1676" height="170" fill="#fbf7ee"/>
+  <rect id="row-2-band" x="122" y="462" width="1676" height="166" fill="#fde9a6"/>
+  <rect id="row-3-band" x="122" y="632" width="1676" height="166" fill="#fde9a6"/>
+  <path d="M120 460H1800 M120 630H1800 M1270 190V800" stroke="#ead9a8" stroke-width="3"/>
+  
+  <g id="atm-drawing"><rect x="160" y="319" width="100" height="115" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><rect x="178" y="335" width="64" height="38" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M180 390H240 M190 405H230" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+  <text id="row1" x="290" y="391" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">ATMs interoperable with banks</text>
+  <text id="date1" x="1300" y="391" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44" font-weight="700">31 December 2016</text>
+  <text id="row2" x="160" y="560" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">POSB Internet banking functional</text>
+  <text id="date2" x="1300" y="560" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44" font-weight="700">14 December 2018</text>
+  <text id="row3" x="160" y="730" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">Mobile banking launched</text>
+  <text id="date3" x="1300" y="730" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44" font-weight="700">15 October 2019</text>
+  <rect x="120" y="840" width="1680" height="120" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text x="960" y="914" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">1000 ATMs, at least 1 per district HQ · December 2020</text>
+</g>
+<g id="interop">
+  <text id="term" x="960" y="260" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">Interoperable</text>
+  <text id="meaning" x="960" y="335" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48">दोनों तरफ़ से लेन-देन</text>
+  <g transform="translate(0 60)">
+  <use href="piece:post-office-building-icon" transform="translate(200 505) scale(0.9)"/>
+  <g id="post-atm"><rect x="510" y="565" width="110" height="200" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><rect x="527" y="587" width="76" height="52" rx="3" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M530 662h70 M542 684h46" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+  <g id="bank" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"><path d="M1300 555 L1510 450 L1720 555 Z"/><path d="M1320 555 H1700 V585 H1320 Z M1335 585 H1375 V740 H1335 Z M1445 585 H1485 V740 H1445 Z M1555 585 H1595 V740 H1555 Z M1665 585 H1700 V740 H1665 Z M1310 740 H1710 V775 H1310 Z"/></g>
+  <path id="arrow-right" d="M700 555 H1205 M1180 530 L1205 555 L1180 580" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path id="arrow-left" d="M1205 670 H700 M725 645 L700 670 L725 695" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#dates'], [4.85, '#interop']],
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'out', '#row-2-band', {dur: 0.5, scale: 1}],
+    [0, 'reveal', '#row-3-band', {from: 'left', dur: 0.5}],
+    [2.1, 'pulse', '#date3', {amount: 0.08}],
+    [4.85, 'type', '#term', {cps: 20}],
+    [6.29, 'fade', '#meaning', {dur: 0.4}],
+    [7.09, 'draw', '#arrow-right', {dur: 0.4}],
+    [7.49, 'draw', '#arrow-left', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
