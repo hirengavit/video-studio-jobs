@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="count">
+      <text x="560" y="270" font-size="72" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Segments:</text>
+      <text id="nine" x="948" y="270" font-size="72" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">9</text>
+      <text id="eight" x="948" y="270" font-size="72" font-weight="700" fill="#2e7d4f" font-family="Noto Sans Devanagari, Inter, sans-serif">8</text>
+      <use href="piece:segment-tiles-8" transform="translate(100 360) scale(0.85)"/>
+      <g id="pmu">
+        <rect x="1560" y="520" width="289" height="111" rx="8" fill="#fbf7ee" stroke="#6f6a63" stroke-width="4" stroke-dasharray="14 10"/>
+        <text x="1704" y="593" text-anchor="middle" font-size="57" font-weight="700" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif">PMU</text>
+      </g>
+    </g>
+    <g id="alloc">
+      <text id="allocation-title" x="960" y="260" text-anchor="middle" font-size="52" font-weight="700" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">Original approved allocation</text>
+      <rect x="140" y="330" width="760" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1020" y="330" width="760" height="630" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="520" y="420" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">सभी 8 में</text>
+      <text x="1400" y="420" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">CSI, FSI, NI, DCF में</text>
+      <path d="M180 455 H860 M1060 455 H1740" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#count'], [5.11, '#alloc']],
+    on: [
+      [0.96, 'pop', '#nine'],
+      [1.64, 'strike', '#nine', {color: '#6f6a63'}],
+      [1.64, 'strike', '#pmu', {color: '#6f6a63'}],
+      [3.20, 'swap', '#nine', {to: '#eight'}],
+      [7.65, 'highlight', '#allocation-title', {words: 'allocation', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
