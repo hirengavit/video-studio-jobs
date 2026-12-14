@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s040" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-table-card" transform="translate(98 165) scale(0.98)"/>
+    <rect id="dcf-band" x="100" y="253" width="1720" height="83" fill="#fde9a6" opacity="0.8"/>
+    <rect id="ni-band" x="100" y="337" width="1720" height="83" fill="#fde9a6" opacity="0.8"/>
+    <g font-family="Inter, sans-serif" fill="#ffffff" font-weight="700" font-size="40">
+      <text x="130" y="222">Segment</text>
+      <text id="work-heading" x="670" y="222" font-family="Noto Sans Devanagari, Inter, sans-serif">काम</text>
+      <text id="agency-heading" x="1395" y="222">Original agency</text>
+    </g>
+    <g fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">
+      <text x="130" y="310">DCF</text>
+      <text x="130" y="394">NI</text>
+      <text x="130" y="478">FSI</text>
+      <text x="130" y="562">CSI</text>
+      <text x="130" y="647">RSI</text>
+      <text x="130" y="731">RH</text>
+      <text x="130" y="815">MOH</text>
+      <text x="130" y="899">CM</text>
+    </g>
+    <g fill="#8a5d00" font-size="34" font-weight="600">
+      <text id="tag-foundation" x="570" y="308" font-family="Noto Sans Devanagari, Inter, sans-serif">नींव</text>
+      <text id="tag-software" x="445" y="476" font-family="Inter, sans-serif">software</text>
+      <text id="tag-hardware" x="440" y="729" font-family="Inter, sans-serif">hardware</text>
+      <text id="tag-people" x="500" y="897" font-family="Noto Sans Devanagari, Inter, sans-serif">लोग</text>
+    </g>
+    <g stroke="#ead9a8" stroke-width="4"><path d="M 100 422 H 1821 M 100 675 H 1821 M 100 843 H 1821"/></g>
+    <text id="dcf-name" x="250" y="281" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30">Data Centre Facility</text>
+    <text id="work-one" x="670" y="284" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32">Central applications और data</text>
+    <text id="work-two" x="670" y="321" fill="#2b2622" font-family="Inter, sans-serif" font-size="32">primary + disaster recovery</text>
+    <text id="ni-name" x="250" y="365" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30">Network Integrator</text>
+    <text id="ni-work-one" x="670" y="368" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32">सब locations → एक WAN</text>
+    <text id="ni-work-two" x="670" y="405" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32">+ Data Centre से जोड़ना</text>
+    <use id="network-icon" href="piece:network-links-icon" transform="translate(1260 339) scale(0.33)"/>
+    <g id="group-dividers" stroke="#b8403a" stroke-width="3" fill="none">
+      <path id="divider-a" d="M 100 422 H 1821"/>
+      <path id="divider-b" d="M 100 675 H 1821"/>
+      <path id="divider-c" d="M 100 843 H 1821"/>
+    </g>
+    <rect id="focus-rows" x="100" y="253" width="1720" height="169" fill="none" stroke="none"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {on: '#focus-rows', zoom: 1.1}]],
+    on: [
+      [0.86, 'color', '#dcf-band', {to: '#fbf7ee', dur: 0.35}],
+      [0.86, 'fade', '#ni-band', {dur: 0.35}],
+      [2.52, 'type', '#ni-name', {cps: 22}],
+      [4.86, 'words', '#ni-work-one'],
+      [7.58, 'highlight', '#ni-work-one', {words: 'WAN', color: '#f2b705', opacity: 0.35}],
+      [8.78, 'words', '#ni-work-two'],
+      [9.82, 'draw', '#network-icon', {dur: 0.8}]
+
+    ]
+  }
+  </script>
+</section>
