@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s018" data-in="cut" data-section="PART 1 · CASH REMITTANCE &amp; CASH OFFICE" data-series="ACCOUNTS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="book">
+    <rect x="120" y="190" width="1680" height="790" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <use id="register" href="piece:register-book" transform="translate(700 170) scale(1.1)"/>
+    <text x="804.5" y="500" text-anchor="middle" transform="rotate(-90 804.5 500)" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Error Book</text>
+    <text id="book-title" x="1030" y="368" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Error Book</text>
+    <text id="book-hindi" x="953" y="940" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">अलग error book</text>
+    <g id="head">
+      <rect x="155" y="360" width="520" height="260" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:role-badge" transform="translate(163 380) scale(1.4)"/>
+      <text x="470" y="478" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Cash office head</text>
+      <text x="415" y="602" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#2b2622">नकदी कार्यालय प्रमुख</text>
+    </g>
+    <g id="initial">
+      <path d="M995 410 q12 -25 19 -2 t17 -1 q5 -18 15 -2 m-49 14 q35 5 65 -4" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <rect x="1250" y="415" width="430" height="150" rx="20" fill="#f3ead6"/>
+      <text x="1465" y="505" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">रोज़ जाँचकर initial</text>
+    </g>
+  </g>
+  <g id="route">
+    <rect x="120" y="190" width="1680" height="790" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="route-ho">
+      <use href="piece:post-office-building-icon" transform="translate(750 200) scale(1)"/>
+      <rect x="836" y="272" width="248" height="56" rx="6" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="960" y="316" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">HO</text>
+    </g>
+    <g id="so-a">
+      <use href="piece:post-office-building-icon" transform="translate(250 570) scale(0.95)"/>
+      <rect x="332" y="637" width="236" height="56" rx="6" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+      <text x="449" y="680" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">SO-A</text>
+      <g id="nonregular"><rect x="230" y="900" width="440" height="66" rx="14" fill="#f3ead6"/>
+      <text x="450" y="946" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">SO · regular नहीं</text></g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#book'], [7.47, '#route']],
+  camera: [[0, {zoom: 1}], [2.62, {zoom: 1}], [3.82, {on: '#book', zoom: 1.15}], [7.46, {on: '#book', zoom: 1.15}], [7.47, {zoom: 1}]],
+  on: [
+    [0.96, 'type', '#book-title', {cps: 25}],
+    [0.96, 'fade', '#book-hindi', {dur: 0.4}],
+    [2.62, 'pop', '#head'],
+    [5.46, 'fade', '#initial', {dur: 0.4}],
+    [8.95, 'fade', '#so-a', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
