@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s047" data-in="fade" data-in-dur="0.4" data-section="PART 3 · AUTHORISED BALANCES &amp; EXCESS CASH" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The balance gauge remains as the anchor for the following scene. -->
+    <rect x="180" y="225" width="220" height="735" rx="28" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+    <rect x="199" y="461" width="182" height="480" rx="12" fill="#f3ead6"/>
+    <rect id="excess" x="199" y="305" width="182" height="156" fill="#f2b705"/>
+    <line x1="150" y1="460" x2="425" y2="460" stroke="#9e1b1b" stroke-width="6"/>
+    <text x="440" y="475" fill="#9e1b1b" font-size="45" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Maximum</text>
+    <line x1="150" y1="820" x2="425" y2="820" stroke="#6f6a63" stroke-width="4"/>
+    <text x="440" y="835" fill="#6f6a63" font-size="45" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">Minimum</text>
+
+    <text id="heading" x="700" y="224" fill="#9e1b1b" font-size="58" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">सिर्फ असली, मौजूदा liabilities</text>
+    <g id="due-card">
+      <rect x="700" y="275" width="1060" height="280" rx="24" fill="#fff" stroke="#2e7d4f" stroke-width="5"/>
+      <text x="775" y="435" fill="#2b2622" font-size="70" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">अभी देय भुगतान</text>
+      <path id="tick" d="M1550 413 l35 35 70 -80" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="future-card">
+      <rect x="700" y="620" width="1060" height="280" rx="24" fill="#f3ead6" stroke="#4b4f58" stroke-width="4"/>
+      <text id="future-text" x="775" y="780" fill="#4b4f58" font-size="68" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">आगे शायद आने वाला</text>
+      <path id="cross" d="M1555 730 l72 72 M1627 730 l-72 72" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.94, 'grow', '#excess', {axis: 'y', origin: 'bottom'}],
+      [2.46, 'reveal', '#heading', {dur: 1.2}],
+      [3.98, 'highlight', '#heading', {words: 'liabilities', color: '#f2b705'}],
+      [7.24, 'slide', '#due-card', {from: 'right', dist: 180}],
+      [7.24, 'draw', '#tick', {dur: 0.55}],
+      [9.22, 'slide', '#future-card', {from: 'right', dist: 180}],
+      [10.95, 'strike', '#future-text', {color: '#4b4f58', dim: 1}],
+      [10.95, 'draw', '#cross', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
