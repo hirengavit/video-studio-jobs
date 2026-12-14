@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s050" data-in="fade" data-in-dur="0.4" data-section="PART 3 · AUTHORISED BALANCES &amp; EXCESS CASH" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="160" y="200" width="1600" height="760" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="225" y="290" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Example · उदाहरण</text>
+    <rect x="1230" y="235" width="300" height="66" rx="33" fill="#f3ead6"/>
+    <text x="1380" y="280" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">सिर्फ उदाहरण</text>
+    <g id="office">
+      <use href="piece:post-office-building-icon" transform="translate(1515 270) scale(0.38)"/>
+      <text x="1595" y="447" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">SO</text>
+    </g>
+    <text id="minlabel" x="230" y="495" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Minimum</text>
+    <text id="minvalue" x="540" y="495" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">₹10,000</text>
+    <text id="maxlabel" x="875" y="495" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">· Maximum</text>
+    <text id="maxvalue" x="1250" y="495" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">₹40,000</text>
+    <text id="liabilities" x="230" y="685" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Liabilities</text>
+    <text id="liabvalue" x="575" y="685" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">₹55,000</text>
+    <text x="960" y="1004" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Postal Manual Vol. VI, Part III, revised provisional edition, 18 May 2021</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.92, 'pop', '#office'],
+      [3.20, 'type', '#minlabel', {cps: 30}],
+      [4.76, 'count', '#minvalue', {from: 0, to: 10000, dur: 0.35, prefix: '₹', locale: 'en-IN'}],
+      [5.98, 'type', '#maxlabel', {cps: 30}],
+      [7.12, 'count', '#maxvalue', {from: 0, to: 40000, dur: 0.35, prefix: '₹', locale: 'en-IN'}],
+      [7.76, 'type', '#liabilities', {cps: 20}],
+      [10.28, 'fade', '#liabvalue', {dur: 0.15}],
+      [10.28, 'highlight', '#liabvalue', {color: '#fde9a6', opacity: 0.8, dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
