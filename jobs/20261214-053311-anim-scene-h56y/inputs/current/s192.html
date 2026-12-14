@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s192" data-in="cut" data-section="PART 9 · REMITTANCES BETWEEN SOs" data-series="ACCOUNTS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="banner">
+      <rect x="160" y="210" width="1600" height="160" rx="24" fill="#9e1b1b"/>
+      <text x="210" y="275" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="summary" x="210" y="339" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#ffffff">बाहर insurance seal, अंदर cash seal</text>
+      <text id="warning" x="1050" y="339" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#fde9a6">दोनों को मिलाइए मत</text>
+    </g>
+    <g id="nest">
+      <use href="piece:account-bag-nest" transform="translate(674 350) scale(1.1)"/>
+      <circle id="outer-dot" cx="819" cy="574" r="27" fill="#6f6a63" stroke="#2b2622" stroke-width="3"/>
+      <circle id="inner-dot" cx="1022" cy="673" r="14" fill="#2b2622" stroke="#2b2622" stroke-width="3"/>
+      <g>
+        <rect x="1098" y="483" width="246" height="100" rx="12" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+        <text x="1120" y="525" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">Registered</text>
+        <text x="1120" y="564" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">bag</text>
+      </g>
+    </g>
+    <g id="outer-label">
+      <rect x="1340" y="420" width="420" height="164" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="1380" cy="472" r="14" fill="#6f6a63"/>
+      <text x="1410" y="485" font-family="Inter, sans-serif" font-size="43" font-weight="800" fill="#2b2622">Insurance seal</text>
+      <text x="1380" y="547" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">बीमा मुहर · बाहर</text>
+      <path d="M1340 448 H1240 L1160 390 H860 L819 545" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M806 529 L819 545 L829 526" fill="none" stroke="#6f6a63" stroke-width="4"/>
+    </g>
+    <g id="inner-label">
+      <rect x="150" y="680" width="400" height="164" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="190" cy="732" r="14" fill="#2b2622"/>
+      <text x="220" y="745" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">Cash seal</text>
+      <text x="190" y="808" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">नकदी मुहर · अंदर</text>
+      <path d="M550 760 H620 L700 900 H1060 L1060 712 L1034 682" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <path d="M1036 699 L1034 682 L1052 686" fill="none" stroke="#2b2622" stroke-width="4"/>
+    </g>
+    <g id="receiver">
+      <rect x="1000" y="390" width="730" height="88" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1365" y="449" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">SPM / Treasurer</text>
+    </g>
+    <g id="weighing">
+      <rect x="960" y="500" width="800" height="470" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:weighing-scale" transform="translate(1150 648) scale(0.7)"/>
+      <use href="piece:leather-cash-bag" transform="translate(1198 508) scale(0.55)"/>
+      <rect id="readout" x="1234" y="788" width="84" height="35" rx="5" fill="none" stroke="#f2b705" stroke-width="7"/>
+    </g>
+    <g id="chips">
+      <rect x="1450" y="625" width="270" height="70" rx="16" fill="#f3ead6"/>
+      <text x="1585" y="671" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">registered list</text>
+      <rect x="1450" y="720" width="270" height="70" rx="16" fill="#f3ead6"/>
+      <text x="1585" y="766" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="30" font-weight="700" fill="#2b2622">remittance memo</text>
+    </g>
+    <text id="equals" x="1403" y="718" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="65" font-weight="700" fill="#9e1b1b">=</text>
+  </svg>
+  <script type="text/scene">
+  { camera: [[0, {zoom: 1}]], on: [
+    [0.56, 'type', '#warning', {cps: 30}],
+    [0.56, 'underline', '#warning', {color: '#f2b705', dur: 0.7}],
+    [1.8, 'out', '#outer-label', {dur: 0.2}],
+    [1.8, 'out', '#inner-label', {dur: 0.2}],
+    [2, 'move', '#nest', {by: [-420, 0]}],
+    [2.72, 'pop', '#receiver'],
+    [7.28, 'pop', '#weighing'],
+    [8.28, 'fade', '#readout', {dur: 0.3}],
+    [9.13, 'pop', '#chips'],
+    [11.58, 'fade', '#equals', {dur: 0.3}]
+  ] }
+  </script>
+</section>
