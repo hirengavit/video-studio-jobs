@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s099" data-in="fade" data-in-dur="0.4" data-section="PART 4 · CSI" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="238" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">FSI या CSI?</text>
+    <g id="left-card">
+      <rect x="120" y="300" width="780" height="600" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M146 300 H874 Q900 300 900 326 V430 H120 V326 Q120 300 146 300 Z" fill="#9e1b1b"/>
+      <text x="510" y="392" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">FSI</text>
+    </g>
+    <g id="right-card">
+      <rect x="1020" y="300" width="780" height="600" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1046 300 H1774 Q1800 300 1800 326 V430 H1020 V326 Q1020 300 1046 300 Z" fill="#f2b705"/>
+      <text x="1410" y="392" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#2b2622">CSI</text>
+    </g>
+    <g id="deposit">
+      <rect x="710" y="475" width="500" height="270" rx="24" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:passbook-icon" transform="translate(890 490) scale(0.58)"/>
+      <text x="960" y="708" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Savings Bank में जमा</text>
+    </g>
+    <g id="answer">
+      <circle cx="285" cy="821" r="25" fill="#2e7d4f"/>
+      <path d="M273 821 l8 8 l16 -18" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="325" y="835" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">banking transaction → FSI</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.12, 'pop', '#deposit', {spring: 'soft'}],
+      [3.90, 'move', '#deposit', {by: [-450, 0], spring: 'soft'}],
+      [5.72, 'fade', '#answer', {dur: 0.45}],
+    ],
+  }
+  </script>
+</section>
