@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s039" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-table-card" transform="translate(98 165) scale(0.98)"/>
+    <!-- Expand the first two rows while retaining the table's established colours and columns. -->
+    <g id="expanded-rows">
+      <rect x="100" y="253" width="1720" height="688" fill="#ffffff"/>
+      <rect x="100" y="253" width="1720" height="125" fill="#fbf7ee"/>
+      <rect x="100" y="503" width="1720" height="73" fill="#fbf7ee"/>
+      <rect x="100" y="649" width="1720" height="73" fill="#fbf7ee"/>
+      <rect x="100" y="795" width="1720" height="73" fill="#fbf7ee"/>
+      <g stroke="#ead9a8" stroke-width="2"><path d="M100 378H1820 M100 503H1820 M100 576H1820 M100 649H1820 M100 722H1820 M100 795H1820 M100 868H1820 M100 941H1820 M647 253V941 M1373 253V941"/></g>
+    </g>
+    <rect id="dcf-band" x="100" y="253" width="1720" height="125" fill="#fde9a6" opacity="0.8"/>
+    <g fill="#ffffff" font-weight="700" font-size="40">
+      <text x="130" y="222" font-family="Inter, sans-serif">Segment</text>
+      <text id="work-heading" x="670" y="222" font-family="Noto Sans Devanagari, Inter, sans-serif">काम</text>
+      <text id="agency-heading" x="1395" y="222" font-family="Inter, sans-serif">Original agency</text>
+    </g>
+    <g fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">
+      <text x="130" y="326">DCF</text><text x="130" y="451">NI</text><text x="130" y="551">FSI</text><text x="130" y="624">CSI</text><text x="130" y="697">RSI</text><text x="130" y="770">RH</text><text x="130" y="843">MOH</text><text x="130" y="916">CM</text>
+    </g>
+    <g fill="#8a5d00" font-size="34" font-weight="600">
+      <text id="tag-foundation" x="570" y="326" font-family="Noto Sans Devanagari, Inter, sans-serif">नींव</text>
+      <text id="tag-software" x="445" y="551" font-family="Inter, sans-serif">software</text>
+      <text id="tag-hardware" x="440" y="770" font-family="Inter, sans-serif">hardware</text>
+      <text id="tag-people" x="500" y="916" font-family="Noto Sans Devanagari, Inter, sans-serif">लोग</text>
+    </g>
+    <g id="group-dividers" stroke="#b8403a" stroke-width="3" fill="none"><path id="divider-a" d="M100 503H1820"/><path id="divider-b" d="M100 722H1820"/><path id="divider-c" d="M100 868H1820"/></g>
+    <text id="dcf-name" x="250" y="326" fill="#6f6a63" font-family="Inter, sans-serif" font-size="32">Data Centre Facility</text>
+    <text id="work-one" x="670" y="304" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34">Central applications और data</text>
+    <text id="work-two" x="670" y="350" fill="#2b2622" font-family="Inter, sans-serif" font-size="34">primary + disaster recovery</text>
+    <g id="server-photo">
+      <g transform="rotate(1.5 1590 371)" filter="url(#vs-shadow)">
+        <rect x="1430" y="261" width="320" height="220" fill="#ffffff"/>
+        <image href="photo:data-centre-server-room" x="1440" y="271" width="300" height="200" preserveAspectRatio="xMidYMid slice"/>
+      </g>
+      <text x="1590" y="498" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="20">NOIRLab · Server Racks</text>
+    </g>
+    <rect id="focus-rows" x="100" y="253" width="1720" height="250" fill="none" stroke="none"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'fade', '#dcf-band', {dur: 0.35}],
+      [1.58, 'type', '#dcf-name', {cps: 22}],
+      [3.24, 'words', '#work-one'],
+      [4.38, 'pop', '#server-photo'],
+      [6.54, 'words', '#work-two'],
+      [6.54, 'highlight', '#work-two', {words: 'primary', color: '#f2b705', opacity: 0.35}],
+      [7.48, 'highlight', '#work-two', {words: 'disaster recovery', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
