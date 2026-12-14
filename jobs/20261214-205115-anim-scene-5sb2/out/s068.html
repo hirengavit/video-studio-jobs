@@ -1,0 +1,79 @@
+<section class="vs-scene" id="s068" data-in="cut" data-section="PART 2 · 8 SEGMENTS AND AGENCIES" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="240" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">क्या segment नहीं है?</text>
+    <g fill="#ffffff" stroke="#ead9a8" stroke-width="3">
+      <rect x="120" y="300" width="540" height="690" rx="18"/>
+      <rect x="690" y="300" width="540" height="690" rx="18"/>
+      <rect x="1260" y="300" width="540" height="690" rx="18"/>
+    </g>
+    <rect id="solution-band" x="175" y="333" width="430" height="60" rx="5" fill="#fde9a6"/>
+    <rect id="segment-band" x="775" y="333" width="370" height="60" rx="5" fill="#fde9a6"/>
+    <rect id="initiative-band" x="1365" y="333" width="330" height="60" rx="5" fill="#fde9a6"/>
+    <text id="solution-header" x="390" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Software solution</text>
+    <text id="segment-header" x="960" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Project segment</text>
+    <text id="initiative-header" x="1530" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">अलग initiative</text>
+    <g stroke="#ead9a8" stroke-width="2">
+      <line x1="155" y1="415" x2="625" y2="415"/>
+      <line x1="725" y1="415" x2="1195" y2="415"/>
+      <line x1="1295" y1="415" x2="1765" y2="415"/>
+    </g>
+    <g id="arrow-chip">
+      <rect x="1300" y="465" width="460" height="112" rx="16" fill="#f3ead6"/>
+      <text x="1530" y="536" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Project Arrow</text>
+    </g>
+    <g id="mnop-chip">
+      <rect x="1300" y="610" width="460" height="225" rx="16" fill="#f3ead6"/>
+      <text x="1530" y="680" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">MNOP</text>
+      <text x="1530" y="735" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Mail Network</text>
+      <text x="1530" y="778" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Optimisation Project</text>
+    </g>
+    <g id="cbs-chip">
+      <rect x="160" y="465" width="460" height="112" rx="16" fill="#f3ead6"/>
+      <text x="390" y="536" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CBS</text>
+    </g>
+    <g id="cis-chip">
+      <rect x="160" y="610" width="460" height="112" rx="16" fill="#f3ead6"/>
+      <text x="390" y="681" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CIS</text>
+    </g>
+    <text id="fsi-tag" x="390" y="798" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">FSI के अंदर</text>
+    <g id="darpan-chip">
+      <rect x="730" y="450" width="460" height="90" rx="16" fill="#f3ead6"/>
+      <text x="960" y="510" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">DARPAN</text>
+    </g>
+    <text id="rural-tag" x="960" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Rural ICT · RH + RSI</text>
+    <g id="dcf-tile">
+      <g id="dcf-stamp">
+        <rect x="715" y="640" width="490" height="320" rx="8" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="8" stroke-dasharray="4 9"/>
+        <text x="960" y="700" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">DCF</text>
+      </g>
+      <g id="data-centre-chip">
+        <rect x="735" y="730" width="450" height="70" rx="12" fill="#f3ead6"/>
+        <text x="960" y="778" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Data Centre</text>
+      </g>
+      <g id="disaster-centre-chip">
+        <rect x="735" y="830" width="450" height="70" rx="12" fill="#f3ead6"/>
+        <text x="960" y="878" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Disaster Recovery Centre</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'slide', '#data-centre-chip', {from: 'left', dist: 180}],
+      [1.44, 'slide', '#disaster-centre-chip', {from: 'left', dist: 180}],
+      [4.10, 'pop', '#dcf-stamp', {from: 1}],
+      [5.82, 'fade', '#solution-band', {dur: 0.3}],
+      [5.82, 'pulse', '#solution-header', {amount: 0.06}],
+      [6.62, 'out', '#solution-band', {dur: 0.25, scale: false}],
+      [7.16, 'fade', '#segment-band', {dur: 0.3}],
+      [7.16, 'pulse', '#segment-header', {amount: 0.06}],
+      [7.96, 'out', '#segment-band', {dur: 0.25, scale: false}],
+      [8.60, 'fade', '#initiative-band', {dur: 0.3}],
+      [8.60, 'pulse', '#initiative-header', {amount: 0.06}],
+      [9.15, 'out', '#initiative-band', {dur: 0.25, scale: false}]
+    ]
+  }
+  </script>
+</section>
