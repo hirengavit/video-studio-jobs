@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s115" data-in="cut" data-section="PART 5 · RURAL ICT, DARPAN, MOH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="235" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="700">DARPAN</text>
+    <g id="postmark">
+      <use href="piece:postmark-round" transform="translate(248 260) scale(1.5)"/>
+      <text x="470" y="540" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="44" font-weight="400">National launch</text>
+    </g>
+    <g id="date" fill="#2b2622" font-family="Inter, sans-serif" text-anchor="middle" font-size="44" font-weight="600">
+      <text x="470" y="600">21 December</text>
+      <text x="470" y="655">2017</text>
+    </g>
+    <g id="fact">
+      <rect x="1080" y="320" width="720" height="500" fill="#9e1b1b"/>
+      <rect x="1080" y="320" width="720" height="500" fill="none" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="0 34"/>
+      <rect x="1112" y="352" width="656" height="436" rx="5" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="1440" y="655" text-anchor="middle" fill="#fde9a6" font-family="Inter, sans-serif" font-size="40">headline outlay</text>
+      <text id="amount" x="1440" y="555" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="86" font-weight="700">₹1,400 crore</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.84, 'stamp', '#postmark'],
+      [1.84, 'fade', '#date', {dur: 0.5}],
+      [1.84, 'draw', '#cancellation', {dur: 0.8}],
+      [5.44, 'pop', '#fact'],
+      [6.56, 'fade', '#amount', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
