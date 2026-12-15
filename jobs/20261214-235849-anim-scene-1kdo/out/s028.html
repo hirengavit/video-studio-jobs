@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s028" data-in="fade" data-in-dur="0.4" data-section="PART 2 · DATA CENTRE AND DRC" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="235" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">काम का तरीका बदला</text>
+  <g id="left">
+    <rect x="120" y="300" width="800" height="640" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text id="left-title" x="520" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">standalone local server-based</text>
+    <g id="local1"><use href="piece:po-building-icon" transform="translate(165 515) scale(0.45)"/><use href="piece:rmfs-server" transform="translate(330 548) scale(0.3)"/></g>
+    <g id="local2"><use href="piece:po-building-icon" transform="translate(395 515) scale(0.45)"/><use href="piece:rmfs-server" transform="translate(560 548) scale(0.3)"/></g>
+    <g id="local3"><use href="piece:po-building-icon" transform="translate(625 515) scale(0.45)"/><use href="piece:rmfs-server" transform="translate(790 548) scale(0.3)"/></g>
+  </g>
+  <path id="arrow" d="M 938 620 L 982 620 M 968 606 L 982 620 L 968 634" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="right">
+    <rect x="1000" y="300" width="800" height="640" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="right-title" x="1400" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">uniform central server-based</text>
+    <g id="links" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"><path d="M1400 615 L1195 735"/><path d="M1400 615 L1400 735"/><path d="M1400 615 L1605 735"/></g>
+    <use id="central" href="piece:rmfs-server" transform="translate(1280 425) scale(0.6)"/>
+    <g id="office1"><use href="piece:po-building-icon" transform="translate(1105 700) scale(0.45)"/></g>
+    <g id="office2"><use href="piece:po-building-icon" transform="translate(1310 700) scale(0.45)"/></g>
+    <g id="office3"><use href="piece:po-building-icon" transform="translate(1515 700) scale(0.45)"/></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [3.06, 'fade', '#local1', {dur: 0.5}], [3.26, 'fade', '#local2', {dur: 0.5}], [3.46, 'fade', '#local3', {dur: 0.5}],
+    [4.04, 'words', '#left-title', {gap: 0.25}],
+    [7.00, 'draw', '#arrow', {dur: 0.6}],
+    [8.36, 'pop', '#central'], [8.80, 'words', '#right-title', {gap: 0.22}],
+    [9.40, 'fade', '#office1', {dur: 0.4}], [9.55, 'fade', '#office2', {dur: 0.4}], [9.70, 'fade', '#office3', {dur: 0.4}],
+    [9.40, 'draw', '#links', {dur: 0.8}]
+  ]
+}
+</script>
+</section>
