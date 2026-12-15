@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s040" data-in="fade" data-in-dur="0.4" data-section="PART 2 · DATA CENTRE AND DRC" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="244" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">Recovery के लिए सब चाहिए</text>
+    <g id="facilities">
+      <rect x="180" y="330" width="480" height="420" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:rmfs-server" transform="translate(310 355) scale(0.55)"/>
+      <text x="420" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">computing facilities</text>
+      <text x="420" y="695" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">कंप्यूटिंग सुविधाएँ</text>
+    </g>
+    <g id="applications">
+      <rect x="720" y="330" width="480" height="420" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="845" y="390" width="230" height="158" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <path d="M845 430 H1075 M875 410 H878 M895 410 H898 M915 410 H918" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+      <rect x="875" y="456" width="54" height="54" rx="6" fill="#9e1b1b"/><path d="M951 462 H1044 M951 486 H1023 M951 510 H1035" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round"/>
+      <text x="960" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">applications</text>
+      <text x="960" y="695" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">अनुप्रयोग</text>
+    </g>
+    <g id="connectivity">
+      <rect x="1260" y="330" width="480" height="420" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <use href="piece:network-links-icon" transform="translate(1380 355) scale(1)"/>
+      <text x="1500" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">connectivity</text>
+      <text x="1500" y="695" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">कनेक्टिविटी</text>
+    </g>
+    <g id="ticks" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+      <path id="tick1" d="M382 785 l20 20 l39 -45"/><path id="tick2" d="M922 785 l20 20 l39 -45"/><path id="tick3" d="M1462 785 l20 20 l39 -45"/>
+    </g>
+    <g id="dates">
+      <rect x="570" y="865" width="780" height="100" rx="50" fill="#9e1b1b"/>
+      <text x="960" y="932" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">अब — DRC की तारीखें</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.02, 'pop', '#facilities'],
+      [2.92, 'pop', '#applications'],
+      [4.04, 'pop', '#connectivity'],
+      [4.78, 'draw', '#tick1', {dur: 0.35}],
+      [4.90, 'draw', '#tick2', {dur: 0.35}],
+      [5.02, 'draw', '#tick3', {dur: 0.35}],
+      [6.49, 'slide', '#dates', {from: 'down', dist: 100}]
+    ]
+  }
+  </script>
+</section>
