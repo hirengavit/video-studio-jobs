@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s302" data-in="cut" data-section="PART 14 · E-KYC AT BO (DREAM)" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="interop">
+      <rect x="120" y="220" width="1680" height="680" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M120 560 H1800 M780 220 V900" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <use id="fingerprint" href="piece:fingerprint-scanner" transform="translate(170 265) scale(0.55)"/>
+      <text x="390" y="405" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Aadhaar</text>
+      <text id="aadhaar-text" x="830" y="405" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">किसी भी post office का खाता</text>
+      <path id="tick" d="M1650 385 l24 24 48 -58" fill="none" stroke="#43845b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="paper-row">
+        <use href="piece:complaint-form-sheet" transform="translate(190 615) scale(0.35)"/>
+        <text x="390" y="755" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Paper</text>
+        <text id="paper-text" x="830" y="755" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">सिर्फ उसी BO के खाते</text>
+      </g>
+    </g>
+    <g id="convert">
+      <text x="960" y="250" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Conversion के लिए</text>
+      <g id="cif-card">
+        <rect x="700" y="360" width="520" height="320" rx="18" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+        <text x="960" y="550" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#2b2622">CIF</text>
+      </g>
+      <path id="aadhaar-link" d="M560 520 H700" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <path id="mobile-link" d="M1220 520 H1360" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g id="aadhaar-chip">
+        <rect x="160" y="460" width="400" height="120" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="360" y="538" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Aadhaar</text>
+      </g>
+      <g id="mobile-chip">
+        <rect x="1360" y="460" width="400" height="120" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1560" y="538" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">mobile number</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#interop'], [5.52, '#convert']],
+    camera: [[0, {zoom: 1.04}]],
+    on: [
+      [1.28, 'reveal', '#paper-row', {dur: 0.6, from: 'left'}],
+      [3.10, 'highlight', '#paper-text', {words: 'सिर्फ उसी BO', color: '#ffd54a', dur: 0.45}],
+      [7.98, 'slide', '#aadhaar-chip', {from: 'left', dist: 120}],
+      [7.98, 'draw', '#aadhaar-link', {dur: 0.5}],
+      [9.02, 'slide', '#mobile-chip', {from: 'right', dist: 120}],
+      [9.02, 'draw', '#mobile-link', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
