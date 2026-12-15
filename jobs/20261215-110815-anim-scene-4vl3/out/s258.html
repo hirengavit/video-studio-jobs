@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s258" data-in="cut" data-section="PART 12 · AADHAAR TRANSACTIONS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="scanner" href="piece:fingerprint-scanner" transform="translate(180 430) scale(0.9)"/>
+    <text x="360" y="835" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Aadhaar वाले लेनदेन</text>
+    <g id="ledger">
+      <use href="piece:ledger-card" transform="translate(910 405) scale(0.6)"/>
+      <text x="1360" y="475" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">ledger</text>
+    </g>
+    <g id="direct">
+      <path d="M 540 600 L 830 600" fill="none" stroke="#9e1b1b" stroke-width="15" stroke-linecap="round"/>
+      <path d="M 800 570 L 835 600 L 800 630" fill="none" stroke="#9e1b1b" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="post" x="690" y="550" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">सीधे post</text>
+    <g id="detour">
+      <path d="M 560 485 V 350 H 875 V 485" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 10"/>
+      <rect x="475" y="235" width="495" height="105" rx="18" fill="#eeeae3" stroke="#6f6a63" stroke-width="3"/>
+      <text id="checker" x="722" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#4b4f58">checker verification</text>
+    </g>
+    <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round">
+      <path d="M 995 260 L 1032 312 M 1032 260 L 995 312"/>
+    </g>
+    <text id="cue" x="960" y="975" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">अब POSA में voucher…</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.98, 'pop', '#ledger'],
+      [2.74, 'draw', '#direct', {dur: 0.55}],
+      [2.74, 'fade', '#post', {dur: 0.3}],
+      [4.86, 'fade', '#detour', {dur: 0.4}],
+      [6.32, 'strike', '#checker', {color: '#4b4f58', width: 5, dur: 0.35, dim: 0.7}],
+      [6.32, 'draw', '#cross', {dur: 0.35}],
+      [7.17, 'fade', '#cue', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
