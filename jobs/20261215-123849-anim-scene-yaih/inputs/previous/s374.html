@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s374" data-in="cut" data-section="PART 17 · HIARM" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="records-title">
+    <rect x="120" y="220" width="600" height="340" rx="18" fill="#9e1b1b"/>
+    <rect x="140" y="240" width="560" height="300" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="8 8"/>
+    <text x="420" y="307" text-anchor="middle" fill="#fde9a6" font-size="39" font-family="Noto Sans Devanagari, Inter, sans-serif">सारे ब्योरे</text>
+    <text x="420" y="493" text-anchor="middle" fill="#ffffff" font-size="42" font-family="Noto Sans Devanagari, Inter, sans-serif">काम पूरा होने से</text>
+  </g>
+  <text id="five-years" x="420" y="418" text-anchor="middle" fill="#ffffff" font-weight="700" font-size="96" font-family="Noto Sans Devanagari, Inter, sans-serif">5 साल</text>
+  <g fill="#6f6a63" font-size="36" font-family="Inter, sans-serif">
+    <text id="reg-1" x="120" y="643">SBCO Interest Adjustment Register</text>
+    <text id="reg-2" x="120" y="723">CPC verification register</text>
+    <text id="reg-3" x="120" y="803">CPC sanction guard file</text>
+    <text id="reg-4" x="120" y="893" font-family="Noto Sans Devanagari, Inter, sans-serif">संदिग्ध सुधार → Divisional Head</text>
+  </g>
+  <g id="screen">
+    <use href="piece:finacle-screen" transform="translate(860 230) scale(1)"/>
+    <text id="hfinrpt" x="1000" y="325" fill="#9e1b1b" font-size="52" font-weight="700" font-family="Inter, sans-serif">HFINRPT</text>
+    <rect x="940" y="387" width="690" height="53" fill="#ffffff"/>
+    <text id="field-maker" x="1000" y="427" fill="#2b2622" font-size="43" font-weight="700" font-family="Inter, sans-serif">Maker → HO SET ID</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'fade', '#records-title', {dur: 0.3}],
+    [2.66, 'pop', '#five-years'],
+    [3.46, 'fade', '#reg-1, #reg-2, #reg-3, #reg-4', {stagger: 0.35, dur: 0.3}],
+    [4.96, 'slide', '#screen', {from: 'right', dist: 120}],
+    [5.70, 'type', '#hfinrpt', {cps: 12}],
+    [9.78, 'type', '#field-maker', {cps: 16}]
+  ]
+}
+</script>
+</section>
