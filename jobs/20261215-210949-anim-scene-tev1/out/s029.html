@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s029" data-in="cut" data-section="PART 1 · CBS, FINACLE &amp; IDENTITY" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="410" y="330" width="1100" height="310" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="myth" x="960" y="470" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Account SOL = Transaction SOL, हमेशा</text>
+      <g id="wrong" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round">
+        <circle cx="960" cy="560" r="45"/><path d="M941 541 L979 579 M979 541 L941 579"/>
+      </g>
+      <g id="verdict">
+        <rect x="850" y="675" width="220" height="90" rx="12" fill="#4b4f58"/>
+        <text x="960" y="738" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">गलत</text>
+      </g>
+    </g>
+    <g id="user">
+      <g id="term">
+        <rect x="560" y="300" width="800" height="320" rx="24" fill="#9e1b1b"/>
+        <rect x="582" y="322" width="756" height="276" rx="13" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 10"/>
+        <text x="960" y="490" text-anchor="middle" font-family="Inter, sans-serif" font-size="108" font-weight="700" fill="#ffffff">User ID</text>
+      </g>
+      <text id="meaning" x="960" y="720" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">system चलाने वाले कर्मचारी की पहचान</text>
+      <g id="badge" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M910 778 L945 828 M1010 778 L975 828"/>
+        <rect x="890" y="828" width="140" height="155" rx="10" fill="#f3ead6"/>
+        <rect x="940" y="840" width="40" height="10" rx="5" fill="#fbf7ee"/>
+        <path d="M919 881 H1001 M919 908 H1001 M919 935 H982"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap'], [5.25, '#user']],
+    on: [
+      [1.86, 'highlight', '#myth', {words: 'हमेशा', color: '#f2b705', opacity: 0.35}],
+      [4.24, 'strike', '#myth', {color: '#4b4f58', width: 6, dim: 0.65}],
+      [4.24, 'pop', '#wrong'],
+      [4.24, 'stamp', '#verdict'],
+      [5.4, 'draw', '#badge', {dur: 0.6}],
+      [6.8, 'pop', '#term'],
+      [9.0, 'words', '#meaning', {gap: 0.18}]
+    ]
+  }
+  </script>
+</section>
