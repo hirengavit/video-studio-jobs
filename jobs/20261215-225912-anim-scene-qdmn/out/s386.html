@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s386" data-in="cut" data-section="PART 18 · HELPLINES &amp; KEY DIFFERENCES" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path d="M960 220V965" stroke="#ead9a8" stroke-width="3"/>
+    <text id="left-caption" x="120" y="200" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">खाता बंद →</text>
+    <text id="application-caption" x="120" y="270" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">लिखित application + card जमा</text>
+    <g opacity="0.4"><use href="piece:complaint-form-sheet" transform="translate(170 340) scale(1)"/></g>
+    <g id="application">
+      <use href="piece:complaint-form-sheet" transform="translate(170 340) scale(1)"/>
+      <text x="350" y="397" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#ffffff">Application</text>
+    </g>
+    <g id="card-small"><use href="piece:atm-card" transform="translate(570 470) scale(0.5)"/><rect x="570.75" y="470.75" width="298.5" height="188.5" rx="15" fill="none" stroke="#2b2622" stroke-width="3"/></g>
+    <g id="card-big"><use href="piece:atm-card" transform="translate(1100 340) scale(1)"/></g>
+    <g id="expiry-band">
+      <rect x="1190" y="581" width="420" height="72" rx="10" fill="#fde9a6"/>
+      <text x="1400" y="632" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">expiry महीना</text>
+    </g>
+    <g id="calendar">
+      <g fill="#ffffff" stroke="#ead9a8" stroke-width="3">
+        <rect x="1085" y="760" width="630" height="90" rx="10"/>
+        <path d="M1175 760v90 M1265 760v90 M1355 760v90 M1445 760v90 M1535 760v90 M1625 760v90"/>
+      </g>
+      <text x="1670" y="818" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">अंतिम</text>
+    </g>
+    <ellipse id="last-day-circle" cx="1670" cy="805" rx="43" ry="43" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+    <text id="valid-caption" x="1400" y="955" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">उस महीने के आख़िरी दिन तक valid</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#left-caption', {dur: 0.3}],
+      [3.36, 'fade', '#application-caption', {dur: 0.4}],
+      [3.36, 'pop', '#application'],
+      [5.30, 'slide', '#card-small', {from: 'right', dist: 120}],
+      [6.28, 'pop', '#card-big'],
+      [6.28, 'fade', '#calendar', {dur: 0.4}],
+      [7.70, 'fade', '#expiry-band', {dur: 0.4}],
+      [9.26, 'draw', '#last-day-circle', {dur: 0.5}],
+      [10.38, 'words', '#valid-caption', {gap: 0.08}]
+    ]
+  }
+  </script>
+</section>
