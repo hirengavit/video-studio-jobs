@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s057" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 3 · NETWORK INTEGRATOR AND WAN" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080">
+    <style>
+      #s057-dc-lit, #s057-drc-lit, #s057-cm-lit { opacity: 0; }
+      #s057-ni-lit { opacity: 1; }
+      #s057-offices [fill]:not([fill="none"]) { fill: #6f6a63; }
+    </style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="chip">
+      <rect x="1500" y="210" width="250" height="120" rx="12" fill="#9e1b1b"/>
+      <rect x="1500" y="210" width="250" height="120" rx="12" fill="none" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 23" stroke-linecap="round"/>
+      <text x="1625" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">NI</text>
+    </g>
+    <text id="term" x="140" y="238" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">Network Integrator (NI)</text>
+    <text id="term-hi" x="140" y="294" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">नेटवर्क एकीकरणकर्ता</text>
+    <use href="piece:itmp-network-map" transform="translate(140 320) scale(0.9)"/>
+    <text x="356" y="588" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">Data Centre · Navi Mumbai</text>
+    <text x="356" y="860" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="700" fill="#2b2622">DRC · Mysuru</text>
+    <g id="wan-label">
+      <rect x="607" y="900" width="746" height="112" rx="16" fill="#fbf7ee"/>
+      <text x="980" y="946" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Wide Area Network (WAN)</text>
+      <text x="980" y="995" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">व्यापक क्षेत्र नेटवर्क</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [4.44, {zoom: 1}], [8.04, {on: '#ni-lit', zoom: 1.06, y: -50}], [8.54, {zoom: 1}]],
+    on: [
+      [0, 'color', '#dc, #drc, #cm, #office-1, #office-2, #office-3, #office-4', {to: '#6f6a63', dur: 0.01}],
+      [1.52, 'words', '#term', {gap: 0.18, dist: 10}],
+      [2.1, 'fade', '#term-hi', {dur: 0.4}],
+      [4.44, 'fade', '#ni-lit', {dur: 0.5}],
+      [4.44, 'color', '#offices rect:nth-child(1)', {to: '#f3ead6', dur: 0.5}],
+      [4.44, 'color', '#offices rect:nth-child(3)', {to: '#ffffff', dur: 0.5}],
+      [4.44, 'color', '#offices rect:nth-child(4)', {to: '#ead9a8', dur: 0.5}],
+      [4.44, 'color', '#offices rect:nth-child(n+5)', {to: '#fbf7ee', dur: 0.5}],
+      [4.44, 'color', '#offices .roof', {to: '#9e1b1b', dur: 0.5}],
+      [6.36, 'draw', '#wan-links', {dur: 1.4}],
+      [6.36, 'fade', '#wan-label', {dur: 0.5}],
+      [8.04, 'pulse', '#dc', {amount: 0.05}]
+    ]
+  }
+  </script>
+</section>
