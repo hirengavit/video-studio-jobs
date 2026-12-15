@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s064" data-in="fade" data-in-dur="0.5" data-section="PART 3 · DAY CLOSURE &amp; REPORTS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="kicker">
+      <rect x="120" y="170" width="1680" height="80" rx="8" fill="#f3ead6"/>
+      <text x="155" y="224" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">PART 3 · भाग 3</text>
+      <text x="650" y="224" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">Banking day का समापन</text>
+    </g>
+    <g id="bod-card">
+      <rect x="120" y="300" width="780" height="300" rx="18" fill="#9e1b1b"/>
+      <rect x="135" y="315" width="750" height="270" rx="12" fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+      <text id="bod" x="510" y="415" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#ffffff">BOD</text>
+      <text id="begin" x="510" y="492" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Begin of Day</text>
+      <text id="bod-hi" x="510" y="556" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#ffffff" fill-opacity="0.85">दिन की शुरुआत</text>
+    </g>
+    <g id="eod-card">
+      <rect x="1020" y="300" width="780" height="300" rx="18" fill="#9e1b1b"/>
+      <rect x="1035" y="315" width="750" height="270" rx="12" fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+      <text x="1410" y="415" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#ffffff">EOD</text>
+      <text id="end" x="1410" y="492" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">End of Day</text>
+      <text id="eod-hi" x="1410" y="556" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#ffffff" fill-opacity="0.85">दिन का समापन</text>
+    </g>
+    <g id="track">
+      <rect x="200" y="831" width="1520" height="38" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <rect id="track-fill" x="200" y="831" width="1520" height="38" rx="19" fill="#9e1b1b"/>
+      <g id="pins" fill="#9e1b1b">
+        <circle cx="200" cy="850" r="29"/><circle cx="1720" cy="850" r="29"/>
+        <text x="200" y="801" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">BOD</text>
+        <text x="1720" y="801" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">EOD</text>
+      </g>
+      <text id="track-label" x="960" y="950" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" fill="#2b2622">business day · तय चरण</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#bod'],
+      [2.20, 'words', '#begin'],
+      [2.76, 'fade', '#bod-hi'],
+      [3.68, 'pop', '#eod-card'],
+      [5.36, 'words', '#end'],
+      [5.96, 'fade', '#eod-hi'],
+      [7.78, 'grow', '#track-fill', {axis: 'x', origin: 'left'}],
+      [9.18, 'pop', '#pins'],
+      [9.18, 'fade', '#track-label']
+    ]
+  }
+  </script>
+</section>
