@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s095" data-in="cut" data-section="PART 4 · ATM &amp; EMV CARDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Two postal stamp cards, recomposed from the preceding dated count. -->
+    <g id="previous-card">
+      <rect id="previous-background" x="160" y="260" width="740" height="600" rx="12" fill="#9e1b1b"/>
+      <rect x="184" y="284" width="692" height="552" rx="4" fill="none" stroke="#f3ead6" stroke-width="8" stroke-dasharray="2 22" stroke-linecap="round"/>
+      <rect x="210" y="310" width="640" height="500" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="530" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="180" font-weight="800" fill="#ffffff">1,000</text>
+      <text x="530" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">postal ATMs</text>
+    </g>
+    <text x="530" y="945" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" fill="#6f6a63">Dec 2020 · Dec 2024 reports</text>
+    <text id="caution" x="530" y="1012" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">बिना तारीख ≠ आज की गिनती</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"><path d="M810 978 L844 1012 M844 978 L810 1012"/></g>
+    <g id="new-card">
+      <rect x="1000" y="260" width="760" height="600" rx="12" fill="#9e1b1b"/>
+      <rect x="1024" y="284" width="712" height="552" rx="4" fill="none" stroke="#f3ead6" stroke-width="8" stroke-dasharray="2 22" stroke-linecap="round"/>
+      <rect x="1050" y="310" width="660" height="500" fill="none" stroke="#b8403a" stroke-width="3"/>
+    </g>
+    <g id="date-mark">
+      <circle cx="1588" cy="324" r="128" fill="#fbf7ee" stroke="#6f6a63" stroke-width="5"/>
+      <circle cx="1588" cy="324" r="110" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <text x="1588" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#6f6a63">20 JAN 2026</text>
+      <text id="official" x="1588" y="361" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" font-weight="700" fill="#6f6a63">official घोषणा</text>
+    </g>
+    <text id="number" x="1380" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="190" font-weight="800" fill="#ffffff">887</text>
+    <path id="number-underline" d="M1195 620 L1565 620" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round"/>
+    <text id="revamped" x="1380" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">revamped ATMs</text>
+    <text id="active" x="1380" y="760" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">चालू</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.22, 'pulse', '#new-card', {amount: 0.035}],
+      [1.22, 'draw', '#number-underline', {dur: 0.5}],
+      [4.15, 'color', '#previous-background', {to: '#4b4f58', dur: 0.45}],
+      [6.26, 'words', '#caution', {gap: 0.15, dist: 10}],
+      [8.89, 'draw', '#cross', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
