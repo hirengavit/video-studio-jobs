@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s166" data-in="cut" data-section="PART 6 · RIGHT ROLE, RIGHT DATE" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>[id$="tile-csi-lit"], [id$="tile-rh-lit"] { opacity: 1; } [id$="tile-rsi"] text, [id$="tile-rh"] text, [id$="tile-moh"] text, [id$="tile-cm"] text { fill: #6f6a63; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:segment-tiles-8" transform="translate(140 330)"/>
+    <path id="four-bracket" d="M160 318 V298 H920 V318" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="four-label" x="540" y="278" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">चार में</text>
+    <g id="top-pill"><rect x="610" y="850" width="280" height="60" rx="30" fill="#9e1b1b"/><text x="750" y="892" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">सबसे ऊपर</text></g>
+    <path id="all-bracket" d="M160 318 V298 H1760 V318" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="all-label" x="960" y="278" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">सभी 8 में</text>
+    <g id="rh-pill"><rect x="1030" y="850" width="280" height="60" rx="30" fill="#9e1b1b"/><text x="1170" y="892" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">सबसे ऊपर</text></g>
+    <g id="cm-pill"><rect x="1450" y="850" width="280" height="60" rx="30" fill="#6f6a63"/><text x="1590" y="892" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">सबसे नीचे</text></g>
+    <g id="cost-strip"><rect x="490" y="930" width="940" height="88" rx="12" fill="#f3ead6"/><text x="960" y="990" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Original approved cost</text></g>
+    <g id="cost-card"><rect x="170" y="930" width="1580" height="88" rx="12" fill="#f3ead6"/><text x="960" y="989" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">चार में ऊपर CSI · 8 में ऊपर RH · 8 में नीचे CM</text></g>
+  </svg>
+  <script type="text/scene">
+  { on: [
+    [0.72, 'out', '#four-bracket, #four-label, #top-pill, #tile-csi-lit'],
+    [0.72, 'color', '#tile-rsi text, #tile-rh text, #tile-moh text, #tile-cm text', {to: '#2b2622', dur: 0.35}],
+    [0.72, 'draw', '#all-bracket', {dur: 0.4}],
+    [0.72, 'fade', '#all-label'],
+    [4.42, 'fade', '#tile-rh-lit'],
+    [4.42, 'pop', '#rh-pill'],
+    [7.90, 'pop', '#cm-pill'],
+    [10.08, 'pulse', '#tile-cm'],
+    [10.60, 'swap', '#cost-strip', {to: '#cost-card'}]
+  ] }
+  </script>
+</section>
