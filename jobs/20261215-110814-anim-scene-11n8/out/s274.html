@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s274" data-in="cut" data-section="PART 13 · E-KYC RECORDS &amp; REPORTS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="260" y="280" width="1400" height="520" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="340" y="375" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">हर official document</text>
+    <g id="aadhaar">
+      <rect x="1330" y="315" width="240" height="70" rx="35" fill="#f3ead6"/>
+      <text x="1450" y="363" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">Aadhaar</text>
+    </g>
+    <rect id="mask-band" x="388" y="448" width="762" height="145" rx="14" fill="#e6e5e2"/>
+    <rect id="last-band" x="1190" y="448" width="340" height="145" rx="14" fill="#fde9a6"/>
+    <text id="g1" x="570" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#77736d">0000</text>
+    <text id="x1" x="570" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#4b4f58">XXXX</text>
+    <text id="g2" x="970" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#77736d">0000</text>
+    <text id="x2" x="970" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#4b4f58">XXXX</text>
+    <text id="g3" x="1360" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#77736d">0000</text>
+    <text id="last" x="1360" y="560" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#2b2622">1234</text>
+    <text id="first-label" x="770" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">पहले 8 छिपे</text>
+    <text id="last-label" x="1360" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">आख़िरी 4</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.8, {zoom: 1}], [8.65, {zoom: 1.08}]],
+    on: [
+      [3.96, 'pop', '#aadhaar'],
+      [5.14, 'fade', '#mask-band', {dur: 0.3}],
+      [5.14, 'swap', '#g1', {to: '#x1', dur: 0.35}],
+      [5.34, 'swap', '#g2', {to: '#x2', dur: 0.35}],
+      [5.96, 'fade', '#first-label', {dur: 0.35}],
+      [7.8, 'fade', '#last-band', {dur: 0.35}],
+      [7.8, 'swap', '#g3', {to: '#last', dur: 0.35}],
+      [7.8, 'fade', '#last-label', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
