@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s120" data-in="fade" data-in-dur="0.5" data-section="PART 6 · NEFT CHARGES &amp; LIMITS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <text x="150" y="296" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">PART 6 · भाग 6</text>
+      <text x="150" y="422" font-family="Inter, sans-serif" font-size="90" font-weight="800" fill="#2b2622">NEFT CHARGES</text>
+      <text x="150" y="530" font-family="Inter, sans-serif" font-size="90" font-weight="800" fill="#2b2622">&amp; LIMITS</text>
+      <text x="150" y="625" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">NEFT के charges, limits और</text>
+      <text x="150" y="694" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">Mandate Form</text>
+      <g id="explain">
+        <rect x="150" y="760" width="1000" height="102" rx="16" fill="#f3ead6"/>
+        <text x="180" y="828" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">रास्ते से charge और रकम बदलते हैं</text>
+      </g>
+      <g>
+        <rect x="1270" y="245" width="440" height="570" rx="22" fill="#9e1b1b"/>
+        <rect x="1280" y="255" width="420" height="550" rx="15" fill="none" stroke="#fbf7ee" stroke-width="13" stroke-dasharray="0 25" stroke-linecap="round"/>
+        <rect x="1310" y="285" width="360" height="390" rx="12" fill="#fbf7ee"/>
+        <g fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1380" y="335" width="220" height="285" rx="9"/>
+          <path d="M1415 390 H1565 M1415 430 H1565 M1415 470 H1500 M1415 565 H1565"/>
+          <path d="M1510 470 H1565 M1510 490 H1565 M1525 470 C1565 470 1565 525 1525 525 H1510 L1555 565"/>
+        </g>
+        <text x="1320" y="770" font-family="Inter, sans-serif" font-size="78" font-weight="800" fill="#ffffff">06</text>
+      </g>
+      <g id="postmark">
+        <use href="piece:order-postmark" transform="translate(1510 825) scale(0.78)"/>
+        <text x="1627" y="934" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="800" fill="#9e1b1b">SB ORDER</text>
+        <text x="1627" y="970" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#9e1b1b">08/2022</text>
+      </g>
+    </g>
+    <g id="channels">
+      <g id="online">
+        <rect x="120" y="220" width="780" height="720" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="510" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#9e1b1b">Internet / Mobile Banking</text>
+        <use href="piece:otp-phone" transform="translate(390 325) scale(1.1)"/>
+        <text id="outward" x="510" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">outward NEFT</text>
+        <g id="free">
+          <rect x="610" y="735" width="242" height="86" rx="43" fill="#2e7d4f"/>
+          <text x="731" y="793" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#ffffff">free · मुफ़्त</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [5.48, '#channels']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.5, 'stamp', '#postmark', {rot: -4}],
+      [2.68, 'fade', '#explain', {dur: 0.4}],
+      [5.48, 'slide', '#online', {from: 'left', dist: 100, spring: 'soft'}],
+      [7.56, 'fade', '#outward', {dur: 0.35}],
+      [8.98, 'stamp', '#free', {rot: 0}],
+    ],
+  }
+  </script>
+</section>
