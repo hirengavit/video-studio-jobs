@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s063" data-in="fade" data-in-dur="0.5" data-section="PART 3 · NETWORK INTEGRATOR AND WAN" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- An office is the local network's boundary. -->
+    <rect x="140" y="300" width="760" height="590" rx="28" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+    <text x="520" y="375" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">LAN · office building</text>
+    <text x="520" y="430" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">कार्यालय का स्थानीय नेटवर्क</text>
+    <g fill="#ffffff" stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+      <g transform="translate(220 565)"><rect width="150" height="100" rx="8"/><rect x="12" y="12" width="126" height="72" rx="3" fill="#fbf7ee"/><path d="M75 100v31 M42 131h66" fill="none"/></g>
+      <g transform="translate(445 565)"><rect width="150" height="100" rx="8"/><rect x="12" y="12" width="126" height="72" rx="3" fill="#fbf7ee"/><path d="M75 100v31 M42 131h66" fill="none"/></g>
+      <g transform="translate(670 565)"><rect width="150" height="100" rx="8"/><rect x="12" y="12" width="126" height="72" rx="3" fill="#fbf7ee"/><path d="M75 100v31 M42 131h66" fill="none"/></g>
+    </g>
+    <path id="local-links" d="M295 720 V770 H745 V720 M520 720 V770" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="lan-tag"><rect x="451" y="795" width="138" height="62" rx="31" fill="#9e1b1b"/><text x="520" y="840" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">LAN</text></g>
+    <g id="centre">
+      <use href="piece:data-centre-icon" transform="translate(1510 470) scale(1)"/>
+      <text x="1630" y="760" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Central application</text>
+      <text x="1630" y="817" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">डेटा केंद्र</text>
+    </g>
+    <path id="wide-link" d="M900 610 H1508" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <g id="wan-tag"><rect x="1090" y="505" width="220" height="76" rx="38" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1200" y="560" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">WAN</text></g>
+    <g id="takeaway"><rect x="510" y="930" width="900" height="88" rx="15" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="725" y="990" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">WAN =</text><text id="reach" x="915" y="990" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">भौगोलिक पहुँच</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.02, 'draw', '#local-links', {dur: 0.8}],
+      [2.02, 'pop', '#lan-tag'],
+      [3.78, 'fade', '#centre', {dur: 0.5}],
+      [7.90, 'draw', '#wide-link', {dur: 1.0}],
+      [7.90, 'pop', '#wan-tag'],
+      [10.98, 'reveal', '#takeaway', {dur: 0.45}],
+      [10.98, 'highlight', '#reach', {color: '#fde9a6', opacity: 0.9, dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
