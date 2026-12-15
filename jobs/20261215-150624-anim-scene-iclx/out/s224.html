@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s224" data-in="cut" data-section="PART 10 · IPPB SWEEP &amp; AEPS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dmt">
+      <g id="dmt-stamp">
+        <rect x="360" y="300" width="1200" height="460" rx="12" fill="#9e1b1b"/>
+        <rect x="360" y="300" width="1200" height="460" rx="12" fill="none" stroke="#fbf7ee" stroke-width="16" stroke-dasharray="0 20" stroke-linecap="round"/>
+        <rect x="380" y="320" width="1160" height="420" rx="6" fill="none" stroke="#b8403a" stroke-width="4"/>
+        <text x="960" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Domestic Money Transfer</text>
+        <text id="dmt-hi" x="960" y="620" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#fde9a6">देश के अंदर पैसा भेजना</text>
+      </g>
+    </g>
+    <g id="cash">
+      <g stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <rect x="120" y="858" width="155" height="83" rx="8" fill="#ead9a8"/>
+        <rect x="130" y="848" width="155" height="83" rx="8" fill="#f3ead6"/>
+        <rect x="140" y="838" width="155" height="83" rx="8" fill="#ead9a8"/>
+        <path d="M200 838 v83 M230 838 v83" fill="none"/>
+      </g>
+      <text x="320" y="890" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Walk-in customer</text>
+    </g>
+    <g id="arrow" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M770 883 H1085 M1055 853 L1085 883 L1055 913"/>
+    </g>
+    <g id="beneficiary">
+      <rect x="1160" y="825" width="580" height="125" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1450" y="900" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">beneficiary खाता</text>
+    </g>
+    <g id="no-account">
+      <rect x="120" y="762" width="550" height="64" rx="32" fill="#e8e6e1"/>
+      <text x="395" y="807" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#4b4f58">IPPB खाता नहीं, फिर भी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.50, 'draw', '#cash', {dur: 0.7}],
+      [3.08, 'draw', '#arrow', {dur: 0.6}],
+      [4.12, 'pop', '#beneficiary'],
+      [5.38, 'fade', '#no-account'],
+      [9.46, 'pulse', '#arrow']
+    ]
+  }
+  </script>
+</section>
