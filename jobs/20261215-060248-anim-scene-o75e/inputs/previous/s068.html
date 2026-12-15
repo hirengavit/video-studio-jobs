@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s068" data-in="fade" data-in-dur="0.5" data-section="PART 3 · NETWORK INTEGRATOR AND WAN" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="no">
+    <rect x="360" y="360" width="1200" height="400" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="510" text-anchor="middle" font-size="64" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">Redundancy ≠</text>
+    <text id="outage" x="960" y="600" text-anchor="middle" font-size="64" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">कभी outage नहीं</text>
+    <text id="guarantee" x="960" y="692" text-anchor="middle" font-size="56" fill="#4b4f58" font-family="Noto Sans Devanagari, Inter, sans-serif">guarantee नहीं</text>
+  </g>
+  <g id="ex">
+    <g id="example"><rect x="150" y="210" width="240" height="76" rx="38" fill="#9e1b1b"/><text x="270" y="263" text-anchor="middle" font-size="44" font-weight="700" fill="#fff" font-family="Noto Sans Devanagari, Inter, sans-serif">उदाहरण</text></g>
+    <use href="piece:data-centre-icon" transform="translate(230 430) scale(1.25)"/>
+    <text x="380" y="800" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">central systems</text>
+    <use href="piece:po-building-icon" transform="translate(1400 450) scale(0.6)"/>
+    <text x="1520" y="562" text-anchor="middle" font-size="27" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Office</text>
+    <text x="1520" y="800" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Office</text>
+    <path id="primary" d="M 550 510 L 1370 510" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+    <path d="M 550 670 L 1370 670" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-dasharray="22 18"/>
+    <rect x="733" y="426" width="454" height="70" rx="14" fill="#fbf7ee"/>
+    <text x="960" y="477" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">BSNL · primary</text>
+    <rect x="716" y="694" width="488" height="70" rx="14" fill="#fbf7ee"/>
+    <text x="960" y="745" text-anchor="middle" font-size="48" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Sify · secondary</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"><path d="M 935 485 L 985 535"/><path d="M 985 485 L 935 535"/></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#no'], [5.58, '#ex']],
+  on: [
+    [0.44, 'fade', '#guarantee', {dur: 0.4}],
+    [3.50, 'strike', '#outage', {words: 'कभी outage नहीं', color: '#4b4f58', dur: 0.4}],
+    [5.84, 'pop', '#example'],
+    [9.46, 'stamp', '#cross'],
+    [9.46, 'color', '#primary', {to: '#4b4f58', dur: 0.2}]
+  ]
+}
+</script>
+</section>
