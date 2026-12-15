@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s116" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="notice">
+      <use href="piece:order-postmark" transform="translate(1490 155) scale(0.6)"/>
+      <text x="1580" y="230" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#9e1b1b">IPPB NOTICE</text>
+      <text x="1580" y="261" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#9e1b1b">19 MAY 2022</text>
+    </g>
+    <text id="title" x="120" y="250" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">दो अलग IFSC</text>
+    <g id="cards">
+      <rect x="120" y="340" width="800" height="560" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M142 340 H898 Q920 340 920 362 V560 H120 V362 Q120 340 142 340 Z" fill="#9e1b1b"/>
+      <rect x="1000" y="340" width="800" height="560" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M1022 340 H1778 Q1800 340 1800 362 V560 H1000 V362 Q1000 340 1022 340 Z" fill="#fde9a6"/>
+    </g>
+    <text id="left-en" x="520" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Post Office Savings Account</text>
+    <text id="left-hi" x="520" y="495" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#fde9a6">डाकघर बचत खाता</text>
+    <text id="code" x="520" y="660" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">IPOS0000DOP</text>
+    <text id="right-en" x="1400" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">IPPB account</text>
+    <text id="right-hi" x="1400" y="495" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">IPPB खाता</text>
+    <rect id="right-mark" x="1300" y="588" width="405" height="90" fill="#fde9a6"/>
+    <text id="right-code" x="1400" y="660" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#2b2622">IPOS0000001</text>
+    <defs>
+      <g id="right-pill">
+        <rect x="1170" y="754" width="460" height="72" rx="36" fill="#fde9a6"/>
+        <text x="1400" y="807" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#8a5d00">0000001 → IPPB</text>
+      </g>
+    </defs>
+    <g id="left-pill">
+      <rect x="350" y="754" width="340" height="72" rx="36" fill="#fde9a6"/>
+      <text x="520" y="807" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#8a5d00">DOP → POSB</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#right-en', {dur: 0.4}],
+      [0.6, 'fade', '#right-hi', {dur: 0.4}],
+      [1.82, 'type', '#right-code', {cps: 14}],
+      [8.22, 'highlight', '#code', {words: 'DOP', color: '#f2b705', opacity: 0.35}],
+      [9.2, 'pop', '#left-pill'],
+      [12.02, 'reveal', '#right-mark', {from: 'left', dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
