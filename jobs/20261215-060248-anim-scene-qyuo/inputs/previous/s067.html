@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s067" data-in="cut" data-section="PART 3 · NETWORK INTEGRATOR AND WAN" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="nsp-block">
+    <text x="960" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#9e1b1b">NSP</text>
+    <g id="expansion"><text id="expansion-text" x="960" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Network <tspan fill="#9e1b1b">S</tspan>ervice <tspan fill="#9e1b1b">P</tspan>rovider</text></g>
+    <text id="hindi" x="960" y="455" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">नेटवर्क सेवा प्रदाता</text>
+    </g>
+    <text id="term" x="960" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#9e1b1b">Redundancy</text>
+    <text id="term-hi" x="960" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">अतिरेक / दूसरा रास्ता</text>
+    <use href="piece:data-centre-icon" transform="translate(235 590) scale(1.05)"/>
+    <use href="piece:po-building-icon" transform="translate(1435 570) scale(0.63)"/>
+    <text x="361" y="905" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Data Centre</text>
+    <text x="1561" y="905" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Post Office</text>
+    <path id="link" d="M 1435 715 L 485 715" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <g id="pill">
+      <rect x="595" y="655" width="730" height="120" rx="60" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <text x="650" y="732" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">NSP-1 · primary ·</text>
+      <text id="bsnl" x="1128" y="732" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">BSNL</text>
+    </g>
+    <path id="backup-link" d="M 1435 745 C 1390 875, 530 875, 485 745" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-dasharray="18 14"/>
+    <g id="secondary-pill">
+      <rect x="595" y="805" width="730" height="100" rx="50" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <text x="640" y="870" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">NSP-2 · secondary ·</text>
+      <text id="sify" x="1152" y="870" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Sify</text>
+    </g>
+    <g id="backup-tag">
+      <rect x="780" y="930" width="360" height="70" rx="35" fill="#fde9a6"/>
+      <text id="backup-text" x="960" y="978" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">backup · बैकअप</text>
+    </g>
+    <path id="cross" d="M 1354 690 L 1404 740 M 1404 690 L 1354 740" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+    <path id="route-arrows" d="M 1384 792 l -16 4 l 10 13 M 536 792 l 16 4 l -10 13" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="caption" x="960" y="545" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">रुकावटें कम</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [3.28, {zoom: 1}], [4.6, {zoom: 1.08}]],
+    on: [
+      [0.05, 'out', '#nsp-block', {dur: 0.2}],
+      [0.28, 'tracking', '#term', {dur: 0.6}],
+      [0.80, 'fade', '#term-hi'],
+      [3.28, 'draw', '#cross', {dur: 0.5}],
+      [3.28, 'color', '#link', {to: '#4b4f58', prop: 'stroke', dur: 0.5}],
+      [4.86, 'pulse', '#backup-link'],
+      [4.86, 'draw', '#route-arrows', {dur: 0.6}],
+      [7.42, 'fade', '#caption']
+    ]
+  }
+  </script>
+</section>
