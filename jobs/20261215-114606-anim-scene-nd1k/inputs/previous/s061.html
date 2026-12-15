@@ -1,0 +1,27 @@
+<section class="vs-scene" id="s061" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="RECAP · PARTS 1–2" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:recap-envelope" transform="translate(210 190) scale(1)"/>
+    <text x="960" y="260" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">RECAP · दोहराव</text>
+    <text x="960" y="331" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Part 1 और 2</text>
+    <text id="seal-number" x="960" y="472" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#ffffff">5</text>
+    <g id="finacle">
+      <text x="400" y="555" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">Finacle → POSB</text>
+    </g>
+    <g id="mccamish">
+      <text x="960" y="555" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#2b2622">McCamish → PLI / RPLI</text>
+    </g>
+    <circle cx="1550" cy="537" r="30" fill="#e3f1e8"/>
+    <path id="tick-one" d="M1534 537 L1546 549 L1568 525" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.9, 'pop', '#seal-number', {spring: 'soft'}],
+      [5.54, 'reveal', '#finacle', {from: 'left', dur: 0.5}],
+      [9.66, 'reveal', '#mccamish', {from: 'left', dur: 0.5}],
+      [12.92, 'draw', '#tick-one', {dur: 0.5}],
+    ],
+  }
+  </script>
+</section>
