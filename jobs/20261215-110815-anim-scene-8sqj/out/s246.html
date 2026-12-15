@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s246" data-in="cut" data-section="PART 11 · E-KYC CONSENT &amp; CIF" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="255" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Re-KYC: नाम और gender का मिलान</text>
+    <rect x="260" y="520" width="1400" height="80" rx="40" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <clipPath id="track-clip"><rect x="261.5" y="521.5" width="1397" height="77" rx="38"/></clipPath>
+    <rect id="meter-fill" x="262" y="522" width="1230" height="76" fill="#9e1b1b" clip-path="url(#track-clip)"/>
+    <g id="tick80">
+      <line x1="1380" y1="496" x2="1380" y2="624" stroke="#2b2622" stroke-width="5"/>
+      <rect x="1312" y="408" width="136" height="68" rx="18" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+      <text x="1380" y="458" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">80%</text>
+    </g>
+    <g id="pass">
+      <rect x="530" y="680" width="860" height="84" rx="42" fill="#2e7d4f"/>
+      <text id="above" x="960" y="739" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">&gt; 80%  ✓</text>
+    </g>
+    <g id="equal">
+      <rect x="530" y="786" width="860" height="84" rx="42" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+      <text id="equal-text" x="960" y="845" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">= 80%</text>
+      <text id="cross" x="1105" y="845" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">✗</text>
+    </g>
+    <g id="less">
+      <rect x="420" y="892" width="1080" height="84" rx="42" fill="#f3ead6"/>
+      <text x="960" y="951" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">कम → Aadhaar ठीक करवाएँ</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [5.6, {zoom: 1.06}], [10.2, {zoom: 1}]],
+    on: [
+      [2.62, 'pop', '#tick80'],
+      [4.24, 'grow', '#meter-fill', {axis: 'x', origin: 'left'}],
+      [4.64, 'pop', '#pass'],
+      [5.6, 'fade', '#equal'],
+      [6.9, 'strike', '#equal-text', {color: '#4b4f58'}],
+      [6.9, 'fade', '#cross'],
+      [8.98, 'underline', '#above', {color: '#f2b705'}],
+      [10.2, 'fade', '#less']
+    ]
+  }
+  </script>
+</section>
