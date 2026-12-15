@@ -1,0 +1,39 @@
+# UPU and APPU — lesson plan
+
+## The plan
+
+**Promise:** The two postal unions India belongs to, from the world body down to the regional one: dates, headquarters, members, the Acts, transit and payments, SDR and CN 22, postage exemptions, and how the APPU sits inside the UPU, with the traps the options use.
+
+**Opening (R1):** Name the topic plainly (Universal Postal Union and Asian-Pacific Postal Union). One line of background: a letter posted in India can cross several countries, each with its own postal administration and laws. The whole picture in two sentences: the UPU is the intergovernmental body that lets these networks work on common rules; the APPU is a regional restricted union inside the UPU framework. No hook, no greeting.
+
+**Map:** nine parts in three groups (UPU basics, UPU at work, APPU), on screen.
+
+**Chapters, in the material's own order (big to small):**
+
+1. **Topic and the whole picture.**
+2. **Map** of the nine parts.
+3. **Part 1 · UPU: foundation, headquarters, World Post Day.** Article 1 purpose; the five dates (Treaty of Bern 9 Oct 1874 → General Postal Union; India 1 July 1876; renamed 1878; UN specialised agency 1948; World Post Day declared at Tokyo 1969); 22 founding countries; founding year vs India's year (trap); World Post Day on 9 October and why, kept apart from the founding; Bern or Berne; trap Bern vs Bangkok; 192 members; designated operator and India Post; not every territory a separate member; example members (India, Australia, Tuvalu, Tunisia, Burkina Faso).
+4. **Part 2 · India's legal framework and Foreign Post.** Section 6 of the Act 2023; Rule 12 of the Rules 2024 and its partners; what cooperation must conform to; DG issues regulations; bilateral vs multilateral; union membership vs separate agreement; Foreign Post meaning; letter post and parcel post; Regulation 107's seven letter-post items with ITPS; air parcels; EMS = International Speed Post; small packets not in India's categories from 1 Jan 2026 (Sixth Amendment Regulations 2025); trap: UPU terminology vs Indian product availability; inland rules apply unless a foreign-post provision does; destination rules govern delivery and detention (Reg 122); optional services such as insurance not everywhere.
+5. **Recap · Parts 1 and 2** (revision line first).
+6. **Part 3 · Acts of the Union.** What the Acts are (Art. 21 on card); Constitution: Vienna 10 July 1964, in force 1 Jan 1966, amended by Additional Protocols, with one line on why 1874 and 1964 both stand; the four Acts table and who each binds; reservation meaning, none on Constitution or General Regulations, Final Protocols; POC prepares Regulations, members make their operators comply; Convention covers parcels and supplementary services such as insurance, use depends on availability; binding since 1 Jan 2001 (Sixth Additional Protocol); Abidjan provisions from 1 July 2022; 27th Congress Abidjan 2021; Postal Payment Services Agreement; postal orders and COD by bilateral agreements; Reg 166 for foreign MOs, Central Govt can activate or deactivate; International Bureau (Art. 19): Bern, DG, Council of Administration, its functions, compendia, Recueil (also printed Recuell); trap: Bureau is an office, Convention a legal instrument.
+7. **Part 4 · Single postal territory, transit and payments.** Single postal territory and reciprocal exchange; no merger, a duty to cooperate and not discriminate; "postal items" wording from 1 July 2022 (Eleventh Additional Protocol); country of origin and destination; freedom of transit with the material's India → B → C example, missent and misrouted; closed vs open transit (à découvert); territorial and maritime transit; conditions (infectious or radioactive items, printed papers etc.); parcels guaranteed; discontinuance for a defaulting member; postage fixed by the origin (Art. 15), each operator keeps its charges; the three payments table; Art. 27 and 28; trap: freedom of transit is not free transit.
+8. **Recap · Parts 3 and 4.**
+9. **Part 5 · Technology and postage exemptions.** PTC; IPS vs IFS; PosTransfer through IFS or UPU-IP; exemption depends on item and bodies; the three exemption cases (Art. 16-001) and the International Bureau exception for air parcels; trap: postage exemption ≠ air-surcharge exemption; Service des postes, top right-hand corner, dispatch note, from 1 July 2022; prisoners of war and civilian internees, 5 kg / 10 kg; India's literature for the blind abroad (Reg 115): items, sound records condition, 7 kg, air surcharge payable.
+10. **Part 6 · SDR, CN 22 and EAD.** SDR meaning and plural; common accounting unit; IMF unit (Art. 8, Art. 17-001); created 1969; reserve asset and unit of account; five-currency basket; daily value; rupee equivalent with date and purpose; official equivalent or tariff; the material's 20 SDR × ₹100 example; Reg 120(3) CN 22 / CN 23 table with 200 and exactly 300 SDR; trap exactly 300 vs more than 300; EAD purpose; KYC or eKYC; the 7+1 dataset; consignor and consignee; EAD exemptions.
+11. **Recap · Parts 5 and 6.**
+12. **Part 7 · Restricted unions and the APPU's beginning.** Restricted union meaning (2 or more members); Article 9; designated operators where law permits; not less favourable to the public; observers both ways; APPU meaning and purpose (Art. 1); 1961 Manila conference, 18 countries, Asian-Oceanic Postal Convention; 1 April 1962 AOPU; 1961 vs 1962 explained; India 1973 under AOPU; 1981 Yogyakarta rename; Manila → Bangkok 2002; trap AOPU and APPU are one body; Arab Postal Union (Cairo, 1955–1992) and Arab Permanent Postal Commission.
+13. **Part 8 · APPU membership, organs and training.** 32 members on a table; Korea = Republic of Korea; Article 6 eligibility, Asia = Iran and east; use the list; both-union and UPU-only groups; trap Australia in both, Germany, Russia, Israel not in APPU; Afghanistan, Pakistan, Bhutan, Bangladesh all members; three organs; Congress within 2 years of each UPC; Executive Council all members, once a year; Bureau sections; APPC; supervision and Governing Board; Secretary-General 4 years, max 2 terms, renamed after 2017 Tehran; English vs French.
+14. **Part 9 · APPU service arrangements and the two unions side by side.** Constitution and binding General Regulations; Singapore 12 Sep 1995, in force 1 July 1997; Rotorua Convention of 6 Dec 1990 ends (Art. 124); current instruments; Art. 118 free territorial, river and maritime transit, charge allowed and may be lower, no free air conveyance; UPU meaning of letter post, gaps go to UPU Acts; APPU doesn't replace UPU; Art. 120 reduced surface rates between domestic and 85% of international, exceptionally others; "may" — no counter discount; Indian booking: Schedule III Table I air transmission with Table IV surcharge from 1 Jan 2026; Bhutan, Bangladesh, Nepal special arrangements, no common tariff; UPU vs APPU comparison table.
+15. **Recap · Parts 7 to 9.**
+16. **याद रखने वाली बातें** — the material's key points first, as correct facts only.
+17. **Close** — one warm line, no mention of other lectures.
+
+Every key-point list in the material ("Prelims focus") feeds the part it belongs to and the closing recap. Facts already taught in earlier lectures (CN 22 / CN 23 at 300 SDR, IFS, literature for the blind) are said briefly and consistently with them.
+
+**Ending:** a plain summary in seven points, then one warm line about the letter that crosses borders.
+
+## Package
+
+- **Title:** UPU and APPU: Universal and Asian-Pacific Postal Union | दो डाक संघ
+- **Thumbnail:** cream canvas; a simple ink globe icon with an envelope crossing it, two round postmarks reading "BERN" and "BANGKOK". Caption: **UPU · APPU** (Inter Bold), beneath it "विश्व डाक संघ" in Noto Sans Devanagari; yellow underline on "UPU". Red pill top-right: MTS · PM · PA.
+- **First line:** "आज का topic है Universal Postal Union और Asian-Pacific Postal Union।"
