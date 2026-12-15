@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s317" data-in="cut" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="two">
+      <rect x="120" y="260" width="780" height="620" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1020" y="260" width="780" height="620" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="120" y="260" width="780" height="14" rx="7" fill="#9e1b1b"/>
+      <rect x="1020" y="260" width="780" height="14" rx="7" fill="#9e1b1b"/>
+      <text x="180" y="357" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Customer ledger</text>
+      <text x="1080" y="357" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Office का daily हिसाब</text>
+      <use href="piece:posb-passbook" transform="translate(180 408) scale(0.53)"/>
+      <use href="piece:invoice-sheet" transform="translate(1200 410) scale(0.75)"/>
+      <g id="transactions"><rect x="180" y="675" width="610" height="72" rx="10" fill="#fde9a6"/><text x="204" y="726" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">खाते के लेनदेन</text></g>
+      <g id="balance"><text x="204" y="820" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">balance</text></g>
+      <text id="dtr" x="1460" y="465" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#9e1b1b">DTR</text>
+      <g id="full"><text x="1460" y="535" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">Daily</text><text x="1460" y="585" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">Transaction</text><text x="1460" y="635" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">Report</text></g>
+      <g id="entries"><text x="1080" y="760" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">office को मिली</text><text x="1080" y="820" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">accounting entries</text></g>
+    </g>
+    <g id="split">
+      <rect x="760" y="300" width="400" height="160" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="402" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="62" font-weight="800" fill="#2b2622">लेनदेन</text>
+      <g id="left-arrow" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M840 470 L485 590 M485 590 L505 561 M485 590 L521 592"/></g>
+      <g id="customer"><rect x="200" y="600" width="500" height="300" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><use href="piece:posb-passbook" transform="translate(230 625) scale(0.37)"/><text x="450" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">खाते पर असर</text></g>
+      <g id="right-arrow" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"><path d="M1080 470 L1435 590 M1435 590 L1399 592 M1435 590 L1415 561"/></g>
+      <g id="cprc"><rect x="1220" y="600" width="500" height="300" rx="22" fill="#9e1b1b"/><rect x="1242" y="622" width="456" height="256" rx="12" fill="none" stroke="#b8403a" stroke-width="4"/><text x="1470" y="735" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">CPRC</text><text x="1470" y="825" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#fde9a6">हिसाब</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#two'], [7, '#split']],
+    on: [
+      [0, 'pop', '#dtr'],
+      [1.38, 'fade', '#full', {dur: 0.4}],
+      [4.38, 'fade', '#entries', {dur: 0.4}],
+      [7.92, 'draw', '#left-arrow', {dur: 0.5}],
+      [7.92, 'pop', '#customer'],
+      [10.60, 'draw', '#right-arrow', {dur: 0.5}],
+      [11.46, 'pop', '#cprc']
+    ]
+  }
+  </script>
+</section>
