@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s086" data-in="cut" data-section="PART 4 · ATM &amp; EMV CARDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path d="M390 330 H1530" fill="none" stroke="#6f6a63" stroke-width="5"/>
+    <circle cx="960" cy="330" r="70" fill="#9e1b1b"/>
+    <text x="960" y="341" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="32" font-weight="700">network</text>
+    <use href="piece:atm-kiosk" transform="translate(165 195) scale(0.45)"/>
+    <use href="piece:atm-kiosk" transform="translate(1521 195) scale(0.45)"/>
+    <text x="282" y="641" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="38" font-weight="700">Postal ATM</text>
+    <text x="1638" y="641" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="38" font-weight="700">Bank ATM</text>
+    <defs>
+      <clipPath id="card-half"><rect x="0" y="66.5" width="210" height="67"/></clipPath>
+    </defs>
+    <g id="dop-card">
+      <g transform="translate(1575.3 340)" clip-path="url(#card-half)"><use href="piece:atm-card" transform="scale(0.35)"/></g>
+      <rect x="1570.3" y="480" width="220" height="50" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1680.3" y="516" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="36" font-weight="700">DoP card</text>
+    </g>
+    <g id="bank-card">
+      <g transform="translate(219.3 340)" clip-path="url(#card-half)"><use href="piece:atm-card" transform="scale(0.35)"/></g>
+      <rect x="214.3" y="480" width="220" height="50" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="324.3" y="516" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="36" font-weight="700">Bank card</text>
+    </g>
+    <g id="eligible">
+      <rect x="725" y="610" width="470" height="70" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="658" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700">eligible cards चलते हैं</text>
+    </g>
+    <path id="tick" d="M1217 642 l13 13 l27 -31" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="rule-header">
+      <text x="960" y="765" text-anchor="middle" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700">फिर भी लागू</text>
+    </g>
+    <g id="validity"><rect x="100" y="810" width="320" height="112" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="260" y="879" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">validity</text></g>
+    <g id="network"><rect x="450" y="810" width="320" height="112" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="610" y="879" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">network</text></g>
+    <g id="balance"><rect x="800" y="810" width="320" height="112" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="960" y="879" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">balance</text></g>
+    <g id="limits"><rect x="1150" y="810" width="320" height="112" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1310" y="879" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">limits</text></g>
+    <g id="charges"><rect x="1500" y="810" width="320" height="112" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1660" y="879" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">charges</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.96, 'slide', '#dop-card', {from: 'left', dist: 1356}],
+      [2.72, 'slide', '#bank-card', {from: 'right', dist: 1356}],
+      [3.20, 'fade', '#eligible'],
+      [4.22, 'draw', '#tick', {dur: 0.4}],
+      [5.14, 'fade', '#rule-header'],
+      [6.08, 'pop', '#validity'],
+      [6.96, 'pop', '#network'],
+      [7.92, 'pop', '#balance'],
+      [8.88, 'pop', '#limits'],
+      [9.70, 'pop', '#charges']
+    ]
+  }
+  </script>
+</section>
