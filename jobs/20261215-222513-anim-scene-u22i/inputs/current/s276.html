@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s276" data-in="cut" data-section="PART 13 · E-KYC RECORDS &amp; REPORTS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="terminal" href="piece:cbs-counter-terminal" transform="translate(460 320) scale(1)"/>
+    <g id="pa">
+      <rect x="1280" y="760" width="180" height="70" rx="35" fill="#9e1b1b"/>
+      <text x="1370" y="808" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">PA</text>
+    </g>
+    <g id="form">
+      <use href="piece:complaint-form-sheet" transform="translate(335 495) scale(0.8)"/>
+      <text id="form-title" x="479" y="540" text-anchor="middle" font-family="Inter, sans-serif" font-size="26" font-weight="700" fill="#fff">SB-eKYC-AOF</text>
+      <path id="check" d="M522 663 l20 20 40 -50" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="screen-title" x="960" y="510" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">SB-eKYC-AOF</text>
+    <g id="fields" fill="#6f6a63">
+      <rect x="766" y="550" width="240" height="10" rx="5"/>
+      <rect x="766" y="594" width="330" height="10" rx="5"/>
+      <rect x="766" y="638" width="270" height="10" rx="5"/>
+    </g>
+    <g id="step1">
+      <rect x="480" y="195" width="360" height="92" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="660" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">1 · जाँच</text>
+    </g>
+    <g id="step2">
+      <rect x="890" y="195" width="550" height="92" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1165" y="256" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">2 · scheme जानकारी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.66, 'pop', '#pa'],
+      [3.11, 'pop', '#form'],
+      [3.11, 'type', '#form-title', {cps: 25}],
+      [3.11, 'type', '#screen-title', {cps: 25}],
+      [5.83, 'slide', '#step1', {from: 'left', dist: 100}],
+      [6.5, 'draw', '#check', {dur: 0.35}],
+      [6.87, 'slide', '#step2', {from: 'right', dist: 100}],
+      [7.0, 'grow', '#fields', {axis: 'x', origin: 'left'}]
+    ]
+  }
+  </script>
+</section>
