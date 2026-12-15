@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s270" data-in="cut" data-section="PART 12 · AADHAAR TRANSACTIONS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="biometric">
+    <rect x="490" y="174" width="940" height="132" rx="66" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:fingerprint-icon" transform="translate(535 190) scale(.30)"/>
+    <use href="piece:fingerprint-icon" transform="translate(645 190) scale(.30)"/>
+    <text x="795" y="259" font-size="54" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">वही दो biometric</text>
+  </g>
+  <g id="form">
+    <rect x="130" y="370" width="730" height="580" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M148 370 H842 Q860 370 860 388 V470 H130 V388 Q130 370 148 370Z" fill="#9e1b1b"/>
+    <text id="form-title" x="495" y="439" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#fff">SB-eKYC-AOF</text>
+    <text x="190" y="565" font-size="48" font-weight="700" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">शुरुआती जमा</text>
+    <rect x="190" y="610" width="610" height="112" rx="10" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+    <text id="amount" x="220" y="682" font-size="46" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">लिखी रकम</text>
+    <path d="M190 792 H800 M190 850 H660" stroke="#d9cbb5" stroke-width="4"/>
+  </g>
+  <g id="posa">
+    <rect x="1020" y="370" width="760" height="280" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1020" y="370" width="760" height="100" rx="20" fill="#9e1b1b"/>
+    <text x="1400" y="438" text-anchor="middle" font-size="58" font-weight="700" fill="#fff" font-family="Inter, sans-serif">POSA → RD</text>
+    <g id="single"><rect x="1080" y="505" width="265" height="90" rx="45" fill="#f3ead6"/><text x="1212" y="564" text-anchor="middle" font-size="44" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Single</text></g>
+    <g id="joint"><rect x="1380" y="505" width="320" height="90" rx="45" fill="#f3ead6"/><text x="1540" y="564" text-anchor="middle" font-size="44" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">Joint B</text></g>
+  </g>
+  <g id="rd">
+    <rect x="1105" y="790" width="590" height="160" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1400" y="891" text-anchor="middle" font-size="65" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">RD</text>
+  </g>
+  <g id="transfer"><path d="M1400 670 V752 M1378 730 L1400 752 L1422 730" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="1440" y="735" font-size="42" font-weight="700" fill="#9e1b1b" font-family="Inter, sans-serif">transfer</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.60, 'pop', '#form'],
+    [2.84, 'type', '#form-title', {cps: 18}],
+    [6.00, 'highlight', '#amount', {color: '#f2b705', dur: 0.4}],
+    [6.43, 'slide', '#posa', {from: 'right', dist: 180}],
+    [6.43, 'fade', '#single', {dur: 0.3}],
+    [7.70, 'fade', '#joint', {dur: 0.3}],
+    [9.89, 'pop', '#rd'],
+    [11.12, 'draw', '#transfer', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
