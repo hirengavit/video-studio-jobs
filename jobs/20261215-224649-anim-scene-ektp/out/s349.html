@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s349" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-ledger">
+      <use id="ledger" href="piece:ledger-card" transform="translate(135 180) scale(1.1)"/>
+      <text id="title" x="340" y="250" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700">Example · उदाहरण</text>
+      <text id="l1" x="340" y="325" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="600">Receipts ₹5,000 कम</text>
+      <text id="l2" x="340" y="435" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="600">Payments ₹2,000 कम</text>
+      <g id="l3"><rect id="highlight-3" x="1515" y="503" width="191" height="61" rx="4" fill="#f2b705" fill-opacity="0.35"/><text x="340" y="545" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">CBS Receipt Mismatch</text><text id="l3-amt" x="1700" y="545" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">₹5,000</text></g>
+      <g id="l4"><rect id="highlight-4" x="1515" y="613" width="191" height="61" rx="4" fill="#f2b705" fill-opacity="0.35"/><text x="340" y="655" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">CBS Payment Mismatch</text><text id="l4-amt" x="1700" y="655" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">₹2,000</text></g>
+      <text id="net-row" x="340" y="850" fill="#4b4f58" font-family="Inter, sans-serif" font-size="52" font-weight="700">Net ₹3,000</text>
+      <path id="net-cross" d="M730 806 l36 36 m0 -36 l-36 36" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" fill="none"/>
+      <g id="cash-pill"><rect x="1000" y="780" width="480" height="88" rx="44" fill="#e5e4e2" stroke="#4b4f58" stroke-width="3"/><text x="1240" y="840" text-anchor="middle" fill="#4b4f58" font-family="Inter, sans-serif" font-size="46" font-weight="700">cash-in-hand</text></g>
+    </g>
+    <g id="shot-flow">
+      <g id="flow">
+        <g id="office"><rect x="120" y="400" width="320" height="350" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><use href="piece:post-office-building-icon" transform="translate(190 435) scale(0.30)"/><text x="280" y="690" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700">नीचे का office</text></g>
+        <path id="arr-1" d="M460 575 H530 M510 555 L530 575 L510 595" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <g id="boda-sheet"><rect x="550" y="400" width="320" height="350" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><use href="piece:invoice-sheet" transform="translate(565 475) scale(0.45)"/></g>
+        <text id="boda" x="785" y="535" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">BODA</text>
+        <text id="soda" x="785" y="635" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="48" font-weight="700">SODA</text>
+        <path id="arr-2" d="M890 575 H960 M940 555 L960 575 L940 595" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#shot-ledger'], [7.42, '#shot-flow']],
+    camera: [[0, {zoom: 1.06}], [7.41, {zoom: 1.06}], [7.42, {zoom: 1}]],
+    on: [
+      [1.28, 'out', '#highlight-3', {dur: 0.35, scale: false}],
+      [1.28, 'out', '#highlight-4', {dur: 0.35, scale: false}],
+      [1.28, 'type', '#net-row', {cps: 20}],
+      [2.58, 'strike', '#net-row', {color: '#4b4f58', dim: 1}],
+      [3.02, 'draw', '#net-cross', {dur: 0.35}],
+      [4.26, 'fade', '#cash-pill', {dur: 0.4}],
+      [6.32, 'strike', '#cash-pill', {color: '#4b4f58', dim: 1}],
+      [9.18, 'draw', '#arr-1', {dur: 0.4}],
+      [9.18, 'pop', '#boda-sheet'],
+      [9.70, 'type', '#boda', {cps: 12}],
+      [11.28, 'type', '#soda', {cps: 12}],
+      [12.26, 'draw', '#arr-2', {dur: 0.25}]
+    ]
+  }
+  </script>
+</section>
