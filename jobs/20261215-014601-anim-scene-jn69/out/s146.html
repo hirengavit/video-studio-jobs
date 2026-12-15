@@ -1,0 +1,62 @@
+<section class="vs-scene" id="s146" data-section="PART 5 · CHANGE MANAGEMENT" data-series="POSTAL IT" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="old-heading" x="150" y="220" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">दो शब्द और</text>
+    <g id="wctc-row"><g id="stamp-card">
+      <rect x="140" y="260" width="760" height="640" rx="12" fill="#9e1b1b"/>
+      <rect x="170" y="290" width="700" height="580" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <g fill="#fbf7ee">
+        <circle cx="140" cy="300" r="13"/><circle cx="140" cy="380" r="13"/><circle cx="140" cy="460" r="13"/><circle cx="140" cy="540" r="13"/><circle cx="140" cy="620" r="13"/><circle cx="140" cy="700" r="13"/><circle cx="140" cy="780" r="13"/><circle cx="140" cy="860" r="13"/>
+        <circle cx="900" cy="300" r="13"/><circle cx="900" cy="380" r="13"/><circle cx="900" cy="460" r="13"/><circle cx="900" cy="540" r="13"/><circle cx="900" cy="620" r="13"/><circle cx="900" cy="700" r="13"/><circle cx="900" cy="780" r="13"/><circle cx="900" cy="860" r="13"/>
+        <circle cx="200" cy="260" r="13"/><circle cx="280" cy="260" r="13"/><circle cx="360" cy="260" r="13"/><circle cx="440" cy="260" r="13"/><circle cx="520" cy="260" r="13"/><circle cx="600" cy="260" r="13"/><circle cx="680" cy="260" r="13"/><circle cx="760" cy="260" r="13"/><circle cx="840" cy="260" r="13"/>
+        <circle cx="200" cy="900" r="13"/><circle cx="280" cy="900" r="13"/><circle cx="360" cy="900" r="13"/><circle cx="440" cy="900" r="13"/><circle cx="520" cy="900" r="13"/><circle cx="600" cy="900" r="13"/><circle cx="680" cy="900" r="13"/><circle cx="760" cy="900" r="13"/><circle cx="840" cy="900" r="13"/>
+      </g>
+      <text id="wctc" x="520" y="620" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="800" fill="#fff">WCTC</text>
+    </g>
+    <g id="meaning-card">
+      <rect id="meaning-bg" x="960" y="260" width="820" height="640" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="workplace" x="1010" y="390" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Workplace</text>
+      <text id="computer" x="1380" y="390" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Computer</text>
+      <text id="training" x="1010" y="475" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Training</text>
+      <text id="centre" x="1300" y="475" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Centre</text>
+      <g id="hindi" fill="#6f6a63" font-size="46" font-family="Noto Sans Devanagari, Inter, sans-serif">
+        <text x="1010" y="595" font-family="Noto Sans Devanagari, Inter, sans-serif">काम की जगह पर</text>
+        <text x="1010" y="660" font-family="Noto Sans Devanagari, Inter, sans-serif">computer training का centre</text>
+      </g>
+      <use id="board" href="piece:training-board-icon" transform="translate(1550 690) scale(0.65)"/>
+    </g></g>
+    <g id="sheet">
+      <path d="M140 598 H720 L780 658 V968 H140 Z" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M720 598 V658 H780" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M180 780 H735 M180 807 H735 M180 834 H535 M180 880 H735 M180 907 H685" fill="none" stroke="#c4bdb1" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <text id="parivartan" x="185" y="700" font-family="Georgia, serif" font-size="72" fill="#2b2622">Parivartan</text>
+    <text id="newsletter" x="185" y="755" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">newsletter · समाचार पत्र</text>
+    <text id="news" x="850" y="715" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">project और बदलावों की खबर</text>
+    <text id="application" x="850" y="855" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#4b4f58">operational application</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"><path d="M1640 807 l42 42 M1682 807 l-42 42"/></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'out', '#old-heading', {dur: 0.25, scale: 1}],
+      [0.90, 'pop', '#sheet'],
+      [0.90, 'type', '#parivartan', {cps: 18}],
+      [3.03, 'fade', '#newsletter', {dur: 0.4}],
+      [5.12, 'fade', '#news', {dur: 0.45}],
+      [8.74, 'fade', '#application', {dur: 0.4}],
+      [10.16, 'strike', '#application', {color: '#4b4f58', dur: 0.35}],
+      [10.16, 'fade', '#cross', {dur: 0.2}]
+    ],
+    update(t, section, $) {
+      const u = Math.min(1, Math.max(0, t / 0.8));
+      const e = u * u * (3 - 2 * u);
+      const scale = 1 - 0.4 * e;
+      for (const el of $('#wctc-row')) {
+        el.setAttribute('transform', 'translate(' + (340 * e) + ' ' + (28 * e) + ') scale(' + scale + ')');
+        el.setAttribute('opacity', 1 - 0.22 * e);
+      }
+    }
+  }
+  </script>
+</section>
