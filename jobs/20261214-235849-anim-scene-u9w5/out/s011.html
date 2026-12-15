@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s011" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 1 · THREE NEEDS AND 8 SEGMENTS" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="heading" x="960" y="231" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">एक-दूसरे पर टिकी</text>
+    <g id="chain" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round">
+      <path d="M564 360 H876"/><path d="M1044 360 H1356"/>
+    </g>
+    <use href="piece:data-centre-icon" transform="translate(396 276) scale(0.7)"/>
+    <use href="piece:network-links-icon" transform="translate(876 276) scale(0.7)"/>
+    <use href="piece:training-board-icon" transform="translate(1356 276) scale(0.7)"/>
+    <path d="M150 515 H1770" stroke="#ead9a8" stroke-width="3"/>
+    <g id="office">
+      <use href="piece:po-building-icon" transform="translate(200 568) scale(0.8)"/>
+      <use href="piece:desktop-pc-icon" transform="translate(465 705) scale(0.48)"/>
+    </g>
+    <g id="computer-ok">
+      <circle cx="266" cy="933" r="26" fill="#2e7d4f"/>
+      <path d="M253 933 l9 9 17 -20" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="309" y="949" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2e7d4f">Computer ठीक</text>
+    </g>
+    <path id="link" d="M610 727 H1300" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+    <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round">
+      <circle cx="960" cy="727" r="47" fill="#fbf7ee" stroke="none"/>
+      <path d="M937 704 L983 750 M983 704 L937 750"/>
+    </g>
+    <g id="centre">
+      <use href="piece:data-centre-icon" transform="translate(1380 600) scale(1)"/>
+      <text x="1500" y="890" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">central application</text>
+    </g>
+    <text id="no-reach" x="960" y="861" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">पहुँच नहीं</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.94, 'words', '#heading', {gap: 0.12}],
+      [1.94, 'pulse', '#chain', {amount: 0.04}],
+      [3.48, 'fade', '#office', {dur: 0.4}],
+      [3.98, 'pop', '#computer-ok'],
+      [5.22, 'draw', '#link', {dur: 0.4}],
+      [5.48, 'pop', '#cross'],
+      [5.48, 'color', '#link', {to: '#4b4f58', prop: 'stroke', dur: 0.2}],
+      [6.90, 'fade', '#centre', {dur: 0.4}],
+      [8.30, 'words', '#no-reach', {gap: 0.12}]
+    ]
+  }
+  </script>
+</section>
