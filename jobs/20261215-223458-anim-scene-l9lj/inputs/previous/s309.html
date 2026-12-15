@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s309" data-in="cut" data-section="PART 14 · E-KYC AT BO (DREAM)" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="controls">
+      <text x="120" y="230" fill="#9e1b1b" font-size="56" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">लेनदेन के 7 controls</text>
+      <g id="new-chip"><rect x="1620" y="176" width="180" height="70" rx="35" fill="#f3ead6"/><text x="1710" y="225" text-anchor="middle" fill="#9e1b1b" font-size="42" font-weight="700" font-family="Inter, sans-serif">5–7</text></g>
+      <rect x="120" y="290" width="1680" height="690" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M160 462 H1760 M160 634 H1760 M160 806 H1760" fill="none" stroke="#ead9a8" stroke-width="2"/>
+      <g id="row5"><circle cx="205" cy="376" r="31" fill="#9e1b1b"/><text x="205" y="390" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="700" font-family="Inter, sans-serif">5</text><text x="270" y="392" fill="#2b2622" font-size="46" font-family="Noto Sans Devanagari, Inter, sans-serif">जमा: passbook entry, date stamp, SMS</text></g>
+      <g id="row6"><circle cx="205" cy="548" r="31" fill="#9e1b1b"/><text x="205" y="562" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="700" font-family="Inter, sans-serif">6</text><rect x="559" y="518" width="257" height="58" fill="#f2b705" opacity="0.35"/><text id="network" x="270" y="564" fill="#2b2622" font-size="46" font-family="Noto Sans Devanagari, Inter, sans-serif">network error: पहले status, फिर दोबारा</text></g>
+      <g id="duplicate"><rect x="1400" y="510" width="300" height="76" rx="38" fill="#e9e8e5"/><text id="duplicate-text" x="1550" y="562" text-anchor="middle" fill="#595e61" opacity="0.45" font-size="44" font-family="Inter, sans-serif">duplicate</text><path d="M1458 546 H1641" stroke="#9e1b1b" stroke-width="4"/></g>
+      <g id="row7"><circle cx="205" cy="720" r="31" fill="#9e1b1b"/><text x="205" y="734" text-anchor="middle" fill="#ffffff" font-size="40" font-weight="700" font-family="Inter, sans-serif">7</text><text id="pending" x="270" y="736" fill="#2b2622" font-size="46" font-family="Noto Sans Devanagari, Inter, sans-serif">DTR से पहले: pending status check</text></g>
+    </g>
+    <g id="openclose">
+      <rect x="260" y="260" width="1400" height="600" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:posb-passbook" transform="translate(450 310) scale(0.55)"/>
+      <g transform="translate(1125 320)"><rect x="0" y="0" width="240" height="205" rx="12" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/><path d="M24 0 V205 M35 18 H213 M35 187 H213" fill="none" stroke="#b8403a" stroke-width="3"/><rect x="54" y="55" width="132" height="50" rx="3" fill="#f3ead6"/></g>
+      <text id="opening" x="615" y="615" text-anchor="middle" fill="#2b2622" font-size="48" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">खाता खोलना</text>
+      <text id="closing" x="1245" y="615" text-anchor="middle" fill="#2b2622" font-size="48" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">बंद करना</text>
+      <path id="arrow" d="M960 627 V672 M942 654 L960 672 L978 654" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="process"><rect x="545" y="700" width="830" height="100" rx="50" fill="#f3ead6"/><text x="960" y="766" text-anchor="middle" fill="#2b2622" font-size="47" font-weight="700" font-family="Noto Sans Devanagari, Inter, sans-serif">मौजूदा account-office process</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#controls'], [2.57, '#openclose']],
+    on: [
+      [1.22, 'highlight', '#pending', {words: 'pending status check', color: '#f2b705', dur: 0.45}],
+      [3.64, 'fade', '#opening', {dur: 0.35}],
+      [4.45, 'fade', '#closing', {dur: 0.35}],
+      [5.40, 'draw', '#arrow', {dur: 0.6}],
+      [6.20, 'pop', '#process']
+    ]
+  }
+  </script>
+</section>
