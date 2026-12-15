@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s235" data-in="cut" data-section="PART 11 · E-KYC CONSENT &amp; CIF" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="154" y="196" width="224" height="92" rx="4" fill="#f2b705" fill-opacity="0.35"/>
+    <text id="title" x="160" y="270" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">e-KYC की शुरुआत</text>
+    <rect x="160" y="514" width="1600" height="12" rx="6" fill="#ead9a8"/>
+    <rect id="progress" x="160" y="514" width="400" height="12" rx="6" fill="#9e1b1b"/>
+    <rect id="progress-next" x="560" y="514" width="800" height="12" rx="6" fill="#9e1b1b"/>
+    <circle cx="1360" cy="520" r="18" fill="#fbf7ee" stroke="#ead9a8" stroke-width="6"/>
+    <g id="date">
+      <text x="560" y="456" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#9e1b1b">26 Nov 2024</text>
+      <circle cx="560" cy="520" r="22" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="8"/>
+    </g>
+    <g id="pilot-card">
+      <rect x="160" y="580" width="800" height="300" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="205" y="659" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">Pilot</text>
+      <text x="365" y="659" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="600" fill="#6f6a63">पायलट</text>
+      <path d="M205 687 H915" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="hpo">
+      <rect x="205" y="714" width="710" height="64" rx="18" fill="#f3ead6"/>
+      <text x="232" y="759" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">12 Head Post Offices</text>
+    </g>
+    <g id="spo">
+      <rect x="205" y="793" width="710" height="64" rx="18" fill="#f3ead6"/>
+      <text x="232" y="838" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">2 Sub Post Offices</text>
+    </g>
+    <g id="date-next">
+      <text x="1360" y="456" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#8a5d00">6 Jan 2025</text>
+      <circle cx="1360" cy="520" r="22" fill="#f2b705" stroke="#fbf7ee" stroke-width="8"/>
+    </g>
+    <g id="nationwide-card">
+      <rect x="1000" y="580" width="760" height="300" rx="24" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+      <text x="1045" y="675" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Departmental</text>
+      <text x="1045" y="741" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Post Offices</text>
+      <text x="1045" y="826" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#8a5d00">देशभर</text>
+    </g>
+    <g id="phase-band">
+      <rect x="160" y="910" width="1600" height="90" rx="18" fill="#f3ead6"/>
+      <text x="205" y="972" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Phase I · पाँच काम →</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.04}], [0.6, {zoom: 1}]],
+    on: [
+      [1.82, 'grow', '#progress-next', {axis: 'x', origin: 'left', spring: 'soft'}],
+      [2.70, 'pop', '#date-next', {from: 0.3, spring: 'soft'}],
+      [2.70, 'slide', '#nationwide-card', {from: 'down', dist: 30, spring: 'soft'}],
+      [5.80, 'reveal', '#phase-band', {from: 'left', dur: 0.6}],
+      [7.76, 'pulse', '#phase-band', {amount: 0.03}]
+    ]
+  }
+  </script>
+</section>
