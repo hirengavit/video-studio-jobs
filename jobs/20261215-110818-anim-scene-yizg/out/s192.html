@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s192" data-in="cut" data-section="PART 9 · IPPB DIGITAL CHANNELS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="220" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Registration</text>
+    <g id="step1">
+      <rect x="120" y="280" width="1160" height="145" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="202" cy="352" r="42" fill="#9e1b1b"/>
+      <text x="202" y="369" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">1</text>
+      <text x="282" y="369" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">account number</text>
+    </g>
+    <g id="step2">
+      <rect x="120" y="450" width="1160" height="145" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="202" cy="522" r="42" fill="#9e1b1b"/>
+      <text x="202" y="539" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">2</text>
+      <text x="282" y="539" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Customer ID</text>
+      <text id="cif" x="628" y="539" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">या CIF</text>
+    </g>
+    <g id="step3">
+      <rect x="120" y="620" width="1160" height="145" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="202" cy="692" r="42" fill="#9e1b1b"/>
+      <text x="202" y="709" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">3</text>
+      <text x="282" y="709" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">date of birth</text>
+      <text id="security" x="630" y="709" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">+ security checks</text>
+    </g>
+    <g id="step4">
+      <rect x="120" y="790" width="1160" height="145" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="202" cy="862" r="42" fill="#9e1b1b"/>
+      <text x="202" y="879" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">4</text>
+      <text x="282" y="879" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">MPIN</text>
+      <text id="otp-text" x="470" y="879" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">फिर OTP से पक्का</text>
+    </g>
+    <g id="tick"><circle cx="1190" cy="862" r="36" fill="#2e7d4f"/><path d="M1172 862 l13 13 24 -27" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <use href="piece:otp-phone" transform="translate(1440 290) scale(1.6)"/>
+    <g transform="translate(1440 290) scale(1.6)" fill="#2b2622">
+      <text id="digit1" x="35" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">1</text><text id="digit2" x="65" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">2</text><text id="digit3" x="95" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">3</text><text id="digit4" x="125" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">4</text><text id="digit5" x="155" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">5</text><text id="digit6" x="185" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700">6</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.30, 'pop', '#step1', {from: 0.9, spring: 'soft'}],
+      [2.30, 'pop', '#step2', {from: 0.9, spring: 'soft'}],
+      [3.34, 'fade', '#cif', {dur: 0.3}],
+      [5.32, 'pop', '#step3', {from: 0.9, spring: 'soft'}],
+      [6.86, 'fade', '#security', {dur: 0.3}],
+      [8.55, 'pop', '#step4', {from: 0.9, spring: 'soft'}],
+      [9.86, 'fade', '#otp-text', {dur: 0.3}],
+      [9.86, 'fade', '#digit1', {dur: 0.15}],
+      [9.94, 'fade', '#digit2', {dur: 0.15}],
+      [10.02, 'fade', '#digit3', {dur: 0.15}],
+      [10.10, 'fade', '#digit4', {dur: 0.15}],
+      [10.18, 'fade', '#digit5', {dur: 0.15}],
+      [10.26, 'fade', '#digit6', {dur: 0.15}],
+      [10.74, 'pop', '#tick', {from: 0.8, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
