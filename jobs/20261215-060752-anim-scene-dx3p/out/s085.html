@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s085" data-in="fade" data-in-dur="0.5" data-section="PART 4 · LINKS, EQUIPMENT, BANDWIDTH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <path d="M130 560 H1825" fill="none" stroke="#2b2622" stroke-width="7.5" stroke-linecap="round"/>
+    <path d="M1800 533 L1840 560 L1800 587" fill="none" stroke="#2b2622" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="nodes" fill="#fbf7ee" stroke="#2b2622" stroke-width="6">
+      <circle cx="902" cy="560" r="14"/><circle cx="1222" cy="560" r="30"/><circle cx="1542" cy="560" r="14"/>
+    </g>
+    <g id="data-bar">
+      <rect x="130" y="440" width="1020" height="240" rx="27" fill="#f3ead6" stroke="#2b2622" stroke-width="6"/>
+      <text x="640" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="108" font-weight="700" fill="#2b2622">data</text>
+    </g>
+    <g id="p1" transform="translate(130 482)"><use href="piece:data-packet-icon" transform="scale(1.3)"/><text id="l1" x="176" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">L</text></g>
+    <g id="p2" transform="translate(400 482)"><use href="piece:data-packet-icon" transform="scale(1.3)"/><text id="l2" x="176" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">L</text></g>
+    <g id="p3" transform="translate(670 482)"><use href="piece:data-packet-icon" transform="scale(1.3)"/><text id="l3" x="176" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">L</text></g>
+    <g id="p4" transform="translate(940 482)"><use href="piece:data-packet-icon" transform="scale(1.3)"/><text id="l4" x="176" y="54" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">L</text></g>
+    <g id="packet-caption">
+      <text x="640" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">packets</text>
+      <text x="640" y="825" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">छोटे हिस्से</text>
+    </g>
+    <g id="labels-caption">
+      <text x="576" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">labels</text>
+      <path d="M576 380 L576 480" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.50, 'out', '#data-bar'],
+      [1.50, 'pop', '#p1'], [1.65, 'pop', '#p2'], [1.80, 'pop', '#p3'], [1.95, 'pop', '#p4'],
+      [3.44, 'fade', '#packet-caption'],
+      [5.06, 'pop', '#p1 #label'], [5.18, 'pop', '#p2 #label'], [5.30, 'pop', '#p3 #label'], [5.42, 'pop', '#p4 #label'],
+      [5.06, 'pop', '#l1'], [5.18, 'pop', '#l2'], [5.30, 'pop', '#l3'], [5.42, 'pop', '#l4'],
+      [5.06, 'fade', '#labels-caption'],
+      [6.72, 'move', '#p4', {by:[620,0]}], [6.92, 'move', '#p3', {by:[620,0]}],
+      [7.12, 'move', '#p2', {by:[520,0]}], [7.12, 'move', '#labels-caption', {by:[520,0]}], [7.32, 'move', '#p1', {by:[520,0]}], [7.32, 'move', '#packet-caption', {by:[520,0]}],
+      [8.30, 'pulse', '#nodes']
+    ]
+  }
+  </script>
+</section>
