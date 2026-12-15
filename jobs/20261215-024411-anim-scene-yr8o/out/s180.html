@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s180" data-in="cut" data-section="SUMMARY" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The envelope card continues from the previous bandwidth summary. -->
+    <rect x="115" y="190" width="1690" height="800" rx="24" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+    <path d="M117 210 L960 560 L1803 210" fill="none" stroke="#dfcfb2" stroke-width="3"/>
+    <rect x="160" y="240" width="1600" height="705" rx="18" fill="#fffdf8" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="208" y="275" width="116" height="116" rx="8" fill="#9e1b1b"/>
+    <text x="266" y="358" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="76" font-weight="700">5</text>
+    <text x="360" y="339" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">Bandwidth</text>
+    <text x="363" y="395" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">बैंडविड्थ</text>
+    <path d="M210 430 H1710" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M210 595 H1710 M210 748 H1710" stroke="#ead9a8" stroke-width="2"/>
+    <text x="270" y="525" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52">Bandwidth = हर second data की क्षमता</text>
+    <path d="M1570 495 l18 19 l37 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="formula" x="270" y="690" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">1 Mbps = 1,000 kbps</text>
+    <path id="tick2" d="M1570 650 l18 19 l37 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="offices" x="270" y="842" fill="#2b2622" font-family="Inter, sans-serif" font-size="53" font-weight="700">Class D, E offices</text>
+    <text id="primary" x="850" y="842" fill="#2b2622" font-family="Inter, sans-serif" font-size="53" font-weight="700">primary 256 kbps</text>
+    <path id="tick3" d="M1570 800 l18 19 l37 -42" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'words', '#formula', {gap: 0.48}],
+      [3.00, 'pop', '#tick2'],
+      [4.60, 'fade', '#offices', {dur: 0.4}],
+      [8.16, 'fade', '#primary', {dur: 0.35}],
+      [8.16, 'highlight', '#primary', {words: '256 kbps', color: '#fde9a6', opacity: 0.9, dur: 0.5}],
+      [10.26, 'pop', '#tick3']
+    ]
+  }
+  </script>
+</section>
