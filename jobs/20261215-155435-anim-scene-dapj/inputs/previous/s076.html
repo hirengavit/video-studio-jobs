@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s076" data-in="cut" data-section="PART 3 · DAY CLOSURE &amp; REPORTS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="env">
+    <rect x="120" y="200" width="1680" height="780" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="5"/>
+    <path d="M136 200 H1784 Q1800 200 1800 216 V310 H120 V216 Q120 200 136 200 Z" fill="#9e1b1b"/>
+    <text x="960" y="274" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">Reports · दो environments</text>
+    <rect x="122" y="312" width="1676" height="105" fill="#f3ead6"/>
+    <path d="M120 417 H1800 M120 677 H1800 M580 312 V980 M980 312 V980 M1430 312 V980" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <g id="columns" font-size="44" font-weight="700" fill="#2b2622">
+      <text x="350" y="380" text-anchor="middle" font-family="Inter, sans-serif">Environment</text>
+      <text x="780" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif">क्या</text>
+      <text x="1205" y="380" text-anchor="middle" font-family="Inter, sans-serif">reports</text>
+      <text x="1615" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif">कब</text>
+    </g>
+    <text id="production" x="350" y="516" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Production</text>
+    <text id="live" x="350" y="584" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" fill="#6f6a63">(live server)</text>
+    <text id="transactions" x="780" y="552" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">रोज़ के लेनदेन</text>
+    <g id="current" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700" text-anchor="middle"><text x="1205" y="526">current-day</text><text x="1205" y="586">reports</text></g>
+    <g id="same-day"><rect x="1480" y="506" width="270" height="82" rx="41" fill="#f3ead6"/><text x="1615" y="561" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">उसी दिन</text></g>
+    <text id="mis" x="350" y="824" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">MIS server</text>
+    <g id="management" fill="#2b2622" font-family="Inter, sans-serif" font-size="46" font-weight="700" text-anchor="middle"><text x="780" y="792">management</text><text x="780" y="852">information</text></g>
+    <g id="completed" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700" text-anchor="middle"><text x="1205" y="792">completed</text><text x="1205" y="852">days</text></g>
+    <g id="previous"><rect x="1480" y="766" width="270" height="82" rx="41" fill="#f3ead6"/><text x="1615" y="821" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">पिछले दिन</text></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'pop', '#production'],
+    [1.46, 'fade', '#live', {dur: 0.5}],
+    [2.68, 'fade', '#transactions', {dur: 0.5}],
+    [4.50, 'fade', '#current', {dur: 0.5}],
+    [4.98, 'fade', '#same-day', {dur: 0.5}],
+    [6.42, 'pop', '#mis'],
+    [8.20, 'fade', '#management', {dur: 0.5}],
+    [10.32, 'fade', '#completed', {dur: 0.5}],
+    [11.32, 'fade', '#previous', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
