@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s319" data-in="cut" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g>
+      <rect x="120" y="180" width="230" height="70" rx="35" fill="#9e1b1b"/>
+      <text x="235" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Example</text>
+    </g>
+    <g id="chennai-photo" transform="rotate(-1.5 420 500)">
+      <image href="photo:chennai-gpo-building-cutout" x="120" y="310" width="600" height="390" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    </g>
+    <g id="chennai-caption">
+      <rect x="125" y="710" width="590" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="420" y="761" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">Chennai GPO · खाता</text>
+    </g>
+    <g id="delhi-building" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1200 425 L1480 300 L1760 425 Z" fill="#ead9a8"/>
+      <rect x="1225" y="425" width="510" height="260" fill="#f3ead6"/>
+      <path d="M1195 685 H1765 M1210 662 H1750" fill="none"/>
+      <rect x="1260" y="465" width="65" height="125" rx="3" fill="#ffffff"/>
+      <rect x="1360" y="465" width="65" height="125" rx="3" fill="#ffffff"/>
+      <rect x="1535" y="465" width="65" height="125" rx="3" fill="#ffffff"/>
+      <rect x="1635" y="465" width="65" height="125" rx="3" fill="#ffffff"/>
+      <path d="M1450 662 V535 Q1480 500 1510 535 V662 Z" fill="#ffffff"/>
+      <path d="M1260 526 H1325 M1360 526 H1425 M1535 526 H1600 M1635 526 H1700" fill="none"/>
+    </g>
+    <g id="delhi-caption">
+      <rect x="1190" y="710" width="580" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1480" y="761" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">New Delhi GPO · जमा</text>
+    </g>
+    <g id="deposit" transform="translate(1030 440) rotate(5)">
+      <rect width="120" height="155" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M18 32 H102 M18 55 H102 M18 78 H78 M18 102 H90" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+      <text x="60" y="139" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">₹</text>
+    </g>
+    <path id="deposit-arrow" d="M1005 525 C920 525 820 525 740 525 M740 525 L773 502 M740 525 L773 548" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="accounting-band">
+      <rect x="120" y="830" width="1680" height="135" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="240" y="915" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="51" font-weight="700" fill="#2b2622">हिसाब:</text>
+      <text id="delhi-result" x="450" y="915" font-family="Inter, sans-serif" font-size="55" font-weight="800" fill="#2b2622">New Delhi GPO</text>
+      <text id="sol" x="965" y="915" font-family="Inter, sans-serif" font-size="51" font-weight="700" fill="#2b2622">(Transaction SOL)</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'slide', '#chennai-photo', {from: 'left', dist: 120}],
+      [1.44, 'fade', '#chennai-caption', {dur: 0.4}],
+      [3.12, 'draw', '#delhi-building', {dur: 1.0}],
+      [4.4, 'fade', '#delhi-caption', {dur: 0.3}],
+      [4.6, 'fade', '#deposit', {dur: 0.3}],
+      [4.6, 'draw', '#deposit-arrow', {dur: 0.6}],
+      [5.3, 'slide', '#accounting-band', {from: 'down', dist: 120}],
+      [6.28, 'highlight', '#delhi-result', {color: '#f2b705', opacity: 0.35}],
+      [9.28, 'fade', '#sol', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
