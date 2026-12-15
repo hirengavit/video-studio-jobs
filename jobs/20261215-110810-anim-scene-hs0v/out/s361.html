@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s361" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="passbook" href="piece:posb-passbook" transform="translate(160 390) scale(0.6)"/>
+    <text id="old-label" x="340" y="740" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">पुराने POSB लेनदेन</text>
+    <path id="arr-1" d="M560 520 H700 M675 495 L700 520 L675 545" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="sop-card">
+      <rect x="760" y="400" width="400" height="260" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="500" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">SOP से verify</text>
+    </g>
+    <path id="sop-tick" d="M915 566 L944 595 L1007 531" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="arr-2" d="M1200 520 H1360 M1335 495 L1360 520 L1335 545" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="pao-sheet">
+      <use href="piece:invoice-sheet" transform="translate(1420 340) scale(1)"/>
+      <text x="1570" y="810" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">PAO report</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.76, 'type', '#old-label', {cps: 12}],
+      [3.14, 'draw', '#arr-1', {dur: 0.6}],
+      [3.14, 'pop', '#sop-card'],
+      [4.08, 'draw', '#sop-tick', {dur: 0.5}],
+      [5.10, 'draw', '#arr-2', {dur: 0.6}],
+      [5.10, 'slide', '#pao-sheet', {from: 'right', dist: 180}]
+    ]
+  }
+  </script>
+</section>
