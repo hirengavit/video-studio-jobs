@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s242" data-in="cut" data-section="PART 11 · E-KYC CONSENT &amp; CIF" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-panel">
+      <rect x="120" y="260" width="780" height="640" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="510" y="337" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">photo पुरानी हो</text>
+      <use href="piece:complaint-form-sheet" transform="translate(305 380) scale(0.9)"/>
+      <text x="467" y="427" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#ffffff">SB-eKYC-1</text>
+      <g id="photo">
+        <rect x="550" y="443" width="120" height="150" rx="3" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+        <circle cx="610" cy="491" r="22" fill="#d7d0c4"/>
+        <path d="M570 562 Q575 522 610 522 Q645 522 650 562 Z" fill="#d7d0c4"/>
+        <path d="M590 447 v-12 a8 8 0 0 1 16 0 v29 a5 5 0 0 1-10 0 v-24" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+      </g>
+      <text id="photo-label" x="510" y="855" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">नई passport-size photo</text>
+    </g>
+    <g id="right-panel">
+      <rect x="1020" y="260" width="780" height="640" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1410" y="337" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">PAN दिया हो</text>
+      <use href="piece:pan-card-generic" transform="translate(1198 422) scale(1)"/>
+      <text x="1410" y="483" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">PAN</text>
+    </g>
+    <g>
+      <path id="tick" d="M1255 791 l25 25 l49 -57" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="validation-label" x="1350" y="811" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">PA validate करता है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [4.76, 'slide', '#photo', {from: 'right', dist: 120}],
+      [5.40, 'fade', '#photo-label', {dur: 0.4}],
+      [7.78, 'pop', '#right-panel'],
+      [9.60, 'draw', '#tick', {dur: 0.4}],
+      [9.60, 'fade', '#validation-label', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
