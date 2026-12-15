@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s217" data-in="cut" data-section="PART 10 · IPPB SWEEP &amp; AEPS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sso">
+      <use href="piece:otp-phone" transform="translate(340 230) scale(1.75)"/>
+      <path d="M790 390 H840 M840 390 V810 M790 810 H840" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+      <text x="890" y="340" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">single sign-on</text>
+      <g id="balances">
+        <rect x="890" y="400" width="790" height="150" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="950" y="492" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">IPPB balance</text>
+        <rect x="890" y="630" width="790" height="150" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="950" y="722" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">POSA balance</text>
+      </g>
+    </g>
+    <g id="aeps">
+      <rect x="140" y="300" width="860" height="460" rx="12" fill="#9e1b1b"/>
+      <rect x="164" y="324" width="812" height="412" rx="4" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="10 8"/>
+      <text id="term" x="570" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="120" font-weight="700" fill="#ffffff">AePS</text>
+      <text id="full" x="570" y="570" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">Aadhaar Enabled Payment System</text>
+      <text id="hindi" x="570" y="660" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#fde9a6">आधार आधारित भुगतान प्रणाली</text>
+      <rect x="1080" y="300" width="700" height="460" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <use id="scanner" href="piece:fingerprint-scanner" transform="translate(1130 230) scale(1.5)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#sso'], [4.32, '#aeps']],
+    on: [
+      [1.64, 'pop', '#balances'],
+      [4.32, 'stamp', '#term'],
+      [7.62, 'type', '#full', {cps: 40}],
+      [8.12, 'fade', '#hindi', {dur: 0.4}],
+      [9.44, 'draw', '#scanner', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
