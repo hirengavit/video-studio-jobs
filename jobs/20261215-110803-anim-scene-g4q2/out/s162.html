@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s162" data-in="cut" data-section="PART 7 · INTERNET &amp; MOBILE BANKING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term-card">
+      <rect x="120" y="205" width="760" height="720" rx="26" fill="#9e1b1b"/>
+      <rect x="120" y="205" width="760" height="720" rx="26" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="160" y="245" width="680" height="640" rx="12" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="200" y="430" font-family="Inter, sans-serif" font-size="150" font-weight="800" fill="#fff">SFT</text>
+      <g id="full-name" fill="#fff" font-family="Inter, sans-serif" font-size="49" font-weight="700">
+        <text x="200" y="540">Statement of</text>
+        <text x="200" y="610">Financial Transactions</text>
+      </g>
+      <text id="hindi" x="200" y="725" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="600" fill="#fde9a6">वित्तीय लेनदेन का विवरण</text>
+    </g>
+    <g id="screen-group">
+      <use href="piece:finacle-screen" transform="translate(1000 330) scale(0.8)"/>
+      <text x="1085" y="414" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#2b2622">SOURCE DATA</text>
+      <rect x="1067" y="472" width="585" height="65" rx="8" fill="#fff"/>
+      <text id="correct-data" x="1090" y="519" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">सही source data</text>
+      <g id="tick" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><circle cx="1640" cy="504" r="28"/><path d="M1626 504l10 10 19-22"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.14, 'reveal', '#full-name', {from: 'left', dur: 0.65}],
+      [1.70, 'fade', '#hindi', {dur: 0.5}],
+      [4.34, 'slide', '#screen-group', {from: 'right', dist: 120, spring: 'soft'}],
+      [5.92, 'highlight', '#correct-data', {color: '#f2b705', opacity: 0.4, dur: 0.45}],
+      [7.04, 'pop', '#tick', {from: 0.6, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
