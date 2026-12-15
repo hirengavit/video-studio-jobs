@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s074" data-in="cut" data-section="PART 3 · DAY CLOSURE &amp; REPORTS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Perforated stamp-edge key term card -->
+  <rect x="360" y="180" width="1200" height="260" rx="8" fill="#ffffff" stroke="#ead9a8" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round"/>
+  <rect x="380" y="200" width="1160" height="220" rx="4" fill="none" stroke="#ead9a8" stroke-width="2"/>
+  <text x="960" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#9e1b1b">API</text>
+  <text id="full-name" x="960" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Application Programming Interface</text>
+  <text id="meaning" x="960" y="405" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">दो applications के बीच data का तय रास्ता</text>
+  <g id="finacle">
+    <use href="piece:finacle-screen" transform="translate(200 590) scale(0.5)"/>
+    <text x="425" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Finacle</text>
+  </g>
+  <g id="apt">
+    <use href="piece:system-screen-icon" transform="translate(1300 550) scale(0.9)"/>
+    <text x="1480" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">APT</text>
+  </g>
+  <g id="route">
+    <path d="M680 735 H1215 M1180 700 L1215 735 L1180 770" fill="none" stroke="#2b2622" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="api-tag">
+    <rect x="884" y="654" width="150" height="62" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <text x="959" y="699" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">API</text>
+  </g>
+  <text id="gl-data" x="260" y="658" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">GL data</text>
+  <g id="data-card">
+    <rect x="1130" y="710" width="116" height="54" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <path d="M1150 728 H1226 M1150 745 H1205" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [1.13, 'words', '#full-name', {gap: 0.5, dist: 0}],
+    [3.93, 'fade', '#meaning', {dur: 0.45}],
+    [4.55, 'pop', '#finacle'],
+    [4.85, 'pop', '#apt'],
+    [6.31, 'draw', '#route', {dur: 1}],
+    [6.31, 'fade', '#api-tag', {dur: 0.5}],
+    [9.77, 'type', '#gl-data', {cps: 12}],
+    [11.5, 'slide', '#data-card', {from: 'left', dist: 450, spring: 'slow'}]
+  ]
+}
+</script>
+</section>
