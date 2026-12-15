@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s113" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="neft-card">
+      <rect x="160" y="220" width="740" height="500" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="530" y="348" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#9e1b1b">NEFT</text>
+    </g>
+    <g id="neft-ring" fill="none" stroke="#9e1b1b" opacity="0.45" stroke-width="3">
+      <ellipse cx="530" cy="514" rx="280" ry="105"/>
+      <ellipse cx="530" cy="514" rx="266" ry="91"/>
+    </g>
+    <text id="neft-date" x="530" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">18 May 2022</text>
+    <text id="neft-se" x="530" y="665" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">से</text>
+    <g id="rtgs-card">
+      <rect x="1020" y="220" width="740" height="500" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1390" y="348" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#9e1b1b">RTGS</text>
+    </g>
+    <g id="rtgs-ring" fill="none" stroke="#9e1b1b" opacity="0.45" stroke-width="3">
+      <ellipse cx="1390" cy="514" rx="280" ry="105"/>
+      <ellipse cx="1390" cy="514" rx="266" ry="91"/>
+    </g>
+    <text id="rtgs-date" x="1390" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">31 May 2022</text>
+    <text id="rtgs-se" x="1390" y="665" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">से</text>
+    <g id="product-band">
+      <rect x="160" y="800" width="1600" height="140" rx="18" fill="#f3ead6"/>
+      <text id="product-text" x="960" y="889" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="600" fill="#2b2622">एक अलग product के रूप में</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#neft-card'],
+      [1.04, 'type', '#neft-date', {cps: 10}],
+      [1.04, 'draw', '#neft-ring', {dur: 0.8}],
+      [3.32, 'fade', '#neft-se', {dur: 0.25}],
+      [4.30, 'pop', '#rtgs-card'],
+      [5.46, 'type', '#rtgs-date', {cps: 10}],
+      [5.46, 'draw', '#rtgs-ring', {dur: 0.8}],
+      [7.86, 'fade', '#rtgs-se', {dur: 0.25}],
+      [8.82, 'slide', '#product-band', {from: 'down', dist: 80}],
+      [9.24, 'highlight', '#product-text', {words: 'अलग product', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
