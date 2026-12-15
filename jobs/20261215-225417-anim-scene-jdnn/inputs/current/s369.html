@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s369" data-in="cut" data-section="PART 17 · HIARM" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-checker">
+      <rect x="120" y="220" width="580" height="700" rx="28" fill="#9e1b1b"/>
+      <rect x="145" y="245" width="530" height="650" rx="18" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="190" y="345" fill="#ffffff" font-family="Inter, sans-serif" font-size="72" font-weight="700">Checker</text>
+      <line x1="190" y1="385" x2="630" y2="385" stroke="#b8403a" stroke-width="3"/>
+      <text x="190" y="468" fill="#ffffff" font-family="Inter, sans-serif" font-size="43" font-weight="700">Circle CPC Supervisor</text>
+      <text x="190" y="566" fill="#f3ead6" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">Circle CPC SOL/SET</text>
+      <text x="190" y="644" fill="#f3ead6" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">सिर्फ अपने Circle के खाते</text>
+      <g id="inq"><rect x="820" y="270" width="420" height="150" rx="22" fill="#2e7d4f"/><text x="1030" y="366" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="55" font-weight="700">Inquire</text></g>
+      <g id="ver"><rect x="1320" y="270" width="420" height="150" rx="22" fill="#2e7d4f"/><text x="1530" y="366" text-anchor="middle" fill="white" font-family="Inter, sans-serif" font-size="55" font-weight="700">Verify</text></g>
+      <g id="mod"><rect x="820" y="540" width="420" height="150" rx="22" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/><text id="mod-text" x="1030" y="636" text-anchor="middle" fill="#4b4f58" font-family="Inter, sans-serif" font-size="55" font-weight="700">Modify</text></g>
+      <g id="del"><rect x="1320" y="540" width="420" height="150" rx="22" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/><text id="del-text" x="1530" y="636" text-anchor="middle" fill="#4b4f58" font-family="Inter, sans-serif" font-size="55" font-weight="700">Delete</text></g>
+    </g>
+    <g id="shot-limit">
+      <text x="960" y="225" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700">System की सीमा</text>
+      <g id="limit">
+        <rect x="460" y="270" width="1000" height="450" rx="30" fill="#9e1b1b"/>
+        <rect x="485" y="295" width="950" height="400" rx="20" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="12 12"/>
+        <text x="960" y="540" text-anchor="middle" fill="white" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="145" font-weight="700">₹5,00,000</text>
+      </g>
+      <g id="beyond"><text x="960" y="845" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="700">ज़्यादा → छूट के लिए…</text></g>
+      <text x="960" y="970" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="32">SB Order 11/2026</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#shot-checker'], [6.07, '#shot-limit']],
+    on: [
+      [0.68, 'pop', '#inq'],
+      [1.96, 'pop', '#ver'],
+      [3.46, 'pop', '#mod'],
+      [4.06, 'pop', '#del'],
+      [4.92, 'strike', '#mod-text', {color: '#4b4f58'}],
+      [4.92, 'strike', '#del-text', {color: '#4b4f58'}],
+      [8.35, 'pop', '#limit'],
+      [8.71, 'fade', '#beyond']
+    ]
+  }
+  </script>
+</section>
