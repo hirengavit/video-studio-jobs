@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s026" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 2 · DATA CENTRE AND DRC" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="map">
+      <rect x="150" y="266" width="450" height="328" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="4"/>
+      <use href="piece:itmp-network-map" transform="translate(140 260)"/>
+    </g>
+    <g id="term">
+      <g id="stamp-card">
+        <rect x="140" y="220" width="760" height="340" rx="24" fill="#9e1b1b"/>
+        <rect x="152" y="232" width="736" height="316" rx="18" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="0 25" stroke-linecap="round"/>
+        <text x="205" y="338" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#ffffff">Data Centre</text>
+        <text id="hindi" x="205" y="424" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#fde9a6">डेटा केंद्र</text>
+        <g id="dc-pill"><rect x="205" y="457" width="160" height="68" rx="34" fill="#7d1414"/><text x="285" y="506" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#ffffff">DC</text></g>
+      </g>
+      <g id="meaning">
+        <rect x="140" y="600" width="760" height="380" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="190" y="687" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">central computing systems</text>
+        <text id="apps" x="190" y="785" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">applications चलाते हैं</text>
+        <text id="data" x="190" y="883" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">data रखते हैं</text>
+      </g>
+      <g id="photo" transform="rotate(-1.5 1470 570)">
+        <rect x="1090" y="293" width="700" height="536" fill="#ffffff" filter="url(#vs-shadow)"/>
+        <image href="photo:data-centre-server-room" x="1108" y="311" width="664" height="479" preserveAspectRatio="xMidYMid meet"/>
+        <text x="1110" y="815" font-family="Inter, sans-serif" font-size="24" fill="#6f6a63">NOIRLab HQ Server Racks · NOIRLab</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#map'], [1, '#term']],
+    on: [
+      [1.5, 'fade', '#hindi', {dur: 0.35}],
+      [1.58, 'stamp', '#dc-pill', {from: 1.4}],
+      [2.34, 'pop', '#photo', {from: 0.9, spring: 'soft'}],
+      [3.16, 'slide', '#meaning', {from: 'down', dist: 60, spring: 'soft'}],
+      [6.02, 'fade', '#apps', {dur: 0.35}],
+      [8.28, 'fade', '#data', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
