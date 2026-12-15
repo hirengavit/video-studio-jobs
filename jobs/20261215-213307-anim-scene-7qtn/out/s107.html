@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s107" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="push">
+    <g id="term">
+      <rect x="560" y="190" width="800" height="210" rx="18" fill="#9e1b1b"/>
+      <rect x="576" y="206" width="768" height="178" rx="10" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="8 8"/>
+      <text x="960" y="291" text-anchor="middle" font-family="Inter, sans-serif" font-size="84" font-weight="700" fill="#ffffff">credit-push</text>
+      <text x="960" y="356" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">क्रेडिट-पुश</text>
+    </g>
+    <g id="sender">
+      <rect x="160" y="520" width="540" height="380" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(330 575)">
+        <rect x="0" y="0" width="200" height="155" rx="8" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/>
+        <path d="M12 14 H94 Q100 14 100 22 Q100 14 106 14 H188 V138 H106 Q100 138 100 145 Q100 138 94 138 H12 Z" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+        <path d="M100 22 V145 M27 48 H80 M27 70 H80 M120 48 H173 M120 70 H173" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      </g>
+      <text x="430" y="826" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">भेजने वाला</text>
+    </g>
+    <g id="receiver">
+      <rect x="1220" y="520" width="540" height="380" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(1390 575)">
+        <rect x="0" y="0" width="200" height="155" rx="8" fill="#9e1b1b" stroke="#2b2622" stroke-width="3"/>
+        <path d="M12 14 H94 Q100 14 100 22 Q100 14 106 14 H188 V138 H106 Q100 138 100 145 Q100 138 94 138 H12 Z" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+        <path d="M100 22 V145 M27 48 H80 M27 70 H80 M120 48 H173 M120 70 H173" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      </g>
+      <text x="1490" y="826" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">पाने वाला</text>
+    </g>
+    <path id="transfer-arrow" d="M740 710 H1160 M1128 678 L1160 710 L1128 742" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="transfer-label" x="960" y="650" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">transfer शुरू करता है</text>
+  </g>
+  <g id="rtgs">
+    <rect x="120" y="260" width="500" height="600" rx="24" fill="#9e1b1b"/>
+    <rect x="140" y="280" width="460" height="560" rx="14" fill="none" stroke="#b8403a" stroke-width="3" stroke-dasharray="8 8"/>
+    <text x="370" y="550" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">RTGS</text>
+    <g id="realtime">
+      <rect x="885" y="270" width="450" height="116" rx="58" fill="#fde9a6"/>
+      <text x="1110" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#8a5d00">real time</text>
+    </g>
+    <g id="instruction">
+      <rect x="755" y="510" width="230" height="165" rx="12" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M758 515 L870 600 L982 515 M758 672 L835 610 M982 672 L905 610" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    </g>
+    <path id="instruction-arrow" d="M1015 592 H1430 M1398 560 L1430 592 L1398 624" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <path id="tick" d="M1510 590 L1558 638 L1660 530" fill="none" stroke="#2e7d4f" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="rtgs-label" x="1240" y="787" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">instruction मिलते ही process</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#push'], [5.42, '#rtgs']],
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'pop', '#term'],
+    [2, 'slide', '#sender', {from: 'left', dist: 200}],
+    [3.48, 'draw', '#transfer-arrow', {dur: 0.8}],
+    [3.48, 'fade', '#receiver', {dur: 0.5}],
+    [3.6, 'words', '#transfer-label', {gap: 0.12}],
+    [5.9, 'pop', '#realtime'],
+    [5.9, 'fade', '#instruction', {dur: 0.3}],
+    [7.4, 'draw', '#instruction-arrow', {dur: 0.8}],
+    [8.2, 'draw', '#tick', {dur: 0.35}],
+    [7.6, 'words', '#rtgs-label', {gap: 0.12}]
+  ]
+}
+</script>
+</section>
