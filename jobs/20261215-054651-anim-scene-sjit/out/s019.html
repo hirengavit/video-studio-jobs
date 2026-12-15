@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s019" data-in="cut" data-section="PART 1 · THREE NEEDS AND 8 SEGMENTS" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="outside">
+      <use href="piece:segment-tiles-8" transform="translate(200 330) scale(0.43)"/>
+      <text id="outside-label" x="1020" y="320" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">अलग initiatives</text>
+      <g id="arrow-card">
+        <rect x="1020" y="375" width="760" height="190" rx="18" fill="#fff" stroke="#4b4f58" stroke-width="4"/>
+        <text id="arrow-title" x="1060" y="488" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Project Arrow</text>
+      </g>
+      <g id="mail-card">
+        <rect x="1020" y="620" width="760" height="210" rx="18" fill="#fff" stroke="#4b4f58" stroke-width="4"/>
+        <text id="mail-title-1" x="1060" y="705" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Mail Network</text>
+        <text id="mail-title-2" x="1060" y="775" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Optimisation Project</text>
+      </g>
+      <g id="crosses" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round">
+        <path d="M1690 438 l42 42 m0 -42 l-42 42"/>
+        <path d="M1690 695 l42 42 m0 -42 l-42 42"/>
+      </g>
+      <text id="not-eight" x="1020" y="907" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">8 में नहीं</text>
+    </g>
+    <style>
+      .built [id*="tile-"] text { fill: #6f6a63; }
+      .built [id$="tile-dcf-lit"], .built [id$="tile-ni-lit"], .built [id$="tile-fsi-lit"], .built [id$="tile-rsi-lit"], .built [id$="tile-csi-lit"] { opacity: 1; }
+    </style>
+    <g id="built" class="built">
+      <text id="built-heading" x="140" y="230" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Original project ने बनाया</text>
+      <use href="piece:segment-tiles-8" transform="translate(140 330)"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#outside'], [3.56, '#built']],
+    on: [
+      [1.64, 'strike', '#arrow-title', {color: '#4b4f58', width: 5}],
+      [1.64, 'strike', '#mail-title-1', {color: '#4b4f58', width: 5}],
+      [1.64, 'strike', '#mail-title-2', {color: '#4b4f58', width: 5}],
+      [1.64, 'fade', '#crosses', {dur: 0.3}],
+      [1.64, 'words', '#not-eight', {gap: 0.2}],
+      [3.56, 'words', '#built-heading', {gap: 0.18}],
+      [5.0, 'fade', '#built #tile-dcf-lit', {dur: 0.3}],
+      [5.0, 'color', '#built #tile-dcf text', {to: '#2b2622', dur: 0.3}],
+      [5.0, 'fade', '#built #tile-ni-lit', {dur: 0.3}],
+      [5.0, 'color', '#built #tile-ni text', {to: '#2b2622', dur: 0.3}],
+      [7.6, 'fade', '#built #tile-fsi-lit', {dur: 0.3}],
+      [7.6, 'color', '#built #tile-fsi text', {to: '#2b2622', dur: 0.3}],
+      [7.6, 'fade', '#built #tile-rsi-lit', {dur: 0.3}],
+      [7.6, 'color', '#built #tile-rsi text', {to: '#2b2622', dur: 0.3}],
+      [9.6, 'fade', '#built #tile-csi-lit', {dur: 0.3}],
+      [9.6, 'color', '#built #tile-csi text', {to: '#2b2622', dur: 0.3}],
+      [9.8, 'pulse', '#built #tile-csi', {amount: 0.14}]
+    ]
+  }
+  </script>
+</section>
