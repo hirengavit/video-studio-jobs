@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s004" data-in="cut" data-section="IT MODERNISATION PROJECT" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="define">
+      <text id="term" x="960" y="300" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="90" fill="#9e1b1b">IT infrastructure</text>
+      <text id="term-hi" x="960" y="370" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#6f6a63">आईटी अवसंरचना</text>
+      <rect id="document" x="160" y="430" width="1600" height="420" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="line1" x="220" y="530" font-family="Georgia, serif" font-size="50" fill="#2b2622">IT infrastructure means the computers, servers,</text>
+      <text id="line2" x="220" y="610" font-family="Georgia, serif" font-size="50" fill="#2b2622">storage, communication links and supporting facilities</text>
+      <text id="line3" x="220" y="690" font-family="Georgia, serif" font-size="50" fill="#2b2622">needed to run computerised services.</text>
+      <text id="gist" x="220" y="785" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#6f6a63">सार (gist): कंप्यूटरीकृत सेवाओं के लिए ज़रूरी साधन।</text>
+      <text id="source" x="160" y="905" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Material · ch. 1</text>
+    </g>
+    <g id="app">
+      <use id="monitor" href="piece:computer-screen-panel" transform="translate(510 230) scale(1.0)"/>
+      <text id="app-title" x="1580" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Application</text>
+      <text id="app-hi" x="1580" y="395" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">एप्लिकेशन</text>
+      <g id="booking-row-1"><text x="610" y="420" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Article booking</text><line x1="610" y1="440" x2="1300" y2="440" stroke="#ead9a8" stroke-width="3"/></g>
+      <g id="booking-row-2"><text x="610" y="515" font-family="Inter, sans-serif" font-size="44" fill="#2b2622">Speed Post</text><text x="1230" y="515" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">₹</text></g>
+      <g id="booking-row-3"><rect x="610" y="550" width="210" height="72" rx="10" fill="#9e1b1b"/><text x="715" y="601" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">Book</text></g>
+      <g id="platform"><rect x="310" y="815" width="1300" height="120" rx="14" fill="#ead9a8" stroke="#2b2622" stroke-width="3"/></g>
+      <text id="infra" x="790" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Infrastructure</text>
+      <text id="infra-hi" x="1200" y="890" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">अवसंरचना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#define'], [1.92, '#app']],
+    on: [
+      [1.04, 'highlight', '#line2', {words: 'supporting facilities', color: '#f2b705'}],
+      [1.92, 'words', '#app-title'],
+      [2.40, 'fade', '#app-hi', {dur: 0.5}],
+      [5.10, 'fade', '#booking-row-1', {dur: 0.3}],
+      [5.25, 'fade', '#booking-row-2', {dur: 0.3}],
+      [5.40, 'fade', '#booking-row-3', {dur: 0.3}],
+      [5.76, 'pulse', '#booking-row-3', {amount: 0.1}],
+      [6.44, 'grow', '#platform', {axis: 'x', origin: 'left'}],
+      [6.44, 'words', '#infra'],
+      [7.00, 'fade', '#infra-hi', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
