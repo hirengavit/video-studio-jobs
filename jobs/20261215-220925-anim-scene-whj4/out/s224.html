@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s224" data-in="cut" data-section="PART 10 · IPPB SWEEP &amp; AEPS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dmt"><g id="dmt-stamp"><g transform="translate(960 530) scale(0.7) translate(-960 -530)">
+      <rect x="360" y="300" width="1200" height="460" rx="12" fill="#9e1b1b"/>
+      <rect x="360" y="300" width="1200" height="460" rx="12" fill="none" stroke="#fbf7ee" stroke-width="16" stroke-dasharray="0 20" stroke-linecap="round"/>
+      <rect x="380" y="320" width="1160" height="420" rx="6" fill="none" stroke="#b8403a" stroke-width="4"/>
+      <text x="960" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Domestic Money Transfer</text>
+      <text id="dmt-hi" x="960" y="620" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#fde9a6">देश के अंदर पैसा भेजना</text>
+    </g></g></g>
+    <g id="no-account">
+      <rect x="120" y="530" width="650" height="90" rx="45" fill="#f3ead6"/>
+      <text x="445" y="590" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">IPPB खाता नहीं, फिर भी</text>
+    </g>
+    <g id="cash">
+      <g transform="translate(120 690) scale(2) translate(-120 -838)" stroke="#2b2622" stroke-width="4" stroke-linejoin="round">
+        <rect x="120" y="858" width="155" height="83" rx="8" fill="#ead9a8"/>
+        <rect x="130" y="848" width="155" height="83" rx="8" fill="#f3ead6"/>
+        <rect x="140" y="838" width="155" height="83" rx="8" fill="#ead9a8"/>
+        <path d="M200 838 v83 M230 838 v83" fill="none"/>
+      </g>
+      <text x="300" y="960" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Walk-in customer</text>
+    </g>
+    <g id="arrow" fill="none" stroke="#9e1b1b" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+      <path id="arrow-line" d="M660 810 H1040 M1000 770 L1040 810 L1000 850"/>
+    </g>
+    <g id="beneficiary">
+      <rect x="1120" y="720" width="650" height="180" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1445" y="830" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">beneficiary खाता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'move', '#dmt-stamp', {by: [0, -210], spring: 'fast'}],
+      [0.50, 'draw', '#cash', {dur: 0.7}],
+      [3.08, 'draw', '#arrow', {dur: 0.6}],
+      [4.12, 'pop', '#beneficiary'],
+      [6.50, 'pop', '#no-account'],
+      [9.46, 'pulse', '#arrow', {amount: 0.22}]
+    ],
+    update(t, section, $) {
+      const emphasis = Math.max(0, 1 - Math.abs(t - 9.7) / 0.4);
+      $('#arrow-line').forEach(el => el.setAttribute('stroke-width', 12 + 12 * emphasis));
+    }
+  }
+  </script>
+</section>
