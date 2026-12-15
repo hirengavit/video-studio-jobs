@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s181" data-in="cut" data-section="PART 8 · PERSONALISED CHEQUE BOOK" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="date" transform="translate(45 35) scale(0.85)">
+      <rect x="170" y="330" width="690" height="340" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="6" stroke-dasharray="18 9"/>
+      <rect x="192" y="352" width="646" height="296" rx="8" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text x="515" y="480" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#9e1b1b">18 July 2026</text>
+      <text x="515" y="570" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" fill="#2b2622">से</text>
+    </g>
+    <g id="browser">
+      <rect x="1080" y="300" width="620" height="390" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="6"/>
+      <rect x="1105" y="325" width="570" height="335" rx="6" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <path d="M1105 380 H1675" stroke="#2b2622" stroke-width="3"/>
+      <circle cx="1135" cy="352" r="7" fill="#9e1b1b"/><circle cx="1160" cy="352" r="7" fill="#ead9a8"/><circle cx="1185" cy="352" r="7" fill="#ead9a8"/>
+      <path d="M1020 690 H1760 L1720 730 H1060 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="6" stroke-linejoin="round"/>
+      <path d="M1260 715 H1520" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+      <g id="request"><rect x="1150" y="450" width="480" height="120" rx="60" fill="#9e1b1b"/><text x="1390" y="526" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">PCB online माँग</text></g>
+    </g>
+    <g id="condition">
+      <rect x="1050" y="790" width="680" height="112" rx="56" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1390" y="861" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Active Internet Banking</text>
+    </g>
+    <g id="steps">
+      <g id="step1"><rect x="820" y="200" width="960" height="130" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><circle cx="890" cy="265" r="36" fill="#9e1b1b"/><text x="890" y="281" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">1</text><text x="955" y="281" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Details जाँचें</text></g>
+      <g id="step2"><rect x="820" y="410" width="960" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><circle cx="890" cy="480" r="36" fill="#9e1b1b"/><text x="890" y="496" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">2</text><text x="955" y="468" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Transaction password</text><text x="955" y="518" font-family="Noto Sans Devanagari, sans-serif" font-size="32" fill="#6f6a63">लेनदेन पासवर्ड से पक्का करें</text></g>
+      <g id="step3"><rect x="820" y="620" width="960" height="140" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><circle cx="890" cy="690" r="36" fill="#2e7d4f"/><path d="M872 690 l13 13 26 -29" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><text x="955" y="678" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Reference ID</text><text x="955" y="728" font-family="Noto Sans Devanagari, sans-serif" font-size="32" fill="#6f6a63">संदर्भ पहचान संख्या</text></g>
+      <g id="receipt"><rect x="1010" y="830" width="580" height="130" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/><text x="1300" y="883" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Cyber receipt</text><text x="1300" y="932" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="32" fill="#6f6a63">साइबर रसीद</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'move', '#date', {by: [0, -165], spring: 'fast'}],
+      [0, 'move', '#browser', {by: [-950, 210], spring: 'fast'}],
+      [0, 'move', '#condition', {by: [-900, 165], spring: 'fast'}],
+      [0.48, 'pop', '#request', {spring: 'soft'}],
+      [2.60, 'slide', '#step1', {from: 'right', dist: 80, spring: 'soft'}],
+      [4.36, 'slide', '#step2', {from: 'right', dist: 80, spring: 'soft'}],
+      [7.50, 'slide', '#step3', {from: 'right', dist: 80, spring: 'soft'}],
+      [9.8, 'fade', '#receipt', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
