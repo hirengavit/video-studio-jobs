@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s056" data-in="cut" data-section="PART 2 · FINACLE COMMANDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="225" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">e-KYC — 7 commands</text>
+    <use id="scanner" href="piece:fingerprint-scanner" transform="translate(1560 180) scale(0.6)"/>
+    <g>
+      <rect x="120" y="275" width="780" height="540" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M140 275 H880 Q900 275 900 295 V370 H120 V295 Q120 275 140 275Z" fill="#9e1b1b"/>
+      <text x="158" y="342" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#fff">CIF</text>
+      <line x1="120" y1="590" x2="900" y2="590" stroke="#ead9a8" stroke-width="3"/>
+      <text id="code" x="158" y="450" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">ECCRC</text>
+      <text id="meaning" x="158" y="508" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">e-KYC CIF बनाना</text>
+      <text id="convert" x="158" y="566" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#2b2622">या पुराना CIF → re-KYC से convert</text>
+      <text id="ecmrc" x="158" y="660" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">ECMRC</text>
+      <text id="auth" x="158" y="718" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">Aadhaar authentication से</text>
+      <text id="change" x="158" y="780" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" fill="#2b2622">e-KYC CIF में बदलाव</text>
+    </g>
+    <text id="new" x="1000" y="420" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">नए CIF commands — 2</text>
+    <g id="accounts">
+      <text x="940" y="200" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">Aadhaar वाले account काम</text>
+      <rect x="940" y="220" width="860" height="790" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g stroke="#ead9a8" stroke-width="2"><line x1="940" y1="390" x2="1800" y2="390"/><line x1="940" y1="545" x2="1800" y2="545"/><line x1="940" y1="700" x2="1800" y2="700"/><line x1="940" y1="855" x2="1800" y2="855"/></g>
+      <g font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">
+        <text id="casbao" x="970" y="306">CASBAO</text><text id="casbam" x="970" y="461">CASBAM</text><text id="ctm" x="970" y="616">CTM</text><text id="cxfer" x="970" y="771">CXFER</text><text id="cicd" x="970" y="926">CICD</text>
+      </g>
+      <g font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" fill="#2b2622">
+        <g id="casbao-m"><text x="1200" y="291">Aadhaar से खाता खोलना</text><text x="1200" y="333">पात्र Single Adult POSA</text></g>
+        <g id="casbam-m"><text x="1200" y="446">पात्र POSA में Aadhaar से</text><text x="1200" y="488">बदलाव</text></g>
+        <g id="ctm-m"><text x="1200" y="601">POSA नकद लेनदेन</text><text x="1200" y="643">biometric या paper से</text></g>
+        <g id="cxfer-m"><text x="1200" y="756">transfer: biometric या paper</text><text x="1200" y="798">authentication से</text></g>
+        <g id="cicd-m"><text x="1200" y="911">e-KYC CIF का masked Aadhaar</text><text x="1200" y="953">और reference जानकारी</text></g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#ecmrc', {dur: 0.4}],
+      [1.66, 'words', '#auth', {gap: 0.12}],
+      [5.84, 'words', '#change', {gap: 0.12}],
+      [6.9, 'out', '#new', {dur: 0.3}],
+      [6.9, 'out', '#scanner', {dur: 0.3}],
+      [7.3, 'slide', '#accounts', {from: 'right', dist: 180}],
+      [7.3, 'reveal', '#casbao', {dur: 0.3}],
+      [7.7, 'fade', '#casbao-m', {dur: 0.3}],
+      [8.1, 'reveal', '#casbam', {dur: 0.3}],
+      [8.5, 'fade', '#casbam-m', {dur: 0.3}],
+      [9.84, 'reveal', '#ctm', {dur: 0.3}],
+      [10.24, 'fade', '#ctm-m', {dur: 0.3}],
+      [10.8, 'reveal', '#cxfer', {dur: 0.3}],
+      [11.2, 'fade', '#cxfer-m', {dur: 0.3}],
+      [11.3, 'reveal', '#cicd', {dur: 0.3}],
+      [11.7, 'fade', '#cicd-m', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
