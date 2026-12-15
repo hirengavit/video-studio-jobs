@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s330" data-in="cut" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="counter">
+      <use href="piece:invoice-sheet" transform="translate(160 340) scale(1.25)"/>
+      <text x="347.5" y="275" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Counter</text>
+      <text x="347.5" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">TDS</text>
+    </g>
+    <g id="agent">
+      <use href="piece:invoice-sheet" transform="translate(560 340) scale(1.25)"/>
+      <text x="747.5" y="220" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">agent-</text>
+      <text x="747.5" y="275" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">commission</text>
+      <text x="747.5" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">TDS</text>
+    </g>
+    <text id="office" x="1055" y="790" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" fill="#2b2622"><tspan x="1055" dy="0">office</tspan><tspan x="1055" dy="55">accounting</tspan><tspan x="1055" dy="55">के लिए</tspan></text>
+    <path id="return" transform="translate(0 -40)" d="M 935 550 C 935 455 1155 455 1155 550 C 1155 620 1080 634 1000 620 M 1000 620 L 1030 596 M 1000 620 L 1030 644" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="reverse-label" x="1055" y="665" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622"><tspan x="1055" dy="0">अपने-आप</tspan><tspan x="1055" dy="55">उलट</tspan></text>
+    <g id="adjust-card">
+      <rect x="1180" y="420" width="620" height="280" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1200" y="440" width="580" height="240" rx="12" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+      <text x="1490" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">RSAO-POSB IT TDS</text>
+      <text id="adjust" x="1490" y="625" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">से adjust</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.22, 'pop', '#agent'],
+      [3.56, 'fade', '#office'],
+      [4.96, 'draw', '#return', {dur: 0.7}],
+      [5.74, 'fade', '#reverse-label'],
+      [8.26, 'pop', '#adjust-card'],
+      [10.76, 'fade', '#adjust']
+    ]
+  }
+  </script>
+</section>
