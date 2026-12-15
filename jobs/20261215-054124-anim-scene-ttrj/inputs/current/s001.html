@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s001" data-in="cut" data-section="IT MODERNISATION PROJECT" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <style>
+      [data-piece="itmp-network-map"] rect[id$="-dc-lit"], [data-piece="itmp-network-map"] rect[id$="-drc-lit"], [data-piece="itmp-network-map"] rect[id$="-ni-lit"] { opacity: 1; }
+    </style>
+    <use href="piece:itmp-network-map" transform="translate(140 300) scale(0.95)"/>
+    <text id="dc-text" x="368" y="584" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Data Centre</text>
+    <rect x="168" y="828" width="600" height="67" rx="9" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    <text id="drc-text" x="468" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Disaster Recovery Centre</text>
+    <g id="network-label">
+      <rect x="641" y="320" width="302" height="74" rx="10" fill="#ffffff"/>
+      <text id="network-text" x="792" y="375" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Network</text>
+    </g>
+    <g id="title-stamp">
+      <path d="M410 175 H1510 V290 H410 Z" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="2 14" stroke-linecap="round"/>
+      <text x="960" y="231" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="56" fill="#ffffff">IT Modernisation Project</text>
+      <text id="title-hi" x="960" y="274" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#fde9a6">आईटी आधुनिकीकरण परियोजना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [1.22, {zoom: 1}], [9.74, {zoom: 1.05}]],
+    on: [
+      [0, 'fade', '#dc-lit', {dur: 0.3}],
+      [1.22, 'type', '#dc-text', {cps: 22}],
+      [2.70, 'fade', '#drc-lit', {dur: 0.3}],
+      [2.70, 'type', '#drc-text', {cps: 22}],
+      [4.94, 'fade', '#ni-lit', {dur: 0.3}],
+      [4.94, 'fade', '#network-label', {dur: 0.25}],
+      [6.70, 'stamp', '#title-stamp'],
+      [7.20, 'fade', '#title-hi', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
