@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s119" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- The inward transfer and the three destination accounts carry over from s118. -->
+  <g id="inward">
+    <rect x="120" y="390" width="490" height="265" rx="22" fill="#9e1b1b"/>
+    <rect x="139" y="409" width="452" height="227" rx="12" fill="none" stroke="#b8403a" stroke-width="3"/>
+    <text x="365" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Inward NEFT</text>
+    <text x="365" y="573" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#ffffff">आने वाला NEFT</text>
+    <g fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M610 476 C750 476 865 310 1080 310 M1060 297 L1080 310 L1060 323"/>
+      <path d="M610 522 L1080 510 M1060 497 L1080 510 L1060 523"/>
+      <path d="M610 568 C750 568 865 710 1080 710 M1060 697 L1080 710 L1060 723"/>
+    </g>
+    <g id="posa">
+      <rect id="posa-outline" x="1080" y="220" width="680" height="175" rx="20" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+      <text x="1120" y="288" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">POSA</text>
+      <text x="1120" y="353" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">डाकघर बचत खाता</text>
+    </g>
+    <g id="ppf">
+      <rect x="1080" y="420" width="680" height="175" rx="20" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+      <text x="1120" y="488" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">PPF</text>
+      <text x="1120" y="553" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">लोक भविष्य निधि</text>
+    </g>
+    <g id="ssa">
+      <rect x="1080" y="620" width="680" height="175" rx="20" fill="#ffffff" stroke="#9e1b1b" stroke-width="5"/>
+      <text x="1120" y="688" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">SSA</text>
+      <text x="1120" y="753" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">सुकन्या समृद्धि खाता</text>
+    </g>
+  </g>
+  <g id="outward">
+    <path id="out-arrow" d="M1080 255 L700 255 M725 240 L700 255 L725 270" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="out-label" x="890" y="225" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Outward NEFT</text>
+  </g>
+  <g id="rule">
+    <rect x="120" y="870" width="1680" height="110" rx="18" fill="#9e1b1b"/>
+    <text id="rule-text" x="960" y="941" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">active Post Office Savings Account चाहिए</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.2, 'color', '#ppf rect', {to: '#f3ead6', dur: 0.5}],
+    [0.2, 'color', '#ssa rect', {to: '#f3ead6', dur: 0.5}],
+    [1.96, 'draw', '#out-arrow', {dur: 0.7}],
+    [1.96, 'fade', '#out-label', {dur: 0.5}],
+    [3.92, 'reveal', '#rule', {dur: 0.5, from: 'left'}],
+    [4.52, 'color', '#posa-outline', {to: '#2e7d4f', prop: 'stroke', dur: 0.4}],
+    [4.52, 'highlight', '#rule-text', {words: 'active', color: '#f2b705', opacity: 0.6, dur: 0.45}]
+  ]
+}
+</script>
+</section>
