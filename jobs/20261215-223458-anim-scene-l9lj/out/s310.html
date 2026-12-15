@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s310" data-in="cut" data-section="PART 14 · E-KYC AT BO (DREAM)" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="notopen">
+      <use href="piece:fingerprint-scanner" transform="translate(210 340) scale(1.4)"/>
+      <g id="cross" fill="none" stroke="#4b4f58" stroke-width="20" stroke-linecap="round">
+        <path d="M300 420 L650 770 M650 420 L300 770"/>
+      </g>
+      <rect x="850" y="300" width="900" height="510" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="920" y="410" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">BO में</text>
+      <text x="920" y="500" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">e-KYC सुविधा</text>
+      <text id="biometric" x="920" y="585" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">biometric opening / closure</text>
+      <text id="denial" x="920" y="705" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#4b4f58">आम इजाज़त नहीं</text>
+    </g>
+    <g id="aof">
+      <rect x="140" y="420" width="300" height="180" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="290" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">e-KYC CIF</text>
+      <path id="arrow" d="M455 510 H505 M490 495 L505 510 L490 525" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="form">
+        <use href="piece:complaint-form-sheet" transform="translate(520 300)"/>
+        <text id="formtitle" x="700" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#ffffff">SB-eKYC-AOF</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#notopen'], [7.5, '#aof']],
+    on: [
+      [2.90, 'reveal', '#biometric', {dur: 0.6}],
+      [5.4, 'fade', '#denial', {dur: 0.4}],
+      [5.4, 'draw', '#cross', {dur: 0.5}],
+      [8.9, 'draw', '#arrow', {dur: 0.5}],
+      [9.6, 'slide', '#form', {from: 'down', dist: 100}],
+      [9.9, 'type', '#formtitle', {cps: 24}]
+    ]
+  }
+  </script>
+</section>
