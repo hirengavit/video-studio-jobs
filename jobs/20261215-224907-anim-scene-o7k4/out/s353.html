@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s353" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sbco" transform="translate(0 170)">
+      <rect x="120" y="300" width="400" height="260" rx="24" fill="#9e1b1b"/>
+      <rect x="137" y="317" width="366" height="226" rx="14" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <text x="320" y="454" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#ffffff">SBCO</text>
+    </g>
+    <g id="screen" transform="translate(560 240) scale(1.15)">
+      <use href="piece:finacle-screen"/>
+      <text id="menu" x="90" y="108" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">HO SOL ID</text>
+      <g>
+        <rect x="76" y="156" width="745" height="70" fill="#ffffff"/>
+        <text id="field-day" x="90" y="205" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">पिछले दिन की</text>
+      </g>
+      <g>
+        <rect x="76" y="245" width="745" height="70" fill="#ffffff"/>
+        <text id="report-name" x="90" y="295" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">GL IT 2.0 Report GL Wise</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#sbco'],
+      [1.16, 'slide', '#screen', {from: 'right'}],
+      [2.60, 'type', '#menu'],
+      [4.26, 'fade', '#field-day'],
+      [5.54, 'type', '#report-name', {cps: 6.8}],
+      [9.10, 'highlight', '#report-name', {color: '#fde9a6', opacity: 1, dur: 0.06}]
+    ]
+  }
+  </script>
+</section>
