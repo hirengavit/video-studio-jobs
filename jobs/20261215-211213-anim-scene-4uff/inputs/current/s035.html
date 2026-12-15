@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s035" data-in="cut" data-section="PART 1 · CBS, FINACLE &amp; IDENTITY" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="apt">
+      <use href="piece:cbs-counter-terminal" transform="translate(80 260) scale(0.80)"/>
+      <text x="480" y="450" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Finacle</text>
+      <rect x="900" y="195" width="900" height="735" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="277" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">APT</text>
+      <path d="M960 315 H1740 M960 443 H1740 M960 571 H1740 M960 699 H1740" stroke="#ead9a8" stroke-width="2"/>
+      <text x="960" y="390" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">देशभर rollout · <tspan font-weight="700" fill="#9e1b1b">4 Aug 2025</tspan></text>
+      <text x="960" y="518" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">Gujarat Circle · phase 1 · <tspan font-weight="700" fill="#9e1b1b">8 Jul 2025</tspan></text>
+      <text x="960" y="646" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">Gujarat · सभी post offices · <tspan font-weight="700" fill="#9e1b1b">22 Jul 2025</tspan></text>
+      <text x="960" y="766" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">POSB: अब भी Finacle</text>
+      <text id="data-line" x="960" y="851" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">accounting data → APT</text>
+    </g>
+    <g id="flow">
+      <use href="piece:system-screen-icon" transform="translate(220 265) scale(1.1)"/>
+      <use href="piece:system-screen-icon" transform="translate(1260 265) scale(1.1)"/>
+      <text x="440" y="470" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Finacle</text>
+      <text x="1480" y="470" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">APT</text>
+      <text id="arrow-label" x="960" y="425" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#6f6a63">accounting data</text>
+      <path id="arrow" d="M690 485 H1190 M1155 455 L1190 485 L1155 515" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="band">
+        <rect x="220" y="800" width="1480" height="135" rx="20" fill="#f3ead6"/>
+        <text x="370" y="885" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Finacle</text>
+        <text x="700" y="885" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">POSB खाते</text>
+        <text id="not-ended" x="1120" y="885" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">— ख़त्म नहीं</text>
+      <path id="tick1" d="M565 862 l15 16 l27 -34" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="tick2" d="M1005 862 l15 16 l27 -34" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#apt'], [3.50, '#flow']],
+    on: [
+      [0.50, 'fade', '#data-line', {dur: 0.4}],
+      [3.74, 'draw', '#arrow', {dur: 0.65}],
+      [3.74, 'fade', '#arrow-label', {dur: 0.45}],
+      [5.46, 'reveal', '#band', {dur: 0.45}],
+      [5.46, 'draw', '#tick1', {dur: 0.4}],
+      [6.46, 'draw', '#tick2', {dur: 0.4}],
+      [8.12, 'underline', '#not-ended', {color: '#2e7d4f', dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
