@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s232" data-in="cut" data-section="PART 11 · E-KYC CONSENT &amp; CIF" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="245" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">पहचान का तय process</text>
+    <!-- A drawn biometric reader, with its pad and status indicator. -->
+    <g id="scanner">
+      <path d="M145 610 L178 459 Q190 420 228 420 H470 Q508 420 520 459 L553 610 Q557 638 528 638 H170 Q141 638 145 610Z" fill="#4b4f58" stroke="#2b2622" stroke-width="5"/>
+      <rect x="205" y="445" width="288" height="135" rx="30" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <g fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round">
+        <path d="M305 552 Q296 500 349 479 Q402 500 393 552"/>
+        <path d="M319 551 Q311 510 349 493 Q387 510 379 551"/>
+        <path d="M333 552 Q327 521 349 507 Q371 521 365 552"/>
+        <path d="M349 522 V552"/>
+      </g>
+      <circle id="light" cx="495" cy="607" r="9" fill="#6f6a63"/>
+      <path d="M173 610 H265" stroke="#a8a29a" stroke-width="4" stroke-linecap="round"/>
+      <path d="M553 575 Q587 575 597 554" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="label">
+      <text x="350" y="719" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Aadhaar biometric</text>
+      <text x="350" y="777" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">authentication</text>
+    </g>
+    <g id="forward" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M645 535 H955 M925 513 L955 535 L925 557"/>
+    </g>
+    <g id="uidai">
+      <rect x="1000" y="405" width="390" height="260" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <text x="1195" y="557" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#2b2622">UIDAI</text>
+    </g>
+    <g id="return" fill="none" stroke="#d29d00" stroke-width="6" stroke-dasharray="15 12" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1195 665 V865 H350 V815 M329 840 L350 815 L371 840"/>
+    </g>
+    <g id="data">
+      <rect x="1515" y="435" width="280" height="200" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+      <path d="M1555 475 H1755 M1555 590 H1755" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1655" y="552" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">जानकारी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [4.94, 'pop', '#label'],
+      [5.44, 'color', '#light', {to: '#2e7d4f', dur: 0.2}],
+      [6.12, 'draw', '#forward', {dur: 0.8}],
+      [7.50, 'pop', '#uidai'],
+      [9.40, 'draw', '#return', {dur: 0.6}],
+      [9.40, 'slide', '#data', {from: 'left', dist: 80}]
+    ]
+  }
+  </script>
+</section>
