@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s287" data-in="cut" data-section="PART 13 · E-KYC RECORDS &amp; REPORTS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="match">
+      <rect x="160" y="220" width="1600" height="740" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="470" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="47" font-weight="700" fill="#9e1b1b">Long Book</text>
+      <text x="470" y="375" text-anchor="middle" font-family="Inter, sans-serif" font-size="47" font-weight="700" fill="#9e1b1b">Consolidation Report BRN</text>
+      <use href="piece:invoice-sheet" transform="translate(285 410) scale(1.3)"/>
+      <g id="equals"><text x="830" y="670" text-anchor="middle" font-family="Inter, sans-serif" font-size="112" font-weight="700" fill="#2b2622">=</text></g>
+      <rect id="totals-panel" x="980" y="405" width="680" height="430" rx="20" fill="#f3ead6"/>
+      <g id="debit"><rect x="1030" y="475" width="580" height="120" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1320" y="552" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">debit total</text></g>
+      <g id="credit"><rect x="1030" y="645" width="580" height="120" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1320" y="722" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">credit total</text></g>
+      <g id="note"><rect x="1150" y="260" width="340" height="90" rx="20" fill="#ffd54a"/><text x="1320" y="321" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="50" font-weight="700" fill="#2b2622">ध्यान दें</text></g>
+      <g id="ordinary"><rect x="1030" y="475" width="580" height="120" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1320" y="552" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">आम detailed report</text></g>
+      <g id="ekyc"><rect x="1030" y="645" width="580" height="120" rx="14" fill="#ffec9b" stroke="#ead9a8" stroke-width="3"/><text x="1320" y="722" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">+ e-KYC detailed report</text></g>
+      <line id="rule" x1="1030" y1="800" x2="1610" y2="800" stroke="#2b2622" stroke-width="5"/>
+      <text id="result" x="1320" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">= BRN total</text>
+      <g id="caution"><text x="1320" y="905" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">वरना Aadhaar लेनदेन <tspan id="missing">ग़ायब</tspan> दिखें</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#note'],
+      [0.85, 'out', '#debit', {dur: 0.3}],
+      [0.85, 'out', '#credit', {dur: 0.3}],
+      [1.43, 'fade', '#ordinary'],
+      [3.47, 'slide', '#ekyc', {from: 'right', dist: 100}],
+      [6.53, 'draw', '#rule', {dur: 0.5}],
+      [6.9, 'fade', '#result'],
+      [7.27, 'fade', '#caution'],
+      [9.71, 'underline', '#caution text', {words: 'ग़ायब', color: '#2b2622'}]
+    ]
+  }
+  </script>
+</section>
