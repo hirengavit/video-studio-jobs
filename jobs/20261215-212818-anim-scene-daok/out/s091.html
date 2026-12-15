@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s091" data-in="cut" data-section="PART 4 · ATM &amp; EMV CARDS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="120" y="220" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">ATM &amp; EMV timeline</text>
+  <text x="120" y="272" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" fill="#6f6a63">एटीएम और कार्ड का सफ़र</text>
+  <rect x="220" y="532" width="1500" height="18" rx="9" fill="#ead9a8"/>
+  <rect x="220" y="532" width="300" height="18" rx="9" fill="#9e1b1b"/>
+  <rect id="fill3" x="520" y="532" width="300" height="18" fill="#9e1b1b"/>
+  <rect id="fill4" x="820" y="532" width="300" height="18" fill="#9e1b1b"/>
+  <circle cx="220" cy="541" r="20" fill="#9e1b1b"/><circle cx="520" cy="541" r="20" fill="#9e1b1b"/>
+  <circle cx="820" cy="541" r="20" fill="#9e1b1b"/><circle cx="1120" cy="541" r="20" fill="#9e1b1b"/>
+  <circle cx="1420" cy="541" r="20" fill="#ead9a8"/><circle cx="1720" cy="541" r="20" fill="#ead9a8"/>
+  <path d="M220 521V510 M520 561V595 M820 521V510 M1120 561V595" stroke="#9e1b1b" stroke-width="4"/>
+  <g id="event1">
+    <rect x="100" y="310" width="440" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="125" y="358" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">27 Feb 2014</text>
+    <text x="125" y="407" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">पहला ATM</text>
+    <text x="125" y="452" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Thyagaraya Nagar HO</text>
+    <text x="125" y="493" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Chennai</text>
+  </g>
+  <g id="event2">
+    <rect x="300" y="595" width="440" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="325" y="650" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">31 Dec 2016</text>
+    <text x="325" y="704" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Interoperable</text>
+    <text x="325" y="759" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="32" fill="#6f6a63">दूसरे नेटवर्क पर भी</text>
+  </g>
+  <g id="event3">
+    <rect x="600" y="310" width="440" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="625" y="365" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">31 Dec 2018</text>
+    <g id="event3text">
+      <text x="625" y="421" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">stripe cards →</text>
+      <text x="625" y="470" textLength="390" lengthAdjust="spacingAndGlyphs" font-family="Nimbus Sans Narrow, Noto Sans Devanagari, sans-serif" font-size="38" fill="#2b2622">EMV Chip + PIN cards से बदले</text>
+    </g>
+  </g>
+  <g id="event4">
+    <rect x="900" y="595" width="440" height="200" rx="16" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+    <text x="925" y="650" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">1 Jan 2019</text>
+    <g id="event4text">
+      <text x="925" y="704" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">EMV Chip + PIN</text>
+      <text id="required" x="925" y="759" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">card ज़रूरी</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.16, 'grow', '#fill3', {axis:'x', origin:'left'}],
+    [2.16, 'slide', '#event3', {from:'up', dist:80}],
+    [4.90, 'fade', '#event3text', {dur:0.5}],
+    [8.56, 'grow', '#fill4', {axis:'x', origin:'left'}],
+    [8.56, 'slide', '#event4', {from:'down', dist:80}],
+    [11.06, 'fade', '#event4text', {dur:0.5}],
+    [13.50, 'highlight', '#required', {words:'ज़रूरी', color:'#f2b705'}]
+  ]
+}
+</script>
+</section>
