@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s348" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="ledger" href="piece:ledger-card" transform="translate(135 180) scale(1.1)"/>
+    <text id="title" x="340" y="250" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700">Example · उदाहरण</text>
+    <text id="l1" x="340" y="325" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="600">Receipts ₹5,000 कम</text>
+    <text id="l2" x="340" y="435" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="600">Payments ₹2,000 कम</text>
+    <g id="l3">
+      <text x="340" y="545" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">CBS Receipt Mismatch</text>
+      <text id="l3-amt" x="1700" y="545" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">₹5,000</text>
+    </g>
+    <g id="l4">
+      <text x="340" y="655" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">CBS Payment Mismatch</text>
+      <text id="l4-amt" x="1700" y="655" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">₹2,000</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [5.86, {zoom: 1}], [11.62, {zoom: 1.06}]],
+    on: [
+      [0, 'type', '#title', {cps: 40}],
+      [0.86, 'type', '#l1', {cps: 16}],
+      [3.52, 'type', '#l2', {cps: 16}],
+      [5.86, 'reveal', '#l3', {from: 'left', dur: 0.7}],
+      [8.18, 'highlight', '#l3-amt', {color: '#f2b705'}],
+      [9.62, 'reveal', '#l4', {from: 'left', dur: 0.7}],
+      [11.30, 'highlight', '#l4-amt', {color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
