@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s020" data-in="fade" data-in-dur="0.5" data-section="PART 1 · THREE NEEDS AND 8 SEGMENTS" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Perforated postage stamp, held from the first frame. -->
+    <rect x="160" y="300" width="600" height="360" fill="#9e1b1b"/>
+    <rect x="160" y="300" width="600" height="360" fill="none" stroke="#fbf7ee" stroke-width="20" stroke-dasharray="1 24" stroke-linecap="round"/>
+    <rect x="188" y="328" width="544" height="304" fill="none" stroke="#d58178" stroke-width="3"/>
+    <text id="it" x="460" y="520" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="120" font-weight="700">IT 2.0</text>
+    <text id="apt" x="1300" y="300" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="110" font-weight="700">APT</text>
+    <text id="full" x="1300" y="390" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="56" font-weight="700">Advanced Postal Technology</text>
+    <text id="hindi" x="1300" y="458" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">उन्नत डाक प्रौद्योगिकी</text>
+    <g id="postmark" fill="none" stroke="#9e1b1b">
+      <circle cx="1300" cy="720" r="170" stroke-width="7"/>
+      <circle cx="1300" cy="720" r="156" stroke-width="2"/>
+    </g>
+    <text id="date" x="1300" y="710" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="40" font-weight="700">4 August 2025</text>
+    <text id="nation" x="1300" y="765" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">देशभर transition</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.36, 'words', '#it'],
+      [3.58, 'type', '#full', {cps: 24}],
+      [4.6, 'fade', '#hindi'],
+      [6.16, 'stamp', '#apt'],
+      [8.02, 'draw', '#postmark', {dur: 0.5}],
+      [8.56, 'words', '#date'],
+      [9.0, 'fade', '#nation']
+    ]
+  }
+  </script>
+</section>
