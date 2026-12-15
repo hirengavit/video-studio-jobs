@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s347" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="mm-card">
+<rect x="360" y="260" width="1200" height="360" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+<rect x="360" y="260" width="1200" height="18" rx="9" fill="#9e1b1b"/>
+<text x="960" y="418" text-anchor="middle" font-family="Inter, sans-serif" font-size="100" font-weight="700" fill="#9e1b1b">Mismatch</text>
+<text id="mm-hi" x="960" y="535" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" fill="#6f6a63">बेमेल</text>
+</g>
+<g id="previous-detail">
+<g id="broken-link" fill="none" stroke="#2b2622" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"><path d="M585 752 l-35 35 a32 32 0 0 0 45 45 l35 -35"/><path d="M651 764 l35 -35 a32 32 0 0 1 45 45 l-35 35"/><path d="M631 743 l-9 -23 M661 830 l-9 -23"/></g>
+<g id="tech-pill"><rect x="780" y="700" width="590" height="160" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1075" y="800" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">Technical गड़बड़ी</text></g>
+</g>
+<text id="missed-line" x="960" y="460" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सही CBS लेनदेन, daily accounting data से छूटा</text>
+<path id="arrow-r" d="M780 492 L540 535 M540 535 l19 -25 M540 535 l31 3" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="arrow-p" d="M1140 492 L1380 535 M1380 535 l-19 -25 M1380 535 l-31 3" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="receipt-head">
+<rect x="180" y="550" width="720" height="300" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+<rect x="195" y="565" width="690" height="270" rx="12" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>
+<text x="540" y="668" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">CBS Receipt Mismatch</text>
+<text id="receipt-hi" x="540" y="753" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#6f6a63">CBS प्राप्ति बेमेल</text>
+</g>
+<g id="payment-head">
+<rect x="1020" y="550" width="720" height="300" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+<rect x="1035" y="565" width="690" height="270" rx="12" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="3 15" stroke-linecap="round"/>
+<text x="1380" y="668" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">CBS Payment Mismatch</text>
+<text id="payment-hi" x="1380" y="753" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#6f6a63">CBS भुगतान बेमेल</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0, 'out', '#previous-detail', {dur: 0.3, scale: 1}],
+  [0.4, 'words', '#missed-line', {gap: 0.18, from: 'none'}],
+  [2.16, 'underline', '#missed-line', {words: 'छूटा', color: '#f2b705', dur: 0.4}],
+  [3.46, 'draw', '#arrow-r', {dur: 0.45}],
+  [3.46, 'pop', '#receipt-head'],
+  [4.06, 'fade', '#receipt-hi', {dur: 0.4}],
+  [5.86, 'draw', '#arrow-p', {dur: 0.45}],
+  [5.86, 'pop', '#payment-head'],
+  [6.40, 'fade', '#payment-hi', {dur: 0.4}],
+  [7.76, 'pulse', '#receipt-head', {amount: 0.025}],
+  [7.76, 'pulse', '#payment-head', {amount: 0.025}]
+ ],
+ update(t, section, $) {
+  const p = Math.min(1, Math.max(0, t / 0.55));
+  const q = p * p * (3 - 2 * p);
+  const s = 1 - 0.45 * q;
+  const x = 432 * q;
+  const y = 37 * q;
+  $('#mm-card').forEach(el => el.setAttribute('transform', `translate(${x} ${y}) scale(${s})`));
+ }
+}
+</script>
+</section>
