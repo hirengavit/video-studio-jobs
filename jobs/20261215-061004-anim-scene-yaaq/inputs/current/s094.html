@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s094" data-in="fade" data-in-dur="0.5" data-section="PART 4 · LINKS, EQUIPMENT, BANDWIDTH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="245" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Exchange से PC तक</text>
+    <g fill="none" stroke="#c7bda9" stroke-width="3" stroke-dasharray="10 10">
+      <rect x="120" y="400" width="280" height="320" rx="18"/>
+      <rect x="470" y="400" width="280" height="320" rx="18"/>
+      <rect x="820" y="400" width="280" height="320" rx="18"/>
+      <rect x="1170" y="400" width="280" height="320" rx="18"/>
+      <rect x="1520" y="400" width="280" height="320" rx="18"/>
+    </g>
+    <use id="exchange" href="piece:exchange-icon" transform="translate(143 470) scale(0.9)"/>
+    <use id="modem" href="piece:modem-icon" transform="translate(493 470) scale(0.9)"/>
+    <path id="arrow" d="M410 560 H460 M410 560 l12 -10 M410 560 l12 10 M460 560 l-12 -10 M460 560 l-12 10" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="exchange-name" x="260" y="788" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Exchange</text>
+    <g id="exchange-desc" fill="#6f6a63" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">
+      <text x="260" y="846" font-family="Noto Sans Devanagari, Inter, sans-serif">service provider</text>
+      <text x="260" y="898" font-family="Noto Sans Devanagari, Inter, sans-serif">का सिरा</text>
+    </g>
+    <text id="modem-name" x="610" y="788" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Modem</text>
+    <g id="modem-desc" fill="#6f6a63" text-anchor="middle" font-size="40">
+      <text x="610" y="846" font-family="Noto Sans Devanagari, Inter, sans-serif">connection को</text>
+      <text x="610" y="898" font-family="Noto Sans Devanagari, Inter, sans-serif">लायक बनाता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.26, 'pop', '#exchange'],
+      [4.34, 'fade', '#exchange-name'],
+      [4.84, 'fade', '#exchange-desc'],
+      [7.32, 'pop', '#modem'],
+      [7.32, 'draw', '#arrow', {dur: 0.7}],
+      [7.32, 'fade', '#modem-name'],
+      [8.54, 'fade', '#modem-desc']
+    ]
+  }
+  </script>
+</section>
