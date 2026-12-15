@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s265" data-in="cut" data-section="PART 12 · AADHAAR TRANSACTIONS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:complaint-form-sheet" transform="translate(214 192) scale(1.7)"/>
+  <text id="form-title" x="520" y="270" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#ffffff">SB-eKYC-AOF</text>
+  <g id="amount-mark">
+    <rect x="275" y="573" width="490" height="76" rx="8" fill="#fde9a6"/>
+    <text x="520" y="625" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">₹ रकम</text>
+  </g>
+  <g id="deposit">
+    <rect x="765" y="547" width="230" height="80" rx="18" fill="#f3ead6"/>
+    <text x="880" y="602" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">= जमा</text>
+  </g>
+  <g id="account">
+    <rect x="1060" y="360" width="700" height="300" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1060" y="360" width="700" height="105" rx="26" fill="#9e1b1b"/>
+    <rect x="1060" y="420" width="700" height="45" fill="#9e1b1b"/>
+    <text x="1410" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#ffffff">POSA</text>
+    <text x="1410" y="526" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">जमाकर्ता का खाता</text>
+    <rect x="1120" y="552" width="250" height="80" rx="40" fill="none" stroke="#2e7d4f" stroke-width="3" opacity="0.25"/>
+    <rect x="1450" y="552" width="250" height="80" rx="40" fill="none" stroke="#2e7d4f" stroke-width="3" opacity="0.25"/>
+    <g id="single"><rect x="1120" y="552" width="250" height="80" rx="40" fill="#e6f1e9" stroke="#2e7d4f" stroke-width="3"/><text x="1245" y="608" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2e7d4f">Single</text></g>
+    <g id="joint"><rect x="1450" y="552" width="250" height="80" rx="40" fill="#e6f1e9" stroke="#2e7d4f" stroke-width="3"/><text x="1575" y="608" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2e7d4f">Joint B</text></g>
+  </g>
+  <path id="arrow" d="M1040 720 C 975 810, 900 820, 826 790 M826 790 L855 782 M826 790 L841 816" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'type', '#form-title', {cps: 25}],
+    [2.10, 'fade', '#amount-mark', {dur: 0.35}],
+    [3.3, 'pop', '#deposit'],
+    [4.81, 'slide', '#account', {from: 'right', dist: 250}],
+    [6.31, 'draw', '#arrow', {dur: 0.8}],
+    [10.43, 'pop', '#single'],
+    [11.29, 'pop', '#joint']
+  ]
+}
+</script>
+</section>
