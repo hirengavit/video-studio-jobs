@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s208" data-in="cut" data-section="PART 10 · IPPB SWEEP &amp; AEPS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="140" y="220" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">PART 10 · भाग 10</text>
+    <g id="posa-card">
+      <rect x="140" y="280" width="720" height="460" rx="12" fill="#9e1b1b"/>
+      <rect x="157" y="297" width="686" height="426" rx="4" fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="2 14" stroke-linecap="round"/>
+      <text x="500" y="447" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#fff">POSA</text>
+      <text id="full-name" x="500" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">Post Office Savings Account</text>
+      <text id="posa-hindi" x="500" y="622" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#fde9a6">डाकघर बचत खाता</text>
+    </g>
+    <g id="ippb-card">
+      <rect x="1060" y="280" width="720" height="460" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1420" y="447" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#9e1b1b">IPPB</text>
+      <text id="separate" x="1420" y="570" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">अलग payments bank</text>
+      <path d="M1280 585 H1360" fill="none" stroke="#f2b705" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="link" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M900 510 H1020 M900 510 l20 -18 M900 510 l20 18 M1020 510 l-20 -18 M1020 510 l-20 18"/>
+    </g>
+    <g id="arrows" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M890 463 C925 425 995 425 1030 463 M1030 463 l-22 -3 M1030 463 l-3 -22"/>
+      <path d="M1030 557 C995 595 925 595 890 557 M890 557 l22 3 M890 557 l3 22"/>
+    </g>
+    <g id="bottom-line">
+      <rect x="230" y="805" width="1460" height="115" rx="18" fill="#f3ead6"/>
+      <text x="960" y="878" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Eligible POSA ⟷ IPPB savings account</text>
+    </g>
+    <g id="linkage-card">
+      <rect x="140" y="760" width="1640" height="270" rx="18" fill="#f3ead6"/>
+      <text x="170" y="814" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">कब: IPPB खाता खोलते समय · बाद में access point या doorstep</text>
+      <g id="chip1">
+        <rect x="160" y="840" width="490" height="170" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="405" y="938" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" textLength="450" lengthAdjust="spacingAndGlyphs">active individual POSA</text>
+      </g>
+      <g id="chip2">
+        <rect x="680" y="840" width="620" height="170" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:posb-passbook" transform="translate(690 841) scale(0.4)"/>
+        <text x="925" y="938" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" textLength="355" lengthAdjust="spacingAndGlyphs">POSA passbook दिखाएँ</text>
+      </g>
+      <g id="chip3">
+        <rect x="1330" y="840" width="430" height="170" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:otp-phone" transform="translate(1340 851) scale(0.35)"/>
+        <text x="1420" y="938" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622" textLength="325" lengthAdjust="spacingAndGlyphs">सफल linkage पर SMS</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.23, 'draw', '#arrows', {dur: 0.6}],
+      [2.87, 'swap', '#bottom-line', {to: '#linkage-card', dur: 0.35}],
+      [3.83, 'pop', '#chip1'],
+      [8.47, 'pop', '#chip2'],
+      [9.62, 'pop', '#chip3']
+    ]
+  }
+  </script>
+</section>
