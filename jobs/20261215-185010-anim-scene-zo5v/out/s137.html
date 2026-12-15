@@ -1,0 +1,27 @@
+<section class="vs-scene" id="s137" data-section="APT · BAGS AND DELIVERY" data-series="POSTAL TECHNOLOGY" data-dur="10.69"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#fbf7ee"/><g id="device-panel" transform="translate(483 590) scale(1.15) translate(-483 -590)"><rect x="133" y="258" width="700" height="646" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><use href="piece:handheld-device" transform="translate(310 284) scale(1.14)"/><rect x="391" y="420" width="180" height="67" rx="10" fill="#fff9e3" stroke="#b8a579" stroke-width="3"/><text id="scan-display" x="480" y="467" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="735" text-anchor="middle" fill="#9e1b1b">scan ✓</text></g><g id="list-panel" transform="translate(1350 590) scale(1.12) translate(-1360 -590)"><rect x="927" y="258" width="866" height="646" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><g id="steps1"><rect x="952" y="300" width="816" height="145" rx="17" fill="#f3ead6" stroke="none" stroke-width="3"/><text id="stepword1" x="989" y="392" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="735" text-anchor="start" fill="#2b2622">articles scan</text></g><g id="steps2"><rect x="952" y="490" width="816" height="195" rx="17" fill="#fbf5e7" stroke="none" stroke-width="3"/><text id="stepword2" x="989" y="570" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="735" fill="#2b2622">cash / stamps पावती</text><rect display="none" id="func-mark" x="978" y="600" width="398" height="63" rx="12" fill="#fde9a6"/><text id="func-text" x="989" y="649" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="55" font-weight="735" fill="#2b2622">सही functions</text></g><g id="steps3"><rect x="952" y="712" width="816" height="145" rx="17" fill="#f3ead6" stroke="none" stroke-width="3"/><rect id="denom-mark" x="978" y="745" width="424" height="65" rx="12" fill="#fde9a6"/><text id="stepword3" x="989" y="795" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="55" font-weight="700" fill="#2b2622"><tspan id="denom-word" fill="#8a5d00">denominations</tspan> जाँच</text><use href="piece:cash-bundle-icon" transform="translate(1589 749) scale(0.45)"/></g><g id="invoice"><rect x="952" y="701" width="816" height="110" rx="14" fill="#f8edcf" stroke="#e3b852" stroke-width="3"/><text id="invoice-word" x="989" y="772" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="43" font-weight="700" fill="#9e1b1b">invoice → delivery करने वाला कर्मचारी</text></g><g id="cash"><rect x="952" y="837" width="816" height="110" rx="14" fill="#e4f1e5" stroke="#8ab399" stroke-width="3"/><text x="989" y="908" text-anchor="start" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="47" font-weight="700" fill="#205f3c">cash का काम पूरा</text><path id="tick" d="M1640 893l15 16 33-39" stroke="#205f3c" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g></g></svg><script type="text/scene">
+{on:[[0.06,"out","#denom-mark",{dur:0.42,scale:1}],[0.94,"pop","#invoice"],[4.6,"highlight","#invoice-word",{words:"invoice",color:"#fde9a6",opacity:1,dur:0.38,pad:7}],[7.36,"pop","#cash"],[9.04,"draw","#tick",{dur:0.30}]],
+update(t, section, $) {
+ const e=(st,d)=>{const p=Math.max(0,Math.min(1,(t-st)/d));return p*p*(3-2*p);};
+ const p=e(.06,.70), q=e(7.16,.36), c=e(.06,.42);
+ const word=$('#denom-word')[0];
+ if(word) word.setAttribute('fill','rgb('+Math.round(138-95*c)+','+Math.round(93-55*c)+','+Math.round(34*c)+')');
+ const set=(sel,key,value)=>$(sel)[0].setAttribute(key,String(value));
+ set('#device-panel','transform','translate(483 590) scale('+(1.15-.15*p)+') translate(-483 -590)');
+ set('#list-panel','transform','translate('+(1350+10*p)+' 590) scale('+(1.12-.12*p)+') translate(-1360 -590)');
+ set('#list-panel > rect','height',646+28*p+48*q);
+ set('#steps1','transform','translate(0 '+(-7*p)+')');
+ set('#steps2','transform','translate(0 '+(-61*p)+')');
+ set('#steps3','transform','translate(0 '+(-147*p)+')');
+ for(const [i,base] of [[1,145],[2,195],[3,145]]) {
+  set('#steps'+i+' > rect','height',base+(110-base)*p);
+  set('#steps'+i,'opacity',1-.34*p);
+ }
+ set('#stepword1','y',392-20*p);
+ set('#stepword2','y',570-36*p);
+ set('#func-text','y',649-72*p);
+ set('#stepword3','y',795-10*p);
+ const bundle=$('#steps3 [data-piece]')[0];
+ if(bundle) bundle.setAttribute('transform','translate(1589 '+(749+9*p)+') scale('+(0.45-0.15*p)+')');
+
+}}
+</script></section>
