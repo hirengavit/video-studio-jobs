@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s402" data-section="CLOSE" data-series="POSB · CBS" data-in="fade" data-in-dur="0.6">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:finacle-screen" transform="translate(240 230) scale(0.9)"/>
+    <g id="passbook">
+      <use href="piece:posb-passbook" transform="translate(1160 380) scale(0.9)"/>
+      <path id="rupee" d="M1485 489 H1555 M1485 509 H1555 M1490 489 C1545 489 1545 538 1490 538 H1487 L1540 592" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="code-1"><rect x="160" y="205" width="235" height="68" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="277.5" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CASBAO</text></g>
+    <g id="code-2"><rect x="860" y="205" width="235" height="68" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="977.5" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CSMDAY</text></g>
+    <g id="code-3"><rect x="160" y="685" width="220" height="68" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="270" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">HACINT</text></g>
+    <g id="code-4"><rect x="875" y="685" width="200" height="68" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="975" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">HIARM</text></g>
+    <path id="underline-codes" d="M390 805 C540 817 735 817 865 805" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [2.26, {zoom: 1}], [9.26, {zoom: 1.08, x: 30}]],
+    on: [
+      [2.26, 'slide', '#passbook', {from: 'right', dist: 240, spring: 'soft'}],
+      [4.40, 'draw', '#rupee', {dur: 0.8}],
+      [6.86, 'pop', '#code-1'],
+      [7.16, 'pop', '#code-2'],
+      [7.46, 'pop', '#code-3'],
+      [7.76, 'pop', '#code-4'],
+      [7.64, 'draw', '#underline-codes', {dur: 0.6}]
+    ]
+  }
+  </script>
+</section>
