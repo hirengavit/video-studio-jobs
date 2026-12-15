@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s384" data-in="cut" data-section="PART 18 · HELPLINES &amp; KEY DIFFERENCES" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="shot-ticket">
+      <g id="card-c">
+        <rect x="160" y="290" width="700" height="550" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <use href="piece:atm-card" transform="translate(270 350) scale(0.8)"/>
+        <text x="510" y="785" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">ATM / card शिकायत</text>
+      </g>
+      <g id="ticket-c">
+        <rect x="1060" y="290" width="700" height="550" rx="30" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <use href="piece:finacle-screen" transform="translate(1140 340) scale(0.6)"/>
+        <text x="1410" y="730" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Finacle</text>
+        <text x="1410" y="792" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" fill="#2b2622">technical ticket</text>
+      </g>
+      <g id="neq" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round">
+        <path d="M913 532 H1007 M913 576 H1007 M995 503 L925 605"/>
+      </g>
+    </g>
+    <g id="shot-safety">
+      <text x="160" y="255" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">card की सुरक्षा</text>
+      <use href="piece:atm-card" transform="translate(160 340) scale(1.2)"/>
+      <g id="lock" transform="translate(1510 192)">
+        <path id="lock-shackle" d="M36 73 V48 C36 0 112 0 112 48 V73" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round"/>
+        <rect x="15" y="68" width="118" height="93" rx="16" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+        <circle cx="74" cy="108" r="9" fill="#2b2622"/>
+        <path d="M74 115 V132" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+      </g>
+      <g id="chips">
+        <g id="c-card"><rect x="1040" y="370" width="720" height="112" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1090" y="443" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Card</text></g>
+        <g id="c-pin"><rect x="1040" y="502" width="720" height="112" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1090" y="575" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">PIN</text></g>
+        <g id="c-otp"><rect x="1040" y="634" width="720" height="112" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1090" y="707" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">OTP</text></g>
+        <g id="c-pass"><rect x="1040" y="766" width="720" height="112" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/><text x="1090" y="839" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">banking passwords</text></g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#shot-ticket'], [5.14, '#shot-safety']],
+    on: [
+      [0, 'slide', '#card-c', {from: 'left', dist: 120}],
+      [2.22, 'slide', '#ticket-c', {from: 'right', dist: 120}],
+      [4.04, 'draw', '#neq', {dur: 0.5}],
+      [6.66, 'pop', '#c-card'],
+      [7.46, 'pop', '#c-pin'],
+      [8.12, 'pop', '#c-otp'],
+      [9.60, 'pop', '#c-pass'],
+      [10.24, 'draw', '#lock-shackle', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
