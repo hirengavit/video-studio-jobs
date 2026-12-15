@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s051" data-in="cut" data-section="PART 2 · FINACLE COMMANDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="222" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">PPF + common</text>
+    <text x="1800" y="222" text-anchor="end" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">2 / 2</text>
+    <g id="left-panel">
+      <rect id="panel-bg" x="120" y="260" width="1680" height="740" rx="24" fill="#f3ead6"/>
+      <g id="htm-layout">
+        <g id="htm">
+          <rect width="440" height="250" rx="18" fill="#e7e1d5" stroke="#cfc5b3" stroke-width="3"/>
+          <text x="30" y="65" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#6f6a63">HTM</text>
+          <text x="30" y="124" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#6f6a63">लेनदेन maintenance</text>
+          <text x="30" y="182" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="37" fill="#6f6a63">MIS/TD/SCSS ब्याज</text>
+        </g>
+      </g>
+      <g id="cintc-layout">
+        <g id="cintc">
+          <rect width="440" height="250" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+          <text x="30" y="70" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">CINTC</text>
+          <g id="certificate">
+            <text x="30" y="140" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#2b2622">interest certificate</text>
+            <text x="30" y="197" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" fill="#2b2622">बनाना</text>
+          </g>
+        </g>
+      </g>
+    </g>
+    <g id="left-dim"><rect x="120" y="260" width="500" height="740" rx="24" fill="#d9d4cb" opacity="0.14"/></g>
+    <g id="right-card">
+      <rect x="680" y="260" width="1120" height="740" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="735" y="340" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">दिखाना / छापना — 4</text>
+      <g id="note"><text id="different" x="735" y="414" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#6f6a63">हर एक का काम अलग</text></g>
+      <g id="rows" stroke="#ead9a8" stroke-width="3" fill="#fbf7ee">
+        <rect x="730" y="465" width="1020" height="100" rx="12"/>
+        <rect x="730" y="590" width="1020" height="100" rx="12"/>
+        <rect x="730" y="715" width="1020" height="100" rx="12"/>
+        <rect x="730" y="840" width="1020" height="100" rx="12"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.22, 'pop', '#cintc'],
+      [2.96, 'fade', '#certificate', {dur: 0.4}],
+      [5.50, 'slide', '#right-card', {from: 'right', dist: 180}],
+      [6.68, 'fade', '#rows', {dur: 0.5}],
+      [6.68, 'fade', '#left-dim', {dur: 0.5}],
+      [9.47, 'fade', '#note', {dur: 0.4}],
+      [10.49, 'underline', '#different', {color: '#f2b705', dur: 0.5}]
+    ],
+    update(t, section, $) {
+      const p = Math.max(0, Math.min(1, (t - 5.5) / 0.7));
+      const e = p * p * (3 - 2 * p);
+      const mix = (a, b) => a + (b - a) * e;
+      $('#panel-bg')[0].setAttribute('width', mix(1680, 500));
+      $('#htm-layout')[0].setAttribute('transform', `translate(150 ${mix(400, 300)}) scale(${mix(1.7, 1)})`);
+      $('#cintc-layout')[0].setAttribute('transform', `translate(${mix(1000, 150)} ${mix(400, 590)}) scale(${mix(1.7, 1)})`);
+    }
+  }
+  </script>
+</section>
