@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s111" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The unfilled RBI card is carried into the next scene. -->
+    <rect x="120" y="300" width="460" height="460" rx="24" fill="none" stroke="#b6ada0" stroke-width="4" stroke-dasharray="14 12"/>
+    <rect x="730" y="300" width="460" height="460" rx="24" fill="none" stroke="#b6ada0" stroke-width="4" stroke-dasharray="14 12"/>
+    <g id="sponsor-card">
+      <rect x="730" y="300" width="460" height="460" rx="24" fill="#9e1b1b" stroke="#7d1414" stroke-width="4"/>
+      <path d="M750 320 H1170 V740 H750 Z" fill="none" stroke="#e4aaa0" stroke-width="3" stroke-dasharray="6 10"/>
+      <text x="960" y="420" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="56">Sponsor bank</text>
+      <text x="960" y="480" text-anchor="middle" fill="#ffffff" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40">प्रायोजक बैंक</text>
+    </g>
+    <g id="bank-name" fill="#ffffff" font-family="Inter, sans-serif" font-size="40" text-anchor="middle">
+      <text x="960" y="555">India Post</text>
+      <text x="960" y="610">Payments Bank</text>
+      <text x="960" y="665">(IPPB)</text>
+    </g>
+    <g id="posb-card">
+      <rect x="1340" y="300" width="460" height="460" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1570" y="390" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-weight="700" font-size="64">POSB</text>
+      <use href="piece:posb-passbook" transform="translate(1474 410) scale(0.32)"/>
+      <g id="neft-chip"><rect x="1380" y="635" width="170" height="68" rx="34" fill="#f3ead6"/><text x="1465" y="681" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">NEFT</text></g>
+      <g id="rtgs-chip"><rect x="1590" y="635" width="170" height="68" rx="34" fill="#f3ead6"/><text x="1675" y="681" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">RTGS</text></g>
+    </g>
+    <g id="dop"><rect x="1495" y="210" width="150" height="64" rx="32" fill="#f3ead6"/><text x="1570" y="256" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="42" font-weight="700">DoP</text></g>
+    <path id="connection" d="M1200 530 H1330 M1312 512 L1330 530 L1312 548" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="sub-label"><text x="1265" y="960" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">sub-membership · उप-सदस्यता</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.36, 'pop', '#neft-chip'],
+      [3.06, 'pop', '#rtgs-chip'],
+      [4.60, 'pop', '#sponsor-card'],
+      [5.90, 'fade', '#bank-name', {dur: 0.5}],
+      [8.34, 'pop', '#dop'],
+      [9.60, 'draw', '#connection', {dur: 0.6}],
+      [9.90, 'fade', '#sub-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
