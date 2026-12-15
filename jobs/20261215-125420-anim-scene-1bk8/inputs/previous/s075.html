@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="PART 3 · DAY CLOSURE &amp; REPORTS" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="api">
+    <rect x="360" y="180" width="1200" height="260" rx="8" fill="#ffffff" stroke="#ead9a8" stroke-width="8" stroke-dasharray="4 14" stroke-linecap="round"/>
+    <rect x="380" y="200" width="1160" height="220" rx="4" fill="none" stroke="#ead9a8" stroke-width="2"/>
+    <text x="960" y="292" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#9e1b1b">API</text>
+    <text id="full-name" x="960" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Application Programming Interface</text>
+    <text id="meaning" x="960" y="405" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">दो applications के बीच data का तय रास्ता</text>
+    <g id="finacle"><use href="piece:finacle-screen" transform="translate(200 590) scale(0.5)"/><text x="425" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Finacle</text></g>
+    <g id="apt"><use href="piece:system-screen-icon" transform="translate(1300 550) scale(0.9)"/><text x="1480" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">APT</text></g>
+    <g id="route"><path d="M680 735 H1215 M1180 700 L1215 735 L1180 770" fill="none" stroke="#2b2622" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="api-tag"><rect x="884" y="654" width="150" height="62" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><text x="959" y="699" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">API</text></g>
+    <text id="gl-data" x="260" y="658" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">GL data</text>
+    <g id="data-card"><rect x="1130" y="710" width="116" height="54" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/><path d="M1150 728 H1226 M1150 745 H1205" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/></g>
+    <text id="staff-check" x="1480" y="1015" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">फिर भी staff जाँचता है</text>
+    <text id="dtr-name" x="1500" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Daily Transaction Report</text>
+    <g id="dtr-sheet"><use href="piece:invoice-sheet" transform="translate(1630 600) scale(0.8)"/><text x="1750" y="650" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">DTR</text></g>
+    <path id="tick" d="M1690 790 l35 35 l75 -90" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="env">
+    <rect x="120" y="200" width="1680" height="780" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="5"/>
+    <path d="M136 200 H1784 Q1800 200 1800 216 V310 H120 V216 Q120 200 136 200 Z" fill="#9e1b1b"/>
+    <text x="960" y="274" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">Reports · दो environments</text>
+    <rect x="122" y="312" width="1676" height="105" fill="#f3ead6"/>
+    <path d="M120 417 H1800 M120 677 H1800 M580 312 V980 M980 312 V980 M1430 312 V980" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <g id="columns" font-size="44" font-weight="700" fill="#2b2622">
+      <text x="350" y="380" text-anchor="middle" font-family="Inter, sans-serif">Environment</text>
+      <text x="780" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif">क्या</text>
+      <text x="1205" y="380" text-anchor="middle" font-family="Inter, sans-serif">reports</text>
+      <text x="1615" y="380" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif">कब</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  shots: [[0, '#api'], [7.62, '#env']],
+  on: [
+    [0, 'move', '#data-card', {by: [80, 0], spring: 'slow'}],
+    [2.32, 'fade', '#staff-check', {dur: 0.5}],
+    [3.75, 'pop', '#dtr-sheet'],
+    [3.75, 'type', '#dtr-name', {cps: 25}],
+    [6.05, 'draw', '#tick', {dur: 0.6}],
+    [8.90, 'reveal', '#columns', {from: 'left', dur: 0.6}]
+  ]
+}
+</script>
+</section>
