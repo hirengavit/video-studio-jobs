@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s060" data-in="cut" data-section="PART 2 · FINACLE COMMANDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="prior-panel">
+    <use href="piece:finacle-screen" transform="translate(160 260) scale(0.55)"/>
+    <g>
+      <rect x="730" y="244" width="1020" height="300" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g transform="translate(780 300)" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 39 V27 a22 22 0 0 1 44 0 v12"/>
+        <rect x="4" y="39" width="60" height="52" rx="8" fill="#f3ead6"/>
+        <circle cx="34" cy="62" r="4" fill="#2b2622"/>
+      </g>
+      <path d="M786 459 l15 15 30 -33" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="permissions" x="875" y="345" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">permissions और controls</text>
+      <text id="meaning" x="875" y="448" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">= command के मतलब का हिस्सा</text>
+    </g>
+    </g>
+    <g id="trap">
+      <rect x="160" y="650" width="1600" height="300" rx="28" fill="#9e1b1b"/>
+      <path d="M235 768 L270 702 L305 768 Z" fill="#fde9a6" stroke="#fde9a6" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M270 724 v19" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+      <circle cx="270" cy="754" r="3.5" fill="#9e1b1b"/>
+      <text x="340" y="754" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="question" x="235" y="857" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#ffffff">verification function है → हर बार अलग checker?</text>
+    </g>
+    <g id="wrong-card">
+      <rect x="160" y="205" width="1600" height="145" rx="22" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+      <text id="wrong-text" x="225" y="296" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">हर बार अलग checker चाहिए</text>
+      <path id="cross" d="M1650 251 l46 46 m0 -46 l-46 46" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+    <g id="answer-card">
+      <rect x="160" y="375" width="1600" height="235" rx="22" fill="#e7f2ea" stroke="#2e7d4f" stroke-width="4"/>
+      <text id="answer-first" x="230" y="460" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Aadhaar procedure में अपने-आप verify</text>
+      <text id="answer-last" x="230" y="548" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#2e7d4f">→ अलग checker ज़रूरी नहीं</text>
+      <g id="fingerprint" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round">
+        <path d="M1514 480 C1514 420 1602 420 1602 480 C1602 511 1598 539 1588 560"/>
+        <path d="M1528 493 V478 C1528 437 1587 437 1587 478 C1587 514 1581 540 1574 558"/>
+        <path d="M1542 529 C1547 511 1545 490 1545 478 C1545 461 1572 461 1572 478 C1572 511 1567 539 1560 557"/>
+      </g>
+      <path id="tick" d="M1650 522 l20 20 39 -46" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.1, 'out', '#prior-panel', {dur: 0.4, scale: 1}],
+      [0, 'fade', '#wrong-card', {dur: 0.35}],
+      [2.82, 'strike', '#wrong-text', {color: '#4b4f58', width: 5, dur: 0.4}],
+      [2.82, 'draw', '#cross', {dur: 0.45}],
+      [3.90, 'slide', '#answer-card', {from: 'right', dist: 100, spring: 'soft'}],
+      [3.90, 'words', '#answer-first', {gap: 0.13, dist: 8}],
+      [6.22, 'draw', '#fingerprint', {dur: 0.7}],
+      [8.20, 'words', '#answer-last', {gap: 0.12, dist: 8}],
+      [9.80, 'draw', '#tick', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
