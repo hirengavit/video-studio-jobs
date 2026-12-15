@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="INTRODUCTION · LECTURE MAP" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <style>#s002-drc, #s002-drc-label, #s002-backup-link, #s002-cm { opacity: 0; }</style>
+    <rect id="centre-light" x="228" y="277" width="540" height="394" rx="31" fill="#fde9a6" stroke="#f2b705" stroke-width="4"/>
+    <use href="piece:itmp-network-map" transform="translate(216 270) scale(1.2)"/>
+    <text id="title" x="960" y="235" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">एक common system</text>
+    <text x="504" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CBS · common system</text>
+    <g id="posb">
+      <rect x="414" y="183" width="180" height="70" rx="35" fill="#9e1b1b"/>
+      <text x="504" y="232" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">POSB</text>
+    </g>
+    <g id="finacle">
+      <rect x="732" y="702" width="320" height="82" rx="41" fill="#9e1b1b"/>
+      <text x="892" y="758" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">Finacle</text>
+    </g>
+    <text id="app" x="892" y="842" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">banking application</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [6.46, {zoom: 1}], [8.0, {on: '#dc', zoom: 1.12}]],
+    on: [
+      [0.54, 'pulse', '#offices', {amount: 0.06}],
+      [1.90, 'draw', '#wan-links', {dur: 1.0}],
+      [1.90, 'fade', '#title', {dur: 0.4}],
+      [2.98, 'fade', '#centre-light', {dur: 0.4}],
+      [3.96, 'pop', '#posb'],
+      [6.46, 'pop', '#finacle'],
+      [6.96, 'fade', '#app', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
