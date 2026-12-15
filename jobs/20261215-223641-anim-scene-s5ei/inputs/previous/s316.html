@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s316" data-in="fade" data-in-dur="0.5" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="140" y="263" width="10" height="49" rx="5" fill="#f2b705"/>
+      <text x="175" y="302" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">PART 15 · भाग 15</text>
+      <text x="140" y="464" font-family="Inter, sans-serif" font-size="105" font-weight="800" fill="#2b2622">CPRC Accounting</text>
+      <text x="140" y="580" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="61" font-weight="700" fill="#9e1b1b">CBS लेनदेन का हिसाब कहाँ होता है</text>
+      <path d="M145 620 H1010" stroke="#f2b705" stroke-width="11" stroke-linecap="round"/>
+      <g>
+        <rect x="1290" y="240" width="400" height="510" rx="22" fill="#9e1b1b"/>
+        <rect x="1320" y="270" width="340" height="350" rx="12" fill="#fbf7ee"/>
+        <g fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1395" y="320" width="195" height="250" rx="13"/><path d="M1430 320 V570 M1460 370 H1550 M1460 395 H1550 M1460 430 H1545 M1460 453 H1545"/>
+        </g>
+        <text x="1495" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">₹</text>
+        <text x="1330" y="709" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">15</text>
+        <text x="1650" y="700" text-anchor="end" font-family="Inter, sans-serif" font-size="30" font-weight="800" fill="#fde9a6">POSB</text>
+      </g>
+      <g id="postmark">
+        <use href="piece:order-postmark" transform="translate(1500 760) scale(0.8)"/>
+        <text x="1620" y="837" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="800" fill="#9e1b1b">SB ORDERS</text>
+        <text x="1620" y="871" text-anchor="middle" font-family="Inter, sans-serif" font-size="21" font-weight="700" fill="#9e1b1b">12/2025 · 16/2025</text>
+        <text x="1620" y="903" text-anchor="middle" font-family="Inter, sans-serif" font-size="23" font-weight="700" fill="#9e1b1b">10/2026</text>
+      </g>
+    </g>
+    <g id="two">
+      <rect x="120" y="260" width="780" height="620" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1020" y="260" width="780" height="620" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="120" y="260" width="780" height="14" rx="7" fill="#9e1b1b"/>
+      <rect x="1020" y="260" width="780" height="14" rx="7" fill="#9e1b1b"/>
+      <text x="180" y="357" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Customer ledger</text>
+      <text x="1080" y="357" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Office का daily हिसाब</text>
+      <use href="piece:posb-passbook" transform="translate(180 408) scale(0.53)"/>
+      <use href="piece:invoice-sheet" transform="translate(1200 410) scale(0.75)"/>
+      <g id="transactions">
+        <rect x="180" y="675" width="610" height="72" rx="10" fill="#fde9a6"/>
+        <text x="204" y="726" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">खाते के लेनदेन</text>
+      </g>
+      <g id="balance">
+        <text x="204" y="820" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">balance</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#title'], [3.56, '#two']],
+    on: [
+      [1.2, 'stamp', '#postmark', {spring: 'soft', rot: -4}],
+      [6.1, 'fade', '#transactions', {dur: 0.4}],
+      [8.4, 'fade', '#balance', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
