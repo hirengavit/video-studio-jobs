@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s011" data-in="cut" data-section="PART 1 · CBS, FINACLE &amp; IDENTITY" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="transfer-card">
+      <rect x="160" y="380" width="700" height="320" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="transfer" x="510" y="526" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">खाता transfer</text>
+      <g id="not-needed">
+        <path d="M310 602 l34 34 m0 -34 l-34 34" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+        <text x="380" y="633" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#4b4f58">ज़रूरत नहीं</text>
+      </g>
+    </g>
+    <text id="eligible" x="510" y="340" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">eligible लेनदेन</text>
+    <use href="piece:posb-passbook" transform="translate(360 800) scale(0.5)"/>
+    <g id="finacle-card">
+      <rect x="980" y="300" width="780" height="480" rx="14" fill="#9e1b1b"/>
+      <rect x="1002" y="322" width="736" height="436" rx="4" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <path d="M980 320 v440 M1760 320 v440" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="1 24" stroke-linecap="round"/>
+      <text x="1370" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#ffffff">Finacle</text>
+      <g id="posb-chip">
+        <rect x="1281" y="538" width="178" height="63" rx="31" fill="#7d1414"/>
+        <text x="1370" y="584" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">POSB</text>
+      </g>
+      <text id="meaning" x="1370" y="681" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">POSB का banking application</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.50, 'fade', '#eligible', {dur: 0.3}],
+      [3.10, 'highlight', '#transfer', {words: 'transfer', color: '#f2b705', opacity: 0.35}],
+      [4.84, 'strike', '#transfer', {color: '#4b4f58', width: 6, dim: 0.7}],
+      [4.84, 'pop', '#not-needed'],
+      [5.73, 'slide', '#finacle-card', {from: 'right', dist: 240}],
+      [6.43, 'pop', '#posb-chip'],
+      [9.75, 'fade', '#meaning', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
