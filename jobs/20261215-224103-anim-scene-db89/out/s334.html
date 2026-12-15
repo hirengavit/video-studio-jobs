@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s334" data-in="cut" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="form16a">
+      <g transform="translate(175 270) rotate(-5 230 290)">
+        <rect x="0" y="0" width="455" height="570" rx="12" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+        <path d="M54 140 H400 M54 210 H400 M54 280 H400 M54 350 H400 M54 420 H320" stroke="#c8bda7" stroke-width="5"/>
+      </g>
+      <g id="duplicate-sheet" transform="translate(245 310) rotate(3 230 290)">
+        <rect width="455" height="570" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="25" y="25" width="405" height="80" rx="6" fill="#f3ead6"/>
+        <text x="52" y="80" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Return</text>
+        <path d="M54 155 H400 M54 225 H400 M54 295 H400 M54 365 H400 M54 435 H320" stroke="#c8bda7" stroke-width="5"/>
+      </g>
+      <g id="duplicate-tag"><rect x="310" y="490" width="340" height="82" rx="41" fill="#4b4f58"/><text x="480" y="546" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#fff">duplicate</text></g>
+      <path id="sheet-strike" d="M285 715 L665 390" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      <g id="correction"><rect x="300" y="875" width="280" height="82" rx="41" fill="#2e7d4f"/><text x="440" y="930" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="46" font-weight="700" fill="#fff">सुधार</text></g>
+      <g id="cprc-card"><rect x="780" y="400" width="400" height="220" rx="18" fill="#9e1b1b"/><rect x="798" y="418" width="364" height="184" rx="10" fill="none" stroke="#b8403a" stroke-width="3"/><text x="980" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#fff">CPRC</text></g>
+      <g id="form"><use href="piece:invoice-sheet" transform="translate(1335 300) scale(1.3)"/><text id="form-title" x="1530" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Form 16A</text></g>
+      <path id="arrow" d="M1200 510 H1295 M1270 485 L1295 510 L1270 535" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="delivery">
+        <path d="M1515 835 V930 H1205 V835 M1180 860 L1205 835 L1230 860" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+        <g transform="translate(-397.5 -200.5) scale(1.3)">
+        <rect x="1325" y="835" width="104" height="70" rx="5" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+        <path d="M1327 838 L1377 875 L1427 838" fill="none" stroke="#2b2622" stroke-width="4"/>
+        </g>
+        <g transform="translate(-300 -408.5) scale(1.3)">
+        <path d="M850 775 L1000 700 L1150 775 V945 H850 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <rect x="895" y="790" width="210" height="95" rx="5" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1000" y="856" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">HOs</text>
+        <path d="M970 945 V905 H1030 V945" fill="none" stroke="#2b2622" stroke-width="4"/>
+        </g>
+      </g>
+      <text id="deductees" x="1000" y="880" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">deductees तक</text>
+    </g>
+    <g id="hrms">
+      <use href="piece:term-stamp-card" transform="translate(360 220)"/>
+      <text id="hrms-title" x="960" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="700" fill="#fff">HRMS</text>
+      <text id="hrms-full" x="960" y="495" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#fde9a6">Human Resources Management System</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#form16a'], [5.95, '#hrms']],
+    on: [
+      [0, 'move', '#cprc-card', {by:[0,-160]}],
+      [0, 'move', '#arrow', {by:[0,-160]}],
+      [0.5, 'fade', '#delivery', {dur:0.5}],
+      [2.94, 'fade', '#deductees', {dur:0.4}],
+      [6.89, 'pop', '#hrms-title'],
+      [8.79, 'reveal', '#hrms-full', {dur:0.7}]
+    ]
+  }
+  </script>
+</section>
