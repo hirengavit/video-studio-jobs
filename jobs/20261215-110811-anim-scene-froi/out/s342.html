@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s342" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dtr" transform="translate(220 260)">
+      <use href="piece:invoice-sheet"/>
+      <text x="150" y="66" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">DTR</text>
+    </g>
+    <g id="finacle" transform="translate(1040 250) scale(0.75)">
+      <use href="piece:finacle-screen"/>
+      <text x="100" y="110" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Finacle</text>
+    </g>
+    <g id="equals" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M690 440 H850 M690 490 H850"/>
+      <path d="M744 374 C744 337 797 330 811 358 C823 383 810 399 783 411 M781 425 h1"/>
+    </g>
+    <rect id="auto-band" x="220" y="760" width="1480" height="140" rx="20" fill="#f3ead6"/>
+    <text id="auto-line" x="960" y="849" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Automation के बाद भी मिलान ज़रूरी</text>
+    <g id="bo-pill">
+      <rect x="220" y="690" width="260" height="60" rx="30" fill="#9e1b1b"/>
+      <text x="350" y="732" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#ffffff">BO · BPM</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [5.72, {zoom: 1.05}]],
+    on: [
+      [0.98, 'pulse', '#dtr'],
+      [2.28, 'slide', '#finacle', {from: 'right'}],
+      [4.24, 'draw', '#equals'],
+      [5.72, 'fade', '#auto-band', {dur: 0.25}],
+      [5.72, 'words', '#auto-line'],
+      [7.18, 'underline', '#auto-line', {words: 'मिलान ज़रूरी', color: '#9e1b1b'}],
+      [8.16, 'pop', '#bo-pill']
+    ]
+  }
+  </script>
+</section>
