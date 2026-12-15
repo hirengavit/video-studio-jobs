@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s029" data-in="cut" data-section="PART 2 · DATA CENTRE AND DRC" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="235" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">काम का तरीका बदला</text>
+  <g id="left">
+    <rect x="120" y="320" width="800" height="640" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text id="left-title" x="520" y="400" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">standalone local server-based</text>
+    <g id="local1"><use href="piece:po-building-icon" transform="translate(110 515) scale(0.75)"/><use href="piece:rmfs-server" transform="translate(275 590) scale(0.5)"/></g>
+    <g id="local2"><use href="piece:po-building-icon" transform="translate(360 515) scale(0.75)"/><use href="piece:rmfs-server" transform="translate(525 590) scale(0.5)"/></g>
+    <g id="local3"><use href="piece:po-building-icon" transform="translate(610 515) scale(0.75)"/><use href="piece:rmfs-server" transform="translate(775 590) scale(0.5)"/></g>
+    <text id="left-caption" x="520" y="1014" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">office अपने server पर टिका</text>
+  </g>
+  <path id="arrow" d="M 938 620 L 982 620 M 968 606 L 982 620 L 968 634" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="right">
+    <rect x="1000" y="320" width="800" height="640" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="right-title" x="1400" y="400" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">uniform central server-based</text>
+    <g id="links" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"><path d="M1400 705 L1145 754"/><path d="M1400 705 L1400 754"/><path d="M1400 705 L1655 754"/></g>
+    <use id="central" href="piece:rmfs-server" transform="translate(1220 390) scale(0.9)"/>
+    <g id="office1"><use href="piece:po-building-icon" transform="translate(995 700) scale(0.75)"/></g>
+    <g id="office2"><use href="piece:po-building-icon" transform="translate(1250 700) scale(0.75)"/></g>
+    <g id="office3"><use href="piece:po-building-icon" transform="translate(1505 700) scale(0.75)"/></g>
+    <text id="right-caption" x="1400" y="1014" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">कई offices, centre के applications और data</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1.04, x: -25}], [4.94, {zoom: 1.04, x: 25}, 'inOut'], [10.42, {zoom: 1.04, x: 25}], [11.4, {zoom: 1}, 'inOut']],
+  on: [
+    [1.44, 'pulse', '#local1', {amount: 0.12}],
+    [2.44, 'words', '#left-caption', {gap: 0.2}],
+    [7.16, 'pulse', '#office1, #office2, #office3', {amount: 0.12, stagger: 0.15}],
+    [8.26, 'words', '#right-caption', {gap: 0.2}]
+  ]
+}
+</script>
+</section>
