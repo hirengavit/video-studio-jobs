@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s176" data-in="fade" data-in-dur="0.5" data-section="SUMMARY" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Envelope card: the flap and seal anchor the recap from the first frame. -->
+    <rect x="140" y="180" width="1640" height="800" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M142 204 Q142 180 166 180 H1754 Q1778 180 1778 204 V326 L960 410 L142 326 Z" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M142 205 L960 410 L1778 205" fill="none" stroke="#d9c8a4" stroke-width="3"/>
+    <circle cx="960" cy="363" r="55" fill="#9e1b1b"/>
+    <text x="960" y="381" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="54" font-weight="700">3</text>
+    <text id="network" x="245" y="278" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="76" font-weight="700">Network</text>
+    <g id="row1">
+      <line x1="250" y1="485" x2="385" y2="485" stroke="#2b2622" stroke-width="8" stroke-linecap="round"/>
+      <text x="440" y="503" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">NSP-1 · BSNL · primary</text>
+    </g>
+    <path id="tick1" d="M1600 479 l18 18 l35 -39" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="240" y1="535" x2="1680" y2="535" stroke="#ead9a8" stroke-width="2"/>
+    <g id="row2">
+      <line x1="250" y1="600" x2="385" y2="600" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-dasharray="20 17"/>
+      <text x="440" y="618" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">NSP-2 · Sify · backup</text>
+    </g>
+    <path id="tick2" d="M1600 594 l18 18 l35 -39" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="240" y1="650" x2="1680" y2="650" stroke="#ead9a8" stroke-width="2"/>
+    <g id="row3">
+      <use href="piece:usb-dongle-icon" transform="translate(255 688) scale(0.4)"/>
+      <text x="440" y="733" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">Dongle = device</text>
+    </g>
+    <path id="tick3" d="M1600 709 l18 18 l35 -39" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="240" y1="765" x2="1680" y2="765" stroke="#ead9a8" stroke-width="2"/>
+    <text id="wan" x="250" y="849" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="62" font-weight="700">WAN</text>
+    <text id="expansion" x="440" y="849" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">= Wide Area Network</text>
+    <path id="tick4" d="M1600 824 l18 18 l35 -39" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.04, 'fade', '#network', {dur: 0.35}],
+      [2.02, 'fade', '#row1', {dur: 0.35}],
+      [3.92, 'draw', '#tick1', {dur: 0.3}],
+      [4.82, 'fade', '#row2', {dur: 0.35}],
+      [6.42, 'draw', '#tick2', {dur: 0.3}],
+      [7.58, 'fade', '#row3', {dur: 0.35}],
+      [8.86, 'draw', '#tick3', {dur: 0.3}],
+      [9.56, 'fade', '#wan', {dur: 0.3}],
+      [10.38, 'fade', '#expansion', {dur: 0.3}],
+      [11.22, 'draw', '#tick4', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
