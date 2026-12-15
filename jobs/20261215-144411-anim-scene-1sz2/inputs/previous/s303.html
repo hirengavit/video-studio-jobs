@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s303" data-in="cut" data-section="PART 14 · E-KYC AT BO (DREAM)" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="250" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">Conversion के लिए</text>
+  <g id="convert">
+    <rect x="700" y="360" width="520" height="320" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#2b2622">CIF</text>
+    <g id="same"><rect x="805" y="550" width="310" height="80" rx="40" fill="#2e7d4f"/><text x="960" y="604" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">CIF ID वही</text></g>
+    <rect x="160" y="460" width="400" height="120" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="360" y="534" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Aadhaar</text>
+    <path d="M560 520 H700" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <g id="mobile"><rect id="mobile-bg" x="1360" y="460" width="400" height="120" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/><text x="1560" y="534" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">mobile number</text></g>
+    <path d="M1220 520 H1360" fill="none" stroke="#2b2622" stroke-width="4"/>
+    <path id="tick-a" d="M605 502 l16 16 l29 -34" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="tick-m"><path d="M1270 502 l16 16 l29 -34" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="gap"><circle cx="1358" cy="448" r="32" fill="#4b4f58"/><text x="1358" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">?</text></g>
+  </g>
+  <g id="bpm"><rect x="200" y="790" width="240" height="100" rx="50" fill="#9e1b1b"/><text x="320" y="855" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#ffffff">BPM</text></g>
+  <g id="request"><use href="piece:complaint-form-sheet" transform="translate(565 750) scale(0.3)"/><text x="755" y="849" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">request</text></g>
+  <g id="flow" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M455 840 H535 M520 826 L535 840 L520 854"/><path d="M860 840 H1110 M1095 826 L1110 840 L1095 854"/></g>
+  <g id="office"><use href="piece:govt-building-icon" transform="translate(1155 750) scale(0.3)"/><text x="1500" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Account Office</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'draw', '#tick-a', {dur: 0.55}],
+    [0, 'draw', '#tick-m', {dur: 0.55}],
+    [1.34, 'color', '#mobile-bg', {to: '#dedbd5', dur: 0.3}],
+    [1.34, 'out', '#tick-m', {dur: 0.3}],
+    [1.34, 'pop', '#gap'],
+    [2.18, 'pop', '#bpm'],
+    [2.66, 'slide', '#request', {from: 'left', dist: 100}],
+    [4.58, 'draw', '#flow', {dur: 0.5}],
+    [4.58, 'pop', '#office'],
+    [7.68, 'pop', '#same']
+  ]
+}
+</script>
+</section>
