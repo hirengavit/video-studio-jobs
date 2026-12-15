@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s084" data-in="cut" data-section="PART 4 · ATM &amp; EMV CARDS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="120" y="226" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Postal ATM · timeline</text>
+    <line x1="160" y1="560" x2="1760" y2="560" stroke="#ead9a8" stroke-width="12" stroke-linecap="round"/>
+    <line id="first-segment" x1="160" y1="560" x2="220" y2="560" stroke="#9e1b1b" stroke-width="12" stroke-linecap="round"/>
+    <g fill="#fbf7ee" stroke="#b5aaa0" stroke-width="5">
+      <circle cx="220" cy="560" r="17"/><circle cx="520" cy="560" r="17"/>
+      <circle cx="820" cy="560" r="17"/><circle cx="1120" cy="560" r="17"/>
+      <circle cx="1420" cy="560" r="17"/><circle cx="1720" cy="560" r="17"/>
+    </g>
+    <circle id="first-stop" cx="220" cy="560" r="19" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="6"/>
+    <g id="first-card">
+      <rect id="card-bg" x="120" y="290" width="580" height="220" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="event-content">
+        <text id="date" x="150" y="330" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#9e1b1b">27 Feb 2014</text>
+        <text x="150" y="370" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">पहला ATM · Thyagaraya Nagar</text>
+        <text x="150" y="410" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">HO, Chennai</text>
+      </g>
+      <g id="inauguration" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">
+        <text x="150" y="452">उद्घाटन: Finance Minister</text>
+        <text x="150" y="490">P. Chidambaram</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.4, 'pop', '#first-stop', {spring: 'soft'}],
+      [2.36, 'slide', '#first-card', {from: 'up', dist: 25, spring: 'soft'}],
+      [6.06, 'fade', '#date', {dur: 0.4}],
+      [6.06, 'draw', '#first-segment', {dur: 0.5}],
+      [9.06, 'fade', '#inauguration', {dur: 0.4}],
+    ],
+    update(t, section, $) {
+      const p = Math.max(0, Math.min(1, (t - 8.64) / 0.42));
+      const eased = p * p * (3 - 2 * p);
+      for (const el of $('#card-bg')) {
+        el.setAttribute('y', 360 - 70 * eased);
+        el.setAttribute('height', 150 + 70 * eased);
+      }
+      for (const el of $('#event-content')) el.setAttribute('transform', `translate(0 ${70 * (1 - eased)})`);
+    },
+  }
+  </script>
+</section>
