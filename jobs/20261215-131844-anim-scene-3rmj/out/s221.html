@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s221" data-in="cut" data-section="PART 10 · IPPB SWEEP &amp; AEPS" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="apbs">
+      <use href="piece:term-stamp-card" transform="translate(360 370)"/>
+      <text x="960" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="130" font-weight="700" fill="#ffffff">APBS</text>
+      <text id="apbs-full" x="960" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Aadhaar Payment Bridge System</text>
+      <text id="apbs-hi" x="960" y="663" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">आधार भुगतान ब्रिज प्रणाली</text>
+      <text id="benefit-line" x="960" y="850" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Aadhaar से benefit payments</text>
+    </g>
+    <g id="dbt">
+      <g id="dbt-stamp">
+        <rect x="140" y="300" width="620" height="580" rx="12" fill="#9e1b1b"/>
+        <rect x="140" y="300" width="620" height="580" rx="12" fill="none" stroke="#fbf7ee" stroke-width="16" stroke-dasharray="0 20" stroke-linecap="round"/>
+        <rect x="160" y="320" width="580" height="540" rx="6" fill="none" stroke="#b8403a" stroke-width="4"/>
+        <text x="450" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="130" font-weight="700" fill="#ffffff">DBT</text>
+        <text id="dbt-full" x="450" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#ffffff">Direct Benefit Transfer</text>
+        <text id="dbt-hi" x="450" y="680" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fde9a6">प्रत्यक्ष लाभ अंतरण</text>
+      </g>
+      <g id="step1">
+        <rect x="860" y="300" width="920" height="260" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="920" y="443" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">1 · Benefit का credit आना</text>
+      </g>
+      <g id="step2">
+        <rect x="860" y="620" width="920" height="260" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="920" y="763" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">2 · निकासी का authentication</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#apbs'], [4.37, '#dbt']],
+    on: [
+      [0.55, 'words', '#benefit-line', {gap: 0.16}],
+      [5.87, 'type', '#dbt-full', {cps: 28}],
+      [6.9, 'fade', '#dbt-hi', {dur: 0.3}],
+      [7.83, 'pop', '#step1'],
+      [10.43, 'pop', '#step2']
+    ]
+  }
+  </script>
+</section>
