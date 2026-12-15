@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s323" data-in="cut" data-section="PART 15 · CPRC ACCOUNTING" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="nach">
+      <rect x="120" y="240" width="800" height="320" rx="18" fill="#9e1b1b"/>
+      <rect x="137" y="257" width="766" height="286" rx="12" fill="none" stroke="#f3ead6" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
+      <text x="520" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#ffffff">NACH</text>
+      <text id="nach-full" x="520" y="472" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="600" fill="#fde9a6">National Automated Clearing House</text>
+    </g>
+    <g id="ecs">
+      <rect x="1000" y="240" width="800" height="320" rx="18" fill="#9e1b1b"/>
+      <rect x="1017" y="257" width="766" height="286" rx="12" fill="none" stroke="#f3ead6" stroke-width="3" stroke-dasharray="3 12" stroke-linecap="round"/>
+      <text x="1400" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#ffffff">ECS</text>
+      <text id="ecs-full" x="1400" y="472" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="600" fill="#fde9a6">Electronic Clearing Service</text>
+    </g>
+    <g id="standing">
+      <rect x="120" y="620" width="1680" height="340" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="190" y="715" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Standing instruction</text>
+      <g id="definition" fill="#2b2622" font-size="48" font-family="Noto Sans Devanagari, Inter, sans-serif">
+        <text id="definition-line-1" x="190" y="805" font-family="Noto Sans Devanagari, Inter, sans-serif">customer का निर्देश: तय लेनदेन बार-बार</text>
+        <text id="definition-line-2" x="190" y="880" font-family="Noto Sans Devanagari, Inter, sans-serif">या अपने-आप</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#nach'],
+      [1, 'fade', '#nach-full', {dur: 0.5}],
+      [3.84, 'pop', '#ecs'],
+      [4.90, 'fade', '#ecs-full', {dur: 0.5}],
+      [7.48, 'slide', '#standing', {from: 'down', dist: 100}],
+      [9.62, 'fade', '#definition-line-1', {dur: 0.4}],
+      [11.5, 'fade', '#definition-line-2', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
