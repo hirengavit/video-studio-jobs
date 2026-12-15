@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s006" data-in="cut" data-section="IT MODERNISATION PROJECT" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="needs">
+      <text id="heading" x="960" y="240" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">तीन ज़रूरतें</text>
+      <g id="card1"><rect x="180" y="300" width="480" height="560" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+      <g id="card2"><rect x="720" y="300" width="480" height="560" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+      <g id="card3"><rect x="1260" y="300" width="480" height="560" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+      <use id="dc" href="piece:data-centre-icon" transform="translate(285 365) scale(1.12)"/>
+      <text id="place" x="420" y="740" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">चलने की जगह</text>
+      <use id="network" href="piece:network-links-icon" transform="translate(825 365) scale(1.12)"/>
+      <text id="connection" x="960" y="740" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#2b2622">पहुँचने का connection</text>
+      <use id="training" href="piece:training-board-icon" transform="translate(1365 365) scale(1.12)"/>
+      <text id="staff" x="1500" y="740" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">trained कर्मचारी</text>
+      <text id="dcf-name" x="420" y="695" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Data Centre Facility</text>
+      <text id="dcf-hindi" x="420" y="738" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">डेटा केंद्र सुविधा</text>
+      <g id="dcf-pill"><rect x="230" y="760" width="380" height="90" rx="18" fill="#9e1b1b"/><text x="420" y="821" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">DCF</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.22, 'words', '#connection'],
+      [1.62, 'pop', '#training'],
+      [3.34, 'words', '#staff'],
+      [5.46, 'move', '#dc', {by: [0, -50], spring: 'fast'}],
+      [5.46, 'move', '#network', {by: [0, -50], spring: 'fast'}],
+      [5.46, 'move', '#training', {by: [0, -50], spring: 'fast'}],
+      [5.46, 'move', '#place', {by: [0, -100], spring: 'fast'}],
+      [5.46, 'move', '#connection', {by: [0, -100], spring: 'fast'}],
+      [5.46, 'move', '#staff', {by: [0, -100], spring: 'fast'}],
+      [5.46, 'color', '#card1 rect', {to: '#f2b705', prop: 'stroke', dur: 0.5}],
+      [6.38, 'type', '#dcf-name', {cps: 20}],
+      [7.83, 'fade', '#dcf-hindi', {dur: 0.5}],
+      [8.88, 'stamp', '#dcf-pill']
+    ]
+  }
+  </script>
+</section>
