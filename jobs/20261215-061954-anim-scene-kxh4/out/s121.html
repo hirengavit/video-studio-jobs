@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s121" data-in="cut" data-section="PART 4 · LINKS, EQUIPMENT, BANDWIDTH" data-series="POSTAL IT">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="faults">
+  <text x="140" y="213" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Monitoring और faults</text>
+  <g><rect id="chip1" x="140" y="250" width="370" height="100" rx="18" fill="#e8e4dc"/><text x="325" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">Real-time monitoring</text></g>
+  <g><rect id="chip2" x="530" y="250" width="300" height="100" rx="18" fill="#e8e4dc"/><text x="680" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Circle Heads</text></g>
+  <g><rect id="chip3" x="850" y="250" width="180" height="100" rx="18" fill="#fde9a6"/><text x="940" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">SLA</text></g>
+  <g><rect x="1050" y="250" width="300" height="100" rx="18" fill="#e8e4dc"/><text x="1200" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Help Desk</text></g>
+  <g><rect x="1370" y="250" width="410" height="100" rx="18" fill="#e8e4dc"/><text x="1575" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">NOC · NMS</text></g>
+  <g id="panel">
+    <rect x="140" y="390" width="1640" height="570" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="document"><rect x="360" y="405" width="1200" height="535" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/></g>
+    <text id="title" x="960" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Service Level Agreement</text>
+    <text id="translation" x="960" y="575" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#6f6a63">सेवा स्तर समझौता</text>
+    <text id="department" x="660" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">Department</text>
+    <text id="provider" x="1260" y="720" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">provider</text>
+    <path id="arrow" d="M840 700 H1080 M840 700 l22 -16 M840 700 l22 16 M1080 700 l-22 -16 M1080 700 l-22 16" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="responsibility" x="960" y="855" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" fill="#2b2622">तय service की ज़िम्मेदारियाँ</text>
+    <text id="condition" x="520" y="860" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">service level पूरा न हो →</text>
+    <g id="penalty">
+      <circle cx="1340" cy="860" r="85" fill="#ffffff" stroke="#9e1b1b" stroke-width="6"/>
+      <circle cx="1340" cy="860" r="74" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1340" y="874" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">penalty</text>
+    </g>
+  </g>
+</g>
+
+<text id="wrong" x="960" y="915" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#4b4f58">network connection नहीं</text>
+</svg>
+<script type="text/scene">
+{ on: [
+  [0.35, 'move', '#responsibility', {by: [0, -75]}],
+  [1.76, 'fade', '#condition', {dur: 0.5}],
+  [4.00, 'stamp', '#penalty'],
+  [5.00, 'pulse', '#title', {amount: 0.05}],
+  [7.60, 'fade', '#wrong', {dur: 0.4}],
+  [8.40, 'strike', '#wrong', {words: 'network connection', color: '#4b4f58', dur: 0.4}]
+] }
+</script>
+</section>
