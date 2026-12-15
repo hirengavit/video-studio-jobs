@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s158" data-in="fade" data-in-dur="0.5" data-section="PART 6 · RIGHT ROLE, RIGHT DATE" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="title" x="960" y="218" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">अलग-अलग खराबी, अलग बचाव</text>
+    <rect x="140" y="260" width="780" height="640" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1000" y="260" width="780" height="640" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="left-header">
+      <path d="M160 260 H900 Q920 260 920 280 V425 H140 V280 Q140 260 160 260 Z" fill="#9e1b1b"/>
+      <text x="530" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#fff">Backup link</text>
+      <text x="530" y="398" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#fff">दूसरा link</text>
+    </g>
+    <g id="right-header">
+      <path d="M1020 260 H1760 Q1780 260 1780 280 V425 H1000 V280 Q1000 260 1020 260 Z" fill="#fde9a6"/>
+      <text x="1390" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#2b2622">DRC</text>
+      <text x="1390" y="397" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" fill="#6f6a63">Disaster Recovery Centre</text>
+    </g>
+    <g id="office-link">
+      <use href="piece:po-building-icon" transform="translate(530 580) scale(0.6)"/>
+      <use href="piece:rmfs-server" transform="translate(225 610) scale(0.42)"/>
+      <path d="M390 676 H550" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+    </g>
+    <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round">
+      <path d="M448 650 L485 702 M485 650 L448 702"/>
+    </g>
+    <g id="backup"><path d="M390 742 H550" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-dasharray="18 14"/></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.38, 'pulse', '#left-header', {amount: 0.02}],
+      [1.38, 'pulse', '#right-header', {amount: 0.02}],
+      [2.88, 'type', '#title', {cps: 28}],
+      [5.04, 'draw', '#office-link', {dur: 0.65}],
+      [5.76, 'fade', '#cross', {dur: 0.2}],
+      [6.96, 'fade', '#backup', {dur: 0.3}],
+      [7.52, 'pulse', '#backup']
+    ]
+  }
+  </script>
+</section>
