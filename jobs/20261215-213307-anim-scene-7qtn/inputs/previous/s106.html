@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s106" data-in="cut" data-section="PART 5 · NEFT, RTGS &amp; IFSC" data-series="POSB · CBS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="200" width="640" height="740" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="bank" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M260 408 L440 310 L620 408 Z" fill="#f3ead6"/>
+    <path d="M280 426 H600 M280 550 H600 M260 570 H620 M250 590 H630"/>
+    <path d="M310 426 V550 M350 426 V550 M420 426 V550 M460 426 V550 M530 426 V550 M570 426 V550"/>
+  </g>
+  <text id="bankname" x="440" y="665" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Reserve Bank of India</text>
+  <g id="owner">
+    <rect x="180" y="735" width="520" height="90" rx="45" fill="#f3ead6"/>
+    <text x="440" y="794" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">मालिक और चलाने वाला</text>
+  </g>
+  <g id="batches">
+    <text x="1330" y="310" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">NEFT</text>
+    <path id="track" d="M888 500 H1772 Q1800 500 1800 528 V732 Q1800 760 1772 760 H888 Q860 760 860 732 V528 Q860 500 888 500 Z" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <g id="box1"><rect x="890" y="530" width="260" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+    <g id="box2"><rect x="1200" y="530" width="260" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+    <g id="box3"><rect x="1510" y="530" width="260" height="200" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="4"/></g>
+    <g id="clocks" fill="#fff" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+      <circle cx="1020" cy="450" r="38"/><path d="M1020 426 V450 H1038" fill="none"/>
+      <circle cx="1330" cy="450" r="38"/><path d="M1330 426 V450 L1314 465" fill="none"/>
+      <circle cx="1640" cy="450" r="38"/><path d="M1640 426 V450 H1658" fill="none"/>
+    </g>
+    <g id="e1" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="930" y="360" width="65" height="44" rx="4"/><path d="M930 362 L962.5 386 L995 362" fill="none"/></g>
+    <g id="e2" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="1035" y="360" width="65" height="44" rx="4"/><path d="M1035 362 L1067.5 386 L1100 362" fill="none"/></g>
+    <g id="e3" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="1240" y="360" width="65" height="44" rx="4"/><path d="M1240 362 L1272.5 386 L1305 362" fill="none"/></g>
+    <g id="e4" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="1345" y="360" width="65" height="44" rx="4"/><path d="M1345 362 L1377.5 386 L1410 362" fill="none"/></g>
+    <g id="e5" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="1550" y="360" width="65" height="44" rx="4"/><path d="M1550 362 L1582.5 386 L1615 362" fill="none"/></g>
+    <g id="e6" fill="#fff" stroke="#9e1b1b" stroke-width="3"><rect x="1655" y="360" width="65" height="44" rx="4"/><path d="M1655 362 L1687.5 386 L1720 362" fill="none"/></g>
+    <text id="caption" x="1330" y="850" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600">आधे-आधे घंटे के batches</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}], [4.88, {zoom: 1}], [10.2, {zoom: 1.05}]],
+ on: [
+  [1.22, 'pop', '#owner'],
+  [3.0, 'draw', '#bank', {dur: 0.9}],
+  [3.0, 'type', '#bankname', {cps: 25}],
+  [4.88, 'draw', '#track', {dur: 0.8}],
+  [7.42, 'pop', '#box1'], [7.72, 'pop', '#box2'], [8.02, 'pop', '#box3'],
+  [7.42, 'draw', '#clocks', {dur: 0.7}],
+  [8.28, 'fade', '#e1', {dur: 0.1}], [8.28, 'fall', '#e1', {by: 240}],
+  [8.43, 'fade', '#e2', {dur: 0.1}], [8.43, 'fall', '#e2', {by: 240}],
+  [8.58, 'fade', '#e3', {dur: 0.1}], [8.58, 'fall', '#e3', {by: 240}],
+  [8.73, 'fade', '#e4', {dur: 0.1}], [8.73, 'fall', '#e4', {by: 240}],
+  [8.88, 'fade', '#e5', {dur: 0.1}], [8.88, 'fall', '#e5', {by: 240}],
+  [9.03, 'fade', '#e6', {dur: 0.1}], [9.03, 'fall', '#e6', {by: 240}],
+  [8.28, 'fade', '#caption', {dur: 0.5}]
+ ]
+}
+</script>
+</section>
