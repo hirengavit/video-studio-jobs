@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 8 · PERSONALISED CHEQUE BOOK" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Report and the two environments -->
+    <use href="piece:invoice-sheet" transform="translate(145 335) scale(1.2)"/>
+    <text id="report-title" x="325" y="389" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="44" fill="#9e1b1b">PCB Report</text>
+    <g id="production">
+      <rect x="555" y="396" width="405" height="112" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="588" y="466" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Production</text>
+      <circle cx="910" cy="451" r="25" fill="#2e7d4f"/>
+      <path d="M897 451 l9 9 17 -20" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="mis">
+      <rect x="555" y="548" width="405" height="112" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="588" y="618" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">MIS</text>
+      <circle cx="910" cy="603" r="25" fill="#2e7d4f"/>
+      <path d="M897 603 l9 9 17 -20" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- Returned envelope and destination -->
+    <g id="envelope">
+      <rect x="1500" y="395" width="285" height="190" rx="10" fill="#ffffff" stroke="#2b2622" stroke-width="5"/>
+      <path d="M1505 403 L1642 500 L1780 403 M1505 577 L1604 493 M1780 577 L1681 493" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <text x="1642" y="645" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="600" fill="#6f6a63">न पहुँची book</text>
+    </g>
+    <path id="return-arrow" d="M1642 680 C1642 770 1470 780 1410 620 M1410 620 l2 45 M1410 620 l37 24" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="office">
+      <path d="M1085 465 L1240 360 L1395 465 Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="1104" y="465" width="272" height="186" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <rect x="1208" y="532" width="64" height="119" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <rect x="1136" y="500" width="46" height="48" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <rect x="1298" y="500" width="46" height="48" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <text x="1240" y="731" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="42" font-weight="600" fill="#2b2622">खाते वाला post office</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'type', '#report-title', {cps: 18}],
+      [2.34, 'pop', '#production'],
+      [4.32, 'pop', '#mis'],
+      [6.34, 'pop', '#envelope'],
+      [7.6, 'draw', '#return-arrow', {dur: 0.8}],
+      [8.54, 'pop', '#office']
+    ]
+  }
+  </script>
+</section>
