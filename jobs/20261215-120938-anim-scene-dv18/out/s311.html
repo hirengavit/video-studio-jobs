@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s311" data-in="cut" data-section="PART 14 · E-KYC AT BO (DREAM)" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="aof">
+      <rect x="140" y="420" width="300" height="180" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="290" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">e-KYC CIF</text>
+      <path id="arrow" d="M455 510 H505 M490 495 L505 510 L490 525" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="form">
+        <use href="piece:complaint-form-sheet" transform="translate(520 300)"/>
+        <text id="formtitle" x="700" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#ffffff">SB-eKYC-AOF</text>
+      </g>
+    </g>
+    <g id="joint">
+      <text x="1150" y="280" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">नया joint खाता</text>
+      <rect x="940" y="370" width="400" height="125" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1140" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">CIF</text>
+      <rect x="940" y="535" width="400" height="125" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text id="cif2" x="1140" y="615" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">CIF</text>
+      <text id="non" x="1140" y="615" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">non-e-KYC</text>
+    </g>
+    <path id="arrow2" d="M1350 520 H1400 M1385 505 L1400 520 L1385 535" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="form2">
+      <use href="piece:complaint-form-sheet" transform="translate(1420 300)"/>
+      <text x="1600" y="355" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">SB-AOF</text>
+    </g>
+    <text id="regular" x="1600" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">regular</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.45, 'fade', '#joint', {dur: 0.4}],
+      [4.21, 'swap', '#cif2', {to: '#non', dur: 0.4}],
+      [5.91, 'draw', '#arrow2', {dur: 0.5}],
+      [5.91, 'fade', '#regular', {dur: 0.3}],
+      [7.01, 'slide', '#form2', {from: 'down', dist: 100}],
+      [7.01, 'underline', '#regular', {color: '#f2b705', dur: 0.5}]
+    ],
+    update(t, section, $) {
+      $('#aof').forEach(el => el.setAttribute('opacity', t < 0.6 ? '1' : '0.45'));
+    }
+  }
+  </script>
+</section>
