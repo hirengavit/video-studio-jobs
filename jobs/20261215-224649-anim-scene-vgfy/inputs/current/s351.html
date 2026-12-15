@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s351" data-in="cut" data-section="PART 16 · RECONCILIATION &amp; SBCO" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cond-1">
+      <rect x="120" y="235" width="650" height="132" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="445" y="316" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">Mismatch entry नहीं</text>
+    </g>
+    <g id="cond-2">
+      <rect x="810" y="235" width="990" height="132" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1305" y="315" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">daily account</text>
+      <text x="1650" y="315" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Finacle</text>
+    </g>
+    <g id="neq" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round">
+      <path d="M1488 279 h55 M1488 300 h55 M1530 267 l-30 45"/>
+    </g>
+    <g id="error-book">
+      <use href="piece:invoice-sheet" transform="translate(860 440) scale(1.1)"/>
+      <text id="eb-title" x="1025" y="493" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">Error Book</text>
+    </g>
+    <g id="arr-reason" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1205 625 H1272 M1255 609 L1272 625 L1255 641"/>
+    </g>
+    <g id="reason-card">
+      <rect x="1300" y="470" width="500" height="290" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1300" y="470" width="500" height="74" rx="20" fill="#9e1b1b"/>
+      <rect x="1300" y="516" width="500" height="28" fill="#9e1b1b"/>
+      <text x="1550" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#ffffff">BPM / SPM</text>
+      <text x="1550" y="652" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">से वजह</text>
+    </g>
+    <text id="support-line" x="960" y="958" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" fill="#6f6a63">उचित कार्रवाई के बिना उस दिन का APT हिसाब नहीं बदलता</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.74, 'pop', '#cond-2'],
+      [2.94, 'draw', '#neq', {dur: 0.45}],
+      [4.98, 'pop', '#error-book'],
+      [6.06, 'type', '#eb-title', {cps: 20}],
+      [8.10, 'draw', '#arr-reason', {dur: 0.5}],
+      [8.10, 'slide', '#reason-card', {from: 'right', dist: 120}],
+      [10.18, 'fade', '#support-line', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
