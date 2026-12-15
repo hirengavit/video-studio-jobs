@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s086" data-in="fade" data-in-dur="0.5" data-section="PART 4 · LINKS, EQUIPMENT, BANDWIDTH" data-series="POSTAL IT">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="160" y="180" width="1600" height="150" rx="24" fill="#9e1b1b"/>
+      <text x="225" y="276" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">परीक्षा का जाल</text>
+      <rect x="160" y="370" width="1600" height="510" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="370" y="574" font-family="Inter, sans-serif" font-size="120" font-weight="800" fill="#2b2622">L =</text>
+      <text id="label" x="650" y="574" font-family="Inter, sans-serif" font-size="120" font-weight="800" fill="#2e7d4f">Label</text>
+      <use href="piece:data-packet-icon" transform="translate(1320 443) scale(1.5)"/>
+      <text id="wrong" x="330" y="790" font-family="Inter, sans-serif" font-size="60" font-weight="600" fill="#4b4f58">Multi-Protocol Layer Switching</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M1470 730 l55 55 M1525 730 l-55 55"/></g>
+    </g>
+    <g id="vs">
+      <g id="wan-card">
+        <rect x="160" y="300" width="740" height="580" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="530" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="94" font-weight="800" fill="#9e1b1b">WAN</text>
+        <text id="wan-hi" x="530" y="505" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600" fill="#6f6a63">भौगोलिक दायरा</text>
+        <g id="map" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="530" cy="690" r="135" stroke-dasharray="15 14"/>
+          <path d="M452 700 l45 -55 46 22 37 -38 49 55 -19 49 -52 11 -34 36 -47 -29 z" fill="#f3ead6"/>
+        </g>
+      </g>
+      <g id="mpls-card">
+        <rect x="1020" y="300" width="740" height="580" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="1390" y="420" text-anchor="middle" font-family="Inter, sans-serif" font-size="94" font-weight="800" fill="#9e1b1b">MPLS</text>
+        <g id="mpls-hi" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63" text-anchor="middle">
+          <text x="1390" y="500" font-family="Noto Sans Devanagari, Inter, sans-serif">network के अंदर की</text>
+          <text x="1390" y="565" font-family="Noto Sans Devanagari, Inter, sans-serif">technology</text>
+        </g>
+        <g id="pipe" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M1110 650 H1670 M1110 780 H1670"/>
+          <rect x="1160" y="680" width="100" height="70" rx="8" fill="#f3ead6"/>
+          <rect x="1340" y="680" width="100" height="70" rx="8" fill="#f3ead6"/>
+          <rect x="1520" y="680" width="100" height="70" rx="8" fill="#f3ead6"/>
+          <path d="M1240 680 h20 v24 h-20z M1420 680 h20 v24 h-20z M1600 680 h20 v24 h-20z" fill="#9e1b1b"/>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#trap'], [3.94, '#vs']],
+    on: [
+      [0.82, 'stamp', '#label', {spring: 'soft', from: 1.2, rot: 0}],
+      [1.78, 'fade', '#wrong', {dur: 0.4}],
+      [3.06, 'strike', '#wrong', {color: '#4b4f58', width: 6, dur: 0.25}],
+      [3.06, 'fade', '#cross', {dur: 0.2}],
+      [6.16, 'fade', '#wan-hi', {dur: 0.4}],
+      [6.16, 'draw', '#map', {dur: 0.8}],
+      [7.98, 'slide', '#mpls-card', {from: 'right', dist: 100, spring: 'soft'}],
+      [9.24, 'fade', '#mpls-hi', {dur: 0.4}],
+      [9.24, 'draw', '#pipe', {dur: 0.8}],
+    ],
+  }
+  </script>
+</section>
