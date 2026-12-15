@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s027" data-in="cut" data-section="PART 1 · CBS, FINACLE &amp; IDENTITY" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cards">
+      <text id="question" x="960" y="235" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">दो मिलते-जुलते शब्द</text>
+      <g id="left-card">
+        <rect x="140" y="300" width="780" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M168 300H892Q920 300 920 328V456H140V328Q140 300 168 300Z" fill="#9e1b1b"/>
+        <text id="account" x="530" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#fff">Account SOL</text>
+        <g id="building" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M464 640V565L530 526L596 565V640M448 640H612M475 565H585M492 640V595H519V640M546 592H571V615H546Z"/></g>
+        <text id="meaning" x="530" y="746" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">वो office जहाँ खाता है</text>
+      </g>
+      <g id="right-card">
+        <rect x="1000" y="300" width="780" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <path d="M1028 300H1752Q1780 300 1780 328V456H1000V328Q1000 300 1028 300Z" fill="#f2b705"/>
+        <text id="transaction" x="1390" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="800" fill="#2b2622">Transaction SOL</text>
+        <g id="right-building" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M1324 640V565L1390 526L1456 565V640M1308 640H1472M1335 565H1445M1352 640V595H1379V640M1406 592H1431V615H1406Z"/></g>
+        <text id="transaction-meaning" x="1390" y="746" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">वो office जहाँ लेनदेन हुआ</text>
+      </g>
+      <g id="difference"><circle cx="960" cy="600" r="49" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/><text x="960" y="620" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">≠</text></g><text id="difference-caption" x="960" y="960" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">अलग हो सकते हैं</text>
+    </g>
+    <g id="example">
+      <g transform="rotate(-1 510 530)"><image href="photo:chennai-gpo-building-cutout" x="160" y="300" width="700" height="460" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/></g>
+      <g id="delhi-front" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M1090 735V440H1730V735Z"/><path d="M1060 440L1410 300L1760 440Z" fill="#fff"/><path d="M1120 480H1700M1120 735H1700M1150 480V735M1670 480V735" fill="none"/>
+        <path d="M1190 735V565Q1190 525 1230 525Q1270 525 1270 565V735M1370 735V565Q1370 525 1410 525Q1450 525 1450 565V735M1550 735V565Q1550 525 1590 525Q1630 525 1630 565V735" fill="#fff"/>
+        <path d="M1080 735H1740" fill="none" stroke-width="8"/>
+      </g>
+      <text id="chennai-caption" x="510" y="820" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Chennai GPO</text>
+      <text x="1410" y="820" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">New Delhi GPO</text>
+      <text x="510" y="885" text-anchor="middle" font-family="Inter, sans-serif" font-size="25" fill="#6f6a63">Chennai GPO · archival image</text>
+      <g id="book"><use href="piece:posb-passbook" transform="translate(760 720) scale(0.45)"/><rect x="805" y="910" width="180" height="60" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="895" y="952" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">खाता</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#cards'], [7.98, '#example']],
+    on: [
+      [0, 'highlight', '#meaning', {words: 'खाता', color: '#f2b705', opacity: 0.4, dur: 0.01}],
+      [0, 'fade', '#transaction', {dur: 0.4}],
+      [2.9, 'fade', '#right-building', {dur: 0.4}],
+      [2.9, 'words', '#transaction-meaning', {gap: 0.35, dist: 12}],
+      [5.9, 'pop', '#difference'],
+      [6.3, 'type', '#difference-caption'],
+      [8.52, 'pop', '#book'],
+      [9.32, 'highlight', '#chennai-caption', {color: '#f2b705', opacity: 0.4, dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
