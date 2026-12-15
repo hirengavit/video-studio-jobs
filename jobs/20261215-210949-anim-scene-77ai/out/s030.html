@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s030" data-in="cut" data-section="PART 1 · CBS, FINACLE &amp; IDENTITY" data-series="POSB · CBS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="term-move"><g id="term">
+      <rect x="560" y="300" width="800" height="320" rx="24" fill="#9e1b1b"/>
+      <rect x="582" y="322" width="756" height="276" rx="13" fill="none" stroke="#b8403a" stroke-width="4" stroke-dasharray="8 10"/>
+      <text x="960" y="490" text-anchor="middle" font-family="Inter, sans-serif" font-size="108" font-weight="700" fill="#ffffff">User ID</text>
+    </g>
+    </g>
+    <text id="meaning" x="960" y="720" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44" fill="#2b2622">system चलाने वाले कर्मचारी की पहचान</text>
+    <g id="badge" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M920 795 L948 842 M1000 795 L972 842"/>
+      <rect x="905" y="842" width="110" height="145" rx="10" fill="#f3ead6"/>
+      <rect x="944" y="852" width="32" height="10" rx="5" fill="#fbf7ee"/>
+      <path d="M928 891 H992 M928 913 H992 M928 935 H977"/>
+    </g>
+    <g id="chip-cif">
+      <rect x="230" y="620" width="460" height="110" rx="18" fill="#4b4f58"/>
+      <text x="475" y="691" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">CIF ID</text>
+    </g>
+    <g id="chip-account">
+      <rect x="710" y="620" width="460" height="110" rx="18" fill="#4b4f58"/>
+      <text x="960" y="690" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">account number</text>
+    </g>
+    <g id="chip-sol">
+      <rect x="1190" y="620" width="460" height="110" rx="18" fill="#4b4f58"/>
+      <text x="1435" y="691" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#ffffff">SOL ID</text>
+    </g>
+    <g id="marks" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#ffffff" text-anchor="middle">
+      <g id="neq-cif"><circle cx="230" cy="675" r="37" fill="#9e1b1b"/><text x="230" y="694">≠</text></g>
+      <g id="neq-account"><circle cx="710" cy="675" r="37" fill="#9e1b1b"/><text x="710" y="694">≠</text></g>
+      <g id="neq-sol"><circle cx="1190" cy="675" r="37" fill="#9e1b1b"/><text x="1190" y="694">≠</text></g>
+    </g>
+    <g id="password-band">
+      <rect x="180" y="820" width="1560" height="160" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <g id="lock" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M263 883 V866 a25 25 0 0 1 50 0 v17"/>
+        <rect x="252" y="883" width="72" height="58" rx="8" fill="#fbf7ee"/>
+        <circle cx="288" cy="906" r="5" fill="#2b2622"/><path d="M288 911 v12"/>
+      </g>
+      <text id="password" x="365" y="915" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Password गुप्त रखना = कर्मचारी की ज़िम्मेदारी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'move', '#term-move', {by: [0, -112], spring: 'soft'}],
+      [0, 'out', '#meaning', {dur: 0.3, scale: false}],
+      [0, 'out', '#badge', {dur: 0.3, scale: false}],
+      [1.26, 'pop', '#chip-cif'],
+      [2.52, 'pop', '#chip-account'],
+      [4.80, 'pop', '#chip-sol'],
+      [6.28, 'pop', '#neq-cif'],
+      [6.38, 'pop', '#neq-account'],
+      [6.48, 'pop', '#neq-sol'],
+      [7.36, 'reveal', '#password-band', {dur: 0.5}],
+      [7.36, 'draw', '#lock', {dur: 0.7}],
+      [8.98, 'highlight', '#password', {words: 'ज़िम्मेदारी', color: '#f2b705', opacity: 0.35}]
+    ],
+    update(t, section, $) {
+      const u = Math.max(0, Math.min(1, t / 0.6));
+      const k = u * u * (3 - 2 * u);
+      $('#term').forEach(el => el.setAttribute('transform', `translate(${192*k} ${92*k}) scale(${1-0.2*k})`));
+    }
+  }
+  </script>
+</section>
