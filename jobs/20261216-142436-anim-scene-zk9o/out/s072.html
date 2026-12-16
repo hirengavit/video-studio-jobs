@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s072" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="pdf">
+      <use href="piece:term-stamp-card" transform="translate(240 390) scale(1.2)"/>
+      <text x="960" y="510" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="112" font-weight="700">PDF</text>
+      <text id="pdf-full" x="960" y="610" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="58" font-weight="700">Portable Document Format</text>
+      <text id="pdf-hi" x="960" y="700" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', sans-serif" font-size="50">दस्तावेज़ का format</text>
+    </g>
+    <g id="api">
+      <use href="piece:term-stamp-card" transform="translate(300 175) scale(1.1)"/>
+      <text id="api-term" x="960" y="306" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="100" font-weight="700">API</text>
+      <text id="api-full" x="960" y="409" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="54" font-weight="700">Application Programming Interface</text>
+      <use id="system-left" href="piece:system-screen-icon" transform="translate(300 565) scale(1.1)"/>
+      <use id="system-right" href="piece:system-screen-icon" transform="translate(1180 565) scale(1.1)"/>
+      <g id="link" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M735 770 H1185 M735 770 l32 -24 M735 770 l32 24 M1185 770 l-32 -24 M1185 770 l-32 24"/>
+      </g>
+      <text id="link-label" x="960" y="718" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">माँगना / देना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#pdf'], [3.20, '#api']],
+    on: [
+      [1.06, 'type', '#pdf-full', {cps: 22}],
+      [2.4, 'fade', '#pdf-hi', {dur: 0.4}],
+      [3.32, 'stamp', '#api-term', {from: 1.4, rot: -3}],
+      [4.46, 'type', '#api-full', {cps: 22}],
+      [7.70, 'pop', '#system-left'],
+      [7.70, 'pop', '#system-right'],
+      [9.22, 'draw', '#link', {dur: 0.6}],
+      [9.92, 'fade', '#link-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
