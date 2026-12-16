@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s133" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="85" y="180" width="835" height="810" rx="28" fill="#f3ead6"/>
+    <rect x="1000" y="180" width="835" height="810" rx="28" fill="#f3ead6"/>
+    <use href="piece:router-icon" transform="translate(230 320) scale(2)"/>
+    <g transform="translate(0 -120)" id="wifi-arcs" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round">
+      <path d="M352 432 Q490 300 628 432"/>
+      <path d="M391 437 Q490 345 589 437"/>
+      <path d="M433 441 Q490 388 547 441"/>
+    </g>
+    <use href="piece:mobile-phone-icon" transform="translate(1120 282) scale(1.05)"/>
+    <g transform="translate(0 -60)" fill="#f3ead6" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1510 431 C1483 431 1471 450 1471 471 L1471 503 Q1471 524 1493 524 L1508 524 L1508 579 Q1508 594 1523 594 Q1538 594 1538 579 L1538 467 Q1538 431 1510 431 Z"/>
+      <path d="M1602 431 C1629 431 1641 450 1641 471 L1641 503 Q1641 524 1619 524 L1604 524 L1604 579 Q1604 594 1589 594 Q1574 594 1574 579 L1574 467 Q1574 431 1602 431 Z"/>
+    </g>
+    <path id="bt-link" d="M1365 458 L1447 458" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 20"/>
+    <use href="piece:term-stamp-card" transform="translate(143 730) scale(0.6)"/>
+    <text id="wifi" x="503" y="810" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Wi-Fi</text>
+    <text id="wifi-hi" x="503" y="884" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" fill="#fde9a6">बिना तार का connection</text>
+    <g id="bt-card">
+      <use href="piece:term-stamp-card" transform="translate(1058 730) scale(0.6)"/>
+      <text x="1418" y="810" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Bluetooth</text>
+    </g>
+    <text id="bt-hi" x="1418" y="884" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="45" fill="#fde9a6">पास के devices</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#wifi'],
+      [0, 'draw', '#wifi-arcs', {dur: 0.8}],
+      [0.95, 'fade', '#wifi-hi', {dur: 0.5}],
+      [4.69, 'pop', '#bt-card'],
+      [4.69, 'fade', '#bt-link', {dur: 0.6}],
+      [5.34, 'fade', '#bt-hi', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
