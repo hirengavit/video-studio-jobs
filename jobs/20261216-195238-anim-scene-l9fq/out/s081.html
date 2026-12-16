@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s081" data-in="cut" data-section="PART 4 · TRANSIT AND PAYMENTS" data-series="INTERNATIONAL POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="missent">
+      <rect x="160" y="237" width="1600" height="537" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="244" y="361" font-size="62" font-weight="740" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">ये नियम इन पर भी</text>
+      <path d="M245 395H1675" stroke="#ead9a8" stroke-width="3"/>
+      <g id="missent-item">
+        <rect x="244" y="453" width="691" height="229" rx="28" fill="#f3ead6"/>
+        <text x="298" y="549" font-size="59" font-weight="760" fill="#2b2622" font-family="Inter, sans-serif">missent items</text>
+        <text x="299" y="623" font-size="44" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">गलत भेजी डाक</text>
+      </g>
+      <g id="misrouted-item">
+        <rect x="985" y="453" width="691" height="229" rx="28" fill="#f3ead6"/>
+        <text x="1039" y="549" font-size="59" font-weight="760" fill="#2b2622" font-family="Inter, sans-serif">misrouted mails</text>
+        <text x="1040" y="623" font-size="44" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">गलत रास्ते गई डाक</text>
+      </g>
+      <path id="tick-first" d="M831 566l16 19 33-43" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="tick-second" d="M1572 566l16 19 33-43" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="example">
+      <use href="piece:globe-route" transform="translate(260 220)"/>
+      <text id="label-india" x="1090" y="621" text-anchor="middle" font-size="40" font-weight="690" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">भारत</text>
+      <g id="label-country-c">
+        <rect x="1380" y="570" width="194" height="52" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1477" y="607" text-anchor="middle" font-size="33" font-weight="690" fill="#2b2622" font-family="Inter, sans-serif">Country C</text>
+      </g>
+      <g id="letter"><use href="piece:airmail-envelope" transform="translate(1024 471) scale(0.22)"/></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0,'#missent'],[5.20,'#example']],
+    on: [
+      [0.74,'pop','#missent-item',{from:.97,spring:'snap'}],
+      [2.56,'pop','#misrouted-item',{from:.97,spring:'snap'}],
+      [4.04,'draw','#tick-first',{dur:.48}],
+      [4.04,'draw','#tick-second',{dur:.48}],
+      [6.48,'pulse','#pin-india',{amount:.15}],
+      [6.48,'fade','#label-india',{dur:.3}],
+      [7.38,'fade','#label-country-c',{dur:.3}],
+      [8.50,'pop','#letter',{from:.83,spring:'snap'}]
+    ]
+  }
+  </script>
+</section>
