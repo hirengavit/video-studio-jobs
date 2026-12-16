@@ -2,7 +2,6 @@
 <svg viewBox="0 0 1920 1080">
 <defs>
  <clipPath id="land-clip"><rect x="155" y="625" width="777" height="200"/></clipPath>
- <clipPath id="plane-crop"><rect x="235" y="380" width="485" height="308"/></clipPath>
 </defs>
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <g id="transit-held">
@@ -36,12 +35,26 @@
  <text id="exception-detail" x="358" y="580" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="550" fill="#2b2622">Universal Postal Convention वाले charge से कम भी</text>
 </g>
 </g>
-<g id="air">
+<g id="air-note">
  <rect x="145" y="290" width="1630" height="540" rx="38" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
  <rect x="185" y="333" width="545" height="454" rx="27" fill="#f3ead6"/>
- <g clip-path="url(#plane-crop)"><use href="piece:transport-strip" transform="translate(-863 406) scale(1.32)"/></g>
+ <g id="plane-art" transform="translate(-850 406) scale(1.32)">
+<path d="M840 208 H1170" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+<path d="M860 222 H1150" stroke="#6f6a63" stroke-width="3" stroke-linecap="round" stroke-dasharray="18 14"/>
+<g transform="rotate(-8 1000 90)" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M904 80 L890 46 H910 L940 78 Z" fill="#9e1b1b"/>
+<path d="M1000 78 L980 44 H1000 L1036 78 Z" fill="#ffffff"/>
+<path d="M900 92 Q900 76 920 76 H1080 Q1110 76 1118 92 Q1110 108 1080 108 H920 Q900 108 900 92 Z" fill="#ffffff"/>
+<path d="M990 96 L960 146 H990 L1040 98 Z" fill="#ffffff"/>
+<path d="M920 100 H1096" stroke="#9e1b1b" stroke-width="5"/>
+<g fill="#e8eef0" stroke-width="2"><circle cx="1020" cy="88" r="4"/><circle cx="1040" cy="88" r="4"/><circle cx="1060" cy="88" r="4"/></g>
+</g>
+
+ </g>
  <path id="air-cross" d="M611 431l80 80m0-80-80 80" stroke="#4b4f58" fill="none" stroke-width="15" stroke-linecap="round"/>
- <text id="air-word" x="780" y="595" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">हवाई ढुलाई मुफ़्त नहीं</text>
+ <text id="air-word" x="780" y="595" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">हवाई ढुलाई</text>
+ <text id="free-word" x="1041" y="595" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">मुफ़्त</text>
+ <text id="not-word" x="1151" y="595" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">नहीं</text>
 </g>
 <g id="def">
  <text id="def-heading" x="960" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="760" fill="#9e1b1b"><tspan font-family="Inter, sans-serif">Letter post items</tspan><tspan> का मतलब</tspan></text>
@@ -59,13 +72,15 @@
 </svg>
 <script type="text/scene">
 {
- shots:[[0,'#transit-held'],[1.30,'#air'],[5.99,'#def']],
+ shots:[[0,'#transit-held'],[1.30,'#air-note'],[5.99,'#def']],
  on:[
   [0,'highlight','#exception-main',{words:'charge ले सकता है',color:'#f2b705',opacity:0.3,dur:0.01}],
   [0,'highlight','#exception-detail',{words:'कम',color:'#f2b705',opacity:0.35,dur:0.01}],
   [3.72,'type','#air-word',{cps:22}],
   [4.70,'draw','#air-cross',{dur:0.32}],
-  [4.70,'strike','#air-word',{words:'मुफ़्त',color:'#4b4f58',width:5,dim:1,dur:0.28}],
+  [4.48,'fade','#free-word',{dur:0.14}],
+  [4.70,'fade','#not-word',{dur:0.18}],
+  [4.70,'strike','#free-word',{color:'#4b4f58',width:5,dim:1,dur:0.28}],
   [5.99,'fade','#def-heading',{dur:0.26}],
   [8.09,'pop','#appu-def',{from:0.97}],
   [10.17,'pop','#upu-def',{from:0.97}],
