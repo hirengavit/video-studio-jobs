@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s134" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="wifi">
+      <use href="piece:fact-stamp-card" transform="translate(180 300) scale(1.2)"/>
+      <text id="wifi-fact" x="960" y="550" text-anchor="middle" font-family="Inter, sans-serif" font-size="112" font-weight="700" fill="#ffffff">Wi-Fi ≠ Internet</text>
+      <text id="wifi-hi" x="960" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600" fill="#2b2622">Wi-Fi चालू, Internet पक्का नहीं</text>
+    </g>
+    <g id="bw">
+      <rect x="100" y="190" width="1720" height="780" rx="28" fill="#f3ead6"/>
+      <text id="bw-title" x="960" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#9e1b1b">Bandwidth</text>
+      <g id="pipe" stroke="#2b2622" stroke-width="8" stroke-linejoin="round">
+        <path d="M315 495 H1605 V735 H315 Z" fill="#ffffff"/>
+        <path d="M315 495 H1605 M315 735 H1605" fill="none"/>
+        <path d="M315 495 V735 M1605 495 V735" fill="none" stroke="#9e1b1b" stroke-width="13"/>
+        <g fill="#9e1b1b" stroke="none">
+          <circle cx="475" cy="570" r="19"/><circle cx="605" cy="655" r="19"/><circle cx="735" cy="570" r="19"/><circle cx="865" cy="655" r="19"/><circle cx="995" cy="570" r="19"/><circle cx="1125" cy="655" r="19"/><circle cx="1255" cy="570" r="19"/><circle cx="1385" cy="655" r="19"/>
+        </g>
+      </g>
+      <text id="bw-hi" x="960" y="870" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="600" fill="#2b2622">data ले जाने की क्षमता</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#wifi'], [6.18, '#bw']],
+    on: [
+      [0.44, 'stamp', '#wifi-fact'],
+      [2.54, 'fade', '#wifi-hi', {dur: 0.5}],
+      [6.18, 'draw', '#pipe', {dur: 0.8}],
+      [6.38, 'pop', '#bw-title'],
+      [10, 'fade', '#bw-hi', {dur: 0.5}],
+      [12.52, 'highlight', '#bw-hi', {words: 'क्षमता', color: '#f2b705', opacity: 0.4, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
