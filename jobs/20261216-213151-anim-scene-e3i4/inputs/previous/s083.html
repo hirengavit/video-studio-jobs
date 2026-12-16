@@ -1,0 +1,71 @@
+<section class="vs-scene" id="s083" data-in="cut" data-section="PART 4 · TRANSIT AND PAYMENTS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="map">
+    <use href="piece:globe-route" transform="translate(260 220)"/>
+    <path id="route-one" d="M1090 558Q1161 459 1265 497" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <path id="route-two" d="M1265 497Q1392 428 1477 545" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <circle id="pin-b" cx="1265" cy="497" r="13" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="1265" cy="497" r="4" fill="#6f6a63"/>
+    <text id="label-india" x="1090" y="621" text-anchor="middle" font-size="40" font-weight="690" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">भारत</text>
+    <g id="label-country-b">
+      <rect x="1168" y="522" width="194" height="52" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1265" y="559" text-anchor="middle" font-size="33" font-weight="690" fill="#2b2622" font-family="Inter, sans-serif">Country B</text>
+    </g>
+    <g id="label-country-c">
+      <rect x="1380" y="570" width="194" height="52" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1477" y="607" text-anchor="middle" font-size="33" font-weight="690" fill="#2b2622" font-family="Inter, sans-serif">Country C</text>
+    </g>
+    <g id="transit-label">
+      <rect x="760" y="253" width="400" height="112" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="792" y="272" width="336" height="48" rx="9" fill="#fde9a6"/>
+      <text x="960" y="309" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="46" font-weight="740">Transit country</text>
+      <text x="960" y="349" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="640">पारवहन देश</text>
+    </g>
+    <g id="operator-badge">
+      <rect x="1329" y="352" width="115" height="91" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:hq-building" transform="translate(1342 353) scale(.225)"/>
+    </g>
+    <g id="letter-position" transform="translate(1199 414)"><use href="piece:airmail-envelope" transform="scale(.22)"/></g>
+    <g id="mailbag-position" transform="translate(1000 365) scale(.45)">
+      <use href="piece:mail-bag-sealed"/>
+      <g id="dispatch-tag">
+        <path d="M310 150Q361 162 384 186" fill="none" stroke="#2b2622" stroke-width="6"/>
+        <rect x="374" y="180" width="270" height="97" rx="15" fill="#fff" stroke="#ead9a8" stroke-width="6"/>
+        <text x="509" y="249" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="730" fill="#2b2622">Country C</text>
+      </g>
+    </g>
+  </g>
+  <g id="transit-kinds">
+    <rect x="160" y="175" width="235" height="81" rx="32" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="kind-highlight" x="160" y="175" width="235" height="81" rx="32" fill="#fde9a6"/>
+    <rect x="415" y="175" width="235" height="81" rx="32" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="277" y="227" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="730">1 · बंद</text>
+    <text x="532" y="227" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="730">2 · खुला</text>
+  </g>
+  <g id="closed-heading">
+    <rect x="1320" y="171" width="500" height="155" rx="20" fill="#9e1b1b"/>
+    <text x="1570" y="237" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="54" font-weight="760">Closed Transit</text>
+    <text x="1570" y="294" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="680">बंद पारवहन</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{on:'#pin-b',zoom:1.12}],[.38,{on:'#pin-b',zoom:1.12}],[2.40,{zoom:1},'inOut']],
+  on:[
+    [0,'draw','#route-two',{dur:1.45}],
+    [.84,'pulse','#label-country-c',{amount:.11}],
+    [3.10,'pop','#transit-kinds',{from:.91,spring:'snap'}],
+    [4.69,'fade','#kind-highlight',{dur:.30}],
+    [4.69,'pop','#closed-heading',{from:.91,spring:'snap'}],
+    [6.31,'pop','#mailbag-position',{from:.90,spring:'snap'}],
+    [7.96,'pulse','#dispatch-tag',{amount:.13}]
+  ],
+  update(t, section, $) {
+    const a=Math.max(0,Math.min(1,(t-.38)/1.40)),v=a*a*(3-2*a),w=1-v;
+    const x=w*w*1265+2*w*v*1392+v*v*1477, y=w*w*497+2*w*v*428+v*v*545;
+    const el=$('#letter-position')[0];if(el)el.setAttribute('transform','translate('+(x-66)+' '+(y-83)+')');
+  }
+}
+</script>
+</section>
