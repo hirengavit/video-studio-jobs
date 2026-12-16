@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s013" data-in="wipe" data-in-dur="0.6" data-in-opts='{"from":"right"}' data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="open">
+      <rect x="150" y="260" width="10" height="52" rx="5" fill="#f2b705"/>
+      <text x="185" y="304" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">PART 1 · भाग 1</text>
+      <text x="150" y="442" font-family="Inter, sans-serif" font-size="91" font-weight="800" fill="#2b2622">Computer, data</text>
+      <text x="150" y="550" font-family="Inter, sans-serif" font-size="91" font-weight="800" fill="#2b2622">and CPU</text>
+      <text x="150" y="661" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">computer, data और CPU</text>
+      <path id="uline" d="M154 690 C360 681 620 699 900 687" fill="none" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+      <text id="electronic" x="150" y="775" font-family="Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63">electronic device</text>
+      <text x="150" y="940" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#6f6a63">Part 1 of 15 · भाग 1 / 15</text>
+      <g>
+        <rect x="1260" y="265" width="470" height="590" rx="20" fill="#9e1b1b"/>
+        <rect x="1260" y="265" width="470" height="590" rx="20" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+        <rect x="1300" y="305" width="390" height="410" rx="12" fill="#fbf7ee"/>
+        <g fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="1362" y="388" width="266" height="190" rx="12"/><path d="M1362 543 H1628 M1495 578 V630 M1438 631 H1552"/>
+        </g>
+        <text x="1304" y="806" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#fff">01</text>
+        <text x="1684" y="801" text-anchor="end" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#fde9a6">COMPUTER</text>
+      </g>
+    </g>
+    <g id="def">
+      <use href="piece:computer-cabinet-cutaway" transform="translate(600 210) scale(0.8)"/>
+      <g fill="#ffffff" stroke="#ead9a8" stroke-width="3">
+        <rect x="105" y="880" width="480" height="112" rx="18"/><rect x="720" y="880" width="480" height="112" rx="18"/><rect x="1335" y="880" width="480" height="112" rx="18"/>
+      </g>
+      <g id="chip1"><rect x="105" y="880" width="480" height="112" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="345" y="952" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">data लेता</text></g>
+      <path id="arrow1" d="M610 936 H690 M673 920 L690 936 L673 952" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="chip2"><rect x="720" y="880" width="480" height="112" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="960" y="952" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">process करता</text></g>
+      <path id="arrow2" d="M1225 936 H1305 M1288 920 L1305 936 L1288 952" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="chip3"><rect x="1335" y="880" width="480" height="112" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/><text x="1575" y="952" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">result देता</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#open'], [2.68, '#def']],
+    on: [
+      [0.44, 'draw', '#uline', {dur: 0.55}],
+      [1.02, 'fade', '#electronic', {dur: 0.5}],
+      [3.06, 'pop', '#chip1'],
+      [6.02, 'draw', '#arrow1', {dur: 0.35}],
+      [6.02, 'pop', '#chip2'],
+      [7.64, 'draw', '#arrow2', {dur: 0.35}],
+      [7.64, 'pop', '#chip3']
+    ]
+  }
+  </script>
+</section>
