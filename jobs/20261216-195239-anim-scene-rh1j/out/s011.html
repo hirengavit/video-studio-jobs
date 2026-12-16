@@ -27,14 +27,14 @@
       <text id="upu-hi" x="164" y="656" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="620" fill="#fbf7ee">विश्व डाक संघ</text>
     </g>
     <g id="purpose-card">
-      <rect x="920" y="220" width="900" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <rect id="purpose-panel" x="920" y="220" width="900" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
       <text x="979" y="305" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="740" fill="#9e1b1b">मकसद</text>
       <path d="M979 381H1760" stroke="#ead9a8" stroke-width="3"/>
     </g>
     <text id="purpose-source" x="979" y="352" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" fill="#6f6a63">UPU Constitution · Art. 1 · सार (gist)</text>
     <g id="purpose-1"><rect x="961" y="413" width="817" height="91" rx="15" fill="#fbf7ee"/><rect id="band-1" x="961" y="413" width="817" height="91" rx="15" fill="#fde9a6" opacity="0"/>
       <circle cx="1018" cy="458" r="23" fill="#9e1b1b"/><text x="1018" y="469" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="750" fill="#fff">1</text>
-      <text x="1066" y="473" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">Postal services को व्यवस्थित करना</text>
+      <text x="1066" y="473" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622" textLength="635" lengthAdjust="spacingAndGlyphs">Postal services को व्यवस्थित करना</text>
     </g>
     <g id="purpose-2"><rect x="961" y="520" width="817" height="91" rx="15" fill="#fbf7ee"/><rect id="band-2" x="961" y="520" width="817" height="91" rx="15" fill="#fde9a6" opacity="0"/>
       <circle cx="1018" cy="565" r="23" fill="#9e1b1b"/><text x="1018" y="576" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="750" fill="#fff">2</text>
@@ -54,7 +54,10 @@
     [10.70,'reveal','#purpose-2',{from:'left',dur:.50}]
   ],
   update(t, section, $) {
-    const a=$('#band-1')[0], b=$('#band-2')[0];
+    const a=$('#band-1')[0], b=$('#band-2')[0], panel=$('#purpose-panel')[0];
+    const p1=Math.max(0,Math.min(1,(t-7.56)/.28));
+    const p2=Math.max(0,Math.min(1,(t-10.53)/.40));
+    if (panel) panel.setAttribute('height',String(183+128*p1+249*p2));
     if (a) a.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-7.68)/.25,(10.89-t)/.19))));
     if (b) b.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-10.70)/.24))));
   }
