@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s222" data-in="cut" data-section="PART 10 · PASSWORD, OTP AND PHISHING" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="mail">
+  <use href="piece:email-client-window" transform="translate(247 175) scale(0.95)"/>
+  <text x="790" y="313" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Subject</text>
+  <text x="990" y="313" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">आपका account बंद होने वाला है</text>
+  <text x="790" y="395" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Body</text>
+  <rect id="bodymark" x="984" y="350" width="224" height="53" rx="8" fill="#fde9a6"/>
+  <text id="body" x="990" y="395" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">password भेजिए</text>
+  <svg id="hook" x="1475" y="550" width="140" height="140" viewBox="1000 10 160 160" overflow="hidden"><use href="piece:it-security-icons"/></svg>
+</g>
+<g id="types">
+  <text x="160" y="240" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Phishing के रूप</text>
+  <rect x="160" y="300" width="1600" height="640" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <g id="row1"><path d="M162 320 Q162 302 180 302 H1740 Q1758 302 1758 320 V460 H162Z" fill="#ffffff"/><text id="smishing" x="220" y="394" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Smishing</text><text x="760" y="394" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">SMS से</text></g>
+  <g id="row2"><rect x="162" y="460" width="1596" height="160" fill="#f3ead6"/><text x="220" y="554" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Vishing</text><text x="760" y="554" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">voice call से</text></g>
+  <g id="row3"><rect x="162" y="620" width="1596" height="160" fill="#ffffff"/><text x="220" y="714" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Spoofing</text><text x="760" y="714" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">नकली पहचान</text></g>
+  <g id="row4"><path d="M162 780 H1758 V920 Q1758 938 1740 938 H180 Q162 938 162 920Z" fill="#f3ead6"/><text x="220" y="874" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Spam</text><text x="760" y="874" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">बिना माँगे, थोक में</text></g>
+  <svg id="sms" x="1550" y="315" width="120" height="120" viewBox="520 550 160 160" overflow="hidden"><use href="piece:it-security-icons"/></svg>
+</g>
+</svg>
+<script type="text/scene">
+{ shots: [[0, '#mail'], [5.88, '#types']], on: [
+ [3.68, 'type', '#body', {cps: 24}],
+ [4.18, 'fade', '#bodymark', {dur: 0.3}],
+ [4.88, 'pop', '#hook'],
+ [5.88, 'fade', '#row1', {dur: 0.25}], [6.03, 'fade', '#row2', {dur: 0.25}],
+ [6.18, 'fade', '#row3', {dur: 0.25}], [6.33, 'fade', '#row4', {dur: 0.25}],
+ [7.50, 'highlight', '#smishing', {color: '#fde9a6'}], [7.50, 'pop', '#sms']
+] }
+</script>
+</section>
