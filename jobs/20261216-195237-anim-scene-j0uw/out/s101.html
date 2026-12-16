@@ -20,11 +20,11 @@
  </g>
  <text x="175" y="634" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="660" font-size="52" fill="#fde9a6">डाक प्रौद्योगिकी केंद्र</text>
  <g id="abbrev"><rect x="173" y="713" width="177" height="68" rx="34" fill="#7d1414" stroke="#b8403a" stroke-width="2"/><text x="261.5" y="761" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="730" fill="#fff">PTC</text></g>
- <rect x="927" y="215" width="893" height="717" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <rect id="system-card" x="927" y="215" width="893" height="717" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
  <g id="monitor"><use href="piece:system-screen-icon" transform="translate(1214 244) scale(.8)"/></g>
  <g text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">
-  <text id="makes" x="1373" y="611">operators के लिए systems बनाता है</text>
-  <text id="supports" x="1373" y="691">और उन्हें support करता है</text>
+  <text id="makes" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1373" y="611">operators के लिए systems बनाता है</text>
+  <text id="supports" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1373" y="691">और उन्हें support करता है</text>
  </g>
  <g id="chip">
   <rect x="1040" y="769" width="666" height="96" rx="43" fill="#fde9a6"/>
@@ -37,8 +37,9 @@
  shots: [[0, '#opener'], [2.54, '#ptc']],
  camera: [[0, {zoom: 1}], [4.18, {zoom: 1}], [13.4, {zoom: 1.04}]],
  on: [
-  [0, 'draw', '#open-monitor', {dur: 0.8}],
+  [0, 'fade', '#open-monitor', {dur: 0.25}],
   [3.20, 'pop', '#abbrev', {from: 0.95}],
+  [4.18, 'fade', '#system-card', {dur: 0.3}],
   [4.18, 'draw', '#monitor', {dur: 0.8}],
   [5.64, 'fade', '#makes', {dur: 0.4}],
   [7.98, 'fade', '#supports', {dur: 0.4}],
