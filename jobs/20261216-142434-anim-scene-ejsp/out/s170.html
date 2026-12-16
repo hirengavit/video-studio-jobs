@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s170" data-in="cut" data-section="PART 8 · EMAIL" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="address">
+  <rect x="170" y="275" width="1580" height="390" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="960" y="375" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#6f6a63">Email address</text>
+  <rect x="245" y="422" width="515" height="105" rx="16" fill="#fde9a6"/>
+  <rect x="775" y="422" width="150" height="105" rx="16" fill="#fde9a6"/>
+  <rect x="940" y="422" width="735" height="105" rx="16" fill="#fde9a6"/>
+  <text x="502" y="495" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">local part</text>
+  <text x="850" y="495" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">@</text>
+  <text x="1307" y="495" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#2b2622">domain</text>
+  <text x="960" y="605" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="44" fill="#6f6a63">Email address = mail पहुँचाने की जगह</text>
+  <g id="password"><rect x="650" y="735" width="620" height="120" rx="60" fill="#4b4f58"/><text x="960" y="815" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#ffffff">≠ password</text></g>
+</g>
+<g id="fields">
+  <use href="piece:email-client-window" transform="translate(210 170) scale(1)"/>
+  <rect x="216" y="242" width="493" height="779" fill="#fbf7ee" opacity="0.7"/>
+  <g font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">
+    <text id="from" x="784" y="317">From</text><text id="to" x="784" y="401">To</text>
+    <text x="784" y="485">Cc</text><text x="784" y="569">Bcc</text>
+    <text id="subject" x="784" y="653">Subject</text><text id="body" x="784" y="737">Body</text><text x="784" y="821" font-size="32">Attachment</text>
+  </g>
+  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#2b2622">
+    <text x="1000" y="317">भेजने वाला</text><text x="1000" y="401">मुख्य पाने वाले</text>
+    <text x="1000" y="485" font-size="34">Carbon copy — दिखने वाली copy</text>
+    <text x="1000" y="569" font-size="34">Blind carbon copy — address छिपे</text>
+    <text x="1000" y="653">विषय</text><text x="1000" y="737">message</text><text x="1000" y="821">साथ की file</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#address'], [3.16, '#fields']],
+  on: [
+    [1.72, 'pop', '#password'],
+    [6.80, 'highlight', '#from', {color:'#fde9a6', opacity:0.9}],
+    [7.36, 'highlight', '#to', {color:'#fde9a6', opacity:0.9}],
+    [8.14, 'highlight', '#subject', {color:'#fde9a6', opacity:0.9}],
+    [9.02, 'highlight', '#body', {color:'#fde9a6', opacity:0.9}]
+  ]
+}
+</script>
+</section>
