@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s065" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="fw">
+    <use href="piece:term-stamp-card" transform="translate(600 200) scale(0.6)"/>
+    <text id="firmware" x="960" y="285" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#ffffff">Firmware</text>
+    <text id="firmware-hi" x="960" y="355" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">फ़र्मवेयर</text>
+    <defs><clipPath id="chip-clip"><rect x="810" y="570" width="300" height="300"/></clipPath></defs>
+    <g clip-path="url(#chip-clip)"><use id="chip" href="piece:it-device-icons" transform="translate(-1632 -792) scale(2.4)"/></g>
+    <text id="device-label" x="960" y="920" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#4b4f58">device के अंदर</text>
+    <g id="memory-pill"><rect x="1200" y="665" width="560" height="110" rx="55" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1480" y="734" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">non-volatile memory</text></g>
+    <text id="control" x="960" y="1000" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">basic control के instructions</text>
+  </g>
+  <g id="boot">
+    <use href="piece:system-screen-icon" transform="translate(200 200) scale(1.8)"/>
+    <rect x="376" y="508" width="368" height="36" rx="18" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <rect id="progress" x="383" y="515" width="354" height="22" rx="11" fill="#f2b705"/>
+    <path id="restart-arrow" d="M 525 400 A 50 50 0 1 1 512 433 M 512 433 L 513 413 M 512 433 L 532 430" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="booting" x="1300" y="380" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="700" fill="#9e1b1b">Booting</text>
+    <text id="boot-hi" x="1300" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#6f6a63">computer शुरू करना + OS load करना</text>
+    <text id="restart" x="1300" y="620" text-anchor="middle" font-family="Inter, sans-serif" font-size="88" font-weight="700" fill="#9e1b1b">Restart</text>
+    <text id="restart-hi" x="1300" y="780" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#6f6a63">बाहर की बिजली बंद करना ज़रूरी नहीं</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#fw'], [3.00, '#boot']],
+  on: [
+    [0.32, 'words', '#control', {gap: 0.15}],
+    [3.08, 'pop', '#booting'],
+    [4.10, 'fade', '#boot-hi', {dur: 0.5}],
+    [7.20, 'grow', '#progress', {axis: 'x', origin: 'left', spring: 'slow'}],
+    [8.34, 'pop', '#restart'],
+    [8.34, 'draw', '#restart-arrow', {dur: 0.8}],
+    [11.30, 'words', '#restart-hi', {gap: 0.15}]
+  ]
+}
+</script>
+</section>
