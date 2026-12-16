@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s127" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><filter id="grey"><feColorMatrix type="saturate" values="0"/></filter></defs>
+<g id="switch-shot">
+<text x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="64" fill="#9e1b1b">जोड़ने वाले devices</text>
+<use href="piece:office-network-chain" transform="translate(110 300)" filter="url(#grey)"/>
+<path id="data-link" d="M1396 492 H1544" fill="none" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+<rect id="switch-lit" x="1158" y="561" width="284" height="78" rx="12" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+<text id="switch-label" x="1300" y="616" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Switch</text>
+<g id="router-highlight">
+<rect x="818" y="561" width="284" height="78" rx="12" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+<text x="960" y="616" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Router</text>
+</g>
+<text id="switch-meaning" x="960" y="860" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">local network के अंदर devices जोड़ता</text>
+<text id="router-meaning" x="960" y="860" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">networks को जोड़ता, रास्ता तय करता</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0.38, 'draw', '#data-link', {dur: 0.6}],
+  [2.72, 'pop', '#router-highlight'],
+  [3.10, 'swap', '#switch-meaning', {to: '#router-meaning', dur: 0.45}],
+  [7.52, 'pulse', '#router-highlight', {amount: 0.1}]
+ ]
+}
+</script>
+</section>
