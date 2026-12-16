@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s017" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="218" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">चार कदम</text>
+    <use id="cycle" href="piece:ipos-cycle-cards" transform="translate(140 260)"/>
+    <text id="input-label" x="590" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Input</text>
+    <text id="input-hi" x="590" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डालना</text>
+    <text id="process-label" x="1510" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Processing</text>
+    <text id="process-hi" x="1510" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">हिसाब, तुलना</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.21, 'pulse', '#card-1, #card-2, #card-3, #card-4', {amount: 0.04}],
+      [3.16, 'fade', '#lit-1', {dur: 0.4}],
+      [3.16, 'fade', '#input-label', {dur: 0.4}],
+      [3.66, 'fade', '#input-hi', {dur: 0.4}],
+      [6.33, 'draw', '#arrow-1', {dur: 0.5}],
+      [6.33, 'fade', '#lit-2', {dur: 0.4}],
+      [6.33, 'fade', '#process-label', {dur: 0.4}],
+      [6.83, 'fade', '#process-hi', {dur: 0.4}]
+    ],
+    update(t, section, $) {
+      ['#arrow-2', '#arrow-3', '#arrow-4'].forEach(s => $(s).forEach(el => el.style.opacity = '0'));
+      [['#lit-1', 3.16], ['#lit-2', 6.33]].forEach(([s, start]) => $(s).forEach(el => el.style.opacity = String(Math.max(0, Math.min(1, (t - start) / 0.4)))));
+    }
+  }
+  </script>
+</section>
