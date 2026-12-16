@@ -76,7 +76,7 @@
   update(t, section, $) {
     const clamp=x=>Math.max(0,Math.min(1,x)), ease=x=>x*x*(3-2*x);
     const a=ease(clamp((t-1.37)/1.42)),b=ease(clamp((t-7.23)/1.12));
-    const x=1000+175*a+212*b, y=365-61*a+48*b-44*a*(1-a)-75*b*(1-b);
+    const x=1000+175*a+212*b, y=365-61*a+48*b-44*a*(1-a)+85*b*(1-b);
     const bag=$('#mailbag-position')[0];if(bag)bag.setAttribute('transform','translate('+x+' '+y+') scale(.45)');
   }
 }
