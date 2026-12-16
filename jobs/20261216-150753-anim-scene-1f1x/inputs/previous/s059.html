@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s059" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs>
+    <use href="piece:it-device-icons"/>
+    <use href="piece:it-security-icons"/>
+  </defs>
+  <use href="piece:term-stamp-card" transform="translate(540 395) scale(0.7)"/>
+  <text id="term" x="960" y="487" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="70" font-weight="700">Operating System</text>
+  <text id="hindi" x="960" y="558" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46">ऑपरेटिंग सिस्टम</text>
+  <g id="os-pill"><rect x="870" y="290" width="180" height="76" rx="38" fill="#9e1b1b"/><text x="960" y="345" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="52" font-weight="700">OS</text></g>
+  <g fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round">
+    <path id="line1" d="M510 340 L585 395"/><path id="line2" d="M1410 340 L1335 395"/>
+    <path id="line3" d="M510 670 L585 633"/><path id="line4" d="M1410 670 L1335 633"/>
+  </g>
+  <g id="processor"><rect x="100" y="215" width="410" height="165" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" href="#i-chip" transform="translate(-900 -333) scale(1)"/><text x="280" y="314" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">processor</text></g>
+  <g id="memory"><rect x="1410" y="215" width="410" height="165" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" href="#i-ram" transform="translate(650 -333)"/><text x="1570" y="314" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">memory</text></g>
+  <g id="files"><rect x="100" y="640" width="410" height="165" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" href="#i-folder" transform="translate(-660 272)"/><text x="280" y="739" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">files</text></g>
+  <g id="devices"><rect x="1410" y="640" width="410" height="165" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/><use stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" href="#i-printer" transform="translate(410 452)"/><text x="1570" y="739" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="700">devices</text></g>
+  <g><rect id="services" x="380" y="862" width="1160" height="100" rx="18" fill="#f3ead6"/><text id="service-text" x="960" y="929" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600">Applications को सेवाएँ OS देता है</text></g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'words', '#term', {gap: 0.18}],
+  [1.88, 'stamp', '#os-pill'], [2.4, 'fade', '#hindi'],
+  [3.04, 'pop', '#processor'], [3.04, 'draw', '#line1', {dur: 0.5}],
+  [3.94, 'pop', '#memory'], [3.94, 'draw', '#line2', {dur: 0.5}],
+  [4.66, 'pop', '#files'], [4.66, 'draw', '#line3', {dur: 0.5}],
+  [5.4, 'pop', '#devices'], [5.4, 'draw', '#line4', {dur: 0.5}],
+  [7.32, 'fade', '#services', {dur: 0.4}], [7.32, 'words', '#service-text', {gap: 0.12}],
+  [10.76, 'highlight', '#service-text', {words: 'OS', color: '#fde9a6'}]
+ ]
+}
+</script>
+</section>
