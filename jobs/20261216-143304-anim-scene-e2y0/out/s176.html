@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s176" data-in="cut" data-section="PART 8 · EMAIL" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="folders">
+    <use href="piece:email-client-window" transform="translate(210 170)"/>
+    <rect x="710" y="242" width="997" height="780" fill="#ffffff"/>
+    <path d="M710 242V1022" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="outbox-band" x="306" y="362" width="1340" height="76" rx="10" fill="#fde9a6"/>
+    <rect id="sent-band" x="306" y="454" width="1340" height="76" rx="10" fill="#fde9a6"/>
+    <g fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="42">
+      <g id="row1"><text x="318" y="321">Inbox</text><text x="760" y="321" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">आए messages</text></g>
+      <g id="row2"><text x="318" y="413">Outbox</text><text id="waiting" x="760" y="413" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">भेजे जाने बाकी</text></g>
+      <g id="row3"><text x="318" y="505">Sent</text><text id="sent-meaning" x="760" y="505" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">भेजे जा चुके</text></g>
+      <g id="row4"><text x="318" y="597">Drafts</text><text x="760" y="597" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">अधूरे messages</text></g>
+      <g id="row5"><text x="318" y="689" font-size="39">Spam or junk</text><text x="760" y="689" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">अनचाहे या शक वाले</text></g>
+      <g id="row6"><text x="318" y="770" font-size="35">Trash or</text><text x="318" y="808" font-size="35">deleted items</text><text x="760" y="766" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">हटाए गए, सेवा के रखने के</text><text x="760" y="815" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="400">नियमों के हिसाब से</text></g>
+    </g>
+    <path d="M760 423 Q890 429 1020 423" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    <g id="clock" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><circle cx="1500" cy="400" r="25"/><path d="M1500 384v17l12 8"/></g>
+    <path id="tick" d="M1476 492l16 16 30-34" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="reply">
+    <g><rect x="160" y="260" width="500" height="300" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><rect x="185" y="284" width="450" height="252" rx="15" fill="#fde9a6"/><path d="M420 350H345m0 0 26-26m-26 26 26 26m49-26c49 0 67 23 67 61" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="410" y="488" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="58">Reply</text></g>
+    <g><rect x="710" y="260" width="500" height="300" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><path d="M970 350h-75m0 0 26-26m-26 26 26 26m-44-52-26 26 26 26m93-26c49 0 67 23 67 61" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="960" y="488" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="58">Reply all</text></g>
+    <g><rect x="1260" y="260" width="500" height="300" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><path d="M1500 350h75m0 0-26-26m26 26-26 26m-49-26c-49 0-67 23-67 61" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><text x="1510" y="488" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="58">Forward</text></g>
+    <text id="reply-meaning" x="410" y="650" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="44">भेजने वाले को जवाब</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#folders'], [6.8, '#reply']],
+  on: [
+    [0, 'underline', '#sent-meaning', {color: '#9e1b1b', width: 4, dur: 0.5}],
+    [3.6, 'pop', '#clock'],
+    [5.5, 'draw', '#tick', {dur: 0.4}],
+    [7.3, 'fade', '#reply-meaning', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
