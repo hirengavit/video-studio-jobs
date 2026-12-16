@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s219" data-in="cut" data-section="PART 10 · PASSWORD, OTP AND PHISHING" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="two">
+  <rect x="170" y="340" width="570" height="450" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="800" y="340" width="570" height="450" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <g fill="#f3ead6" stroke="#2b2622" stroke-width="6" stroke-linejoin="round">
+    <g transform="translate(455 490) scale(2)"><path d="M-10,-7 H62 V7 H52 V24 H40 V7 H30 V18 H18 V7 H-10"/><path d="M-62,0 A26,26 0 1 1 -10,0 A26,26 0 1 1 -62,0 Z M-46,0 A10,10 0 1 0 -26,0 A10,10 0 1 0 -46,0 Z" fill-rule="evenodd"/></g>
+    <g transform="translate(1085 490) scale(2)"><path d="M-10,-7 H62 V7 H52 V24 H40 V7 H30 V18 H18 V7 H-10"/><path d="M-62,0 A26,26 0 1 1 -10,0 A26,26 0 1 1 -62,0 Z M-46,0 A10,10 0 1 0 -26,0 A10,10 0 1 0 -46,0 Z" fill-rule="evenodd"/></g>
+  </g>
+  <g font-family="Inter, sans-serif" font-weight="700" font-size="62" fill="#2b2622" text-anchor="middle"><text x="455" y="680">password 1</text><text x="1085" y="680">password 2</text></g>
+  <path id="bracket" d="M300 305 V265 H1240 V305" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+  <text id="known" x="770" y="230" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="600" text-anchor="middle" fill="#2b2622">कुछ जो आप जानते हैं</text>
+  <text id="twofa" x="1590" y="590" font-family="Inter, sans-serif" font-size="110" font-weight="700" text-anchor="middle" fill="#4b4f58">2FA</text>
+</g>
+<g id="caller">
+  <use href="piece:mobile-phone-icon" transform="translate(270 215) scale(1.8)"/>
+  <g id="call" transform="translate(468 455)">
+    <circle r="105" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M-42 -54 C-62 -40 -48 0 -23 24 C2 49 42 62 54 42 L39 20 L19 29 C5 23 -23 -5 -29 -19 L-20 -38 Z" fill="#9e1b1b" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <g transform="translate(43 -45) scale(.52)" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"><circle r="38" fill="#f3ead6"/><path d="M-36 -6 Q0 -20 36 -6 L30 17 Q0 38 -30 17 Z" fill="#4b4f58"/><circle cx="-13" cy="-20" r="4" fill="#2b2622" stroke="none"/><circle cx="13" cy="-20" r="4" fill="#2b2622" stroke="none"/></g>
+  </g>
+  <g id="support"><rect x="310" y="630" width="316" height="90" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="468" y="687" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">support staff?</text></g>
+  <g id="chip1"><rect x="1050" y="290" width="620" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1360" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">password</text></g>
+  <g id="chip2"><rect x="1050" y="480" width="620" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1360" y="568" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">OTP</text></g>
+  <g id="chip3"><rect x="1050" y="670" width="620" height="140" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1360" y="758" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">payment PIN</text></g>
+  <path id="arrow" d="M1010 555 H765 M765 555 L800 525 M765 555 L800 585" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="cross" stroke="#4b4f58" stroke-width="16" stroke-linecap="round"><path d="M855 505 L920 605 M920 505 L855 605"/></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#two'], [4.34, '#caller']],
+ on: [
+  [2.11, 'draw', '#bracket', {dur: 0.45}], [2.11, 'fade', '#known', {dur: 0.4}],
+  [3.00, 'fade', '#twofa', {dur: 0.2}], [3.30, 'strike', '#twofa', {color: '#4b4f58', width: 8, dur: 0.3}],
+  [6.58, 'pop', '#call'], [8.62, 'fade', '#support', {dur: 0.3}],
+  [10.66, 'slide', '#chip1', {from: 'right', dist: 180}], [11.54, 'slide', '#chip2', {from: 'right', dist: 180}], [12.38, 'slide', '#chip3', {from: 'right', dist: 180}],
+  [12.72, 'draw', '#arrow', {dur: 0.4}], [13.18, 'pop', '#cross']
+ ]
+}
+</script>
+</section>
