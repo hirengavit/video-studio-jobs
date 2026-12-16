@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s043" data-in="cut" data-section="PART 2 · INPUT, OUTPUT AND PERIPHERALS" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:term-stamp-card" transform="translate(420 160) scale(0.9)"/>
+  <text id="ocr" x="960" y="244" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="76" font-weight="700">OCR</text>
+  <text id="full" x="960" y="320" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">Optical Character Recognition</text>
+  <text id="hindi" x="960" y="382" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45">प्रकाशीय अक्षर पहचान</text>
+  <defs><clipPath id="scanner-clip"><rect x="225" y="560" width="250" height="190"/></clipPath></defs>
+  <g id="scanner">
+    <g clip-path="url(#scanner-clip)"><use href="piece:it-device-icons" transform="translate(-550 565) scale(1.5)"/></g>
+    <text x="350" y="825" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="45" font-weight="700">1 · image</text>
+    <text x="350" y="880" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">scanner</text>
+  </g>
+  <g id="image-card">
+    <rect x="560" y="554" width="250" height="225" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M600 604 H770 M600 638 H750 M600 672 H770 M600 706 H725 M600 740 H758" stroke="#aaa8a4" stroke-width="13" stroke-linecap="round" opacity=".65"/>
+  </g>
+  <path id="arrow1" d="M475 675 H535 M523 663 L535 675 L523 687" stroke="#9e1b1b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g id="ocr-step">
+    <rect x="915" y="600" width="250" height="142" rx="18" fill="#f3ead6" stroke="#9e1b1b" stroke-width="3"/>
+    <text x="1040" y="688" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="700">2 · OCR</text>
+  </g>
+  <path id="arrow2" d="M825 675 H890 M878 663 L890 675 L878 687 M1180 675 H1245 M1233 663 L1245 675 L1233 687" stroke="#9e1b1b" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <g id="text-card">
+    <rect x="1280" y="554" width="270" height="225" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1415" y="696" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="82" font-weight="700">ABC</text>
+    <text x="1415" y="850" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">पहचाने गए अक्षर</text>
+  </g>
+</svg>
+<script type="text/scene">
+{ on: [
+ [0.22, 'stamp', '#ocr', {from: 1.2, rot: 0}],
+ [2.56, 'type', '#full', {cps: 28}],
+ [3.06, 'fade', '#hindi', {dur: 0.5}],
+ [5.60, 'pop', '#scanner'],
+ [6.80, 'pop', '#image-card'],
+ [6.80, 'draw', '#arrow1', {dur: 0.4}],
+ [8.26, 'draw', '#arrow2', {dur: 0.5}],
+ [8.26, 'pop', '#ocr-step'],
+ [10.12, 'pop', '#text-card']
+] }
+</script>
+</section>
