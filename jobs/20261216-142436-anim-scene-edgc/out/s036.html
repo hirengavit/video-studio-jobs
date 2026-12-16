@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="PART 2 · INPUT, OUTPUT AND PERIPHERALS" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <use href="piece:term-stamp-card" transform="translate(100 300) scale(0.8)"/>
+  <text id="term" x="580" y="406" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="700" fill="#ffffff">Biometric device</text>
+  <text id="translation" x="580" y="495" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fde9a6">बायोमेट्रिक उपकरण</text>
+  <rect x="1170" y="260" width="620" height="440" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <defs><clipPath id="finger-clip"><rect x="1240" y="280" width="480" height="400"/></clipPath></defs>
+  <g clip-path="url(#finger-clip)"><use href="piece:it-security-icons" transform="translate(400 -1410) scale(3)"/></g>
+  <text id="definition" x="100" y="748" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">शारीरिक पहचान दर्ज करता</text>
+  <g id="finger-label">
+    <rect x="1170" y="744" width="620" height="90" rx="45" fill="#f3ead6"/>
+    <text x="1480" y="804" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#2b2622">उंगली का निशान</text>
+  </g>
+  <g id="auth">
+    <rect x="100" y="865" width="650" height="104" rx="52" fill="#2e7d4f"/>
+    <text x="425" y="933" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">authentication</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'stamp', '#term', {from: 1.2, rot: -2}],
+    [0.5, 'fade', '#translation', {dur: 0.5}],
+    [2.04, 'fade', '#definition', {dur: 0.5}],
+    [4.82, 'pop', '#finger-label'],
+    [7.08, 'pop', '#auth']
+  ]
+}
+</script>
+</section>
