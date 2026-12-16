@@ -19,12 +19,13 @@
   <text id="surcharge-note" x="960" y="393" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="595" fill="#2b2622">postage की छूट ≠ हर बार air surcharge की छूट</text>
   <g id="service-postes"><text x="375" y="689" font-family="Inter,sans-serif" font-size="45" font-weight="760" fill="#2b2622">Service des postes</text><text x="375" y="735" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="570" fill="#6f6a63">डाक सेवा</text></g>
   <g id="service-postes-fact"><rect x="1230" y="660" width="370" height="69" rx="34" fill="#fde9a6"/><text x="1415" y="708" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="680" fill="#2b2622">ऊपर दाएँ कोने में</text>
-  <g><rect x="1116" y="668" width="79" height="49" rx="5" fill="#fff" stroke="#2b2622" stroke-width="3"/><path d="M1118 673l38 25 37-25" fill="none" stroke="#2b2622" stroke-width="2"/><rect x="1173" y="674" width="15" height="9" rx="2" fill="#9e1b1b"/></g></g>
+  <use href="piece:plain-envelope" transform="translate(1116 668) scale(.26)"/></g>
   <path id="service-tick" d="M309 704l11 12 21-27" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
 <script type="text/scene">
 {on:[
- [0,'swap','#recap-note',{to:'#surcharge-note',dur:0.45,dist:13}],
+ [0,'out','#recap-note',{dur:0.19,scale:1}],
+ [0.23,'fade','#surcharge-note',{dur:0.24}],
  [3.72,'underline','#surcharge-note',{words:'हर बार',color:'#4b4f58',dur:0.35}],
  [5.10,'slide','#service-postes',{from:'down',dist:19,spring:'soft'}],
  [6.66,'pop','#service-postes-fact',{from:0.96}],
