@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s135" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="100" y="190" width="1720" height="780" rx="28" fill="#f3ead6"/>
+    <g id="opening">
+      <text id="bw-title" x="960" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="700" fill="#9e1b1b">Bandwidth</text>
+      <g id="pipe" stroke="#2b2622" stroke-width="8" stroke-linejoin="round">
+        <path d="M315 495 H1605 V735 H315 Z" fill="#ffffff"/>
+        <path d="M315 495 H1605 M315 735 H1605" fill="none"/>
+        <path d="M315 495 V735 M1605 495 V735" fill="none" stroke="#9e1b1b" stroke-width="13"/>
+        <g fill="#9e1b1b" stroke="none"><circle cx="475" cy="570" r="19"/><circle cx="605" cy="655" r="19"/><circle cx="735" cy="570" r="19"/><circle cx="865" cy="655" r="19"/><circle cx="995" cy="570" r="19"/><circle cx="1125" cy="655" r="19"/><circle cx="1255" cy="570" r="19"/><circle cx="1385" cy="655" r="19"/></g>
+      </g>
+      <text id="bw-hi" x="960" y="870" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="600" fill="#2b2622">data ले जाने की क्षमता</text>
+      <g id="unit-open"><rect x="715" y="385" width="490" height="76" rx="38" fill="#fde9a6"/><text x="960" y="438" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">bits per second</text></g>
+    </g>
+    <g id="comparison">
+      <text x="520" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#9e1b1b">Bandwidth</text>
+      <g><rect x="303" y="380" width="434" height="68" rx="34" fill="#fde9a6"/><text x="520" y="428" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">bits per second</text></g>
+      <g transform="translate(188 260) scale(0.5)" stroke="#2b2622" stroke-width="8" stroke-linejoin="round">
+        <path d="M315 495 H1605 V735 H315 Z" fill="#ffffff"/><path d="M315 495 V735 M1605 495 V735" fill="none" stroke="#9e1b1b" stroke-width="13"/>
+        <g fill="#9e1b1b" stroke="none"><circle cx="475" cy="570" r="19"/><circle cx="605" cy="655" r="19"/><circle cx="735" cy="570" r="19"/><circle cx="865" cy="655" r="19"/><circle cx="995" cy="570" r="19"/><circle cx="1125" cy="655" r="19"/><circle cx="1255" cy="570" r="19"/><circle cx="1385" cy="655" r="19"/></g>
+      </g>
+      <text x="520" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#2b2622">data ले जाने की क्षमता</text>
+      <g id="latency">
+        <text x="1405" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="86" font-weight="700" fill="#9e1b1b">Latency</text>
+        <g id="clock" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="1340" cy="575" r="105" fill="#ffffff"/><path d="M1340 505 V575 L1390 605" fill="none"/><circle cx="1340" cy="575" r="7" fill="#9e1b1b" stroke="none"/>
+          <path d="M1475 485 H1585 M1475 665 H1585 M1490 485 C1490 530 1515 544 1530 575 C1545 544 1570 530 1570 485 M1490 665 C1490 620 1515 606 1530 575 C1545 606 1570 620 1570 665" fill="#ffffff"/>
+          <path d="M1508 640 Q1530 622 1552 640 Z" fill="#f2b705" stroke="none"/>
+        </g>
+        <text id="lat-hi" x="1405" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600" fill="#6f6a63">देरी</text>
+      </g>
+      <text id="unequal" x="1100" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="125" font-weight="700" fill="#9e1b1b">≠</text>
+      <text id="explain" x="960" y="920" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">ज़्यादा data, फिर भी देरी हो सकती है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#opening'], [3.10, '#comparison']],
+    on: [
+      [1.04, 'pop', '#unit-open'],
+      [3.10, 'pop', '#latency'],
+      [3.52, 'fade', '#lat-hi', {dur: 0.5}],
+      [4.66, 'stamp', '#unequal'],
+      [6.76, 'fade', '#explain', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
