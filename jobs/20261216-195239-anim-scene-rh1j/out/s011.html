@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s011" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 1 · UPU BASICS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="opener">
+    <rect x="153" y="289" width="10" height="53" rx="5" fill="#f2b705"/>
+    <text x="187" y="329" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="740" fill="#9e1b1b">PART 1 · भाग 1</text>
+    <text x="151" y="471" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="98" font-weight="790" fill="#2b2622">UPU: स्थापना,</text>
+    <text x="153" y="578" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="72" font-weight="720" fill="#2b2622">headquarters और</text>
+    <text x="153" y="669" font-family="Inter, sans-serif" font-size="72" font-weight="760" fill="#2b2622">World Post Day</text>
+    <path d="M160 716H756" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    <text x="153" y="817" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="630" fill="#6f6a63">भाग 1 / 9</text>
+    <g>
+      <rect x="1260" y="267" width="487" height="566" rx="24" fill="#9e1b1b"/>
+      <rect x="1260" y="267" width="487" height="566" rx="24" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="0 24" stroke-linecap="round"/>
+      <rect x="1302" y="314" width="403" height="346" rx="14" fill="#fbf7ee"/>
+      <use href="piece:globe-icon" transform="translate(1359 346) scale(.9)"/>
+      <text x="1310" y="770" font-family="Inter, sans-serif" font-size="95" font-weight="790" fill="#fff">01</text>
+    </g>
+  </g>
+  <g id="term">
+    <g id="upu-stamp">
+      <rect x="100" y="220" width="760" height="560" rx="28" fill="#9e1b1b"/>
+      <rect x="100" y="220" width="760" height="560" rx="28" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="0 24" stroke-linecap="round"/>
+      <text x="162" y="415" font-family="Inter, sans-serif" font-size="120" font-weight="830" fill="#fff">UPU</text>
+      <rect x="167" y="462" width="150" height="6" rx="3" fill="#f2b705"/>
+      <text id="upu-en" x="160" y="573" font-family="Inter, sans-serif" font-size="57" font-weight="740" fill="#fff">Universal Postal Union</text>
+      <text id="upu-hi" x="164" y="656" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="620" fill="#fbf7ee">विश्व डाक संघ</text>
+    </g>
+    <g id="purpose-card">
+      <rect x="920" y="220" width="900" height="560" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="979" y="305" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="740" fill="#9e1b1b">मकसद</text>
+      <path d="M979 381H1760" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="purpose-source" x="979" y="352" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" fill="#6f6a63">UPU Constitution · Art. 1 · सार (gist)</text>
+    <g id="purpose-1"><rect x="961" y="413" width="817" height="91" rx="15" fill="#fbf7ee"/><rect id="band-1" x="961" y="413" width="817" height="91" rx="15" fill="#fde9a6" opacity="0"/>
+      <circle cx="1018" cy="458" r="23" fill="#9e1b1b"/><text x="1018" y="469" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="750" fill="#fff">1</text>
+      <text x="1066" y="473" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">Postal services को व्यवस्थित करना</text>
+    </g>
+    <g id="purpose-2"><rect x="961" y="520" width="817" height="91" rx="15" fill="#fbf7ee"/><rect id="band-2" x="961" y="520" width="817" height="91" rx="15" fill="#fde9a6" opacity="0"/>
+      <circle cx="1018" cy="565" r="23" fill="#9e1b1b"/><text x="1018" y="576" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="750" fill="#fff">2</text>
+      <text x="1066" y="580" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">उन्हें बेहतर बनाना</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots:[[0,'#opener'],[1.86,'#term']],
+  on:[
+    [1.86,'reveal','#upu-en',{from:'left',dur:.54}],
+    [2.40,'fade','#upu-hi',{dur:.36}],
+    [4.20,'slide','#purpose-card',{from:'right',dist:34,spring:'snap'}],
+    [5.12,'fade','#purpose-source',{dur:.33}],
+    [7.68,'reveal','#purpose-1',{from:'left',dur:.55}],
+    [10.70,'reveal','#purpose-2',{from:'left',dur:.50}]
+  ],
+  update(t, section, $) {
+    const a=$('#band-1')[0], b=$('#band-2')[0];
+    if (a) a.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-7.68)/.25,(10.89-t)/.19))));
+    if (b) b.setAttribute('opacity',String(Math.max(0,Math.min(1,(t-10.70)/.24))));
+  }
+}
+</script>
+</section>
