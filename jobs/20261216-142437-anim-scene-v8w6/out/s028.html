@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s028" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="mem">
+    <use href="piece:computer-cabinet-cutaway" transform="translate(110 180) scale(1)"/>
+    <circle cx="790" cy="480" r="80" fill="none" stroke="#f2b705" stroke-width="8"/>
+    <rect x="866" y="384" width="84" height="190" rx="10" fill="none" stroke="#f2b705" stroke-width="8"/>
+    <text x="980" y="425" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">RAM</text>
+    <text x="550" y="480" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">CPU</text>
+    <g id="arrow" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M910 590 C905 690 770 690 750 575" stroke-dasharray="12 14"/>
+      <path d="M735 600 L750 575 L772 596"/>
+    </g>
+    <rect x="1100" y="245" width="650" height="145" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text id="claim" x="1425" y="330" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#4b4f58">पूरी memory processor में</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"><path d="M1450 520 l70 70 M1520 520 l-70 70"/></g>
+  </g>
+  <g id="hw">
+    <g id="card1"><use href="piece:term-stamp-card" transform="translate(100 360) scale(0.46)"/></g>
+    <g id="card2"><use href="piece:term-stamp-card" transform="translate(684 360) scale(0.46)"/></g>
+    <g id="card3"><use href="piece:term-stamp-card" transform="translate(1268 360) scale(0.46)"/></g>
+    <text id="hardware" x="376" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#ffffff">Hardware</text>
+    <text id="meaning" x="376" y="480" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fde9a6">physical हिस्से</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#mem'], [3.82, '#hw']],
+ on: [
+  [1.18, 'draw', '#arrow', {dur: 0.7}],
+  [2.46, 'strike', '#claim', {color: '#4b4f58', dur: 0.35}],
+  [2.46, 'fade', '#cross', {dur: 0.2}],
+  [4.76, 'pulse', '#card1'], [4.76, 'pulse', '#card2'], [4.76, 'pulse', '#card3'],
+  [6.28, 'stamp', '#hardware'], [7.32, 'fade', '#meaning', {dur: 0.4}]
+ ]
+}
+</script>
+</section>
