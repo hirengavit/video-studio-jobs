@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s096" data-in="cut" data-section="PART 5 · BITS, BYTES AND CONVERSIONS" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="228" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="700" fill="#9e1b1b">Basic units</text>
+  <text id="hindi" x="960" y="300" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">बुनियादी इकाइयाँ</text>
+  <use href="piece:bit-byte-boxes" transform="translate(160 420)"/>
+  <g font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#2b2622" text-anchor="middle">
+    <text x="332" y="602">1</text><text x="507" y="602">0</text><text x="682" y="602">1</text><text x="857" y="602">1</text>
+    <text x="1062" y="602">0</text><text x="1237" y="602">0</text><text x="1412" y="602">1</text><text x="1587" y="602">0</text>
+  </g>
+  <text id="byte-label" x="960" y="418" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">byte</text>
+  <text id="nibble-label" x="595" y="765" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#9e1b1b">nibble</text>
+  <g font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622" text-anchor="middle">
+    <text id="eq1" x="376" y="895">1 nibble = 4 bits</text>
+    <text id="eq2" x="960" y="895">1 byte = 8 bits</text>
+    <text id="eq3" x="1540" y="895">1 byte = 2 nibbles</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [9.76, {zoom: 1.04}]],
+  on: [
+    [0.5, 'fade', '#hindi', {dur: 0.4}],
+    [1.92, 'draw', '#nibble-1', {dur: 0.5}],
+    [1.92, 'pop', '#nibble-label'],
+    [2.90, 'type', '#eq1', {cps: 28}],
+    [4.46, 'draw', '#byte', {dur: 0.5}],
+    [4.46, 'fade', '#byte-label', {dur: 0.3}],
+    [5.32, 'type', '#eq2', {cps: 28}],
+    [7.60, 'draw', '#nibble-2', {dur: 0.5}],
+    [8.52, 'type', '#eq3', {cps: 35}],
+    [8.52, 'pulse', '#byte', {amount: 0.05}]
+  ]
+}
+</script>
+</section>
