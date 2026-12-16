@@ -52,12 +52,11 @@
  [2.40,"pop","#magazines",{from:.94,spring:"snap"}],
  [3.36,"pop","#small",{from:.94,spring:"snap"}],
  [5.12,"pop","#mbag",{from:.94,spring:"snap"}],
- [7.26,"slide","#print-condition",{from:"down",dist:48,spring:"snap"}],
- [8.60,"fade","#print-what",{dur:.24}],
- [9.88,"fade","#print-whose",{dur:.30}]
+ [7.26,"slide","#print-condition",{from:"down",dist:48,spring:"snap"}]
  ],
  update(t,section,$){
-  const q=Math.max(0,Math.min(1,t/.27)),e=q*q*(3-2*q),s=1-.46*e;
+  const clamp=x=>Math.max(0,Math.min(1,x)),q=clamp(t/.27),e=q*q*(3-2*q),s=1-.46*e;
+  for(const [id,start,dur] of [["print-what",8.60,.24],["print-whose",9.88,.30]]){const a=$("#"+id)[0];if(a)a.setAttribute("opacity",clamp((t-start)/dur));}
   for(const [id,c,dx] of [["infectious",580,125],["cross-one",580,125],["radioactive",1340,-125],["cross-two",1340,-125]]){
    const a=$( "#"+id )[0];
    if(a){a.setAttribute("transform","translate("+(c*(1-s)+dx*e)+" "+(340*(1-s)-15*e)+") scale("+s+")");a.setAttribute("opacity",1-.24*e);}
