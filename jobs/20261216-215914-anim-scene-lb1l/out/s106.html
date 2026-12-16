@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s106" data-in="cut" data-section="PART 5 · TECHNOLOGY AND EXEMPTIONS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="two">
+ <text id="two-heading" x="960" y="283" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="84" font-weight="790" fill="#9e1b1b">Postage में छूट</text>
+ <text x="960" y="357" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="650" fill="#6f6a63">डाक-शुल्क में छूट</text>
+ <g class="condition" id="condition1"><rect id="box-one" x="160" y="420" width="740" height="480" rx="35" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <circle cx="256" cy="518" r="52" fill="#9e1b1b"/><text x="256" y="540" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="790" fill="#fff">1</text>
+ <text id="item-line" x="327" y="538" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="700" fill="#2b2622">item किस तरह का है</text>
+ <g id="parcel"><use href="piece:parcel-box-icon" transform="translate(428 572) scale(.49)"/></g></g>
+ <g class="condition" id="condition2"><rect id="box-two" x="1020" y="420" width="740" height="480" rx="35" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <circle cx="1116" cy="518" r="52" fill="#9e1b1b"/><text x="1116" y="540" text-anchor="middle" font-family="Inter, sans-serif" font-size="66" font-weight="790" fill="#fff">2</text>
+ <text id="sender-line" x="1188" y="538" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="700" fill="#2b2622">कौन → किसको भेज रहा है</text>
+ <g id="senders"><g><path d="M1126 638l62-54 62 54v65h-124Z" fill="#f3ead6" stroke="#6f6a63" stroke-width="4" stroke-linejoin="round"/><rect x="1174" y="656" width="28" height="47" rx="4" fill="#fff" stroke="#6f6a63" stroke-width="3"/></g><g><path d="M1471 638l62-54 62 54v65h-124Z" fill="#f3ead6" stroke="#6f6a63" stroke-width="4" stroke-linejoin="round"/><rect x="1519" y="656" width="28" height="47" rx="4" fill="#fff" stroke="#6f6a63" stroke-width="3"/></g><path id="send-arrow" d="M1281 642h156m0 0-21-16m21 16-21 16" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+</g>
+<g id="private-letter">
+ <rect x="160" y="797" width="1600" height="184" rx="33" fill="#f3ead6"/>
+ <use href="piece:plain-envelope" transform="translate(215 834) scale(.53)"/>
+ <text id="private-line" x="414" y="908" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">postal कर्मचारी की निजी चिट्ठी</text>
+ <g id="private-cost"><rect x="1325" y="841" width="370" height="86" rx="43" fill="#fff" stroke="#b9b8b5" stroke-width="3"/>
+ <text id="free" x="1412" y="901" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">मुफ़्त</text>
+ <text id="not-free" x="1545" y="901" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="750" fill="#4b4f58">नहीं</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{on:[
+ [0,'underline','#two-heading',{words:'छूट',dur:0.01,color:'#8a5d00'}],
+ [0,'words','#item-line',{gap:0.17,dist:8}],
+ [0.38,'fade','#parcel',{dur:0.42}],
+ [1.81,'words','#sender-line',{gap:0.17,dist:8}],
+ [1.81,'fade','#senders',{dur:0.36}],
+ [1.91,'draw','#send-arrow',{dur:0.53}],
+ [3.61,'slide','#private-letter',{from:'left',dist:60,spring:'soft'}],
+ [3.61,'words','#private-line',{gap:0.24,dist:8}],
+ [7.22,'pop','#private-cost',{from:0.96}],
+ [7.62,'strike','#free',{color:'#4b4f58',width:5,dur:0.34,dim:0.82}],
+ [7.62,'fade','#not-free',{dur:0.27}]
+],
+update(t,section,$){
+ const k=Math.max(0,Math.min(1,(t-3.26)/0.34));
+ const h=480-140*k*k*(3-2*k);
+ for(const n of $('#box-one, #box-two')) n.setAttribute('height',h);
+}}
+</script>
+</section>
