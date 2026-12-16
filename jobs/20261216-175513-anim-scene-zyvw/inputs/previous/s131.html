@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s131" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="eth">
+    
+    <use href="piece:term-stamp-card" transform="translate(120 315) scale(0.7)"/>
+    <rect x="145" y="335" width="790" height="190" rx="8" fill="#fff"/>
+    <text id="term" x="540" y="422" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#2b2622">Ethernet port</text>
+    <rect x="190" y="462" width="175" height="54" rx="5" fill="#fde9a6" opacity="0.8"/>
+    <text id="meaning" x="540" y="504" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">तार वाला network connection</text>
+    <g transform="rotate(1.5 1450 513)">
+      <rect x="1060" y="253" width="780" height="526" fill="#ffffff" filter="url(#vs-shadow)"/>
+      <image href="photo:network-switch-ports" x="1070" y="263" width="760" height="506" preserveAspectRatio="xMidYMid meet"/>
+    </g>
+    <text x="1450" y="826" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">फोटो: नेटवर्क स्विच पोर्ट</text>
+    <g id="internet">
+      <rect x="155" y="825" width="435" height="110" rx="55" fill="#f3ead6" stroke="#d7cbb7" stroke-width="3"/>
+      <circle cx="220" cy="880" r="29" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <ellipse cx="220" cy="880" rx="13" ry="29" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <path d="M192 880h56 M198 866h44 M198 894h44" fill="none" stroke="#6f6a63" stroke-width="3"/>
+      <text x="274" y="898" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">Internet</text>
+    </g>
+    <g id="office">
+      <rect x="620" y="825" width="680" height="110" rx="55" fill="#f3ead6" stroke="#d7cbb7" stroke-width="3"/>
+      <path d="M671 908v-54h55v54 M663 908h71 M682 865h8 M706 865h8 M682 880h8 M706 880h8 M694 908v-15h9v15" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="753" y="896" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">office की अंदर की सेवा</text>
+    </g>
+  
+<g id="answer"><rect x="160" y="596" width="760" height="100" rx="50" fill="#2e7d4f"/><text x="540" y="663" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Internet से जुड़ने के लिए</text></g>
+</g>
+<g id="chain">
+<text x="960" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Office का आम connection</text>
+<use href="piece:office-network-chain" transform="translate(110 320)"/>
+<text id="provider-label" x="280" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Provider</text>
+<text id="modem-label" x="620" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Modem</text>
+<text id="router-label" x="960" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Router</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#eth'], [2.43, '#chain']],
+ on: [
+  [0, 'pop', '#answer'],
+  [5.93, 'fade', '#provider-label', {dur: 0.2}],
+  [8.15, 'draw', '#link-1', {dur: 0.45}], [8.15, 'fade', '#modem-label', {dur: 0.2}],
+  [9.11, 'draw', '#link-2', {dur: 0.45}], [9.11, 'fade', '#router-label', {dur: 0.2}]
+ ],
+ update(t, section, $) {
+  ['#link-3', '#link-4'].forEach(id => $(id).forEach(el => el.style.opacity = '0'));
+  ['#provider', '#modem', '#router', '#switch', '#pc'].forEach(id => $(id).forEach(el => el.style.filter = 'grayscale(1)'));
+  [[1, 5.93], [2, 8.15], [3, 9.11]].forEach(([n, at]) => $('#lit-' + n).forEach(el => el.style.opacity = t >= at ? '1' : '0'));
+ }
+}
+</script>
+</section>
