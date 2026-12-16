@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s132" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="chain">
+<text x="960" y="235" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Office का आम connection</text>
+<use href="piece:office-network-chain" transform="translate(110 320)"/>
+<text id="provider-label" x="280" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Provider</text>
+<text id="modem-label" x="620" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Modem</text>
+<text id="router-label" x="960" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Router</text>
+<text id="switch-label" x="1300" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Switch</text>
+<text id="pc-label" x="1640" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">PC</text>
+<ellipse id="combined" cx="790" cy="500" rx="330" ry="225" fill="none" stroke="#f2b705" stroke-width="7" stroke-dasharray="19 14"/>
+<text id="note" x="960" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">एक device में कई काम भी</text>
+</g>
+<g id="cat">
+<g id="cable" fill="none" stroke="#2b2622" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+<path d="M180 805 C300 805 315 670 440 670 C570 670 540 830 350 825 C185 820 150 640 255 510 C315 435 420 420 535 420"/>
+<path d="M535 378 L690 378 L690 462 L535 462 Z" fill="#f3ead6"/>
+<path d="M690 390 L750 390 L782 410 L782 430 L750 450 L690 450 Z" fill="#fff"/>
+<path d="M710 390 V425 M725 390 V425 M740 390 V425 M755 395 V425 M690 450 L710 470 L750 470 L766 447"/>
+</g>
+<use href="piece:term-stamp-card" transform="translate(880 385) scale(0.76)"/>
+<text id="cat-term" x="1336" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="104" font-weight="700" fill="#ffffff">CAT 6</text>
+<text id="cat-meaning" x="1336" y="584" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" fill="#fde9a6">network cable की एक category</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#chain'], [8.38, '#cat']],
+ on: [
+  [0.26, 'draw', '#link-3', {dur: 0.45}], [0.26, 'fade', '#switch-label', {dur: 0.2}],
+  [1.44, 'draw', '#link-4', {dur: 0.45}], [1.44, 'fade', '#pc-label', {dur: 0.2}],
+  [3.70, 'draw', '#combined', {dur: 0.6}], [3.70, 'fade', '#note', {dur: 0.5}],
+  [8.38, 'draw', '#cable', {dur: 0.8}], [8.76, 'pop', '#cat-term'], [9.68, 'fade', '#cat-meaning', {dur: 0.5}]
+ ],
+ update(t, section, $) {
+  ['#provider', '#modem', '#router', '#switch', '#pc'].forEach(id => $(id).forEach(el => el.style.filter = 'grayscale(1)'));
+  [[1, 0], [2, 0], [3, 0], [4, 0.26], [5, 1.44]].forEach(([n, at]) => $('#lit-' + n).forEach(el => el.style.opacity = t >= at ? '1' : '0'));
+ }
+}
+</script>
+</section>
