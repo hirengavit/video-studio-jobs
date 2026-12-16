@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s315" data-in="cut" data-section="PART 14 · PAYMENTS AND E-GOVERNANCE" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="rrn">
+    <use href="piece:term-stamp-card" transform="translate(360 330)"/>
+    <text x="960" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="106" font-weight="700" fill="#fff">RRN</text>
+    <text id="expansion" x="960" y="585" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#fff">Retrieval Reference Number</text>
+    <text id="meaning" x="960" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="600" fill="#2b2622">payment लेनदेन पहचानना और खोजना</text>
+    <g id="note">
+      <rect x="1240" y="830" width="560" height="180" rx="18" fill="#eceae6" stroke="#c8c4bd" stroke-width="3"/>
+      <text x="1270" y="878" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">Some papers write:</text>
+      <text x="1270" y="925" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#4b4f58">Receiver Registration Number</text>
+      <text id="note-hi" x="1270" y="980" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">बात वही RRN की</text>
+    </g>
+  </g>
+  <g id="emv">
+    <use href="piece:term-stamp-card" transform="translate(360 250)"/>
+    <text x="960" y="388" text-anchor="middle" font-family="Inter, sans-serif" font-size="106" font-weight="700" fill="#fff">EMV</text>
+    <text id="emv-expansion" x="960" y="500" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#fff">Europay, Mastercard and Visa</text>
+    <text id="emv-meaning" x="820" y="810" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#2b2622">chip payment standard से जुड़ा</text>
+    <g id="payment-card">
+      <use href="piece:atm-card" transform="translate(1500 820) scale(0.6)"/>
+      <ellipse id="chip-ring" cx="1567" cy="910" rx="46" ry="39" fill="none" stroke="#f2b705" stroke-width="8"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#rrn'], [2.18, '#emv']],
+  on: [
+    [3.34, 'type', '#emv-expansion', {cps: 12}],
+    [6.72, 'pop', '#payment-card'],
+    [6.72, 'fade', '#emv-meaning', {dur: 0.5}],
+    [7.02, 'draw', '#chip-ring', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
