@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s204" data-section="CLOSE" data-series="INTERNATIONAL POST" data-in="fade" data-in-dur="0.6" data-dur="10.560">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <use href="piece:globe-route" transform="translate(260 220)"/>
+ <text x="1090" y="620" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="740" fill="#2b2622">भारत</text>
+ <text x="1265" y="559" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="720" fill="#2b2622">Country B</text>
+ <text x="1477" y="607" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="720" fill="#2b2622">Country C</text>
+ <g id="letter-move" transform="translate(1090 558)"><use href="piece:airmail-envelope" transform="translate(-66 -73) scale(0.22)"/></g>
+ <g id="delivery-tick"><circle cx="1527" cy="521" r="24" fill="#e3f1e8" stroke="#c0d9c8" stroke-width="2"/><path d="M1517 521l7 8 13-15" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+ <g id="bern"><use href="piece:round-postmark" transform="translate(46.400000000000006 690) scale(0.6)"/><text x="140" y="823" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#9e1b1b">BERN</text></g>
+<g id="bangkok"><use href="piece:round-postmark" transform="translate(1619.4 690) scale(0.6)"/><text x="1713" y="823" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="800" fill="#9e1b1b">BANGKOK</text></g>
+ <text id="framework" x="960" y="988" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#2b2622">पहले ढाँचा…</text>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1}],[10.5,{zoom:1.05}]],on:[
+ [5.66,'pop','#delivery-tick',{from:0.92}],
+ [7.75,'stamp','#bern',{from:1.35,rot:-6}],
+ [8.00,'stamp','#bangkok',{from:1.35,rot:-6}],
+ [8.93,'fade','#framework',{dur:0.48}]
+],
+update(t, section, $) {
+  let x=1090,y=558;
+  if(t>=2.49){
+    const a=Math.max(0,Math.min(1,(t-2.49)/2.95)); const b=1-a;
+    x=b*b*1265+2*b*a*1392+a*a*1477;
+    y=b*b*497+2*b*a*428+a*a*545;
+  } else if(t>=0.51){
+    const a=Math.max(0,Math.min(1,(t-0.51)/1.60)); const b=1-a;
+    x=b*b*1090+2*b*a*1161+a*a*1265;
+    y=b*b*558+2*b*a*459+a*a*497;
+  }
+  for(const node of $('#letter-move')) node.setAttribute('transform','translate('+x+' '+y+')');
+}}
+</script>
+</section>
