@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s050" data-in="cut" data-section="PART 3 · ACTS OF THE UNION" data-series="INTERNATIONAL POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g>
+      <rect x="140" y="230" width="720" height="217" rx="21" fill="#9e1b1b"/>
+      <rect x="140" y="468" width="720" height="128" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <rect x="140" y="619" width="720" height="128" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <rect x="140" y="770" width="720" height="128" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+      <rect id="top-accent" x="176" y="279" width="8" height="121" rx="4" fill="#f2b705"/>
+      <text id="term-en" x="216" y="327" fill="#fff" font-family="Inter, sans-serif" font-size="73" font-weight="780">Constitution</text>
+      <text id="term-hi" x="218" y="397" fill="#fbf7ee" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600">संविधान</text>
+    </g>
+    <g id="facts">
+      <rect x="940" y="230" width="860" height="668" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:treaty-scroll" transform="translate(1232 242) scale(.7)"/>
+      <path d="M1004 526H1736M1004 698H1736" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <text id="vienna" x="1005" y="601" fill="#2b2622" font-family="Inter, sans-serif" font-size="61" font-weight="760">Vienna · 10 July 1964</text>
+    <text id="adopted" x="1007" y="664" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">अपनाया गया</text>
+    <text id="in-force" x="1006" y="805" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="650">लागू · 1 January 1966</text>
+    <g id="effective-stamp">
+      <use href="piece:round-postmark" transform="translate(1511 683) scale(.69)"/>
+      <text x="1619" y="830" fill="#9e1b1b" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="780">1 JAN 1966</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera:[[0,{zoom:1}],[10.3,{zoom:1.05},'inOut']],
+    on:[
+      [.48,'reveal','#top-accent',{from:'up',dur:.37}],
+      [1.02,'type','#term-en',{cps:34}],
+      [1.24,'fade','#term-hi',{dur:.33}],
+      [1.92,'pop','#facts',{from:.985,spring:'snap'}],
+      [2.58,'words','#vienna',{gap:.22,dist:8,from:'none'}],
+      [5.52,'fade','#adopted',{dur:.36}],
+      [7.04,'words','#in-force',{gap:.10,dist:7,from:'none'}],
+      [9.40,'stamp','#effective-stamp',{from:1.12,rot:-4,spring:'snap'}]
+    ]
+  }
+  </script>
+</section>
