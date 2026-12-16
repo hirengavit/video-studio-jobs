@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s087" data-in="cut" data-dur="11.090" data-section="PART 4 · TRANSIT AND PAYMENTS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="modes">
+ <text x="960" y="220" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="760" fill="#2b2622">बीच की सेवा</text>
+ <g id="mode-land">
+  <rect id="base160" x="160" y="300" width="486" height="444" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <svg id="icon227" x="227" y="378" width="352" height="232" viewBox="24 0 372 240" overflow="hidden"><use href="piece:transport-strip"/></svg>
+  <text id="label403" x="403" y="687" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="720" fill="#2b2622">ज़मीन</text>
+ </g>
+ <g id="mode-sea">
+  <rect id="base717" x="717" y="300" width="486" height="444" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <use id="icon784" href="piece:ship-icon" transform="translate(784 321) scale(.88)"/>
+  <text id="label960" x="960" y="687" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="720" fill="#2b2622">समुद्र</text>
+ </g>
+ <g id="mode-air">
+  <rect id="base1274" x="1274" y="300" width="486" height="444" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <svg id="icon1341" x="1341" y="378" width="352" height="232" viewBox="810 0 382 240" overflow="hidden"><use href="piece:transport-strip"/></svg>
+  <text id="label1517" x="1517" y="687" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="720" fill="#2b2622">हवा</text>
+ </g>
+
+ <!-- Photo: Mail Service Coach, Anas Khan, CC BY-SA 3.0; image cropped in display. https://commons.wikimedia.org/wiki/File:Mail_Service_Coach.jpg -->
+ <g id="land-term" text-anchor="middle" fill="#2b2622">
+  <rect x="160" y="644" width="486" height="100" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="403" y="687" font-family="Inter, sans-serif" font-size="47" font-weight="730">Territorial transit</text>
+  <text x="403" y="727" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620">स्थलीय पारवहन</text>
+ </g>
+ <g id="rms-photo">
+  <svg x="213" y="753" width="380" height="95" viewBox="25 252 1130 282" overflow="hidden">
+   <image href="photo:rms-mail-van-railway" x="0" y="0" width="1184" height="888"/>
+  </svg>
+  <text x="403" y="881" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="27" font-weight="680" fill="#2b2622">डाक ज़मीन से · भोपाल, 2011</text>
+  <text x="403" y="911" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="540" fill="#6f6a63">Anas Khan · CC BY-SA 3.0 · cropped</text>
+ </g>
+ <g id="sea-term" text-anchor="middle" fill="#2b2622">
+  <rect x="717" y="644" width="486" height="100" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="960" y="687" font-family="Inter, sans-serif" font-size="47" font-weight="730">Maritime transit</text>
+  <text x="960" y="727" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="620">समुद्री पारवहन</text>
+ </g>
+ <g id="conditions">
+  <rect x="684" y="840" width="1076" height="112" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="conditions-text" x="1222" y="912" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="670"><tspan font-family="Inter, sans-serif">Freedom of transit · Convention </tspan><tspan>की शर्तों के अंदर</tspan></text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{on:[
+ [0,"pulse","#mode-land",{amount:.035}],
+ [1.67,"pop","#land-term",{from:.94}],
+ [2.60,"pop","#rms-photo",{from:.94}],
+ [5.00,"pop","#sea-term",{from:.94}],
+ [6.79,"slide","#conditions",{from:"down",dist:48}],
+ [9.31,"highlight","#conditions-text",{words:"शर्तों के अंदर",color:"#f2b705",opacity:.35,dur:.35}]
+],update(t, section, $){
+ const q=Math.max(0,Math.min(1,(t-1.29)/.38)),e=q*q*(3-2*q);
+ for(const x of [160,717,1274]){const a=$('#base'+x)[0];if(a)a.setAttribute('height',444-119*e);}
+ for(const x of [227,784,1341]){const a=$('#icon'+x)[0];if(a){if(x===784)a.setAttribute('transform','translate(784 '+(321-47*e)+') scale(.88)');else a.setAttribute('y',378-43*e);}}
+ for(const x of [403,960,1517]){const a=$('#label'+x)[0];if(a)a.setAttribute('y',687-99*e);}
+}}
+</script>
+</section>
