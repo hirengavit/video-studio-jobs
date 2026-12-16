@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s041" data-in="cut" data-section="PART 2 · INPUT, OUTPUT AND PERIPHERALS" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="store">
+  <rect x="100" y="190" width="1720" height="800" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="heading" x="790" y="303" text-anchor="middle" font-family="Inter, sans-serif" font-size="70" font-weight="700" fill="#9e1b1b">storage devices</text>
+  <line x1="1410" y1="355" x2="1410" y2="870" stroke="#ead9a8" stroke-width="3"/>
+  <g id="hdd"><svg x="190" y="380" width="330" height="330" viewBox="760 370 160 160"><use href="piece:it-device-icons"/></svg><text x="355" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Hard disk</text></g>
+  <g id="cd"><svg x="580" y="380" width="330" height="330" viewBox="280 550 160 160"><use href="piece:it-device-icons"/></svg><text x="745" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">CD</text></g>
+  <g id="dvd"><svg x="970" y="380" width="330" height="330" viewBox="520 550 160 160"><use href="piece:it-device-icons"/></svg><text x="1135" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">DVD</text></g>
+  <g id="printer" opacity="0.48"><svg x="1460" y="405" width="280" height="280" viewBox="1000 190 160 160"><use href="piece:it-device-icons"/></svg><text x="1600" y="790" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">Printer</text></g>
+  <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"><path d="M1690 380 l65 65 M1755 380 l-65 65"/></g>
+</g>
+<g id="touch">
+ <rect x="100" y="190" width="1720" height="800" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <text id="title" x="960" y="285" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="74" fill="#9e1b1b">Touchscreen</text>
+ <use href="piece:mobile-phone-icon" transform="translate(806 335) scale(1.4)"/>
+ <g id="input"><rect x="260" y="405" width="335" height="94" rx="47" fill="#f3ead6"/><text x="427" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="58" fill="#9e1b1b">input</text></g>
+ <g id="output"><rect x="1325" y="405" width="335" height="94" rx="47" fill="#f3ead6"/><text x="1492" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="58" fill="#9e1b1b">output</text></g>
+ <g id="display-label"><text x="1490" y="681" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" fill="#2b2622">display जानकारी दिखाता है</text></g>
+ <path id="display-arrow" d="M1135 585 H1285 M1260 567 L1285 585 L1260 603" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <g id="touch-label"><text x="430" y="681" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" fill="#2b2622">touch सतह चुनाव लेती है</text></g>
+ <path id="touch-arrow" d="M635 585 H785 M760 567 L785 585 L760 603" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <circle id="tap" cx="960" cy="610" r="39" fill="none" stroke="#f2b705" stroke-width="9"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#store'], [2.35, '#touch']],
+ on: [
+  [0.36, 'strike', '#printer', {color: '#4b4f58', width: 7}],
+  [0.36, 'fade', '#cross', {dur: 0.3}],
+  [2.35, 'fade', '#title', {dur: 0.4}],
+  [3.17, 'pop', '#input'],
+  [4.51, 'pop', '#output'],
+  [6.73, 'draw', '#display-arrow', {dur: 0.6}],
+  [6.73, 'fade', '#display-label', {dur: 0.4}],
+  [9.41, 'draw', '#touch-arrow', {dur: 0.6}],
+  [9.41, 'fade', '#touch-label', {dur: 0.4}],
+  [9.41, 'draw', '#tap', {dur: 0.5}]
+ ]
+}
+</script>
+</section>
