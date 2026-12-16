@@ -1,0 +1,73 @@
+<section class="vs-scene" id="s035" data-in="cut" data-section="PART 2 · INDIA'S FRAMEWORK" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="letterpost-heading">
+    <text x="100" y="220" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="64" font-weight="780">International letter post</text>
+    <text x="103" y="282" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650">अंतरराष्ट्रीय पत्र डाक</text>
+    <text x="102" y="326" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30">Reg. 107 · Post Office Regulations 2024</text>
+  </g>
+  <g id="count-disc">
+    <circle cx="1720" cy="254" r="82" fill="#9e1b1b"/>
+    <circle cx="1720" cy="254" r="71" fill="none" stroke="#fbf7ee" stroke-width="2" stroke-dasharray="3 8"/>
+    <text x="1720" y="287" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="94" font-weight="800">7</text>
+  </g>
+  <g id="letterpost-list-one">
+    <rect x="100" y="345" width="1080" height="615" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="row-letters">
+  <rect x="121" y="364" width="1038" height="130" rx="14" fill="#fbf7ee"/>
+  <rect id="mark-letters" x="121" y="364" width="1038" height="130" rx="14" fill="#fde9a6" opacity="0"/>
+  <text x="155" y="440" fill="#6f6a63" font-family="Inter, sans-serif" font-size="34" font-weight="680">01</text>
+  <text x="242" y="419" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="750">Letters</text>
+  <text x="242" y="469" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">पत्र</text>
+</g>
+<g id="row-postcards">
+  <rect x="121" y="512" width="1038" height="130" rx="14" fill="#fbf7ee"/>
+  <rect id="mark-postcards" x="121" y="512" width="1038" height="130" rx="14" fill="#fde9a6" opacity="0"/>
+  <text x="155" y="588" fill="#6f6a63" font-family="Inter, sans-serif" font-size="34" font-weight="680">02</text>
+  <text x="242" y="567" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="750">Postcards</text>
+  <text x="242" y="617" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">पोस्टकार्ड</text>
+</g>
+<g id="row-aerogrammes">
+  <rect x="121" y="660" width="1038" height="130" rx="14" fill="#fbf7ee"/>
+  <rect id="mark-aerogrammes" x="121" y="660" width="1038" height="130" rx="14" fill="#fde9a6" opacity="0"/>
+  <text x="155" y="736" fill="#6f6a63" font-family="Inter, sans-serif" font-size="34" font-weight="680">03</text>
+  <text x="242" y="715" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="750">Aerogrammes</text>
+  <text x="242" y="765" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">एयरोग्राम</text>
+</g>
+<g id="row-printed">
+  <rect x="121" y="808" width="1038" height="130" rx="14" fill="#fbf7ee"/>
+  <rect id="mark-printed" x="121" y="808" width="1038" height="130" rx="14" fill="#fde9a6" opacity="0"/>
+  <text x="155" y="884" fill="#6f6a63" font-family="Inter, sans-serif" font-size="34" font-weight="680">04</text>
+  <text x="242" y="863" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="750">Printed papers</text>
+  <text x="242" y="913" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">मुद्रित सामग्री</text>
+</g>
+  </g>
+  <g id="postcard-example">
+    <g transform="rotate(-2 1530 620)">
+      <image href="photo:india-post-postcard-cutout" x="1262" y="439" width="536" height="365" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    </g>
+    <text x="1530" y="874" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="680">पोस्टकार्ड</text>
+    <text x="1530" y="924" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34">भारतीय उदाहरण</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [1.74,'pop','#count-disc',{from:.9,spring:'snap'}],
+    [3.40,'slide','#letterpost-list-one',{from:'down',dist:36,spring:'snap'}],
+    [3.40,'fade','#row-letters',{dur:.25}],
+    [3.70,'fade','#row-postcards',{dur:.25}],
+    [4.00,'fade','#row-aerogrammes',{dur:.25}],
+    [4.30,'fade','#row-printed',{dur:.25}],
+    [7.46,'pop','#postcard-example',{from:.92,spring:'snap'}]
+  ],
+  update(t, section, $) {
+    const hits=[['#mark-letters',6.54,7.46],['#mark-postcards',7.46,8.60],['#mark-printed',8.60,10]];
+    for (const [id,begin,end] of hits) {
+      const band=$(id)[0];
+      if (band) band.setAttribute('opacity', String(Math.max(0,Math.min(1,(t-begin)/.16,(end+.14-t)/.14))));
+    }
+  }
+}
+</script>
+</section>
