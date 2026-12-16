@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="500" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">GUI</text>
+  <use href="piece:system-screen-icon" transform="translate(180 320) scale(1.6)"/>
+  <g id="window">
+    <rect x="314" y="482" width="372" height="211" rx="8" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+    <rect x="314" y="482" width="372" height="39" rx="7" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="336" cy="501" r="5" fill="#9e1b1b"/><circle cx="354" cy="501" r="5" fill="#6f6a63"/>
+  </g>
+  <g id="icons" fill="#f3ead6" stroke="#2b2622" stroke-width="3">
+    <rect x="344" y="548" width="60" height="48" rx="5"/><path d="M344 565 h60"/>
+    <rect x="438" y="548" width="60" height="48" rx="5"/><path d="M438 565 h60"/>
+    <rect x="532" y="548" width="60" height="48" rx="5"/><path d="M532 565 h60"/>
+  </g>
+  <g id="menu" stroke="#6f6a63" stroke-width="4" stroke-linecap="round">
+    <path d="M346 629 h222 M346 651 h160 M346 673 h190"/>
+  </g>
+  <text id="caption" x="500" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#4b4f58">विंडो, आइकन और मेनू</text>
+  <g id="right">
+    <text x="1420" y="312" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Command-line interface</text>
+    <use href="piece:system-screen-icon" transform="translate(1100 320) scale(1.6)"/>
+  </g>
+  <text id="cli" x="1420" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" fill="#4b4f58">CLI</text>
+  <text id="prompt" x="1235" y="515" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">C:\&gt;</text>
+  <text id="cursor" x="1350" y="515" font-family="Inter, sans-serif" font-size="48" fill="#2b2622">_</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.72, 'draw', '#window', {dur: 0.6}],
+    [1.72, 'pop', '#icons'],
+    [2.82, 'draw', '#menu', {dur: 0.5}],
+    [4.00, 'fade', '#caption', {dur: 0.4}],
+    [6.76, 'pop', '#right'],
+    [7.4, 'fade', '#cli', {dur: 0.4}],
+    [8.4, 'type', '#prompt', {cps: 10}],
+    [8.82, 'type', '#cursor', {cps: 10}]
+  ]
+}
+</script>
+</section>
