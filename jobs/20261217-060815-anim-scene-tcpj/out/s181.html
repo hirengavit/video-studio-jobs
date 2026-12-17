@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s181" data-in="cut" data-section="PART 8 · EMAIL" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="flow">
+  <rect x="100" y="185" width="1720" height="690" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <use href="piece:email-flow-chain" transform="translate(110 235)"/>
+  <g transform="translate(110 235)" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <g id="send-emphasis"><path d="M262,300 C330,190 440,140 548,138"/><path d="M532,127 L552,138 L532,149"/></g>
+    <g id="pop-emphasis"><path d="M690,250 C716,288 744,306 770,316"/><path d="M759.6,300.3 L774,318 L751.3,320.7"/></g>
+    <g id="imap-emphasis"><path d="M810,150 L1232,318 M1218.9,302.1 L1232,318 L1211.6,320.5 M823.1,165.9 L810,150 L830.4,147.5 M810,116 L1500,318 M1485.5,303.4 L1500,318 L1480,322.4 M824.5,130.6 L810,116 L830.1,111.6"/></g>
+  </g>
+  <g font-family="Inter, sans-serif" font-weight="700" font-size="42" fill="#2b2622" text-anchor="middle">
+    <text x="280" y="764">SMTP</text><text x="490" y="310">Server</text>
+    <text x="970" y="764">POP3</text><text x="1510" y="764">IMAP</text>
+  </g>
+  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63" text-anchor="middle">
+    <text x="280" y="835" font-family="'Noto Sans Devanagari', Inter, sans-serif">mail भेजना</text><text x="970" y="835">mail download</text><text x="1510" y="835" font-family="'Noto Sans Devanagari', Inter, sans-serif">server पर, sync</text>
+  </g>
+</g>
+<g id="table">
+  <text x="960" y="245" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">mail के चार protocols</text>
+  <rect x="100" y="300" width="1720" height="640" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M118 300 H1802 Q1820 300 1820 318 V410 H100 V318 Q100 300 118 300Z" fill="#9e1b1b"/>
+  <rect x="102" y="540" width="1716" height="130" fill="#f3ead6"/>
+  <rect x="102" y="800" width="1716" height="138" fill="#fde9a6"/>
+  <path d="M360 300 V940 M1180 300 V940 M100 410 H1820 M100 540 H1820 M100 670 H1820 M100 800 H1820" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <g fill="#ffffff" font-weight="700" font-size="40">
+    <text x="130" y="368" font-family="'Noto Sans Devanagari', Inter, sans-serif">TERM · शब्द</text>
+    <text x="390" y="368" font-family="Inter, sans-serif">FULL FORM</text>
+    <text x="1210" y="368" font-family="'Noto Sans Devanagari', Inter, sans-serif">अर्थ</text>
+  </g>
+  <g fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="700">
+    <text x="130" y="492">SMTP</text><text x="130" y="622">POP3</text><text x="130" y="752">IMAP</text><text x="130" y="882">MIME</text>
+  </g>
+  <g fill="#2b2622" font-family="Inter, sans-serif" font-size="39">
+    <text x="390" y="491">Simple Mail Transfer Protocol</text>
+    <text x="390" y="621">Post Office Protocol version 3</text>
+    <text x="390" y="751">Internet Message Access Protocol</text>
+    <text id="mime-full" x="390" y="881" font-size="37">Multipurpose Internet Mail Extensions</text>
+  </g>
+  <g fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39">
+    <text x="1210" y="492">mail भेजना</text><text x="1210" y="622">mail download</text>
+    <text x="1210" y="752">server की mail, sync</text><text id="mime-meaning" x="1210" y="882" font-size="37">attachments और content types</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+  shots: [[0, '#flow'], [7.82, '#table']],
+  on: [
+    [0.32, 'draw', '#send-emphasis', {dur: 0.6}],
+    [2.68, 'draw', '#pop-emphasis', {dur: 0.6}],
+    [4.22, 'draw', '#imap-emphasis', {dur: 0.6}],
+    [9.20, 'underline', '#mime-full', {color: '#9e1b1b', width: 3, dur: 1.0}],
+    [13.70, 'highlight', '#mime-meaning', {color: '#f2b705', opacity: 0.4, dur: 0.5}]
+  ],
+  update(t, section, $) {
+    ['#pop-mail', '#imap-mail-phone', '#imap-mail-pc2'].forEach(id => $(id).forEach(el => el.setAttribute('opacity', '1')));
+    const rise = (start) => Math.max(0, Math.min(1, (t - start) / 0.2));
+    const lights = {'#lit-send': rise(0.32) * (1 - rise(2.68)), '#lit-pop': rise(2.68), '#lit-imap': rise(2.68), '#lit-server': 0};
+    Object.entries(lights).forEach(([id, opacity]) => $(id).forEach(el => el.setAttribute('opacity', opacity)));
+    [['#send-emphasis', 0.32], ['#pop-emphasis', 2.68], ['#imap-emphasis', 4.22]].forEach(([id, start]) => $(id).forEach(el => el.setAttribute('opacity', t >= start && t < start + 0.6 ? '1' : '0')));
+  }
+})
+</script>
+</section>
