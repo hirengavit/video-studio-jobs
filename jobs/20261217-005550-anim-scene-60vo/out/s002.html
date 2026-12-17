@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s002" data-in="cut" data-dur="8.940" data-section="TOPIC" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<use id="route-map" href="piece:globe-route" transform="translate(400 400) scale(.8)"/>
+<path id="route-one" d="M1064 670.4Q1120.8 591.2 1204 621.6" fill="none" stroke="#9e1b1b" stroke-width="3.2" stroke-linecap="round"/>
+<path id="route-two" d="M1204 621.6Q1305.6 566.4 1373.6 660" fill="none" stroke="#9e1b1b" stroke-width="3.2" stroke-linecap="round"/>
+<circle id="india-lit" cx="1064" cy="670.4" r="10.4" fill="#fde9a6" stroke="#2b2622" stroke-width="2.4"/><circle cx="1064" cy="670.4" r="3.2" fill="#6f6a63"/>
+<g fill="none" stroke="#6f6a63" stroke-opacity=".72" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 7">
+ <path id="leader-1" d="M440 358Q802 421 1064 658.4"/>
+ <path id="leader-2" d="M960 358Q1088 408 1204 609.6"/>
+ <path id="leader-3" d="M1480 358Q1485 473 1373.6 648"/>
+</g>
+<g id="india-tag"><rect x="990.5" y="709" width="147" height="62" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1064" y="756" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="690" fill="#2b2622">भारत</text></g>
+<g id="country-b-tag"><rect x="1074.5" y="647" width="259" height="62" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1204" y="694" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="690" fill="#2b2622">Country B</text></g>
+<g id="country-c-tag"><rect x="1243.6" y="720" width="260" height="62" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="1373.6" y="767" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="690" fill="#2b2622">Country C</text></g>
+<g id="admin-1"><rect x="200" y="260" width="480" height="98" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="admin-label-1" x="440" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="760" fill="#2b2622">postal administration</text><text x="440" y="342" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="640" fill="#6f6a63">डाक प्रशासन</text></g>
+<g id="admin-2"><rect x="720" y="260" width="480" height="98" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="admin-label-2" x="960" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="760" fill="#2b2622">postal administration</text><text x="960" y="342" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="640" fill="#6f6a63">डाक प्रशासन</text></g>
+<g id="admin-3"><rect x="1240" y="260" width="480" height="98" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text id="admin-label-3" x="1480" y="301" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="760" fill="#2b2622">postal administration</text><text x="1480" y="342" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="640" fill="#6f6a63">डाक प्रशासन</text></g>
+<path id="admin-underline" d="M724 311h472" fill="none" stroke="#8a5d00" stroke-width="3" stroke-linecap="round"/>
+<g id="letter-position" transform="translate(998 551.2)"><g id="letter"><use href="piece:airmail-envelope" transform="scale(.22)"/></g></g>
+</svg>
+<script type="text/scene">
+{on:[
+ [1.84,"pop","#letter",{from:.94}],
+ [3.80,"draw","#route-one",{dur:1.06}],
+ [4.70,"fade","#country-b-tag",{dur:.25}],
+ [4.86,"draw","#route-two",{dur:1.04}],
+ [5.72,"fade","#country-c-tag",{dur:.25}],
+ [6.04,"pop","#admin-1",{from:.95}],
+ [6.04,"draw","#leader-1",{dur:.58}],
+ [6.44,"pop","#admin-2",{from:.95}],
+ [6.44,"draw","#leader-2",{dur:.58}],
+ [6.84,"pop","#admin-3",{from:.95}],
+ [6.84,"draw","#leader-3",{dur:.58}],
+ [7.76,"draw","#admin-underline",{dur:.40}]
+],update(t,section,$){
+ const map=$('#route-map')[0];
+ if(map)for(const el of map.querySelectorAll('[id$="-tag-india"],[id$="-tag-b"],[id$="-tag-c"],[id="tag-india"],[id="tag-b"],[id="tag-c"]'))el.setAttribute("opacity","0");
+ const pt=(v,a,b,c)=>{const w=1-v;return w*w*a+2*w*v*b+v*v*c;};
+ const clamp=v=>Math.max(0,Math.min(1,v));
+ const first=t<4.86,v=clamp(first?(t-3.80)/1.06:(t-4.86)/1.04);
+ const x=first?pt(v,1064,1120.8,1204):pt(v,1204,1305.6,1373.6);
+ const y=first?pt(v,670.4,591.2,621.6):pt(v,621.6,566.4,660);
+ for(const el of $('#letter-position'))el.setAttribute("transform","translate("+(x-66)+" "+(y-119.2)+")");
+}}
+</script>
+</section>
