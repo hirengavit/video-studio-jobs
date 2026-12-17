@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s363" data-in="fade" data-in-dur="0.5" data-section="CLOSE" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:cbs-counter-terminal" transform="translate(220 164)"/>
+    <g font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" text-anchor="middle">
+      <text id="cbs" x="610" y="386">CBS</text>
+      <text id="finacle" x="610" y="456">Finacle</text>
+      <text id="pos" x="610" y="526">POS</text>
+    </g>
+    <g id="cursor" transform="translate(850 544)">
+      <path d="M0 0 L0 48 L13 36 L23 57 L32 53 L22 32 L40 30 Z" fill="#2b2622" stroke="#fbf7ee" stroke-width="3" stroke-linejoin="round"/>
+    </g>
+    <text id="headline" x="960" y="220" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="56" fill="#9e1b1b">हर click के पीछे यही शब्द</text>
+    <g id="stamp">
+      <use href="piece:term-stamp-card" transform="translate(1100 458) scale(0.6)"/>
+      <rect x="1122" y="480" width="676" height="160" rx="4" fill="#fbf7ee"/>
+      <text id="job" x="1290" y="577" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="52" fill="#2b2622">शब्द का काम</text>
+      <path id="arrow" d="M1445 560 H1498 M1482 546 L1498 560 L1482 574" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="name" x="1650" y="577" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="52" fill="#2b2622">पूरा नाम</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [9.79, {zoom: 1.06, x: 40, y: 20}]],
+    on: [
+      [0.92, 'pulse', '#cursor', {amount: 0.14}],
+      [0.92, 'fade', '#cbs', {dur: 0.35}],
+      [1.22, 'fade', '#finacle', {dur: 0.35}],
+      [1.52, 'fade', '#pos', {dur: 0.35}],
+      [0.30, 'words', '#headline', {gap: 0.4, from: 'none'}],
+      [4.40, 'pop', '#stamp', {spring: 'snap'}],
+      [4.40, 'fade', '#job', {dur: 0.4}],
+      [6.86, 'draw', '#arrow', {dur: 0.45}],
+      [6.86, 'fade', '#name', {dur: 0.4}],
+      [8.76, 'underline', '#name', {color: '#9e1b1b', width: 4, dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
