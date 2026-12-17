@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s171" data-in="cut" data-section="PART 8 · EMAIL" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="fields">
+  <use href="piece:email-client-window" transform="translate(210 170) scale(1)"/>
+  <rect x="216" y="242" width="493" height="779" fill="#fbf7ee" opacity="0.7"/>
+  <g id="attachment-band"><rect id="attachment-row" x="736" y="770" width="946" height="76" rx="10" fill="none"/></g>
+  <g id="cc-band"><rect id="cc-row" x="736" y="434" width="946" height="76" rx="10" fill="none"/></g>
+  <g fill="#f3ead6">
+    <rect x="770" y="280" width="280" height="48" rx="8"/><rect x="770" y="364" width="280" height="48" rx="8"/>
+    <rect id="cc-chip" x="770" y="448" width="280" height="48" rx="8"/><rect x="770" y="532" width="280" height="48" rx="8"/>
+    <rect x="770" y="616" width="280" height="48" rx="8"/><rect x="770" y="700" width="280" height="48" rx="8"/>
+    <rect id="attachment-chip" x="770" y="784" width="280" height="48" rx="8"/>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">
+    <text id="from" x="778" y="317">From</text><text id="to" x="778" y="401">To</text>
+    <text id="cc" x="778" y="485">Cc</text><text x="778" y="569">Bcc</text>
+    <text id="subject" x="778" y="653">Subject</text><text id="body" x="778" y="737">Body</text><text id="attachment" x="778" y="821">Attachment</text>
+  </g>
+  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#2b2622">
+    <text x="1070" y="317">भेजने वाला</text><text x="1070" y="401">मुख्य पाने वाले</text>
+    <text id="carbon" x="1070" y="485">Carbon copy — दिखने वाली copy</text>
+    <text x="1070" y="569">Blind carbon copy — address छिपे</text>
+    <text x="1070" y="653">विषय</text><text x="1070" y="737">message</text><text x="1070" y="821">साथ की file</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'highlight', '#attachment-row', {color:'#fde9a6', opacity:1, pad:0, dur:0.15}],
+    [0.3, 'pulse', '#attach', {amount:0.08}],
+    [2.58, 'highlight', '#cc-row', {color:'#fde9a6', opacity:1, pad:0, dur:0.15}],
+    [3.42, 'underline', '#carbon', {words:'Carbon copy', color:'#9e1b1b'}]
+  ],
+  update(t, section, $) {
+    const fade = Math.max(0, Math.min(1, (2.58 - t) / 0.18));
+    $('#attachment-band').forEach(el => el.style.opacity = fade);
+    $('#attachment-chip').forEach(el => el.setAttribute('fill', t < 2.4 ? '#fde9a6' : '#f3ead6'));
+    $('#attachment').forEach(el => el.setAttribute('fill', t < 2.4 ? '#8a5d00' : '#2b2622'));
+    $('#cc-chip').forEach(el => el.setAttribute('fill', t >= 2.58 ? '#fde9a6' : '#f3ead6'));
+    $('#cc').forEach(el => el.setAttribute('fill', t >= 2.58 ? '#8a5d00' : '#2b2622'));
+  }
+}
+</script>
+</section>
