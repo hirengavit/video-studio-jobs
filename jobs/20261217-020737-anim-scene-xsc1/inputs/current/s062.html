@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s062" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="chain">
+    <use href="piece:term-stamp-card" transform="translate(440 195) scale(0.87)"/>
+    <text id="term" x="960" y="302" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#ffffff">Device driver</text>
+    <text id="meaning" x="960" y="385" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fde9a6">डिवाइस ड्राइवर · OS और device के बीच</text>
+    <g id="application">
+      <rect x="125" y="590" width="350" height="300" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:system-screen-icon" transform="translate(215 605) scale(0.43)"/>
+      <text x="300" y="825" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="38" fill="#2b2622">Printing</text>
+      <text x="300" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="38" fill="#2b2622">application</text>
+    </g>
+    <g id="arrow1" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M500 735 H560 M546 720 L562 735 L546 750"/></g>
+    <text id="print" x="530" y="560" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">print करो</text>
+    <g id="os">
+      <rect x="585" y="590" width="350" height="300" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="682" y="645" width="156" height="114" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <path d="M682 677 H838" stroke="#2b2622" stroke-width="3"/>
+      <circle cx="703" cy="662" r="5" fill="#9e1b1b"/><circle cx="722" cy="662" r="5" fill="#9e1b1b"/>
+      <text x="760" y="845" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">OS</text>
+    </g>
+    <g id="arrow2" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M950 735 H985 M973 720 L988 735 L973 750"/></g>
+    <g id="driver">
+      <rect x="1000" y="590" width="350" height="300" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1096" y="645" width="158" height="114" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <path d="M1120 682 H1230 M1120 705 H1205 M1120 728 H1218" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round"/>
+      <text id="driver-label" x="1175" y="845" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Driver</text>
+    </g>
+    <g id="arrow3" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M1365 735 H1400 M1388 720 L1403 735 L1388 750"/></g>
+    <g id="printer">
+      <rect x="1415" y="590" width="350" height="300" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <svg x="1495" y="615" width="190" height="170" viewBox="980 180 200 180" overflow="hidden"><use href="piece:it-device-icons"/></svg>
+      <text x="1590" y="845" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Printer</text>
+    </g>
+  </g>
+  <g id="gui">
+    <use href="piece:term-stamp-card" transform="translate(480 380) scale(0.8)"/>
+    <text id="gui-term" x="960" y="474" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#ffffff">GUI</text>
+    <text id="gui-full" x="960" y="547" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="50" fill="#ffffff">Graphical User Interface</text>
+    <text id="gui-hi" x="960" y="610" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#fde9a6">चित्रों वाला interface</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#chain'], [4.4, '#gui']],
+  on: [
+    [0.72, 'draw', '#arrow2', {dur: 0.4}],
+    [1.38, 'pop', '#driver'],
+    [1.75, 'draw', '#arrow3', {dur: 0.35}],
+    [2.14, 'pop', '#printer'],
+    [2.84, 'highlight', '#driver-label', {color: '#fde9a6', opacity: 0.8, dur: 0.4}],
+    [4.57, 'stamp', '#gui-term'],
+    [6.51, 'type', '#gui-full', {cps: 20}],
+    [7.9, 'fade', '#gui-hi', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
