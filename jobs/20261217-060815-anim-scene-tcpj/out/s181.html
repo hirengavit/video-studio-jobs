@@ -2,20 +2,21 @@
 <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <g id="flow">
-  <rect x="100" y="185" width="1720" height="690" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
-  <use href="piece:email-flow-chain" transform="translate(110 235)"/>
-  <g transform="translate(110 235)" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="100" y="170" width="1720" height="810" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <text id="imap-full" x="960" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Internet Message Access Protocol</text>
+  <use href="piece:email-flow-chain" transform="translate(110 300)"/>
+  <g transform="translate(110 300)" fill="none" stroke="#f2b705" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
     <g id="send-emphasis"><path d="M262,300 C330,190 440,140 548,138"/><path d="M532,127 L552,138 L532,149"/></g>
     <g id="pop-emphasis"><path d="M690,250 C716,288 744,306 770,316"/><path d="M759.6,300.3 L774,318 L751.3,320.7"/></g>
     <g id="imap-emphasis"><path d="M810,150 L1232,318 M1218.9,302.1 L1232,318 L1211.6,320.5 M823.1,165.9 L810,150 L830.4,147.5 M810,116 L1500,318 M1485.5,303.4 L1500,318 L1480,322.4 M824.5,130.6 L810,116 L830.1,111.6"/></g>
   </g>
-  <g font-family="Inter, sans-serif" font-weight="700" font-size="42" fill="#2b2622" text-anchor="middle">
-    <text x="280" y="764">SMTP</text><text x="490" y="310">Server</text>
-    <text x="970" y="764">POP3</text><text x="1510" y="764">IMAP</text>
-  </g>
-  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63" text-anchor="middle">
-    <text x="280" y="835" font-family="'Noto Sans Devanagari', Inter, sans-serif">mail भेजना</text><text x="970" y="835">mail download</text><text x="1510" y="835" font-family="'Noto Sans Devanagari', Inter, sans-serif">server पर, sync</text>
-  </g>
+  <text id="server-label" x="490" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Server</text>
+  <text x="280" y="829" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">SMTP · भेजना</text>
+  <text id="pop-label" x="970" y="829" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">POP3</text>
+  <text id="imap-label" x="1510" y="829" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">IMAP</text>
+  <text id="download" x="970" y="898" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">client में download</text>
+  <text id="settings" x="970" y="952" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">copy रहेगी? settings पर</text>
+  <text id="sync" x="1510" y="914" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622">server पर, sync</text>
 </g>
 <g id="table">
   <text x="960" y="245" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">mail के चार protocols</text>
@@ -39,8 +40,8 @@
     <text id="mime-full" x="390" y="881" font-size="37">Multipurpose Internet Mail Extensions</text>
   </g>
   <g fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39">
-    <text x="1210" y="492">mail भेजना</text><text x="1210" y="622">mail download</text>
-    <text x="1210" y="752">server की mail, sync</text><text id="mime-meaning" x="1210" y="882" font-size="37">attachments और content types</text>
+    <text x="1210" y="492" font-family="'Noto Sans Devanagari', Inter, sans-serif">mail भेजना</text><text x="1210" y="622">mail download</text>
+    <text x="1210" y="752" font-family="'Noto Sans Devanagari', Inter, sans-serif">server की mail, sync</text><text id="mime-meaning" x="1210" y="882" font-size="37" font-family="'Noto Sans Devanagari', Inter, sans-serif">attachments और content types</text>
   </g>
 </g>
 </svg>
@@ -57,7 +58,7 @@
   update(t, section, $) {
     ['#pop-mail', '#imap-mail-phone', '#imap-mail-pc2'].forEach(id => $(id).forEach(el => el.setAttribute('opacity', '1')));
     const rise = (start) => Math.max(0, Math.min(1, (t - start) / 0.2));
-    const lights = {'#lit-send': rise(0.32) * (1 - rise(2.68)), '#lit-pop': rise(2.68), '#lit-imap': rise(2.68), '#lit-server': 0};
+    const lights = {'#lit-send': 1 - rise(2.68), '#lit-pop': 1 - rise(0.32) + rise(2.68), '#lit-imap': 1 - rise(0.32) + rise(2.68), '#lit-server': 0};
     Object.entries(lights).forEach(([id, opacity]) => $(id).forEach(el => el.setAttribute('opacity', opacity)));
     [['#send-emphasis', 0.32], ['#pop-emphasis', 2.68], ['#imap-emphasis', 4.22]].forEach(([id, start]) => $(id).forEach(el => el.setAttribute('opacity', t >= start && t < start + 0.6 ? '1' : '0')));
   }
