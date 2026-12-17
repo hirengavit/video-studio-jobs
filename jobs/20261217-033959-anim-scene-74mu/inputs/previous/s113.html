@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s113" data-in="cut" data-section="PART 5 · TECHNOLOGY AND EXEMPTIONS" data-series="INTERNATIONAL POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="envelope" aria-label="Address side of an envelope">
+      <use href="piece:plain-envelope" transform="translate(220 180) scale(4.30)"/>
+      <rect x="1133" y="286" width="289" height="224" fill="#fff"/>
+      <path id="corner" d="M939 322 H1431 V452 H939 Z" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linejoin="round"/>
+      <text id="imprint" x="1185" y="404" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" textLength="438" lengthAdjust="spacingAndGlyphs" font-weight="750" fill="#4b4f58">SERVICE DES POSTES</text>
+      <path id="ring" transform="translate(48 0) scale(.95 1)" d="M1404 323 C1448 335 1475 376 1469 409 C1459 463 1359 485 1201 484 C1026 487 925 469 907 428 C884 378 930 324 1029 308 C1132 292 1308 294 1392 317" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g font-family="Inter, sans-serif">
+      <text id="meaning" x="1519" y="381" font-size="44" fill="#2b2622" font-weight="690">= Postal service</text>
+      <text id="alternative" x="1521" y="448" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">या ऐसा ही निशान</text>
+    </g>
+    <g id="address-side">
+      <rect x="632" y="966" width="464" height="66" rx="33" fill="#f3ead6" />
+      <text x="864" y="1009" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#4b4f58">address वाली तरफ़</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1}], [8.34,{zoom:1}], [11.22,{zoom:1.06,x:38,y:12},'inOut']],
+    on: [
+      [1.14,'draw','#corner',{dur:.57}],
+      [2.46,'stamp','#imprint',{from:1.18,rot:-4,spring:'snap'}],
+      [4.62,'words','#meaning',{gap:.11,dist:10,from:'none'}],
+      [6.36,'fade','#alternative',{dur:.35}],
+      [8.34,'fade','#address-side',{dur:.36}],
+      [9.34,'draw','#ring',{dur:.7}]
+    ]
+  }
+  </script>
+</section>

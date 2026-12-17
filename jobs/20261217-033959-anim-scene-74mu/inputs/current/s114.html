@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s114" data-in="cut" data-dur="14.250" data-section="PART 5 · TECHNOLOGY AND EXEMPTIONS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="mark">
+
+    
+    <g id="envelope" aria-label="Address side of an envelope">
+      <use href="piece:plain-envelope" transform="translate(220 180) scale(4.30)"/>
+      <rect x="1133" y="286" width="289" height="224" fill="#fff"/>
+      <path id="corner" d="M939 322 H1431 V452 H939 Z" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linejoin="round"/>
+      <text id="imprint" x="1185" y="404" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" textLength="438" lengthAdjust="spacingAndGlyphs" font-weight="750" fill="#4b4f58">SERVICE DES POSTES</text>
+      <path id="ring" transform="translate(48 0) scale(.95 1)" d="M1404 323 C1448 335 1475 376 1469 409 C1459 463 1359 485 1201 484 C1026 487 925 469 907 428 C884 378 930 324 1029 308 C1132 292 1308 294 1392 317" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="old-meaning" font-family="Inter, sans-serif">
+      <text id="meaning" font-family="Inter, sans-serif" x="1519" y="381" font-size="44" fill="#2b2622" font-weight="690">= Postal service</text>
+      <text id="alternative" x="1521" y="448" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">या ऐसा ही निशान</text>
+    </g>
+    <g id="address-side">
+      <rect x="632" y="966" width="464" height="66" rx="33" fill="#f3ead6" />
+      <text x="864" y="1009" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#4b4f58">address वाली तरफ़</text>
+    </g>
+  
+ <g id="dispatch">
+  <rect x="1420" y="302" width="380" height="275" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="1457" y="370" font-family="Inter, sans-serif" font-size="43" font-weight="740" fill="#2b2622">Dispatch note</text>
+  <g stroke="#ead9a8" stroke-width="3"><path d="M1459 401h298m-298 106h212m-212 26h256"/></g>
+  <g id="mini-mark"><rect x="1457" y="425" width="306" height="63" rx="6" fill="none" stroke="#4b4f58" stroke-width="3"/><text x="1610" y="464" text-anchor="middle" font-family="Inter, sans-serif" font-size="29" font-weight="740" fill="#4b4f58" textLength="274" lengthAdjust="spacingAndGlyphs">SERVICE DES POSTES</text></g>
+ </g>
+ <g id="rule-source">
+  <rect x="142" y="882" width="1640" height="123" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="211" y="959" font-family="Inter, sans-serif" font-size="45" font-weight="590" fill="#6f6a63">Convention Regulations · Art. 16-001, 16-002</text>
+ </g>
+ <g id="july">
+  <use href="piece:round-postmark" transform="translate(1522 841) scale(0.51)"/>
+  <text x="1602" y="952" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="770" fill="#9e1b1b">1 JULY</text>
+  <text x="1602" y="989" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="770" fill="#9e1b1b">2022</text>
+ </g>
+</g>
+<g id="pow">
+ <text x="140" y="221" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="770" fill="#9e1b1b">मानवीय आधार पर राहत</text>
+ <g id="prisoners">
+  <rect x="140" y="275" width="860" height="125" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="188" y="330" font-family="Inter, sans-serif" font-size="53" font-weight="760" fill="#2b2622">Prisoners of war</text>
+  <text x="188" y="376" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">युद्धबंदी</text>
+ </g>
+ <g id="internees">
+  <rect x="140" y="421" width="860" height="125" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="188" y="476" font-family="Inter, sans-serif" font-size="53" font-weight="760" fill="#2b2622">Civilian internees</text>
+  <text x="188" y="522" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">नज़रबंद नागरिक</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#mark'],[8.19,'#pow']],
+ camera:[[0,{zoom:1.06,x:38,y:12}],[0.8,{zoom:1},'inOut']],
+ on:[
+  [0.66,'out','#old-meaning',{dur:0.24,scale:1}],
+  [0.66,'out','#address-side',{dur:0.32,scale:1}],
+  [0.74,'move','#envelope',{by:[-175,-40],spring:'soft'}],
+  [0.74,'slide','#dispatch',{from:'right',dist:105,spring:'soft'}],
+  [2.04,'stamp','#mini-mark',{from:1.11,rot:-4,spring:'snap'}],
+  [6.00,'reveal','#rule-source',{from:'left',dur:0.55}],
+  [7.18,'stamp','#july',{from:1.14,rot:-6,spring:'snap'}],
+  [10.21,'pop','#prisoners',{from:0.98}],
+  [11.81,'pop','#internees',{from:0.98}]
+ ]
+}
+</script>
+</section>
