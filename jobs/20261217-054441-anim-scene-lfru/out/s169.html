@@ -21,9 +21,9 @@
   </g>
  
 <g font-weight="650" fill="#2b2622" font-size="52">
- <text id="elected" x="925" y="668" font-family="'Noto Sans Devanagari', Inter, sans-serif">Congress चुनती है</text>
- <text id="term-length" x="925" y="755" font-family="'Noto Sans Devanagari', Inter, sans-serif"><tspan font-family="Inter, sans-serif" font-weight="820">4</tspan> साल</text>
- <text id="term-count" x="925" y="842" font-family="'Noto Sans Devanagari', Inter, sans-serif">अधिकतम <tspan font-family="Inter, sans-serif" font-weight="820">2 terms</tspan></text>
+ <text id="elected" x="925" y="684" font-family="'Noto Sans Devanagari', Inter, sans-serif">Congress चुनती है</text>
+ <text id="term-length" x="925" y="826" font-family="'Noto Sans Devanagari', Inter, sans-serif"><tspan font-family="Inter, sans-serif" font-weight="820">4</tspan> साल</text>
+ <text id="term-count" x="925" y="968" font-family="'Noto Sans Devanagari', Inter, sans-serif">अधिकतम <tspan font-family="Inter, sans-serif" font-weight="820">2 terms</tspan></text>
 </g>
 </g>
 <g id="lang">
@@ -53,11 +53,10 @@
 ]
 ,update(t,section,$){
  const a=Math.max(0,Math.min(1,t/.48)), f=a*a*(3-2*a);
- const rects=[[619,606],[706,748],[793,890]], labels=[[668,684],[755,826],[842,968]];
+ const rects=[[619,606],[706,748],[793,890]];
  for(const el of $('#sg-facts-card'))el.setAttribute('height',String(675+104*f));
  for(let i=0;i<3;i++){
   for(const el of $('#fact-bg'+(i+1))){el.setAttribute('y',String(rects[i][0]+(rects[i][1]-rects[i][0])*f));el.setAttribute('height',String(71+47*f));}
-  for(const el of $([ '#elected','#term-length','#term-count'][i]))el.setAttribute('y',String(labels[i][0]+(labels[i][1]-labels[i][0])*f));
  }
 }}
 </script>
