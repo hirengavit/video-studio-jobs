@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s068" data-in="cut" data-section="PART 3 · SOFTWARE, OS AND FILES" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="210" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Files की भाषा</text>
+  <path d="M960 290 V960" stroke="#ead9a8" stroke-width="3"/>
+  <g id="file-icon" transform="translate(0 48)" fill="none" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M378 365 H555 L624 434 V673 H378 Z" fill="#fff"/>
+    <path d="M555 365 V434 H624" fill="#f3ead6"/>
+    <path d="M420 492 H574 M420 539 H574 M420 586 H534" stroke="#b8403a"/>
+  </g>
+  <text id="file-label" x="500" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">File</text>
+  <text id="file-meaning" x="500" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">data का नाम वाला संग्रह</text>
+  <g id="doc-chip"><rect x="155" y="825" width="220" height="76" rx="20" fill="#f3ead6"/><text x="265" y="874" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="#2b2622">document</text></g>
+  <g id="image-chip"><rect x="389" y="825" width="190" height="76" rx="20" fill="#f3ead6"/><text x="484" y="874" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="#2b2622">image</text></g>
+  <g id="report-chip"><rect x="593" y="825" width="190" height="76" rx="20" fill="#f3ead6"/><text x="688" y="874" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="32" fill="#2b2622">report</text></g>
+  <g id="folder-icon"><use href="piece:document-folder-icon" transform="translate(1160 312) scale(2)"/></g>
+  <text id="folder-label" x="1400" y="330" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Folder</text>
+  <g id="directory"><rect x="1250" y="825" width="300" height="68" rx="34" fill="#f3ead6"/><text x="1400" y="870" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#2b2622">= directory</text></g>
+  <g id="contents" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+    <path d="M1355 485 h45 l18 18 v62 h-63z" fill="#fff"/><path d="M1400 485 v18 h18" fill="#f3ead6"/>
+    <path d="M1432 517 h30 l10 10 h40 v40 h-80z" fill="#f3ead6"/>
+  </g>
+  <text id="folder-meaning" x="1400" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">files और folders को सजाता है</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.62, 'draw', '#file-icon', {dur: 0.7}],
+    [1.62, 'pop', '#file-label'],
+    [2.4, 'fade', '#file-meaning', {dur: 0.5}],
+    [5.72, 'pop', '#doc-chip'],
+    [6.66, 'pop', '#image-chip'],
+    [7.68, 'pop', '#report-chip'],
+    [8.38, 'draw', '#folder-icon', {dur: 0.7}],
+    [8.38, 'pop', '#folder-label'],
+    [9.60, 'pop', '#directory'],
+    [11.60, 'pop', '#contents'],
+    [11.60, 'fall', '#contents', {by: 60}],
+    [11.22, 'fade', '#folder-meaning', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
