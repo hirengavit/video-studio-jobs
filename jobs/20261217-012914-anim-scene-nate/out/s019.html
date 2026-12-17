@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s019" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="218" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">चार कदम</text>
+    <use id="cycle" href="piece:ipos-cycle-cards" transform="translate(140 260)"/>
+    <text id="input-label" x="590" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Input</text>
+    <text id="input-hi" x="590" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डालना</text>
+    <text id="process-label" x="1510" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Processing</text>
+    <text id="process-hi" x="1510" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">हिसाब, तुलना</text>
+    <text id="output-label" x="1510" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Output</text>
+    <text id="output-hi" x="1510" y="853" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">दिखाना, print करना</text>
+    <text id="storage-label" x="590" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Storage</text>
+    <text id="storage-hi" x="590" y="853" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">बाद के लिए रखना</text>
+    <defs>
+      <clipPath id="photo-crop"><path d="M 849 764 L 904 727 Q 910 724 921 726 L 1069 742 Q 1075 744 1073 750 L 1061 789 Q 1074 797 1075 813 L 1075 876 L 859 876 L 859 817 Q 859 803 870 794 L 849 776 Q 844 772 849 764 Z"/></clipPath>
+      <filter id="photo-brighten" color-interpolation-filters="sRGB"><feComponentTransfer><feFuncR type="gamma" amplitude="1" exponent="0.65" offset="0"/><feFuncG type="gamma" amplitude="1" exponent="0.65" offset="0"/><feFuncB type="gamma" amplitude="1" exponent="0.65" offset="0"/></feComponentTransfer></filter>
+    </defs>
+    <g id="counter-photo" transform="rotate(2 960 798)">
+      <g filter="url(#vs-cutout)"><g clip-path="url(#photo-crop)"><image href="photo:post-office-counter-scale" x="822" y="545" width="442" height="331" preserveAspectRatio="xMidYMid meet" filter="url(#photo-brighten)"/></g></g>
+    </g>
+    <g id="weight-tag"><rect x="180" y="551" width="260" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="310" y="607" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">250 g</text></g>
+    <g id="destination-tag"><rect x="445" y="551" width="355" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="622" y="604" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">destination</text></g>
+    <g id="application-tag"><rect x="1145" y="551" width="585" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1437" y="604" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">approved application</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.54, {zoom: 1}], [8.34, {zoom: 1.08}]],
+    on: [
+      [0.62, 'pop', '#counter-photo'],
+      [3.30, 'pop', '#weight-tag'],
+      [5.52, 'pop', '#destination-tag'],
+      [7.54, 'highlight', '#input-label', {color: '#f2b705'}],
+      [9.02, 'pop', '#application-tag'],
+      [9.02, 'pulse', '#ic-process']
+    ],
+    update(t, section, $) {
+      $('#lit-1').forEach(el => el.style.opacity = '1');
+      ['#lit-2', '#lit-3', '#lit-4'].forEach(s => $(s).forEach(el => el.style.opacity = String(Math.max(0, 1 - t / 0.3))));
+    }
+  }
+  </script>
+</section>
