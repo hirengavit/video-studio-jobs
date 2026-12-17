@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s028" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <mask id="stamp-perf" maskUnits="userSpaceOnUse" x="-10" y="-10" width="540" height="400">
+      <rect width="520" height="380" fill="white"/>
+      <rect width="520" height="380" fill="none" stroke="black" stroke-width="14" stroke-linecap="round" stroke-dasharray="0 24" stroke-dashoffset="12"/>
+    </mask>
+    <g id="tall-stamp">
+      <rect width="520" height="380" fill="#9e1b1b" mask="url(#stamp-perf)"/>
+      <rect x="22" y="22" width="476" height="336" rx="10" fill="none" stroke="#b8403a" stroke-width="3"/>
+    </g>
+  </defs>
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="mem">
+    <use href="piece:computer-cabinet-cutaway" transform="translate(140 100) scale(1.25)"/>
+    <circle id="cpu-lit" cx="990" cy="475" r="100" fill="none" stroke="#f2b705" stroke-width="10"/>
+    <rect id="ram-lit" x="1085" y="355" width="105" height="237.5" rx="12" fill="none" stroke="#f2b705" stroke-width="10"/>
+    <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1285 245 H1235 L1080 400"/>
+      <path d="M1285 345 H1240 L1190 385"/>
+    </g>
+    <text x="1300" y="263" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">CPU</text>
+    <text x="1300" y="363" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">RAM</text>
+    <g id="arrow" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1190 575 C1450 625 1450 780 1190 780 C1050 780 990 700 990 590" stroke-dasharray="5 12"/>
+      <path d="M970 617 L990 590 L1011 617"/>
+    </g>
+    <text id="claim" x="1300" y="500" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#4b4f58">पूरी memory</text>
+    <text id="claim2" x="1300" y="568" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#4b4f58">processor में</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"><path d="M1328 680 l52 52 M1380 680 l-52 52"/></g>
+  </g>
+  <g id="hw">
+    <g id="card1" transform="translate(100 260)"><use href="#tall-stamp"/></g>
+    <g id="card2" transform="translate(700 260)"><use href="#tall-stamp"/></g>
+    <g id="card3" transform="translate(1300 260)"><use href="#tall-stamp"/></g>
+    <text id="hardware" x="360" y="400" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="96" fill="#ffffff">Hardware</text>
+    <text id="meaning" x="360" y="480" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#fbf7ee">physical हिस्से</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#mem'], [3.82, '#hw']],
+ on: [
+  [1.18, 'fade', '#arrow', {dur: 0.7}],
+  [2.46, 'strike', '#claim', {color: '#4b4f58', dur: 0.35}],
+  [2.46, 'strike', '#claim2', {color: '#4b4f58', dur: 0.35}],
+  [2.46, 'fade', '#cross', {dur: 0.2}],
+  [4.76, 'pulse', '#card1'], [4.76, 'pulse', '#card2'], [4.76, 'pulse', '#card3'],
+  [6.28, 'stamp', '#hardware'], [7.32, 'fade', '#meaning', {dur: 0.4}]
+ ]
+}
+</script>
+</section>
