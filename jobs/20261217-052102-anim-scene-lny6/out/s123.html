@@ -1,5 +1,6 @@
 <section class="vs-scene" id="s123" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
 <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<style>[data-piece="itmp-network-map"] [id$="-drc"], [data-piece="itmp-network-map"] [id$="-drc-label"], [data-piece="itmp-network-map"] [id$="-dc-label"], [data-piece="itmp-network-map"] [id$="-backup-link"], [data-piece="itmp-network-map"] [id$="-cm"] { display: none; }</style>
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <g id="wan">
   <use href="piece:itmp-network-map" transform="translate(100 180) scale(1.25)"/>
@@ -8,7 +9,7 @@
   <g id="wan-label"><rect x="800" y="175" width="320" height="130" rx="20" fill="#9e1b1b"/><text x="960" y="271" text-anchor="middle" font-family="Inter" font-size="96" font-weight="700" fill="white">WAN</text></g>
   <text id="far-label" x="1550" y="985" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" fill="#2b2622">दूर-दूर के post offices</text>
 </g>
-<g id="lan">
+<g id="lan" style="display:none">
   <rect x="260" y="240" width="1400" height="650" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
   <path id="room-links" d="M560 505 H1360 M560 505 V600 M825 505 V600 M1090 505 V600 M1360 505 V600" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
   <use href="piece:desktop-pc-icon" transform="translate(430 595) scale(1)"/>
@@ -21,9 +22,6 @@
 </svg>
 <script type="text/scene">
 { shots: [[0, '#wan'], [7.0, '#lan']], on: [
- [0, 'out', '#drc', {dur: 0.01}], [0, 'out', '#drc-label', {dur: 0.01}],
- [0, 'out', '#dc-label', {dur: 0.01}], [0, 'out', '#backup-link', {dur: 0.01}],
- [0, 'out', '#cm', {dur: 0.01}],
  [1.84, 'draw', '#wan-links', {dur: 1.1}],
  [1.9, 'fade', '#far-label', {dur: 0.5}],
  [5.7, 'stamp', '#wan-label'],
