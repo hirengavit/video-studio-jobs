@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s105" data-in="cut" data-section="PART 5 · BITS, BYTES AND CONVERSIONS" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g transform="translate(58 0) scale(0.94 1)">
+  <g id="decimal-card">
+    <rect x="100" y="190" width="840" height="740" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M118 190 H922 Q940 190 940 208 V305 H100 V208 Q100 190 118 190Z" fill="#9e1b1b"/>
+    <text x="140" y="257" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#fff">Decimal</text>
+    <text x="400" y="257" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fff">दशमलव</text>
+    <g font-family="Inter, sans-serif" fill="#6f6a63">
+      <rect x="102" y="305" width="836" height="185" fill="#f3ead6"/>
+      <text x="140" y="377" font-size="48" font-weight="700">1 kB</text>
+      <text x="140" y="440" font-size="40">= 1000 bytes</text>
+      <text x="140" y="567" font-size="48" font-weight="700">1 MB</text>
+      <text x="140" y="630" font-size="40">= 1000000 bytes</text>
+    </g>
+  </g>
+  <g id="binary-card">
+    <rect x="980" y="190" width="840" height="740" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <path d="M998 190 H1802 Q1820 190 1820 208 V305 H980 V208 Q980 190 998 190Z" fill="#9e1b1b"/>
+    <text x="1020" y="257" font-family="Inter, sans-serif" font-size="53" font-weight="700" fill="#fff">Binary</text>
+    <text x="1212" y="257" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#fff">द्विआधारी</text>
+    <rect x="1650" y="212" width="120" height="62" rx="12" fill="#fde9a6"/>
+    <text x="1710" y="257" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">+ i</text>
+    <rect x="982" y="305" width="836" height="130" fill="#f3ead6"/>
+    <rect id="mib-highlight" x="995" y="438" width="810" height="200" rx="10" fill="#fde9a6"/>
+    <rect x="982" y="640" width="836" height="130" fill="#f3ead6"/>
+    <rect id="gib-highlight" x="995" y="650" width="810" height="110" rx="10" fill="#fde9a6"/>
+    <rect id="tib-highlight" x="995" y="780" width="810" height="110" rx="10" fill="#fde9a6"/>
+    <g font-family="Inter, sans-serif" fill="#2b2622">
+      <text x="1020" y="367" font-size="46" font-weight="700">1 K<tspan fill="#8a5d00">i</tspan>B</text>
+      <text x="1235" y="367" font-size="40">kibibyte = 1024 bytes</text>
+      <text x="1020" y="485" font-size="46" font-weight="700">1 M<tspan fill="#8a5d00">i</tspan>B</text>
+      <text x="1235" y="485" font-size="40">mebibyte</text>
+      <text id="formula" x="1020" y="545" font-size="40">= 1024 KiB = 1048576 bytes</text>
+      <path d="M1062 555 H1250" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+      <text x="1020" y="700" font-size="46" font-weight="700">1 G<tspan fill="#8a5d00">i</tspan>B</text>
+      <text x="1235" y="700" font-size="40">gibibyte = 1024 MiB</text>
+      <text x="1020" y="830" font-size="46" font-weight="700">1 T<tspan fill="#8a5d00">i</tspan>B</text>
+      <text x="1235" y="830" font-size="40">tebibyte = 1024 GiB</text>
+    </g>
+    <text id="hindi-note" x="1020" y="606" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">10 लाख 48 हज़ार 576 bytes</text>
+  </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {on: '#binary-card', zoom: 1.15, x: -414, y: -100}], [10, {on: '#binary-card', zoom: 1.15, x: -414, y: -100}], [11, {zoom: 1, x: 0, y: 0}]],
+  on: [
+    [0.52, 'out', '#mib-highlight', {dur: 0.2, scale: 1}],
+    [0.52, 'fade', '#gib-highlight', {dur: 0.2}],
+    [6.64, 'out', '#gib-highlight', {dur: 0.2, scale: 1}],
+    [6.64, 'fade', '#tib-highlight', {dur: 0.2}]
+  ]
+}
+</script>
+</section>
