@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s020" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="218" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">चार कदम</text>
+    <use id="cycle" href="piece:ipos-cycle-cards" transform="translate(140 260)"/>
+    <text id="input-label" x="590" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Input</text>
+    <text id="input-hi" x="590" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डालना</text>
+    <text id="process-label" x="1510" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Processing</text>
+    <text id="process-hi" x="1510" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">हिसाब, तुलना</text>
+    <text id="output-label" x="1510" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Output</text>
+    <text id="output-hi" x="1510" y="853" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">दिखाना, print करना</text>
+    <text id="storage-label" x="590" y="781" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Storage</text>
+    <text id="storage-hi" x="590" y="853" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">बाद के लिए रखना</text>
+    <defs><clipPath id="photo-crop"><rect x="810" y="545" width="300" height="180" rx="8"/></clipPath></defs>
+    <g id="counter-photo"><rect x="802" y="537" width="316" height="196" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><image href="photo:post-office-counter-scale" x="810" y="365" width="500" height="375" preserveAspectRatio="xMidYMid meet" clip-path="url(#photo-crop)"/></g>
+    <g id="weight-tag"><rect x="180" y="551" width="260" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="310" y="607" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">250 g</text></g>
+    <g id="destination-tag"><rect x="455" y="551" width="355" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="632" y="604" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">destination</text></g>
+    <g id="application-tag"><rect x="1145" y="551" width="585" height="76" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1437" y="604" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">approved application</text></g>
+    <g id="screen-tag"><rect x="1120" y="893" width="350" height="62" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1295" y="936" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">screen पर result</text></g>
+    <g id="receipt-tag"><rect x="1485" y="893" width="240" height="62" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="1605" y="936" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">receipt</text></g>
+    <g id="record-tag"><rect x="310" y="893" width="540" height="62" rx="12" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="580" y="936" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">transaction record</text></g>
+    <g id="example-note"><rect x="505" y="977" width="910" height="64" rx="12" fill="#e9e5dd"/><text x="960" y="1023" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#4b4f58">250 g सिर्फ example — limit नहीं</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.08}], [0.8, {zoom: 1}]],
+    on: [
+      [0.92, 'pop', '#screen-tag'],
+      [2.32, 'pop', '#receipt-tag'],
+      [5.00, 'pop', '#record-tag'],
+      [8.16, 'pulse', '#weight-tag'],
+      [9.26, 'fade', '#example-note']
+    ],
+    update(t, section, $) {
+      $('#lit-1').forEach(el => el.style.opacity = '1');
+      ['#lit-2', '#lit-3', '#lit-4'].forEach(s => $(s).forEach(el => el.style.opacity = '0'));
+    }
+  }
+  </script>
+</section>
