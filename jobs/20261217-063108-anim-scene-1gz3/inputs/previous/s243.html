@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s243" data-in="cut" data-section="PART 11 · MALWARE AND ENCRYPTION" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="100" y="168" width="1720" height="822" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <defs><clipPath id="globe-clip"><rect x="1518" y="621" width="124" height="124"/></clipPath></defs>
+  <!-- Four connections from the directory to the resources it manages. -->
+  <g fill="none" stroke="#b8403a" stroke-width="5" stroke-linecap="round">
+    <path id="line-users" d="M790 450 L535 360"/>
+    <path id="line-computers" d="M1130 450 L1385 360"/>
+    <path id="line-groups" d="M790 610 L535 720"/>
+    <path id="line-network" d="M1130 610 L1385 720"/>
+  </g>
+  <rect x="760" y="260" width="400" height="496" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text x="960" y="331" text-anchor="middle" font-family="Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">AD</text>
+  <use href="piece:rmfs-server" transform="translate(780 335) scale(0.9)"/>
+  <text id="one-place" x="960" y="704" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">एक जगह से</text>
+  <g id="users">
+    <circle cx="340" cy="321" r="71" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <circle cx="340" cy="298" r="20" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+    <path d="M299 361 C302 326 378 326 381 361" fill="#ffffff" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <text x="340" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">users</text>
+  </g>
+  <g id="computers">
+    <use href="piece:desktop-pc-icon" transform="translate(1450 242) scale(1)"/>
+    <text x="1580" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">computers</text>
+  </g>
+  <g id="groups">
+    <circle cx="340" cy="683" r="71" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <g fill="#ffffff" stroke="#2b2622" stroke-width="3.5" stroke-linecap="round">
+      <circle cx="340" cy="657" r="17"/><circle cx="303" cy="673" r="13"/><circle cx="377" cy="673" r="13"/>
+      <path d="M311 720 C312 691 368 691 369 720 Z"/><path d="M278 717 C278 696 306 690 316 701"/><path d="M364 701 C374 690 402 696 402 717"/>
+    </g>
+    <text x="340" y="818" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">groups</text>
+  </g>
+  <g id="network">
+    <circle cx="1580" cy="683" r="71" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <g clip-path="url(#globe-clip)"><use href="piece:it-security-icons" transform="translate(260 413)"/></g>
+    <text x="1580" y="818" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">network resources</text>
+  </g>
+  <g id="pill-signin">
+    <rect x="255" y="891" width="490" height="76" rx="38" fill="#9e1b1b"/>
+    <text x="500" y="940" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#ffffff">sign-in authentication</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.42, 'draw', '#line-users', {dur: 0.35}], [0.42, 'pop', '#users'],
+    [1.06, 'draw', '#line-computers', {dur: 0.35}], [1.06, 'pop', '#computers'],
+    [1.76, 'draw', '#line-groups', {dur: 0.35}], [1.76, 'pop', '#groups'],
+    [2.42, 'draw', '#line-network', {dur: 0.35}], [2.42, 'pop', '#network'],
+    [4.48, 'fade', '#one-place', {dur: 0.5}],
+    [7.10, 'pop', '#pill-signin']
+  ]
+}
+</script>
+</section>
