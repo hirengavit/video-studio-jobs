@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s311" data-in="cut" data-section="PART 14 · PAYMENTS AND E-GOVERNANCE" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="banks">
+    <g stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M255 463 L480 338 L705 463 Z" fill="#f3ead6"/>
+      <path d="M275 470 H685 V495 H275 Z" fill="#9e1b1b"/>
+      <path d="M310 495 H650 V676 H310 Z" fill="#fff"/>
+      <path d="M340 500 V670 M410 500 V670 M550 500 V670 M620 500 V670" fill="none" stroke-width="18"/>
+      <path d="M285 680 H675 V712 H285 Z" fill="#f3ead6"/>
+      <path d="M265 712 H695 V736 H265 Z" fill="#9e1b1b"/>
+    </g>
+    <use href="piece:atm-card" transform="translate(600 560) scale(0.4)"/>
+    <text x="480" y="834" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="74" fill="#2b2622">Issuer bank</text>
+    <text id="bank-hi" x="480" y="910" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">customer का खाता रखता है</text>
+  </g>
+  <g id="terminal"><use href="piece:handheld-device" transform="translate(1290 261) scale(1.0)"/></g>
+  <text id="acquirer" x="1440" y="834" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="74" fill="#2b2622">Acquirer bank</text>
+  <text id="acquirer-hi" x="1440" y="910" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">terminal की तरफ़ का लेनदेन</text>
+  <path id="link" d="M875 610 H1225 M1203 588 L1225 610 L1203 632" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="takeaway" x="960" y="975" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#2b2622">दूसरे bank के enabled terminal पर भी लेनदेन</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'pop', '#terminal'],
+    [0, 'fade', '#acquirer', {dur: 0.35}],
+    [1.14, 'fade', '#acquirer-hi', {dur: 0.45}],
+    [3.92, 'draw', '#link', {dur: 0.7}],
+    [5.46, 'fade', '#takeaway', {dur: 0.5}],
+    [6.62, 'highlight', '#takeaway', {words: 'enabled terminal', color: '#f2b705', opacity: 0.35, dur: 0.45}]
+  ]
+}
+</script>
+</section>
