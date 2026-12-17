@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s120" data-in="cut" data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="net">
+  <text x="960" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="800" fill="#9e1b1b">Computer network</text>
+  <text id="net-hi" x="960" y="320" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="52" font-weight="700" fill="#6f6a63">कंप्यूटर नेटवर्क</text>
+  <g id="links" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M410 630 V760 H940"/><path d="M770 630 V760"/><path d="M1130 630 V760 H940"/>
+  </g>
+  <circle cx="940" cy="760" r="14" fill="#9e1b1b"/>
+  <g id="pc1"><use href="piece:desktop-pc-icon" transform="translate(225 390) scale(1.4)"/></g>
+  <g id="pc2"><use href="piece:desktop-pc-icon" transform="translate(585 390) scale(1.4)"/></g>
+  <g id="pc3"><use href="piece:desktop-pc-icon" transform="translate(945 390) scale(1.4)"/></g>
+  <path id="printer-link" d="M940 760 H1510 V630" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="printer"><svg x="1370" y="370" width="290" height="290" viewBox="1000 190 160 160" overflow="hidden"><use href="piece:it-device-icons"/></svg></g>
+  <text id="share" x="960" y="925" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="49" font-weight="600" fill="#6f6a63">data और resources साझा</text>
+  <path id="server-link" d="M1510 760 H1770 V660" fill="none" stroke="#2b2622" stroke-width="6" stroke-dasharray="12 12" stroke-linecap="round"/>
+  <g id="server"><use href="piece:rmfs-server" transform="translate(1620 450) scale(0.6)"/></g>
+</g>
+<g id="coverage">
+  <text x="960" y="220" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">इलाके के हिसाब से network</text>
+  <use href="piece:network-coverage-icons" transform="translate(160 260)"/>
+  <rect id="pan-lit" x="203" y="539" width="314" height="86" rx="12" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+  <text id="pan-label" x="360" y="606" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">PAN</text>
+  <g font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#6f6a63" text-anchor="middle">
+    <text x="760" y="606">LAN</text><text x="1160" y="606">MAN</text><text x="1560" y="606">WAN</text>
+  </g>
+  <g font-family="Inter, sans-serif" font-size="42" font-weight="600" text-anchor="middle" fill="#6f6a63">
+    <g id="pan-full"><text x="360" y="700">Personal Area</text><text x="360" y="752">Network</text></g>
+    <text x="760" y="700">Local Area</text><text x="760" y="752">Network</text>
+    <text x="1160" y="700" font-size="38">Metropolitan Area</text><text x="1160" y="752">Network</text>
+    <text x="1560" y="700">Wide Area</text><text x="1560" y="752">Network</text>
+  </g>
+  <g font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="38" font-weight="600" text-anchor="middle" fill="#6f6a63">
+    <text id="pan-hi" x="360" y="860" font-family="Noto Sans Devanagari">व्यक्ति के आसपास</text>
+    <text x="760" y="842" font-family="Noto Sans Devanagari">कमरा, office,</text><text x="760" y="892" font-family="Noto Sans Devanagari">building</text>
+    <text x="1160" y="860" font-family="Noto Sans Devanagari">शहर या कस्बा</text>
+    <text x="1560" y="860" font-family="Noto Sans Devanagari">दूर-दूर की जगहें</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#net'], [3.11, '#coverage']],
+ on: [
+  [1.00, 'pop', '#server'],
+  [1.00, 'fade', '#server-link', {dur: 0.8}],
+  [7.23, 'fade', '#pan-lit', {dur: 0.3}],
+  [7.23, 'pop', '#pan-label'],
+  [7.85, 'fade', '#pan-full', {dur: 0.5}],
+  [9.43, 'fade', '#pan-hi', {dur: 0.5}]
+ ]
+}
+</script>
+</section>

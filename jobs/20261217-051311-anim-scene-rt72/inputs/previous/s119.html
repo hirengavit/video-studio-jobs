@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s119" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 6 · NETWORK AND BANDWIDTH" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="opener">
+  <rect x="150" y="282" width="10" height="50" rx="5" fill="#f2b705"/>
+  <text x="185" y="324" font-family="Inter, sans-serif" font-size="45" font-weight="800" fill="#9e1b1b">PART 6 · <tspan font-family="Noto Sans Devanagari, sans-serif">भाग 6</tspan></text>
+  <text x="150" y="475" font-family="Inter, sans-serif" font-size="104" font-weight="800" fill="#2b2622">Network and</text>
+  <text x="150" y="598" font-family="Inter, sans-serif" font-size="104" font-weight="800" fill="#2b2622">Bandwidth</text>
+  <text x="150" y="713" font-family="Noto Sans Devanagari, sans-serif" font-size="66" font-weight="700" fill="#9e1b1b">नेटवर्क और बैंडविड्थ</text>
+  <path id="uline" d="M155 750 C340 738 550 761 790 746" fill="none" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+  <text x="150" y="853" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="40" font-weight="600" fill="#6f6a63">Part 6 of 15 · भाग 6 / 15</text>
+  <g>
+    <rect x="1250" y="260" width="480" height="600" rx="20" fill="#9e1b1b"/>
+    <rect x="1250" y="260" width="480" height="600" rx="20" fill="none" stroke="#fbf7ee" stroke-width="15" stroke-dasharray="0 28" stroke-linecap="round"/>
+    <rect x="1290" y="300" width="400" height="415" rx="12" fill="#fbf7ee"/>
+    <use href="piece:router-icon" transform="translate(1360 390) scale(1)"/>
+    <g fill="#f2b705" stroke="#2b2622" stroke-width="4"><path d="M1365 380 L1490 340 L1615 380" fill="none"/><circle cx="1365" cy="380" r="13"/><circle cx="1490" cy="340" r="13"/><circle cx="1615" cy="380" r="13"/></g>
+    <text x="1300" y="815" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#ffffff">06</text>
+    <text x="1680" y="808" text-anchor="end" font-family="Inter, sans-serif" font-size="32" font-weight="800" fill="#fde9a6">NETWORK</text>
+  </g>
+</g>
+<g id="net">
+  <text x="960" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="800" fill="#9e1b1b">Computer network</text>
+  <text id="net-hi" x="960" y="320" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="52" font-weight="700" fill="#6f6a63">कंप्यूटर नेटवर्क</text>
+  <g id="links" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M410 630 V760 H940"/><path d="M770 630 V760"/><path d="M1130 630 V760 H940"/>
+  </g>
+  <circle cx="940" cy="760" r="14" fill="#9e1b1b"/>
+  <g id="pc1"><use href="piece:desktop-pc-icon" transform="translate(225 390) scale(1.4)"/></g>
+  <g id="pc2"><use href="piece:desktop-pc-icon" transform="translate(585 390) scale(1.4)"/></g>
+  <g id="pc3"><use href="piece:desktop-pc-icon" transform="translate(945 390) scale(1.4)"/></g>
+  <path id="printer-link" d="M940 760 H1510 V630" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="printer"><svg x="1370" y="370" width="290" height="290" viewBox="1000 190 160 160" overflow="hidden"><use href="piece:it-device-icons"/></svg></g>
+  <text id="share" x="960" y="925" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="49" font-weight="600" fill="#6f6a63">data और resources साझा</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#opener'], [3.30, '#net']],
+ on: [
+  [0.50, 'draw', '#uline', {dur: 0.6}],
+  [3.80, 'fade', '#net-hi', {dur: 0.5}],
+  [4.24, 'draw', '#links', {dur: 0.8}],
+  [5.70, 'fade', '#share', {dur: 0.5}],
+  [8.86, 'pulse', '#pc1', {amount: 0.05}],
+  [8.98, 'pulse', '#pc2', {amount: 0.05}],
+  [9.10, 'pulse', '#pc3', {amount: 0.05}],
+  [10.12, 'pop', '#printer'],
+  [10.12, 'draw', '#printer-link', {dur: 0.8}]
+ ]
+}
+</script>
+</section>
