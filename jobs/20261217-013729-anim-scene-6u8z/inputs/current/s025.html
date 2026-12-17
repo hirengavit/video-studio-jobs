@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s025" data-in="cut" data-section="PART 1 · COMPUTER, DATA AND CPU" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="reg">
+  <rect x="180" y="210" width="1560" height="700" rx="32" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+  <text x="960" y="306" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#9e1b1b">CPU</text>
+  <g font-family="Inter, Noto Sans Devanagari" fill="#2b2622" text-anchor="middle">
+    <rect x="250" y="365" width="440" height="310" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="470" y="450" font-size="58" font-weight="700">ALU</text>
+    <text x="470" y="518" font-size="45" font-family="Noto Sans Devanagari">गणना और तर्क</text>
+    <rect x="750" y="365" width="420" height="310" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="450" font-size="58" font-weight="700">CU</text>
+    <text x="960" y="518" font-size="45" font-family="Noto Sans Devanagari">काम का क्रम</text>
+    <text x="960" y="585" font-size="45" font-family="Noto Sans Devanagari, Inter">data की आवाजाही</text>
+    <rect x="1230" y="365" width="440" height="310" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect id="reg-band" x="1252" y="388" width="396" height="84" rx="10" fill="#fde9a6"/>
+    <text x="1450" y="450" font-size="58" font-weight="700">Registers</text>
+    <text x="1450" y="518" font-size="45" font-family="Noto Sans Devanagari">रजिस्टर</text>
+    <text x="1450" y="580" font-size="44" font-family="Noto Sans Devanagari, Inter">बहुत छोटी, बहुत तेज़</text>
+    <text x="1450" y="635" font-size="44">storage</text>
+  </g>
+  <g id="reg-note"><rect x="490" y="745" width="940" height="100" rx="18" fill="#fde9a6"/><text x="960" y="813" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="52" font-weight="600" fill="#2b2622">तुरंत चाहिए वाली जानकारी</text></g>
+</g>
+<g id="mb">
+  <g id="mb-title"><text x="120" y="360" font-family="Inter" font-size="91" font-weight="700" fill="#9e1b1b">Motherboard</text></g>
+  <g id="mb-sub"><text x="124" y="440" font-family="Inter" font-size="52" fill="#2b2622">main circuit board</text><text x="124" y="510" font-family="Noto Sans Devanagari" font-size="46" fill="#6f6a63">मुख्य सर्किट बोर्ड</text></g>
+  <use id="computer" href="piece:computer-cabinet-cutaway" transform="translate(790 205) scale(1.1)"/>
+  <circle id="cpu-ring" cx="1538" cy="535" r="88" fill="none" stroke="#f2b705" stroke-width="9"/>
+  <rect id="ram-ring" x="1622" y="429" width="92" height="209" rx="11" fill="none" stroke="#f2b705" stroke-width="9"/>
+  <rect id="drive-ring" x="1454" y="867" width="235" height="103" rx="11" fill="none" stroke="#f2b705" stroke-width="9"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#reg'], [4.8, '#mb']],
+  on: [
+    [0.82, 'fade', '#reg-band', {dur: 0.35}],
+    [0.82, 'fade', '#reg-note', {dur: 0.4}],
+    [4.8, 'stamp', '#mb-title'],
+    [5.3, 'fade', '#mb-sub', {dur: 0.5}],
+    [8.52, 'fade', '#cpu-ring', {dur: 0.4}],
+    [9.68, 'fade', '#ram-ring', {dur: 0.4}],
+    [11.2, 'fade', '#drive-ring', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
