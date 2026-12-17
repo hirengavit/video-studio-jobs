@@ -2,11 +2,17 @@
   <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
     <rect width="1920" height="1080" fill="#fbf7ee"/>
     <g id="otp">
-    
-    <use href="piece:term-stamp-card" transform="translate(100 230) scale(0.75)"/>
-    <text x="550" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="110" fill="#ffffff">OTP</text>
-    <text id="full" x="550" y="395" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="50" fill="#ffffff">One Time Password</text>
-    <text id="meaning" x="550" y="456" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#fde9a6">एक बार का password</text>
+    <defs>
+      <mask id="stamp-perf" maskUnits="userSpaceOnUse" x="90" y="220" width="920" height="390">
+        <rect x="100" y="230" width="900" height="370" fill="white"/>
+        <rect x="100" y="230" width="900" height="370" fill="none" stroke="black" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 15" stroke-dashoffset="7.5"/>
+      </mask>
+    </defs>
+    <rect x="100" y="230" width="900" height="370" fill="#9e1b1b" mask="url(#stamp-perf)"/>
+    <rect x="117" y="247" width="866" height="336" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+    <text x="550" y="360" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="110" fill="#ffffff">OTP</text>
+    <text id="full" x="550" y="450" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="50" fill="#ffffff">One Time Password</text>
+    <text id="meaning" x="550" y="520" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#fde9a6">एक बार का password</text>
     <g id="phone">
       <use href="piece:mobile-phone-icon" transform="translate(1370 290) scale(1.6)"/>
       <g id="bubble">
@@ -14,18 +20,18 @@
         <text x="1546" y="514" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">• • • • • •</text>
       </g>
       <circle cx="1546" cy="665" r="67" fill="none" stroke="#ead9a8" stroke-width="12"/>
-      <path id="ring" d="M1546 598 A67 67 0 1 1 1482 685" fill="none" stroke="#9e1b1b" stroke-width="12" stroke-linecap="round"/>
+      <path style="transform-box: fill-box; transform-origin: left center; transform: scale(0.7, 1)" id="ring" d="M1546 598 A67 67 0 1 1 1482 685" fill="none" stroke="#9e1b1b" stroke-width="12" stroke-linecap="round"/>
       <text id="valid" x="1546" y="785" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">तय वैधता</text>
     </g>
     <g id="chip1">
-      <rect x="125" y="655" width="850" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="100" y="655" width="900" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
       <text x="550" y="726" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">एक authentication</text>
     </g>
     <g id="chip2">
-      <rect x="125" y="795" width="850" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="100" y="795" width="900" height="110" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
       <text x="550" y="866" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">एक लेनदेन</text>
     </g>
-  
+
       <text id="note" x="550" y="960" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#4b4f58">लंबाई / वैधता: हर सेवा पर एक नियम नहीं</text>
     </g>
     <g id="pin">
