@@ -1,0 +1,35 @@
+<section class="vs-scene" id="s264" data-in="cut" data-section="PART 12 · POSTAL APPLICATIONS" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="960" y="222" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">तीन पहचानें अलग</text>
+    <use href="piece:cbs-counter-terminal" transform="translate(460 200) scale(1)"/>
+    <text id="cif" x="1014" y="841" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">CIF</text>
+    <g id="cif-meaning"><rect x="765" y="922" width="390" height="56" rx="12" fill="#f3ead6"/><text x="960" y="962" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">customer की जानकारी</text></g>
+    <g id="account"><text x="1305" y="823" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">Account</text><text x="1305" y="856" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#2b2622">number</text></g>
+    <g id="account-meaning"><rect x="1185" y="922" width="300" height="56" rx="12" fill="#f3ead6"/><text x="1335" y="962" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">एक account</text></g>
+    <text id="sol" x="691" y="841" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">SOL ID</text>
+    <g id="sol-meaning"><rect x="385" y="922" width="360" height="56" rx="12" fill="#f3ead6"/><text x="565" y="962" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622">एक service outlet</text></g>
+    <g id="links" fill="none" stroke="#8a5d00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M960 784 V640 H770 V567"/><path d="M960 784 V567"/><path d="M960 784 V640 H1150 V567"/></g>
+    <g id="card1"><rect x="702" y="455" width="136" height="112" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="4"/><path d="M724 485 H816 M724 507 H798 M724 529 H806" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+    <g id="card2"><rect x="892" y="455" width="136" height="112" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="4"/><path d="M914 485 H1006 M914 507 H988 M914 529 H996" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+    <g id="card3"><rect x="1082" y="455" width="136" height="112" rx="10" fill="#fff" stroke="#ead9a8" stroke-width="4"/><path d="M1104 485 H1196 M1104 507 H1178 M1104 529 H1186" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round"/></g>
+    <g id="conclusion"><rect x="600" y="918" width="720" height="80" rx="40" fill="#9e1b1b"/><text x="960" y="971" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#fff">CIF ≠ Account ≠ SOL ID</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#sol', {dur: 0.2}],
+      [1.24, 'fade', '#sol-meaning', {dur: 0.4}],
+      [4.14, 'highlight', '#cif', {color: '#fde9a6', opacity: 0.8, dur: 0.4}],
+      [5.52, 'draw', '#links', {dur: 0.8}],
+      [5.9, 'pop', '#card1'],
+      [6.1, 'pop', '#card2'],
+      [6.3, 'pop', '#card3'],
+      [7.8, 'out', '#sol-meaning', {dur: 0.3}],
+      [7.8, 'out', '#cif-meaning', {dur: 0.3}],
+      [7.8, 'out', '#account-meaning', {dur: 0.3}],
+      [9.22, 'pop', '#conclusion']
+    ]
+  }
+  </script>
+</section>
