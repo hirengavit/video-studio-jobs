@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s094" data-in="cut" data-dur="9.500" data-section="PART 4 · TRANSIT AND PAYMENTS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="table" text-anchor="middle">
+ <rect x="100" y="180" width="1720" height="696" rx="27" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g id="head" fill="#fff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="45">
+  <path d="M127 180H1793Q1820 180 1820 207V276H100V207Q100 180 127 180Z" fill="#9e1b1b"/>
+  <text x="380" y="241" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">भुगतान</text><text x="1000" y="241" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">किस लिए</text><text x="1540" y="241" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">किसे</text>
+ </g>
+ <rect x="102" y="477" width="1716" height="198" fill="#fbf7ee"/>
+ <rect id="band" x="104" y="278" width="1712" height="196" fill="#fde9a6"/>
+ <path d="M660 276V876m620-600v600M100 476H1820M100 676H1820" stroke="#e8dcc7" stroke-width="2" fill="none"/>
+ <g id="postage">
+  <text x="380" y="365" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#2b2622">Postage</text>
+  <text x="380" y="417" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="550" fill="#6f6a63">डाक शुल्क</text>
+ </g>
+ <text id="why" x="1000" y="393" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622"><tspan font-family="Inter, sans-serif">customer</tspan><tspan> की सेवा</tspan></text>
+ <text id="recipient" x="1540" y="393" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622"><tspan>वसूलने वाला </tspan><tspan font-family="Inter, sans-serif">operator</tspan></text>
+ <text x="960" y="990" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">Convention · Art. 15, 27, 28</text>
+<g id="transit"><text x="380" y="565" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#2b2622">Transit Charges</text><text x="380" y="617" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="550" fill="#6f6a63">पारवहन प्रभार</text></g>
+<text id="transit-why" x="1000" y="593" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#2b2622"><tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">बीच का </tspan><tspan font-family="Inter, sans-serif">transport</tspan></text>
+<text id="transit-recipient" x="1540" y="593" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622"><tspan font-family="Inter, sans-serif">transit </tspan><tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">देने वाला</tspan><tspan font-family="Inter, sans-serif"> operator</tspan></text>
+<g id="terminal"><text x="380" y="765" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#2b2622">Terminal Dues</text><text x="380" y="817" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="33" font-weight="550" fill="#6f6a63">गंतव्य प्रचालक को देय शुल्क</text></g>
+<text id="terminal-why-top" x="1000" y="768" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622"><tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">आई </tspan><tspan font-family="Inter, sans-serif">international letter post</tspan></text>
+<text id="terminal-why-bottom" x="1000" y="819" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622"><tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">की लागत</tspan></text>
+</g>
+</svg>
+<script type="text/scene">
+{on:[
+[0,"fade","#transit",{dur:.32}],
+[1.38,"fade","#transit-why",{dur:.35}],
+[3.06,"fade","#transit-recipient",{dur:.35}],
+[5.66,"fade","#terminal",{dur:.35}],
+[6.96,"fade","#terminal-why-top",{dur:.35}],
+[7.20,"fade","#terminal-why-bottom",{dur:.35}],
+],update(t,section,$){
+const eased=v=>{const q=Math.max(0,Math.min(1,v));return q*q*(3-2*q);};
+const y=278+200*eased(t/.30)+200*eased((t-5.66)/.30);
+for(const node of $("#band"))node.setAttribute("y",String(y));
+}}
+</script>
+</section>
