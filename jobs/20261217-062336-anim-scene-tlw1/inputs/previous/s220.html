@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s220" data-in="cut" data-section="PART 10 · PASSWORD, OTP AND PHISHING" data-series="IT · COMPUTER BASICS">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="stamp-shot">
+    <use href="piece:fact-stamp-card" transform="translate(180 280) scale(1.2)"/>
+    <text id="fact" x="960" y="510" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="100" font-weight="700">Never share an OTP</text>
+    <text id="strip-line" x="960" y="729" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">नकली page पर डाला code भी तुरंत इस्तेमाल हो सकता है</text>
+  </g>
+  <g id="mfa-shot">
+    <use href="piece:browser-window" transform="translate(165 300) scale(0.7)"/>
+    <rect x="205" y="220" width="300" height="70" rx="12" fill="#4b4f58"/>
+    <text x="355" y="269" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">नकली page</text>
+    <g id="arrow" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M835 485 H1250 M1220 455 L1250 485 L1220 515"/>
+    </g>
+    <g id="mask">
+      <svg x="1280" y="310" width="300" height="225" viewBox="960 540 240 180" overflow="hidden"><use href="piece:it-security-icons"/></svg>
+      <text x="1430" y="615" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="48" font-weight="700">attacker</text>
+    </g>
+    <g id="shield">
+      <svg x="820" y="680" width="200" height="150" viewBox="480 0 240 180" overflow="hidden"><use href="piece:it-security-icons"/></svg>
+      <text x="1020" y="778" fill="#2b2622" font-family="Inter, sans-serif" font-size="68" font-weight="700">MFA</text>
+    </g>
+    <path id="mfa-strike" d="M815 800 L1155 714" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#stamp-shot'], [4.86, '#mfa-shot']],
+  on: [
+    [0.1, 'stamp', '#fact'],
+    [1.08, 'fade', '#strip-line'],
+    [5.98, 'draw', '#arrow', {dur: 0.45}],
+    [6.44, 'pop', '#mask'],
+    [8.16, 'pop', '#shield'],
+    [9.32, 'draw', '#mfa-strike', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
