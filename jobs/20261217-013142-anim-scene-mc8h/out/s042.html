@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s042" data-in="cut" data-dur="8.740" data-section="PART 2 · INDIA'S FRAMEWORK" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080"><rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="order">
+ <rect id="order-shell" x="140" y="155" width="1640" height="290" rx="32" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <text x="207" y="238" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="760" fill="#9e1b1b"><tspan font-family="Inter, sans-serif">National</tspan><tspan font-family="Noto Sans Devanagari, Inter, sans-serif"> नियम कब?</tspan></text>
+ <g id="inland">
+  <rect x="190" y="290" width="1540" height="130" rx="24" fill="#f3ead6"/>
+  <rect id="inland-marker" x="786" y="319" width="522" height="65" rx="13" fill="#fde9a6"/>
+  <text x="238" y="375" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="670" fill="#2b2622"><tspan font-family="Inter, sans-serif">Foreign articles</tspan><tspan font-family="Noto Sans Devanagari, Inter, sans-serif"> पर भी </tspan><tspan font-family="Inter, sans-serif">inland regulations</tspan></text>
+ </g>
+
+<text id="exception" x="238" y="533" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="680" fill="#2b2622"><tspan>सिवाय: जहाँ </tspan><tspan font-family="Inter, sans-serif">Foreign Post </tspan><tspan>का खास</tspan><tspan font-family="Inter, sans-serif"> provision </tspan><tspan>हो</tspan></text>
+<g id="step-one"><rect x="190" y="606" width="1540" height="138" rx="28" fill="#fde9a6"/>
+<circle cx="286" cy="675" r="42" fill="#9e1b1b"/>
+<text x="286" y="692" text-anchor="middle" font-family="Inter, sans-serif" font-weight="790" font-size="48" fill="#fff">1</text>
+<text x="374" y="695" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="63" font-weight="750" fill="#2b2622"><tspan>पहले: खास </tspan><tspan font-family="Inter, sans-serif">provision</tspan></text>
+</g>
+<g id="step-two" opacity="0" transform="translate(0 28)"><rect x="190" y="788" width="1540" height="138" rx="28" fill="#f3ead6"/>
+<circle cx="286" cy="857" r="42" fill="#9e1b1b"/>
+<text x="286" y="874" text-anchor="middle" font-family="Inter, sans-serif" font-weight="790" font-size="48" fill="#fff">2</text>
+<text x="374" y="877" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="63" font-weight="750" fill="#2b2622">फिर: आम घरेलू नियम</text>
+</g>
+</g>
+</svg><script type="text/scene">
+{on:[
+[0,"reveal","#exception",{dur:.72,from:"left"}],
+[3.20,"underline","#exception",{words:"खास provision",color:"#8a5d00",width:4,dur:.4}],
+[4.84,"slide","#step-one",{from:"down",dist:28,spring:"fast"}],
+],
+update(t,section,$){
+ const ease=p=>{p=Math.max(0,Math.min(1,p));return 1-Math.pow(1-p,3);};
+ const card=ease(t/.34);
+ for(const el of $("#order-shell"))el.setAttribute("height",290+535*card);
+ const step=ease((t-6.92)/.38);
+ for(const el of $("#step-two")){el.setAttribute("opacity",step);el.setAttribute("transform","translate(0 "+(28*(1-step))+")");}
+}
+}
+</script></section>
