@@ -3,6 +3,7 @@
     <rect width="1920" height="1080" fill="#fbf7ee"/>
     <text x="960" y="218" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">चार कदम</text>
     <use id="cycle" href="piece:ipos-cycle-cards" transform="translate(140 260)"/>
+    <rect id="input-marker" x="518.4183959960938" y="348" width="143.16" height="68.96296310424805" rx="4" fill="#f2b705" fill-opacity="0.35"/>
     <text id="input-label" x="590" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Input</text>
     <text id="input-hi" x="590" y="473" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">डालना</text>
     <text id="process-label" x="1510" y="401" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Processing</text>
@@ -37,6 +38,7 @@
       [9.26, 'fade', '#example-note']
     ],
     update(t, section, $) {
+      $('#input-marker').forEach(el => el.style.opacity = String(Math.max(0, 1 - t / 0.8)));
       $('#lit-1').forEach(el => el.style.opacity = '1');
       ['#lit-2', '#lit-3', '#lit-4'].forEach(s => $(s).forEach(el => el.style.opacity = '0'));
     }
