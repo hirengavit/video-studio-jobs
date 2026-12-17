@@ -36,15 +36,17 @@
       <rect x="770" y="882" width="380" height="56" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
       <text x="960" y="922" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622"><tspan font-family="Inter, sans-serif">data</tspan> की आवाजाही</text>
     </g>
+    <g id="registers-heading">
     <text id="registers" x="1390" y="592" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="65" fill="#9e1b1b">Registers</text>
     <text id="registers-hi" x="1390" y="650" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">रजिस्टर</text>
+    </g>
     <g id="registers-storage">
       <rect x="1205" y="812" width="370" height="56" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
       <text x="1390" y="852" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">बहुत छोटी, बहुत तेज़</text>
       <rect x="1300" y="882" width="180" height="56" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
       <text x="1390" y="922" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" fill="#2b2622">storage</text>
     </g>
-    <g id="reg-note"><rect x="1160" y="882" width="490" height="60" rx="18" fill="#fde9a6"/><text x="1405" y="924" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#8a5d00">तुरंत चाहिए वाली जानकारी</text></g>
+    <g id="reg-note"><rect x="1160" y="882" width="480" height="60" rx="18" fill="#fde9a6"/><text x="1400" y="924" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#8a5d00">तुरंत चाहिए वाली जानकारी</text></g>
 </g>
 <g id="mb">
   <g id="mb-title"><text x="120" y="360" font-family="Inter" font-size="91" font-weight="700" fill="#9e1b1b">Motherboard</text></g>
@@ -61,7 +63,8 @@
   shots: [[0, '#reg'], [4.8, '#mb']],
   on: [
     [0.82, 'highlight', '#registers', {color: '#fde9a6', opacity: 1, dur: 0.35}],
-    [1.0, 'move', '#registers-storage', {by: [0, -125], spring: 'fast'}],
+    [1.0, 'move', '#registers-heading', {by: [0, -25], spring: 'fast'}],
+    [1.0, 'move', '#registers-storage', {by: [0, -160], spring: 'fast'}],
     [1.8, 'fade', '#reg-note', {dur: 0.4}],
     [4.8, 'stamp', '#mb-title'],
     [5.3, 'fade', '#mb-sub', {dur: 0.5}],
