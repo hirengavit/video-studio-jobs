@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s289" data-in="cut" data-section="PART 13 · POSTAL DEVICES AND ACRONYMS" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="setup">
+      <text x="960" y="220" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">उसी माहौल से जुड़े</text>
+      <use href="piece:computer-screen-panel" transform="translate(420 250) scale(1.2)"/>
+      <text id="demo" x="555" y="465" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">DEMO Booking</text>
+      <text id="delivery" x="555" y="605" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">Delivery</text>
+      <text id="common" x="555" y="745" font-family="Inter, sans-serif" font-weight="700" font-size="60" fill="#2b2622">Common applications</text>
+    </g>
+    <g id="apps">
+      <g id="app1">
+        <use href="piece:mobile-phone-icon" transform="translate(350 220) scale(1.6)"/>
+        <text x="526" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#2b2622">Dak MITRA</text>
+      </g>
+      <g id="app2">
+        <use href="piece:mobile-phone-icon" transform="translate(1020 220) scale(1.6)"/>
+        <text x="1196" y="950" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="64" fill="#2b2622">Dak Sewa</text>
+      </g>
+      <g id="date">
+        <use href="piece:postmark-round" transform="translate(1360 210) scale(1.4)"/>
+        <text x="1566" y="475" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="#9e1b1b">24 August</text>
+        <text x="1566" y="523" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="34" fill="#9e1b1b">2026</text>
+        <text id="launch" x="1566" y="728" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">लॉन्च</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#setup'], [5.68, '#apps']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'type', '#demo', {cps: 18}],
+      [1.52, 'type', '#delivery', {cps: 18}],
+      [2.46, 'type', '#common', {cps: 22}],
+      [5.68, 'fade', '#app1', {dur: 0.25}],
+      [6.78, 'fade', '#app2', {dur: 0.25}],
+      [8.22, 'stamp', '#date'],
+      [8.72, 'fade', '#launch', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
