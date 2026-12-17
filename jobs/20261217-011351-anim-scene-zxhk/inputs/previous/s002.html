@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s002" data-in="cut" data-section="INTRODUCTION" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="verbs">
+      <text x="960" y="245" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">आज का topic</text>
+      <use id="computer" href="piece:computer-cabinet-cutaway" transform="translate(120 300) scale(0.7)"/>
+      <g id="term-card">
+        <use href="piece:term-stamp-card" transform="translate(790 350) scale(0.85)"/>
+        <text id="it" x="1300" y="497" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="150">IT</text>
+        <text id="full" x="1300" y="555" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="52">Information Technology</text>
+        <text id="hindi" x="1300" y="611" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">सूचना प्रौद्योगिकी</text>
+      </g>
+      <text id="topic" x="960" y="940" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56">basic computer और IT terminology</text>
+      <g id="chip1"><rect x="240" y="865" width="340" height="110" rx="32" fill="#f3ead6"/><text x="410" y="934" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">इकट्ठा करना</text></g>
+      <g id="chip2"><rect x="610" y="865" width="340" height="110" rx="32" fill="#f3ead6"/><text x="780" y="934" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">process करना</text></g>
+      <g id="chip3"><rect x="980" y="865" width="340" height="110" rx="32" fill="#f3ead6"/><text x="1150" y="934" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">रखना</text></g>
+      <g id="chip4"><rect x="1350" y="865" width="340" height="110" rx="32" fill="#f3ead6"/><text x="1520" y="934" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">भेजना</text></g>
+    </g>
+    <g id="ict">
+      <use href="piece:term-stamp-card" transform="translate(360 300)"/>
+      <text id="ict-term" x="960" y="518" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="150">ICT</text>
+      <text id="ict-full" x="960" y="820" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="54">Information and Communication Technology</text>
+      <text id="ict-hindi" x="960" y="900" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">सूचना और संचार प्रौद्योगिकी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#verbs'], [7.24, '#ict']],
+    on: [
+      [0.2, 'out', '#topic', {dur: 0.3}],
+      [2.88, 'pop', '#chip1'],
+      [4.08, 'pop', '#chip2'],
+      [5.40, 'pop', '#chip3'],
+      [6.50, 'pop', '#chip4'],
+      [7.24, 'stamp', '#ict-term'],
+      [8.46, 'type', '#ict-full', {cps: 32}],
+      [10.50, 'fade', '#ict-hindi']
+    ]
+  }
+  </script>
+</section>
