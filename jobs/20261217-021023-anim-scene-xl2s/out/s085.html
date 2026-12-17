@@ -102,9 +102,9 @@
  const W=[[605,418],[800,402],[827,530]], B=[[680,478],[890,390],[1080,280]], S=[[720,649],[958,649],[1196,649]], C=[[1102,632],[1324,632],[1163,738]];
  for(let k=0;k<3;k++){
   const el=$('#position-'+k)[0]; if(!el)continue;
-  const u=ease((t-2.62-k*.11)/.94), v=ease((t-5.23-k*.14)/.79), w=ease((t-6.77-k*.13)/.90);
+  const u=ease((t-2.62-k*.11)/.94), f0=5.23+k*.07, v=ease((t-f0-.18)/.57), turn=ease((t-f0)/.27), arrive=ease((t-f0-.68)/.40), w=ease((t-6.77-k*.13)/.90);
   const a=W[k],b=B[k],c=S[k],f=C[k];
-  const x=a[0]+(b[0]-a[0])*u+(c[0]-b[0])*v+(f[0]-c[0])*w;
+  const west=[580,730,835][k]; const x=a[0]+(b[0]-a[0])*u+(west-b[0])*turn+(c[0]-west)*arrive+(f[0]-c[0])*w;
   const y=a[1]+(b[1]-a[1])*u+(c[1]-b[1])*v+(f[1]-c[1])*w-38*u*(1-u)-50*w*(1-w);
   el.setAttribute('transform','translate('+x+' '+y+')');
  }
