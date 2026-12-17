@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s110" data-in="cut" data-section="PART 5 · BITS, BYTES AND CONVERSIONS" data-series="IT · COMPUTER BASICS">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="example">
+      <rect x="260" y="200" width="1400" height="760" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="card-extension"><rect x="260" y="920" width="1400" height="120" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><rect x="262" y="920" width="1396" height="42" fill="#ffffff"/></g>
+      <text x="320" y="275" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="44">EXAMPLE · हल किया हुआ</text>
+      <text id="question" x="320" y="365" fill="#2b2622" font-family="Georgia, serif" font-size="64">3 MiB → KiB → bytes</text>
+      <path d="M 520 379 L 878 379" fill="none" stroke="#f2b705" stroke-width="5" stroke-linecap="round"/>
+      <text id="note" x="320" y="428" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">हर MiB = 1024 KiB</text>
+      <text id="working" x="930" y="520" text-anchor="end" fill="#2b2622" font-family="Georgia, serif" font-size="72">3 MiB × 1024</text>
+      <text id="equals" x="960" y="520" fill="#2b2622" font-family="Georgia, serif" font-size="72">=</text>
+      <rect x="1025" y="458" width="300" height="76" fill="#fde9a6"/>
+      <text id="result" x="1030" y="520" fill="#2b2622" font-family="Georgia, serif" font-size="72">3072 KiB</text>
+      <text id="note2" x="320" y="590" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">हर KiB = 1024 bytes</text>
+      <text id="working2" x="930" y="680" text-anchor="end" fill="#2b2622" font-family="Georgia, serif" font-size="72">3072 × 1024</text>
+      <text id="equals2" x="960" y="680" fill="#2b2622" font-family="Georgia, serif" font-size="72">=</text>
+      <g id="answer">
+        <rect x="635" y="725" width="650" height="105" rx="52" fill="#2e7d4f"/>
+        <text x="960" y="797" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-weight="700" font-size="60">3,145,728 bytes</text>
+      </g>
+      <text id="answer-hi" x="960" y="895" text-anchor="middle" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="44">31 लाख 45 हज़ार 728 bytes</text>
+      <g id="rule-band"><rect x="280" y="900" width="1360" height="130" rx="12" fill="#f3ead6"/><path d="M960 916 V1014" stroke="#ead9a8" stroke-width="3"/></g>
+      <g id="smaller-rule">
+        <text x="620" y="952" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Smaller unit: multiply</text>
+        <text x="620" y="1007" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">छोटी unit → ×</text>
+      </g>
+      <g id="larger-rule">
+        <text x="1300" y="952" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">Larger unit: divide</text>
+        <text id="divide" x="1300" y="1007" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">बड़ी unit → ÷</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.5, 'move', '#answer', {by: [0, -20], spring: 'soft'}],
+      [0.5, 'move', '#answer-hi', {by: [0, -30], spring: 'soft'}],
+      [0.6, 'grow', '#card-extension', {axis: 'y', origin: 'top', spring: 'soft'}],
+      [1.08, 'slide', '#rule-band', {from: 'down', dist: 110, spring: 'soft'}],
+      [1.98, 'fade', '#smaller-rule'],
+      [4.66, 'fade', '#larger-rule'],
+      [7.34, 'highlight', '#divide', {color: '#fde9a6', opacity: 1}],
+      [7.34, 'color', '#divide', {to: '#8a5d00', dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
