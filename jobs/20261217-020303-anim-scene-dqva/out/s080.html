@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s080" data-in="cut" data-dur="12.620" data-section="PART 4 · TRANSIT AND PAYMENTS" data-series="INTERNATIONAL POST">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+
+<g id="fot">
+ <rect x="100" y="220" width="760" height="560" rx="40" fill="#9e1b1b"/><rect x="104" y="224" width="752" height="552" rx="36" fill="none" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 30" stroke-linecap="round"/>
+ <text id="fot-en" x="480" y="470" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="740" fill="#fff">Freedom of Transit</text>
+ <text id="fot-hi" x="480" y="592" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740" fill="#fff5db">पारवहन की स्वतंत्रता</text>
+ <rect id="fot-right" x="920" y="220" width="900" height="560" rx="40" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g id="route">
+ <path d="M1057 409H1310M1430 409h253" stroke="#9e1b1b" stroke-width="5" fill="none"/>
+ <path d="M1182 396l13 13-13 13m365-26 13 13-13 13" stroke="#9e1b1b" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M1005 455s-39-36-39-64a39 39 0 1 1 78 0c0 28-39 64-39 64Z" fill="#9e1b1b"/><circle cx="1005" cy="393" r="12" fill="#fff"/>
+<path d="M1370 455s-39-36-39-64a39 39 0 1 1 78 0c0 28-39 64-39 64Z" fill="#9e1b1b"/><circle cx="1370" cy="393" r="12" fill="#fff"/>
+<path d="M1735 455s-39-36-39-64a39 39 0 1 1 78 0c0 28-39 64-39 64Z" fill="#9e1b1b"/><circle cx="1735" cy="393" r="12" fill="#fff"/>
+ <text id="route-india" x="1005" y="505" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">भारत</text>
+ <text id="route-b" x="1370" y="505" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Country B</text>
+ <text id="route-c" x="1790" y="505" text-anchor="end" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Country C</text>
+ </g>
+ <circle id="b-ring" cx="1370" cy="410" r="49" fill="none" stroke="#f2b705" stroke-width="6"/>
+ <g id="forward-envelope"><use href="piece:airmail-envelope" transform="translate(1304 330) scale(.22)"/></g>
+ <g id="rule-line-one"><rect x="965" y="519" width="810" height="80" rx="19" fill="#fbf7ee"/><text x="1050" y="567" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="660" fill="#2b2622">दूसरे member की डाक आगे भेजेगा</text></g>
+ <g id="rule-line-two"><rect x="965" y="612" width="810" height="134" rx="19" fill="#fbf7ee"/><text id="fast-route" x="1050" y="666" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="660" fill="#2b2622">वही सबसे तेज़ रास्ते,</text><text id="own-mail" x="1050" y="726" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="660" fill="#2b2622">जो अपनी डाक के लिए</text></g>
+ <g id="rule-line-three"><rect x="965" y="754" width="810" height="75" rx="19" fill="#fbf7ee"/><text id="safe-means" x="1050" y="799" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="660" fill="#2b2622">वही सबसे सुरक्षित साधन</text></g>
+ <g fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path id="rule-tick-one" d="M987 554l14 14 27-32"/>
+  <path id="rule-tick-two" d="M987 652l14 14 27-32"/>
+  <path id="rule-tick-three" d="M987 784l14 14 27-32"/>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{shots:[[0,'#fot']],on:[
+ [1.34,'pop','#forward-envelope',{from:.93}],
+ [2.12,'move','#forward-envelope',{by:[258,0],spring:'soft'}],
+ [2.12,'fade','#rule-line-one',{dur:.30}],
+ [2.90,'draw','#rule-tick-one',{dur:.35}],
+ [5.72,'fade','#rule-line-two',{dur:.32}],
+ [6.20,'highlight','#fast-route',{words:'सबसे तेज़ रास्ते',color:'#f2b705',opacity:.32,dur:.45}],
+ [6.55,'draw','#rule-tick-two',{dur:.35}],
+ [10.32,'fade','#rule-line-three',{dur:.32}],
+ [11.22,'highlight','#safe-means',{words:'सबसे सुरक्षित',color:'#f2b705',opacity:.32,dur:.45}],
+ [11.61,'draw','#rule-tick-three',{dur:.31}]
+],update(t,section,$){
+ const card=$('#fot-right')[0];
+ if(card){const k=Math.max(0,Math.min(1,(t-.90)/.55)),h=560+60*k*k*(3-2*k);card.setAttribute('height',String(h));}
+}}
+</script>
+</section>
