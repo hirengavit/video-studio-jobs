@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s080" data-in="cut" data-section="PART 4 · INSURANCE AND VALUABLES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <rect x="160" y="200" width="1600" height="760" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="240" y="300" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">सीमा की शर्तें</text>
+    <path d="M240 328 H1680" stroke="#ead9a8" stroke-width="3"/>
+
+    <g id="question-availability">
+      <rect x="240" y="365" width="650" height="116" rx="20" fill="#f3ead6"/>
+      <text x="275" y="439" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">Insurance मिलेगा या नहीं?</text>
+    </g>
+    <g id="question-value">
+      <rect x="240" y="525" width="650" height="116" rx="20" fill="#f3ead6"/>
+      <text x="275" y="599" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">कितनी value तक?</text>
+    </g>
+    <g id="arrows" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M910 423 H970 V583 H910 M970 503 H1040 M1040 423 V583 M1040 423 H1090 M1040 583 H1090"/>
+      <path d="M1075 411 L1090 423 L1075 435 M1075 571 L1090 583 L1075 595"/>
+    </g>
+    <g id="destination">
+      <rect x="1110" y="365" width="570" height="116" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round">
+        <circle cx="1175" cy="423" r="34"/>
+        <ellipse cx="1175" cy="423" rx="15" ry="34"/>
+        <path d="M1143 411 H1207 M1143 435 H1207"/>
+      </g>
+      <text x="1235" y="440" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">destination</text>
+    </g>
+    <g id="route">
+      <rect x="1110" y="525" width="570" height="116" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round">
+        <circle cx="1149" cy="594" r="6" fill="#9e1b1b" stroke="#9e1b1b"/>
+        <path d="M1158 590 C1172 550 1191 598 1204 560" stroke-dasharray="7 8"/>
+        <circle cx="1208" cy="554" r="6" fill="#9e1b1b" stroke="#9e1b1b"/>
+      </g>
+      <text x="1235" y="600" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">route</text>
+    </g>
+    <g id="cap-real">
+      <rect x="240" y="675" width="1440" height="100" rx="18" fill="#f3ead6"/>
+      <text id="real-text" x="275" y="743" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="600" fill="#2b2622">Insured value ≤ </text>
+      <text id="real-phrase" x="627" y="743" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="600" fill="#2b2622">असली कीमत</text>
+    </g>
+    <g id="cap-parcel">
+      <rect x="240" y="805" width="1440" height="100" rx="18" fill="#f3ead6"/>
+      <text id="parcel-text" x="275" y="873" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#2b2622">Parcel: ≤ customs / export documents की value</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'type', '#real-text', {cps: 20}],
+      [2.01, 'fade', '#real-phrase', {dur: 0.25}],
+      [3.15, 'underline', '#real-phrase', {color: '#9e1b1b'}],
+      [4.69, 'fade', '#cap-parcel', {dur: 0.4}],
+      [7.75, 'highlight', '#parcel-text', {words: 'customs / export documents', color: '#f2b705'}]
+    ]
+  }
+  </script>
+</section>
