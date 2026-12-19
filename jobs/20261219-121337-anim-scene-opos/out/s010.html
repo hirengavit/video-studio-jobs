@@ -21,6 +21,7 @@
       <rect x="120" y="840" width="1680" height="120" rx="22" fill="#f3ead6"/>
     </g>
     <text id="band-text" x="180" y="916" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">सामग्री का पूरी कीमत वाला insurance</text>
+    <path id="band-strike" d="M180 898 H875" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
     <path id="slate-cross" d="M1680 875 L1730 925 M1730 875 L1680 925" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
   </svg>
   <script type="text/scene">
@@ -31,7 +32,7 @@
       [3.12, 'words', '#row-accountable', {gap: 0.12}],
       [5.96, 'fade', '#band', {dur: 0.4}],
       [7.98, 'words', '#band-text', {gap: 0.12}],
-      [9.62, 'strike', '#band-text', {color: '#4b4f58', dim: 0.85}],
+      [9.62, 'draw', '#band-strike', {dur: 0.35}],
       [9.62, 'draw', '#slate-cross', {dur: 0.4}]
     ],
     update(t, section, $) {
