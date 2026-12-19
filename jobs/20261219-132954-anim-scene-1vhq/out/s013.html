@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s013" data-section="PART 1 · CUSTOMS CONTROL" data-series="FOREIGN POST" data-in="cut" data-dur="10.930">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g font-family="Inter, sans-serif" fill="#2b2622">
+<g id="chip-move"><g id="chip-scale" transform="translate(960 520) scale(2.2) translate(-541 -239.5)">
+<rect x="160" y="192" width="230" height="95" rx="26" fill="#f3ead6"/>
+<rect x="416" y="192" width="250" height="95" rx="26" fill="#9e1b1b"/>
+<rect x="692" y="192" width="230" height="95" rx="26" fill="#f3ead6"/>
+<text x="189" y="252" font-family="Inter, sans-serif" font-size="36" font-weight="750">Export</text>
+<text x="541" y="252" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="750" fill="#fff">Customs</text>
+<text x="716" y="252" font-family="Inter, sans-serif" font-size="36" font-weight="750">Import</text>
+<path id="export-tick" d="m355 243 8 9 15-19" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="import-tick" d="m880 243 8 9 15-19" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<g id="notice">
+ <use href="piece:notification-sheet" transform="translate(160 327)"/>
+ <text x="420" y="418" text-anchor="middle" font-size="56" font-family="Georgia, serif" font-weight="700" fill="#ffffff">Regulation 32</text>
+ <g id="gist"><rect x="195" y="505" width="450" height="295" rx="17" fill="#ffffff"/>
+ <text x="228" y="567" font-size="34" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif">सार (gist)</text>
+ <text x="228" y="648" font-family="Inter, sans-serif" font-size="64" font-weight="750">Post Office</text>
+ <text x="228" y="733" font-size="52" font-weight="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif">वसूल सकता है</text></g>
+ <g id="reg-source"><rect x="167" y="823" width="506" height="58" fill="#fff"/><text x="420" y="862" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63" letter-spacing="-.35">Post Office Regulations 2024</text></g>
+</g>
+<g id="counter"><path d="M1090 692h650" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/></g>
+<g id="duty"><use href="piece:fee-coin" transform="translate(990 300) scale(1.3)"/><text x="1250" y="575" text-anchor="middle" font-size="45" font-weight="690">Duty</text><text x="1250" y="769" text-anchor="middle" font-size="44" font-weight="650">customs duty</text></g>
+<g id="fees"><use href="piece:fee-coin" transform="translate(1300 300) scale(1.3)"/><text x="1560" y="575" text-anchor="middle" font-size="45" font-weight="690">Fees</text><text x="1560" y="769" text-anchor="middle" font-size="44" font-weight="650" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif">दूसरी fees</text></g>
+</g></svg>
+<script type="text/scene">
+{on:[[1.16,"draw","#export-tick",{dur:0.27}],[2.90,"draw","#import-tick",{dur:0.27}],[5.17,"fade","#notice",{dur:0.30}],[5.67,"fade","#reg-source",{dur:0.26}],[6.27,"fade","#gist",{dur:0.32}],[7.25,"fade","#counter",{dur:0.20}],[7.25,"pop","#duty"],[8.59,"pop","#fees"]],update(t,section,find){const el=find("#chip-scale")[0];const [x,y,scale]=S.kf(t,[[4.67,[960,520,2.2]],[5.17,[541,220,1],"inOut"]]);el.setAttribute("transform",`translate(${x} ${y}) scale(${scale}) translate(-541 -239.5)`);}}
+</script>
+</section>
