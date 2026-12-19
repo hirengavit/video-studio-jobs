@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s308" data-in="cut" data-section="FINAL RECAP" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Envelope recap card -->
+  <rect x="100" y="175" width="1720" height="805" rx="30" fill="#9e1b1b"/>
+  <path d="M102 176 L960 470 L1818 176" fill="none" stroke="#b8403a" stroke-width="4"/>
+  <circle cx="184" cy="255" r="55" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+  <text x="184" y="273" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="700" fill="#8a5d00">2</text>
+  <use href="piece:insured-envelope-emblem" transform="translate(1450 185) scale(0.32)"/>
+  <!-- The first row carries over from the previous scene -->
+  <g id="row1">
+    <rect x="160" y="320" width="1600" height="260" rx="20" fill="#ffffff"/>
+    <text x="205" y="386" font-family="Inter, sans-serif" font-weight="700" font-size="48" fill="#2b2622">Valuables</text>
+    <g font-family="Inter, sans-serif" font-size="31" fill="#2b2622">
+      <rect x="205" y="408" width="320" height="58" rx="29" fill="#f3ead6"/><text x="365" y="447" text-anchor="middle">Precious metals</text>
+      <rect x="540" y="408" width="200" height="58" rx="29" fill="#f3ead6"/><text x="640" y="447" text-anchor="middle">Stones</text>
+      <rect x="755" y="408" width="220" height="58" rx="29" fill="#f3ead6"/><text x="865" y="447" text-anchor="middle">Jewellery</text>
+      <rect x="990" y="408" width="220" height="58" rx="29" fill="#f3ead6"/><text x="1100" y="447" text-anchor="middle">Currency</text>
+    </g>
+    <g id="value-pill"><rect x="205" y="484" width="720" height="67" rx="33" fill="#fde9a6"/><text x="237" y="530" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">असली कीमत का insurance</text></g>
+    <g id="tick1" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M1620 495 l24 24 45 -51"/></g>
+  </g>
+  <g id="row2">
+    <rect x="160" y="600" width="1600" height="150" rx="20" fill="#ffffff"/>
+    <text x="205" y="665" font-family="Inter, sans-serif" font-weight="700" font-size="45" fill="#2b2622">India-only insurance</text>
+    <g id="foreign-pill"><rect x="870" y="626" width="685" height="88" rx="44" fill="#f3ead6"/><text x="905" y="683" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="600" fill="#2b2622">विदेश का हिस्सा cover नहीं</text><path d="M906 699 H1504" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/></g>
+    <g id="tick2" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M1620 676 l24 24 45 -51"/></g>
+  </g>
+  <g id="row3">
+    <rect x="160" y="770" width="850" height="150" rx="20" fill="#ffffff"/>
+    <text x="205" y="865" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">₹1,200</text>
+    <text id="fee" x="440" y="865" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">पर insurance fee</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0, 'fade', '#value-pill', {dur: 0.3}],
+    [1.72, 'pop', '#tick1'],
+    [2.20, 'slide', '#row2', {from: 'down', dist: 70}],
+    [4.62, 'fade', '#foreign-pill', {dur: 0.35}],
+    [6.57, 'pop', '#tick2'],
+    [6.96, 'pop', '#row3'],
+    [8.53, 'fade', '#fee', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
