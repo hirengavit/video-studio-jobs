@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s103" data-in="cut" data-section="PART 5 · PREPARING AN INSURED ARTICLE" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="value">
+      <rect x="200" y="175" width="900" height="125" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="240" y="236" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">Insured value</text>
+      <text x="240" y="279" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">बीमित मूल्य</text>
+    </g>
+    <g id="envelope">
+      <rect x="160" y="315" width="960" height="645" rx="20" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <rect x="960" y="535" width="105" height="105" rx="5" fill="#f3ead6" stroke="#b9aa94" stroke-width="3"/>
+      <path d="M620 735 H1030 M620 790 H980 M620 845 H930" stroke="#b9afa0" stroke-width="7" stroke-linecap="round"/>
+      <rect id="top-band" x="175" y="330" width="930" height="170" rx="12" fill="#fde9a6"/>
+      <g id="words-chip"><rect x="240" y="414" width="260" height="72" rx="13" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="370" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">शब्दों में</text></g>
+      <g id="figures-chip"><rect x="520" y="414" width="260" height="72" rx="13" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/><text x="650" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">अंकों में</text></g>
+      <text id="top-label" x="240" y="399" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#8a5d00">सबसे ऊपर</text>
+    </g>
+    <g id="roman"><rect x="1200" y="345" width="560" height="115" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1480" y="415" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">Roman letters + 0–9</text></g>
+    <g id="dispatch">
+      <rect x="1200" y="520" width="600" height="380" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1220" y="540" width="560" height="70" rx="8" fill="#9e1b1b"/>
+      <text x="1245" y="588" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#ffffff">Dispatch note</text>
+      <text x="1245" y="655" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#2b2622">Insured parcel:</text>
+      <text x="1245" y="703" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#2b2622">dispatch note पर भी</text>
+      <rect id="value-box" x="1245" y="730" width="510" height="90" rx="8" fill="#ffffff" stroke="#b9aa94" stroke-width="3"/>
+      <text x="1265" y="787" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">बीमित मूल्य की जगह</text>
+      <path d="M1245 850 H1715 M1245 875 H1630" stroke="#d5c7ae" stroke-width="4" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#words-chip'],
+      [1.42, 'pop', '#figures-chip'],
+      [2.68, 'reveal', '#top-band', {dur: 0.5}],
+      [3.90, 'fade', '#top-label', {dur: 0.3}],
+      [5.20, 'pop', '#roman'],
+      [8.90, 'slide', '#dispatch', {from: 'right', dist: 200}],
+      [10.31, 'color', '#value-box', {to: '#fde9a6', dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
