@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s294" data-in="cut" data-section="PART 13 · RECOVERY, RECALL, DISTINCTIONS" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="parcel-shot">
+    <image href="photo:india-post-parcel-cutout" x="175" y="360" width="580" height="500" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/>
+    <g id="route-arrow">
+      <path d="M270 330 C350 235 550 235 670 320 M638 306 L670 320 L650 344" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="470" y="246" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="42" font-weight="700">redirect / return</text>
+    </g>
+    <rect id="fee-card" x="820" y="280" width="960" height="620" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="new-fee">
+      <rect x="892" y="370" width="810" height="120" rx="16" fill="#fde9a6"/>
+      <text x="1297" y="449" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">नई insurance fee</text>
+    </g>
+    <path id="fee-arrow" d="M1297 520 V580 M1278 562 L1297 581 L1316 562" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="delivery">
+      <text x="1297" y="678" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">delivery पर वसूल</text>
+    </g>
+    <g id="due">
+      <line x1="940" y1="726" x2="1655" y2="726" stroke="#d5d0c8" stroke-width="3"/>
+      <text x="1297" y="802" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48">postage due की तरह</text>
+    </g>
+    <g id="charge-chip">
+      <rect x="820" y="925" width="960" height="76" rx="16" fill="#fff" stroke="#4b4f58" stroke-width="3"/>
+      <text x="1300" y="975" text-anchor="middle" fill="#4b4f58" font-family="Inter, sans-serif" font-size="42" font-weight="600">≠ recall / redirection request charge</text>
+    </g>
+  </g>
+  <g id="suspend-shot">
+    <rect x="140" y="180" width="1640" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use id="globe" href="piece:suspended-globe-icon" transform="translate(220 190) scale(0.7)"/>
+    <text x="460" y="305" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">Services suspend होने पर</text>
+    <g id="refund-row">
+      <rect x="140" y="420" width="1640" height="160" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="postage" x="205" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">Postage ·</text>
+      <text id="special" x="490" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">special fees ·</text>
+      <text id="air" x="890" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">air surcharge</text>
+      <text id="refund" x="1320" y="518" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="700">refund →</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#parcel-shot'], [6.01, '#suspend-shot']],
+  on: [
+    [0, 'slide', '#charge-chip', {from: 'down', dist: 30}],
+    [4.48, 'underline', '#charge-chip', {color: '#4b4f58', dur: 0.4}],
+    [6.63, 'pulse', '#pause-badge', {amount: 0.1}],
+    [8.23, 'fade', '#refund-row', {dur: 0.2}],
+    [8.23, 'fade', '#postage', {dur: 0.25}],
+    [9.11, 'fade', '#special', {dur: 0.25}],
+    [10.43, 'fade', '#air', {dur: 0.25}],
+    [11.73, 'fade', '#refund', {dur: 0.2}]
+  ]
+}
+</script>
+</section>
