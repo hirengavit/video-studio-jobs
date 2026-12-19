@@ -1,7 +1,7 @@
 <section class="vs-scene" id="s122" data-in="cut" data-dur="8.890" data-section="PART 6 · ASSESSMENT" data-series="FOREIGN POST">
 <svg viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
-<text x="100" y="185" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">Personal import SOP · 6 steps</text>
+<text id="grid-heading" x="100" y="185" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">Personal import SOP · 6 steps</text>
 <g id="assessment-grid" transform="translate(67.2 61) scale(.93)">
 <g id="step1" class="step">
 <rect id="outline1" x="100" y="200" width="850" height="250" rx="18" fill="#fffefa" stroke="#ead9a8" stroke-width="4"/>
@@ -86,7 +86,21 @@
  [0.94,"highlight","#step5l2",{words:"30 दिन",color:"#f2b705",opacity:0.38,pad:5,dur:0.41}],
  [3.31,"highlight","#step5l2",{words:"अधूरा",color:"#f2b705",opacity:0.38,pad:5,dur:0.50}],
  [5.48,"draw","#recordsMark",{dur:0.85}]
- ]
+ ],
+ update(t,section,$){
+  const title=$("#grid-heading")[0], footer=$("#footer")[0], pill=$("#rmsPill")[0];
+  const smooth=(v)=>{v=Math.max(0,Math.min(1,v));return v*v*(3-2*v);};
+  const chrome=1-smooth(t/.36)+smooth((t-8.32)/.48);
+  if(title)title.setAttribute("opacity",Math.min(1,chrome));
+  if(footer)footer.setAttribute("opacity",Math.min(1,chrome));
+  const camera=pill?.closest(".vs-cam"), transforms=camera?.transform?.baseVal;
+  if(pill&&transforms?.numberOfItems){
+   let matrix=transforms.getItem(0).matrix;
+   for(let i=1;i<transforms.numberOfItems;i++)matrix=matrix.multiply(transforms.getItem(i).matrix);
+   const m=matrix.inverse();
+   pill.setAttribute("transform","matrix("+[m.a,m.b,m.c,m.d,m.e,m.f].join(" ")+")");
+  }
+ }
 }
 </script>
 </section>
