@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s026" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 2 · INTERNATIONAL REGISTRATION" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="badge">
+      <rect x="120" y="220" width="520" height="680" rx="28" fill="#9e1b1b"/>
+      <rect x="137" y="237" width="486" height="646" rx="20" fill="none" stroke="#b8403a" stroke-width="3"/>
+      <path d="M200 418 H560" stroke="#b8403a" stroke-width="3"/>
+      <path d="M200 702 H560" stroke="#b8403a" stroke-width="3"/>
+      <text id="kicker" x="380" y="352" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#fde9a6">एक नियम · ध्यान रखें</text>
+      <g id="badge-title" fill="#ffffff" font-family="Inter, sans-serif" font-weight="800" text-anchor="middle">
+        <text x="380" y="530" font-size="100">UPU</text>
+        <text x="380" y="612" font-size="62">Convention</text>
+      </g>
+    </g>
+    <g id="document">
+      <rect x="700" y="220" width="1100" height="740" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M728 220 H1772 Q1800 220 1800 248 V254 H700 V248 Q700 220 728 220" fill="#9e1b1b"/>
+      <g id="heading-riyadh" font-family="Inter, sans-serif" font-weight="800" fill="#2b2622">
+        <text x="770" y="348" font-size="48" fill="#9e1b1b">Riyadh ·</text>
+        <text id="protocol" x="770" y="425" font-size="50">First Additional Protocol</text>
+      </g>
+      <path d="M770 480 H1730" stroke="#ead9a8" stroke-width="3"/>
+      <g id="postmark-date">
+        <circle cx="1535" cy="725" r="160" fill="#ffffff" stroke="#9e1b1b" stroke-width="6"/>
+        <circle cx="1535" cy="725" r="142" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1535" y="706" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="800" fill="#9e1b1b">01.01.2026</text>
+        <path d="M1437 736 H1633" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1535" y="792" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#9e1b1b">लागू</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.52, 'fade', '#kicker', {dur: 0.5}],
+      [2.96, 'fade', '#badge-title', {dur: 0.5}],
+      [5.38, 'reveal', '#heading-riyadh', {dur: 0.6}],
+      [6.34, 'highlight', '#protocol', {words: 'First Additional Protocol', color: '#f2b705', opacity: 0.35, dur: 0.5}],
+      [8.34, 'stamp', '#postmark-date', {from: 1.4, rot: -6, spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
