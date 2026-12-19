@@ -1,0 +1,26 @@
+<section class="vs-scene" id="s202" data-in="cut" data-section="PART 9 · VALUABLES" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="destination-question" x="960" y="315" text-anchor="middle" fill="#9e1b1b" font-size="64" font-weight="750" font-family="Inter, 'Noto Sans Devanagari', sans-serif">Destination देश में insurance उपलब्ध नहीं, तो?</text>
+    <g id="route-plate" transform="translate(160 520)">
+      <use id="foreign-route" href="piece:foreign-route-strip"/>
+      <path id="destination-land" d="M1600 250 Q1460 236 1300 250 Q1140 262 1040 280 Q1000 300 960 420 L1600 420 Z" fill="#e8d9b0" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="1300" cy="252" rx="46" ry="8" fill="#d4c294"/>
+      <text id="origin-label" x="300" y="366" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">भारत</text>
+      <text id="destination-label" x="1300" y="366" text-anchor="middle" fill="#2b2622" font-size="50" font-weight="700" font-family="Inter, sans-serif">Destination</text>
+      <g id="no-insurance-shield">
+        <path d="M1300 131 L1350 151 V181 C1350 210 1329 232 1300 248 C1271 232 1250 210 1250 181 V151 Z" fill="#4b4f58" stroke="#363943" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M1283 174 L1317 208 M1317 174 L1283 208" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-linecap="round"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.00, 'words', '#destination-question', {gap:0.38,dist:12,from:'down',spring:'soft'}],
+      [1.52, 'color', '#destination-land', {to:'#e6e3dc',dur:0.32}],
+      [2.76, 'pop', '#no-insurance-shield', {spring:'soft',from:0.82}]
+    ]
+  }
+  </script>
+</section>
