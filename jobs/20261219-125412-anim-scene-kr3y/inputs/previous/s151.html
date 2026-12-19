@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s151" data-section="PART 7 · INWARD UNINSURED VALUABLES" data-series="INTERNATIONAL MAIL" data-in="wipe" data-in-dur="0.4" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- Return route, read from India back to origin. -->
+    <text x="960" y="225" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">वापसी का रास्ता</text>
+    <path d="M 1450 414 C 1250 270, 670 270, 470 414" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 470 414 L 500 377 M 470 414 L 517 417" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="470" cy="430" r="12" fill="#9e1b1b"/><circle cx="1450" cy="430" r="12" fill="#9e1b1b"/>
+    <text x="470" y="487" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#6f6a63">Origin</text>
+    <text x="1450" y="487" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#6f6a63">India</text>
+    <g id="lost">
+      <circle cx="960" cy="325" r="39" fill="#fbf7ee" stroke="#6f6a63" stroke-width="4"/>
+      <path d="M 945 310 L 975 340 M 975 310 L 945 340" stroke="#6f6a63" stroke-width="6" stroke-linecap="round"/>
+      <rect x="1010" y="294" width="190" height="61" rx="8" fill="#fbf7ee"/>
+      <text x="1022" y="342" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">खो गया</text>
+    </g>
+    <g id="first-bar">
+      <text x="225" y="565" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पहला सफ़र: insurance value</text>
+      <rect x="225" y="585" width="1470" height="42" rx="21" fill="#d2cfca"/>
+    </g>
+    <g id="return-label"><text x="225" y="700" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">वापसी: कम insurance value</text></g>
+    <rect id="return-bar" x="225" y="720" width="870" height="42" rx="21" fill="#d39a27"/>
+    <g id="result">
+      <rect x="175" y="805" width="1570" height="113" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="878" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">खोने पर compensation → <tspan id="cap">उसी कम value तक</tspan></text>
+    </g>
+    <text id="reminder" x="960" y="990" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">दो तुलनाएँ — अलग रखिए</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.28, 'fade', '#first-bar', {dur: 0.3}],
+      [1.56, 'fade', '#return-label', {dur: 0.3}],
+      [1.56, 'grow', '#return-bar', {axis: 'x', origin: 'left'}],
+      [4.56, 'fade', '#lost', {dur: 0.3}],
+      [5.18, 'slide', '#result', {from: 'down', dist: 80}],
+      [6.38, 'highlight', '#result text', {words: 'उसी कम value तक', color: '#ffd54a', opacity: 0.5}],
+      [8.37, 'fade', '#reminder', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
