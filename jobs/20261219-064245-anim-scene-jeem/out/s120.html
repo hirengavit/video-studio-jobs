@@ -1,0 +1,72 @@
+<section class="vs-scene" id="s120" data-in="cut" data-section="PART 6 · CUSTOMS DOCUMENTS AND FEES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="conditions">
+      <text x="160" y="245" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Duty वाला सामान → insured letter?</text>
+      <text id="conditions-title" x="160" y="330" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#2e7d4f">हाँ, दो शर्तों पर</text>
+      <g id="card1">
+        <rect x="160" y="380" width="1600" height="190" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <circle cx="245" cy="475" r="42" fill="#9e1b1b"/>
+        <text x="245" y="490" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#ffffff">1</text>
+        <text id="condition1" x="330" y="493" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Destination देश letter post में ले</text>
+        <path id="tick" d="M1590 475 l24 24 49 -53" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="card2">
+        <rect x="160" y="620" width="1600" height="190" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <circle cx="245" cy="715" r="42" fill="#9e1b1b"/>
+        <text x="245" y="730" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#ffffff">2</text>
+        <text id="condition2" x="330" y="733" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Customs declaration साथ हो</text>
+        <path id="tick2" d="M1590 715 l24 24 49 -53" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <g id="option">
+        <rect x="160" y="850" width="770" height="100" rx="50" fill="#e4e5e8"/>
+        <text id="option-text" x="545" y="917" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">कभी नहीं जा सकता</text>
+      </g>
+      <g id="incomplete">
+        <rect x="965" y="850" width="260" height="100" rx="50" fill="#fde9a6"/>
+        <text x="1095" y="917" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#8a5d00">अधूरा</text>
+      </g>
+    </g>
+    <g id="gold">
+      <g id="gold-item">
+        <path d="M335 516 L368 402 L592 402 L625 516 Z" fill="#f2b705" stroke="#8a5d00" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M368 402 L395 369 L565 369 L592 402 Z" fill="#fde9a6" stroke="#8a5d00" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M370 483 H590" stroke="#d19700" stroke-width="5"/>
+        <text x="480" y="627" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Gold</text>
+      </g>
+      <g id="notes-item">
+        <rect x="810" y="391" width="295" height="162" rx="13" fill="#dfeade" stroke="#2e7d4f" stroke-width="6" transform="rotate(-7 958 472)"/>
+        <rect x="817" y="408" width="295" height="162" rx="13" fill="#f4f8ef" stroke="#2e7d4f" stroke-width="6"/>
+        <rect x="833" y="424" width="263" height="130" rx="6" fill="none" stroke="#8caf91" stroke-width="3"/>
+        <circle cx="965" cy="489" r="40" fill="#dfeade" stroke="#2e7d4f" stroke-width="4"/>
+        <path d="M850 489 h45 M1035 489 h45" stroke="#8caf91" stroke-width="5"/>
+        <text x="960" y="627" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Currency notes</text>
+      </g>
+      <g id="coins-item">
+        <image href="photo:gold-coins-cutout" x="1250" y="310" width="380" height="250" preserveAspectRatio="xMidYMid meet"/>
+        <text x="1440" y="627" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">Coins</text>
+      </g>
+      <g id="caption">
+        <rect x="685" y="790" width="550" height="100" rx="50" fill="#f3ead6"/>
+        <text x="960" y="858" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#8a5d00">Export / import</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#conditions'], [8.78, '#gold']],
+    on: [
+      [0, 'slide', '#card2', {from: 'left', dist: 100, spring: 'soft'}],
+      [0.32, 'words', '#condition2', {gap: 0.25, dist: 12}],
+      [2.10, 'draw', '#tick2', {dur: 0.25}],
+      [2.46, 'fade', '#option', {dur: 0.35}],
+      [4.84, 'strike', '#option-text', {words: 'कभी नहीं', color: '#4b4f58', width: 6, dur: 0.4}],
+      [7.14, 'fade', '#incomplete', {dur: 0.35}],
+      [8.78, 'pop', '#gold-item', {spring: 'soft'}],
+      [9.54, 'pop', '#notes-item', {spring: 'soft'}],
+      [10.84, 'pop', '#coins-item', {spring: 'soft'}],
+      [11.46, 'fade', '#caption', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
