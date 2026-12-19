@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s256" data-in="cut" data-section="PART 12 · EXCLUSIONS" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="address">
+      <text x="960" y="240" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">पता · Address</text>
+      <rect x="460" y="300" width="1000" height="560" rx="18" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M460 310 L960 600 L1460 310" fill="none" stroke="#e1d8c8" stroke-width="4"/>
+      <rect x="1280" y="350" width="105" height="125" rx="3" fill="none" stroke="#c5bfb4" stroke-width="3"/>
+      <path d="M760 610 H1000 M760 680 H1170 M760 750 H1100" stroke="#6f6a63" stroke-width="9" stroke-linecap="round"/>
+      <path id="strike-line" d="M745 680 H1185" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+      <g id="incomplete"><rect x="130" y="385" width="300" height="85" rx="42" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="280" y="443" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">अधूरा</text></g>
+      <g id="wrong"><rect x="130" y="555" width="300" height="85" rx="42" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="280" y="613" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">गलत</text></g>
+      <g id="illegible"><rect x="1490" y="555" width="360" height="85" rx="42" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1670" y="613" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">न पढ़ा जाने वाला</text></g>
+    </g>
+    <text id="consequence" x="960" y="290" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#9e1b1b">Compensation रुक सकता है</text>
+    <rect id="address-highlight" x="730" y="575" width="470" height="205" rx="12" fill="none" stroke="#f2b705" stroke-width="8"/>
+    <g id="front-caption"><rect x="650" y="785" width="620" height="62" rx="12" fill="#fde9a6"/><text id="front-text" x="960" y="829" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">पूरा पता, सामने साफ़</text></g>
+    <g id="label"><rect x="1090" y="475" width="330" height="170" rx="8" fill="#fff" stroke="#9e1b1b" stroke-width="4"/><path d="M1125 520 H1385 M1125 560 H1370 M1125 600 H1350" stroke="#77716a" stroke-width="6" stroke-linecap="round"/></g>
+    <g id="label-caption"><rect x="620" y="866" width="680" height="55" rx="10" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="960" y="905" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">या मज़बूती से लगा label</text></g>
+    <g id="standard"><rect x="560" y="934" width="800" height="66" rx="33" fill="#fff" stroke="#9e1b1b" stroke-width="3"/><text id="standard-text" x="960" y="980" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">UPU S42 · addressing standard</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'fade', '#consequence', {dur: 0.5}],
+      [3.23, 'slide', '#standard', {from: 'down', dist: 70}],
+      [4.77, 'highlight', '#standard-text', {words: 'S42', color: '#f2b705', opacity: 0.4}],
+      [7.97, 'draw', '#address-highlight', {dur: 0.65}],
+      [7.97, 'fade', '#front-caption', {dur: 0.4}],
+      [10.8, 'color', '#front-text', {to: '#6f6a63', dur: 0.4}],
+      [10.8, 'pop', '#label'],
+      [10.8, 'fade', '#label-caption', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
