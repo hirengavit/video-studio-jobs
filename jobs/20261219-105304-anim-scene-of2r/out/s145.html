@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s145" data-in="cut" data-section="PART 7 · PAYMENT AND DEMURRAGE" data-series="FOREIGN POST" data-dur="11.380">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="kicker" x="360" y="210" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="800" fill="#9e1b1b">एक हिसाब</text>
+  <g id="working-card">
+    <rect x="360" y="260" width="1200" height="700" rx="32" fill="white" stroke="#ead9a8" stroke-width="4" filter="url(#vs-shadow)"/>
+    <text id="duty" x="462" y="380" font-family="Georgia, serif" font-size="67" fill="#2b2622">Duty = ₹400</text>
+    <text id="fee" x="462" y="500" font-family="Georgia, serif" font-size="67" fill="#2b2622">+ Clearance fee = ₹30</text>
+    <text id="other" x="462" y="620" font-family="Georgia, serif" font-size="62" fill="#6f6a63">Other charges = 0</text>
+    <path id="total-rule" d="M462 680 H1458" fill="none" stroke="#bca97a" stroke-width="4" stroke-linecap="round"/>
+    <g id="total">
+      <rect x="462" y="728" width="345" height="117" rx="58.5" fill="#2e7d4f"/>
+      <text x="634.5" y="809" text-anchor="middle" font-family="Georgia, serif" font-size="79" font-weight="700" fill="#fff">₹430</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [2.64, 'type', '#duty', {cps: 21}],
+    [5.72, 'type', '#fee', {cps: 25}],
+    [7.78, 'type', '#other', {cps: 24}],
+    [9.40, 'draw', '#total-rule', {dur: 0.49}],
+    [10.02, 'pop', '#total', {from: 0.88, spring: 'soft'}]
+  ]
+}
+</script>
+</section>
