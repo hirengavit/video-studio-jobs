@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s203" data-in="cut" data-section="PART 9 · VALUABLES" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="destination-question" x="960" y="315" text-anchor="middle" fill="#9e1b1b" font-size="64" font-weight="750" font-family="'Noto Sans Devanagari', Inter, sans-serif">Destination देश में insurance उपलब्ध नहीं, तो?</text>
+    <g id="route-plate" transform="translate(160 520)">
+      <use id="foreign-route" href="piece:foreign-route-strip"/>
+      <path id="destination-land" d="M1600 250 Q1460 236 1300 250 Q1140 262 1040 280 Q1000 300 960 420 L1600 420 Z" fill="#e6e3dc" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <ellipse cx="1300" cy="252" rx="46" ry="8" fill="#d4c294"/>
+      <text id="origin-label" x="300" y="366" text-anchor="middle" fill="#2b2622" font-size="52" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">भारत</text>
+      <text id="destination-label" x="1300" y="366" text-anchor="middle" fill="#2b2622" font-size="50" font-weight="700" font-family="Inter, sans-serif">Destination</text>
+      <g id="no-insurance-shield">
+        <path d="M1300 131 L1350 151 V181 C1350 210 1329 232 1300 248 C1271 232 1250 210 1250 181 V151 Z" fill="#4b4f58" stroke="#363943" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M1283 174 L1317 208 M1317 174 L1283 208" fill="none" stroke="#fbf7ee" stroke-width="8" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="insured-letter"><rect x="220" y="377" width="238" height="72" rx="36" fill="#fffdf7" stroke="#dcc98d" stroke-width="3"/><text x="339" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="730" fill="#2b2622">insured letter</text></g>
+    <g id="insured-parcel"><rect x="472" y="377" width="132" height="72" rx="36" fill="#fffdf7" stroke="#dcc98d" stroke-width="3"/><text x="538" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="730" fill="#2b2622">parcel</text></g>
+    <g id="insured-ems"><rect x="618" y="377" width="154" height="72" rx="36" fill="#fffdf7" stroke="#dcc98d" stroke-width="3"/><text x="695" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="730" fill="#2b2622">EMS item</text></g>
+    <rect id="india-band" x="160" y="534" width="800" height="17" rx="8" fill="#2e7d4f"/>
+    <g id="india-value"><rect x="202" y="565" width="716" height="73" rx="18" fill="#eef6ee" stroke="#2e7d4f" stroke-width="3"/><text x="560" y="613" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="750" fill="#225f3b">भारत के अंदर: असली value पर insured</text></g>
+    <g id="foreign-leg"><rect x="1108" y="554" width="584" height="73" rx="18" fill="#f7f5ef" stroke="#4b4f58" stroke-width="3" stroke-dasharray="12 8"/><text x="1400" y="602" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="750" fill="#4b4f58">विदेश वाला हिस्सा</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0,{zoom:1,x:0,y:0}], [8.64,{zoom:1,x:0,y:0}], [9.45,{zoom:1.05,x:18,y:0},'inOut']],
+    on: [
+      [0,'color','#destination-question',{to:'#6f6a63',dur:0.35}],
+      [0.66,'pop','#insured-letter',{spring:'soft',from:0.92}],
+      [2.04,'pop','#insured-parcel',{spring:'soft',from:0.92}],
+      [2.82,'pop','#insured-ems',{spring:'soft',from:0.92}],
+      [4.26,'grow','#india-band',{axis:'x',origin:'left',spring:'soft'}],
+      [6.28,'fade','#india-value',{dur:0.35}],
+      [8.64,'fade','#foreign-leg',{dur:0.38}]
+    ]
+  }
+  </script>
+</section>
