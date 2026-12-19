@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s245" data-in="cut" data-section="PART 11 · DAMAGE, COMPLAINTS, SETTLEMENT" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <path d="M140 858 V222 Q140 200 162 200 H878 Q900 200 900 222 V858 Z" fill="#ffffff"/>
+  <g id="left-card-bottom"><path d="M140 858 H900 V958 Q900 980 878 980 H162 Q140 980 140 958 Z" fill="#ffffff"/><path d="M140 858 V958 Q140 980 162 980 H878 Q900 980 900 958 V858" fill="none" stroke="#ead9a8" stroke-width="3"/></g>
+  <path d="M140 858 V222 Q140 200 162 200 H878 Q900 200 900 222 V858" fill="none" stroke="#ead9a8" stroke-width="3"/>
+  <text x="195" y="278" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">Claim के लिए ज़रूरी</text>
+  <line x1="195" y1="307" x2="845" y2="307" stroke="#ead9a8" stroke-width="3"/>
+  <g id="receipt"><use href="piece:receipt-slip" transform="translate(205 350) scale(0.75)"/></g>
+  <g id="proof"><rect x="438" y="406" width="410" height="142" rx="16" fill="#f3ead6"/><text x="462" y="461" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">Booking का</text><text x="462" y="520" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">valid सबूत</text></g>
+  <g id="doc"><use href="piece:complaint-form-sheet" transform="translate(225 685) scale(0.42)"/></g>
+  <g id="req"><rect x="410" y="700" width="438" height="175" rx="16" fill="#f3ead6"/><text x="435" y="760" fill="#2b2622" font-family="Inter, sans-serif" font-size="42" font-weight="700">Requisition</text><text x="435" y="825" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35">instructions के अनुसार</text></g>
+  <g id="settlement-card">
+    <path d="M1000 858 V222 Q1000 200 1022 200 H1758 Q1780 200 1780 222 V858 Z" fill="#ffffff"/>
+    <g id="right-card-bottom"><path d="M1000 858 H1780 V958 Q1780 980 1758 980 H1022 Q1000 980 1000 958 Z" fill="#ffffff"/><path d="M1000 858 V958 Q1000 980 1022 980 H1758 Q1780 980 1780 958 V858" fill="none" stroke="#9e1b1b" stroke-width="4"/></g>
+    <path d="M1000 858 V222 Q1000 200 1022 200 H1758 Q1780 200 1780 222 V858" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+    <use href="piece:calendar-clock-icon" transform="translate(1280 270) scale(0.85)"/>
+  </g>
+  <g id="settlement"><text x="1390" y="605" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">Settlement · निपटारा</text></g>
+  <g id="date"><text x="1390" y="687" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">complaint / claim मिलने की</text><text x="1390" y="742" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38">तारीख से</text></g>
+  <g id="days"><rect x="1190" y="800" width="400" height="122" rx="20" fill="#f3ead6"/><text x="1390" y="883" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="74" font-weight="700">30 दिन</text></g>
+  <g id="late-note"><text x="1390" y="858" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">देर हो: कारण लिखित में</text></g>
+  <g id="summary-band"><rect x="140" y="900" width="1640" height="90" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/></g>
+  <g id="summary"><text id="summary-text" x="180" y="958" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">30 दिन = <tspan>निपटारे</tspan> की सीमा</text></g>
+  <text id="complaint-limit" x="1100" y="958" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600">complaint करने की सीमा</text>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.05, 'move', '#settlement', {by: [0, -55], spring: 'soft'}],
+    [0.05, 'move', '#date', {by: [0, -95], spring: 'soft'}],
+    [0.05, 'move', '#days', {by: [0, -120], spring: 'soft'}],
+    [1.08, 'fade', '#late-note', {dur: 0.5}],
+    [5.08, 'move', '#doc', {by: [0, -30], spring: 'fast'}],
+    [5.08, 'move', '#req', {by: [0, -30], spring: 'fast'}],
+    [5.08, 'move', '#left-card-bottom', {by: [0, -100], spring: 'fast'}],
+    [5.08, 'move', '#right-card-bottom', {by: [0, -100], spring: 'fast'}],
+    [5.48, 'fade', '#summary-band', {dur: 0.3}],
+    [5.48, 'fade', '#summary', {dur: 0.4}],
+    [6.14, 'highlight', '#summary-text', {words: 'निपटारे', color: '#fde9a6', opacity: 0.9, dur: 0.45}],
+    [7.90, 'fade', '#complaint-limit', {dur: 0.4}],
+    [9.08, 'strike', '#complaint-limit', {color: '#4b4f58', width: 4, dur: 0.35, dim: 1}]
+  ]
+}
+</script>
+</section>
