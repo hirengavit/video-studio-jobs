@@ -37,8 +37,8 @@
  on:[[0.10,"fade","#extra-duty",{dur:.25}],[2.11,"fade","#serial",{dur:.4}],[3.02,"fade","#issuer",{dur:.46}],[5.26,"fade","#stage-a",{dur:.45}],[6.74,"fade","#stage-b",{dur:.45}],[7.96,"fade","#distinction",{dur:.42}],[8.37,"draw","#marker-line",{dur:.44}]],
  update(t, section, $) {
    const u=Math.max(0,Math.min(1,(t-1.78)/.66)), e=u*u*(3-2*u);
-   const a=section.querySelector("#carry-cards");
-   a.setAttribute("transform","translate(" + (960*.43*e) + " " + (111*e) + ") scale(" + (1-.43*e) + ")");
+   const a=$("#carry-cards")[0];
+   if(a) a.setAttribute("transform","translate(" + (960*.43*e) + " " + (111*e) + ") scale(" + (1-.43*e) + ")");
  }
 }
 </script>
