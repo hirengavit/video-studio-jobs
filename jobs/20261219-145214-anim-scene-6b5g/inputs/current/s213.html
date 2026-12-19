@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s213" data-in="cut" data-section="PART 9 · VALUABLES" data-series="FOREIGN POST">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-label="2025 postal import guidance: excluded stones and metals requiring tests">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use id="guidance-sheet" href="piece:notification-sheet" transform="translate(100 170)"/>
+    <rect x="133" y="206" width="454" height="91" rx="5" fill="#9e1b1b"/>
+    <text x="157" y="243" fill="#ffffff" font-family="Georgia, serif" font-size="34" font-weight="700">2025 postal</text>
+    <text x="157" y="280" fill="#ffffff" font-family="Georgia, serif" font-size="34" font-weight="700">import guidance</text>
+    <rect x="132" y="332" width="456" height="384" fill="#ffffff"/>
+    <g id="gist">
+      <text x="154" y="398" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#6f6a63">सार</text>
+      <path d="M154 427H563" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text x="154" y="511" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">कुछ categories</text>
+      <text x="154" y="586" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="750" fill="#4b4f58">बाहर</text>
+    </g>
+
+    <g id="stones-card">
+      <rect x="720" y="180" width="1100" height="360" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="763" y="228" width="198" height="264" rx="19" fill="#f3ead6"/>
+      <path d="M786 416H939" stroke="#c8b993" stroke-width="3" stroke-linecap="round"/>
+      <g id="gem" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M787 343L820 314H904L937 343L862 416Z" fill="#ffffff"/>
+        <path d="M787 343H937M834 314L827 343L862 416L897 343L890 314" fill="none"/>
+        <path d="M827 343L856 314M897 343L870 314" fill="none"/>
+      </g>
+      <text x="1010" y="338" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="65" font-weight="720" fill="#2b2622">कीमती और</text>
+      <text id="stones-phrase" x="1010" y="431" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="65" font-weight="720" fill="#2b2622">अर्ध-कीमती पत्थर</text>
+    </g>
+
+    <g id="metals-card">
+      <rect x="720" y="600" width="1100" height="360" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="763" y="648" width="198" height="264" rx="19" fill="#f3ead6"/>
+      <path d="M785 847H940" stroke="#c8b993" stroke-width="3" stroke-linecap="round"/>
+      <g stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M806 770L829 734H908L929 746L940 797H795Z" fill="#c9c8c3"/>
+        <path d="M829 734L844 747H929M844 747L831 797" fill="none"/>
+        <path d="M793 818L818 783H893L915 798L928 845H781Z" fill="#e1b34d"/>
+        <path d="M818 783L835 798H915M835 798L821 845" fill="none"/>
+      </g>
+      <text x="1010" y="779" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="720" fill="#2b2622">सोना या चाँदी,</text>
+      <text id="testing-phrase" x="1010" y="870" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="680" fill="#2b2622">clearance से पहले testing</text>
+    </g>
+
+    <g class="exclusion-tag">
+      <rect x="1615" y="217" width="161" height="64" rx="32" fill="#4b4f58"/>
+      <path d="M1639 242l14 14m0-14l-14 14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="1670" y="261" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fff">बाहर</text>
+    </g>
+    <g class="exclusion-tag">
+      <rect x="1615" y="637" width="161" height="64" rx="32" fill="#4b4f58"/>
+      <path d="M1639 662l14 14m0-14l-14 14" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+      <text x="1670" y="681" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fff">बाहर</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.22, "fade", "#gist", {dur: 0.3}],
+      [2.98, "slide", "#stones-card", {from: "right", dist: 42, spring: "soft"}],
+      [2.98, "draw", "#gem path", {dur: 0.58}],
+      [4.16, "highlight", "#stones-phrase", {words: "अर्ध-कीमती", color: "#fde9a6", opacity: 1, dur: 0.4, pad: 6}],
+      [5.94, "slide", "#metals-card", {from: "right", dist: 42, spring: "soft"}],
+      [8.98, "highlight", "#testing-phrase", {words: "testing", color: "#fde9a6", opacity: 1, dur: 0.35, pad: 6}],
+      [8.98, "pop", ".exclusion-tag", {spring: "soft", from: 0.88}]
+    ]
+  }
+  </script>
+</section>
