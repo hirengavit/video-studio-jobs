@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s212" data-section="PART 10 · INSURED COMPENSATION" data-series="INTERNATIONAL MAIL" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="100" y="170" width="1720" height="810" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="120" y="190" width="1680" height="330" rx="18" fill="#f3ead6"/>
+  <text x="175" y="282" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Parcel</text>
+  <text id="exception" x="410" y="282" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">· तय अपवाद</text>
+  <g id="destination">
+    <rect x="175" y="335" width="620" height="115" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="485" y="406" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Destination administration</text>
+  </g>
+  <path id="arrow" d="M840 393 H1012 M986 371 L1012 393 L986 415" fill="none" stroke="#2e7d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="recipient">
+    <rect x="1050" y="335" width="680" height="115" rx="18" fill="#e9f4ec" stroke="#2e7d4f" stroke-width="3"/>
+    <text x="1390" y="406" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#235f3d">addressee को compensation</text>
+  </g>
+  <g id="others"><rect x="120" y="560" width="1680" height="400" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="175" y="645" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#9e1b1b">बाकी cases</text></g>
+  <use id="form" href="piece:complaint-form-sheet" transform="translate(260 665) scale(0.6)"/>
+  <g id="objection">
+    <text x="560" y="766" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">addressee: delivery पर आपत्ति लिखना</text>
+    <path id="separator" d="M560 795 H1680" stroke="#ead9a8" stroke-width="3"/>
+  </g>
+  <text id="complaint" x="560" y="828" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">या तुरंत complaint</text>
+  <text id="evidence" x="560" y="884" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">= damage के हालात का सबूत</text>
+  <text id="right" x="560" y="940" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">sender का हक़ → addressee</text>
+  <path id="cross" d="M1305 906 l28 28 m0 -28 l-28 28" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.28, 'out', '#separator', {dur: 0.25, scale: 1}],
+    [0.58, 'fade', '#complaint', {dur: 0.35}],
+    [2.26, 'fade', '#evidence', {dur: 0.35}],
+    [3.40, 'highlight', '#evidence', {words: 'सबूत', color: '#f2b705', opacity: 0.45, pad: 0}],
+    [4.56, 'fade', '#right', {dur: 0.35}],
+    [7.38, 'strike', '#right', {color: '#4b4f58', dim: 0.7}],
+    [7.38, 'fade', '#cross', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
