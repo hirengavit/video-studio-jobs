@@ -93,6 +93,7 @@
   const chrome=1-smooth(t/.36)+smooth((t-8.32)/.48);
   if(title)title.setAttribute("opacity",Math.min(1,chrome));
   if(footer)footer.setAttribute("opacity",Math.min(1,chrome));
+  if(pill)pill.setAttribute("opacity",1-smooth(t/.18)+smooth((t-8.60)/.20));
   const camera=pill?.closest(".vs-cam"), transforms=camera?.transform?.baseVal;
   if(pill&&transforms?.numberOfItems){
    let matrix=transforms.getItem(0).matrix;
