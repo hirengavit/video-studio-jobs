@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s029" data-in="cut" data-section="PART 2 · INTERNATIONAL REGISTRATION" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="fees">
+      <rect x="120" y="200" width="1680" height="760" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <path d="M145 202 H1775 Q1798 202 1798 225 V355 H122 V225 Q122 202 145 202 Z" fill="#9e1b1b"/>
+      <text x="190" y="297" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#ffffff">Registration fee · रजिस्ट्री शुल्क</text>
+      <text x="1660" y="297" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#ffffff">₹</text>
+      <path d="M1530 202 V960 M120 550 H1800 M120 687 H1800 M120 824 H1800" fill="none" stroke="#ead9a8" stroke-width="3"/>
+      <text id="over-postage" x="190" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="600" fill="#6f6a63">postage के ऊपर से</text>
+      <g id="row1-term" fill="#2b2622">
+        <g id="letter"><text x="190" y="608" font-family="Inter, sans-serif" font-size="39" font-weight="700">Letter</text><text x="190" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">पत्र</text></g>
+        <g id="postcard"><text x="350" y="608" font-family="Inter, sans-serif" font-size="39" font-weight="700">Postcard</text><text x="350" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">पोस्टकार्ड</text></g>
+        <g id="printed"><text x="590" y="608" font-family="Inter, sans-serif" font-size="39" font-weight="700">Printed papers</text><text x="590" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">मुद्रित कागज़</text></g>
+        <g id="aerogramme"><text x="965" y="608" font-family="Inter, sans-serif" font-size="39" font-weight="700">Aerogramme</text><text x="965" y="658" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">एयरोग्राम</text></g>
+      </g>
+      <text id="row1-value" x="1660" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">150</text>
+      <text id="row1-unit" x="1660" y="659" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">per article</text>
+      <use id="row2-icon" href="piece:m-bag-sack" transform="translate(190 696) scale(0.28)"/>
+      <text id="row2-term" x="340" y="770" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">M-Bag</text>
+      <text id="row2-value" x="1660" y="748" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">750</text>
+      <text id="row2-unit" x="1660" y="797" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">per bag</text>
+      <text x="190" y="927" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Post Office Regulations 2024 · Schedule IV, Table VI</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.64, 'fade', '#postcard', {dur: 0.25}],
+      [1.78, 'fade', '#printed', {dur: 0.25}],
+      [3.06, 'fade', '#aerogramme', {dur: 0.25}],
+      [4.20, 'count', '#row1-value', {prefix: '₹', dur: 0.8}],
+      [5.84, 'fade', '#row1-unit', {dur: 0.3}],
+      [6.96, 'fade', '#row2-term', {dur: 0.3}],
+      [6.96, 'pop', '#row2-icon'],
+      [7.70, 'count', '#row2-value', {prefix: '₹', dur: 0.8}],
+      [9.58, 'fade', '#row2-unit', {dur: 0.3}]
+    ]
+  }
+  </script>
+</section>
