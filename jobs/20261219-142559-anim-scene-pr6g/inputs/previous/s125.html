@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s125" data-in="cut" data-section="PART 6 · ASSESSMENT" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080" font-family="Noto Sans Devanagari, Inter, sans-serif">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="140" y="244" fill="#9e1b1b" font-size="62" font-weight="800" font-family="Noto Sans Devanagari, Inter, sans-serif">Paper वाला तरीका</text>
+<path d="M143 265 H419" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+<g id="memo">
+<use href="piece:invoice-sheet" transform="translate(184 300) scale(1.7)"/>
+<rect x="243" y="359" width="393" height="55" rx="6" fill="#f3ead6"/>
+<text x="439.5" y="399" text-anchor="middle" fill="#9e1b1b" font-size="42" font-weight="760">Assessment Memo</text>
+</g>
+<g id="term">
+<rect x="860" y="220" width="920" height="243" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+<path d="M864 245 Q864 224 886 224 H909 V459 H887 Q864 459 864 438 Z" fill="#9e1b1b"/>
+<text x="953" y="332" font-size="77" font-weight="800" fill="#2b2622">Assessment Memo</text>
+<text id="hindi" x="957" y="405" font-size="52" font-weight="650" fill="#9e1b1b" font-family="Noto Sans Devanagari, Inter, sans-serif">शुल्क निर्धारण ज्ञापन</text>
+</g>
+<g id="chain"><g id="fpo"><rect x="860" y="576" width="350" height="250" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="2"/><g transform="translate(1035 663)" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"><path d="M-74 -18 L0 -69 L74 -18 Z" fill="#9e1b1b"/><path d="M-58 -18 H58 V56 H-58 Z" fill="#f3ead6"/><path d="M-17 56 V17 H17 V56 M-44 9 H-29 M29 9 H44" fill="none"/><path d="M-75 56 H75" fill="none"/></g><text x="1035" y="789" text-anchor="middle" font-size="32" font-weight="730" fill="#2b2622">Foreign Post Office</text></g>
+<g id="dest"><rect x="1430" y="576" width="350" height="250" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="2"/><g transform="translate(1605 663)" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"><path d="M-68 -12 L0 -60 L68 -12 Z" fill="#9e1b1b"/><path d="M-58 -18 H58 V56 H-58 Z" fill="#f3ead6"/><path d="M-17 56 V17 H17 V56 M-44 9 H-29 M29 9 H44" fill="none"/><path d="M-75 56 H75" fill="none"/></g><text x="1605" y="789" text-anchor="middle" font-size="32" font-weight="730" fill="#2b2622">Destination office</text></g>
+<path id="route-arrow" d="M1247 701 H1384 M1355 673 L1384 701 L1355 729" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<g id="chain-note"><rect x="860" y="861" width="920" height="77" rx="16" fill="#f3ead6"/>
+<text x="1320" y="912" text-anchor="middle" font-size="39" font-weight="670" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">destination office को देखने वाला FPO</text></g>
+</g>
+<g id="parcel">
+  <use href="piece:foreign-parcel-tagged" transform="translate(1180 475)"/>
+</g>
+<g id="fee-memo">
+  <rect x="214" y="342" width="866" height="570" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="234" y="364" width="826" height="100" rx="14" fill="#f3ead6"/>
+  <text x="275" y="431" fill="#9e1b1b" font-size="56" font-weight="780">Assessment Memo</text>
+  <path d="M268 597 H1022 M268 726 H1022 M268 855 H1022" stroke="#ead9a8" stroke-width="3"/>
+  <text id="duty" x="275" y="558" fill="#2b2622" font-size="56" font-weight="680">Customs duty</text>
+  <text id="clearance" x="275" y="686" fill="#2b2622" font-size="51" font-weight="680">Postal customs clearance fee</text>
+  <text id="other" x="275" y="815" fill="#2b2622" font-size="56" font-weight="670" font-family="Noto Sans Devanagari, Inter, sans-serif">बाकी देय fees</text>
+</g>
+<path id="clip" d="M1079 655 H1225 C1256 655 1256 605 1225 605 H1134 C1114 605 1114 635 1134 635 H1190" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+<g id="with">
+  <rect x="1185" y="822" width="389" height="82" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="1379.5" y="876" text-anchor="middle" font-size="49" font-weight="710" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif">साथ जाता है</text>
+</g>
+</svg>
+<script type="text/scene">
+{on:[
+ [0.30,'out','#chain',{dur:0.32,scale:0.99}],
+ [0.44,'out','#term',{dur:0.27,scale:0.99}],
+ [0.30,'pop','#parcel',{from:0.88}],
+ [0.44,'move','#memo',{by:[135,40],spring:'soft'}],
+ [0.89,'fade','#fee-memo',{dur:0.19}],
+ [0.71,'out','#memo',{dur:0.18,scale:0.99}],
+ [1.00,'draw','#clip',{dur:0.48}],
+ [1.04,'fade','#with',{dur:0.25}],
+ [2.56,'type','#duty',{cps:45}],
+ [3.80,'type','#clearance',{cps:30}],
+ [6.22,'fade','#other',{dur:0.22}]
+]}
+</script>
+</section>
