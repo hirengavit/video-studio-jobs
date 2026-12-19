@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s128" data-in="cut" data-section="PART 6 · ASSESSMENT" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="parcel-plate">
+  <ellipse cx="531" cy="828" rx="263" ry="15" fill="#ead9a8" opacity=".38"/>
+  <use href="piece:foreign-parcel-tagged" transform="translate(208 185) scale(1.6)"/>
+</g>
+<g id="customs-term">
+  <rect x="1000" y="240" width="780" height="320" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="1000" y="240" width="15" height="320" rx="7" fill="#9e1b1b"/>
+  <text x="1050" y="354" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="800" fill="#2b2622">Customs serial</text>
+  <text x="1050" y="439" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="800" fill="#2b2622">number</text>
+  <text id="term-hi" x="1052" y="515" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="50" font-weight="600" fill="#6f6a63">सीमा शुल्क क्रम संख्या</text>
+</g>
+<g id="job-note">
+  <rect x="1000" y="654" width="780" height="174" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text id="at-fpo" x="1048" y="722" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="53" font-weight="790" fill="#9e1b1b">FPO पर नया</text>
+  <text x="1048" y="789" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="49" font-weight="720" fill="#2b2622">हर customs article</text>
+</g>
+<g id="serial-label">
+  <path d="M601 459Q643 473 672 535" fill="none" stroke="#6f6a63" stroke-width="4" stroke-linecap="round"/>
+  <rect x="421" y="532" width="448" height="147" rx="15" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+  <rect x="443" y="555" width="119" height="100" rx="9" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="580" y="555" width="265" height="100" rx="9" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M611 609H811" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="19 9" stroke-linecap="round"/>
+</g>
+<g id="office-code">
+  <rect x="445" y="557" width="115" height="96" rx="8" fill="#fde9a6"/>
+  <text x="502" y="622" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="49" font-weight="820" fill="#2b2622">AB</text>
+</g>
+<g id="office-callout">
+  <path d="M423 733L474 675" fill="none" stroke="#8a5d00" stroke-width="4" stroke-linecap="round"/>
+  <rect x="222" y="727" width="333" height="70" rx="35" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+  <text x="389" y="774" text-anchor="middle" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="42" font-weight="760" fill="#2b2622">office का letter</text>
+</g>
+</svg>
+<script type="text/scene">
+{ on: [
+  [1.67, 'slide', '#job-note', {from:'right',dist:72,spring:'soft'}],
+  [5.13, 'fade', '#at-fpo', {dur:.28}],
+  [5.51, 'pop', '#customs-term', {spring:'soft'}],
+  [6.02, 'fade', '#term-hi', {dur:.35}],
+  [7.13, 'reveal', '#serial-label', {from:'left',dur:.53}],
+  [9.27, 'fade', '#office-code', {dur:.26}],
+  [9.54, 'fade', '#office-callout', {dur:.37}]
+] }
+</script>
+</section>
