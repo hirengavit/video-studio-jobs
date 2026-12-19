@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s207" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 10 · INSURED COMPENSATION" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="cannot">
+      <rect x="100" y="170" width="1720" height="810" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="100" y="170" width="1720" height="125" rx="28" fill="#9e1b1b"/>
+      <rect x="100" y="250" width="1720" height="45" fill="#9e1b1b"/>
+      <text x="170" y="255" fill="#ffffff" font-size="60" font-weight="700" font-family="'Noto Sans Devanagari', Inter, sans-serif">Sender नहीं जोड़ सकता</text>
+      <g id="row1"><rect x="170" y="350" width="1580" height="145" rx="18" fill="#f9f4e9"/><text id="text1" x="230" y="444" font-size="58" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">होने वाला मुनाफ़ा</text></g>
+      <g id="row2"><rect x="170" y="535" width="1580" height="145" rx="18" fill="#f9f4e9"/><text id="text2" x="230" y="629" font-size="58" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">छूटा business</text></g>
+      <g id="row3"><rect x="170" y="720" width="1580" height="145" rx="18" fill="#f9f4e9"/><text id="text3" x="230" y="814" font-size="58" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">बाद का खर्च</text></g>
+    </g>
+    <g id="example">
+      <rect x="100" y="170" width="1720" height="810" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="165" y="270" font-size="60" font-weight="700" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">उदाहरण</text>
+      <rect x="160" y="330" width="470" height="470" rx="24" fill="#f9f4e9"/>
+      <use href="piece:insured-envelope-emblem" transform="translate(185 405) scale(0.8)"/>
+      <line x1="680" y1="330" x2="680" y2="885" stroke="#ead9a8" stroke-width="3"/>
+      <g id="real-label"><text x="735" y="440" font-size="55" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">असली कीमत</text></g>
+      <text id="real-value" x="1710" y="440" text-anchor="end" font-size="72" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">₹9,000</text>
+      <line x1="735" y1="495" x2="1715" y2="495" stroke="#ead9a8" stroke-width="3"/>
+      <g id="insurance-label"><text x="735" y="605" font-size="55" fill="#6f6a63" font-family="Inter, sans-serif">Insurance</text></g>
+      <text id="insurance-value" x="1710" y="605" text-anchor="end" font-size="72" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">₹8,000</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#cannot'], [7.03, '#example']],
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.90, 'fade', '#row1', {dur: 0.35}],
+      [2.70, 'fade', '#row2', {dur: 0.35}],
+      [4.18, 'fade', '#row3', {dur: 0.35}],
+      [5.26, 'strike', '#text1', {color: '#4b4f58'}],
+      [5.41, 'strike', '#text2', {color: '#4b4f58'}],
+      [5.56, 'strike', '#text3', {color: '#4b4f58'}],
+      [8.77, 'fade', '#real-label', {dur: 0.35}],
+      [10.17, 'count', '#real-value', {to: 9000, prefix: '₹', dur: 0.6, locale: 'en-IN'}],
+      [10.87, 'fade', '#insurance-label', {dur: 0.35}],
+      [12.41, 'count', '#insurance-value', {to: 8000, prefix: '₹', dur: 0.6, locale: 'en-IN'}]
+    ]
+  }
+  </script>
+</section>
