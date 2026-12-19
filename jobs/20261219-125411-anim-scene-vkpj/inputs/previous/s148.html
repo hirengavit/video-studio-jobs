@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s148" data-in="wipe" data-in-dur="0.4" data-in-opts='{"from":"right"}' data-section="PART 7 · INWARD UNINSURED VALUABLES" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="limit">
+    <rect x="210" y="300" width="1500" height="520" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="310" y="405" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Parcel की value</text>
+    <rect x="310" y="500" width="1300" height="100" rx="16" fill="#f3ead6"/>
+    <rect x="310" y="500" width="910" height="100" rx="16" fill="#9e1b1b"/>
+    <rect id="beyond" x="1220" y="500" width="390" height="100" fill="#fde9a6"/>
+    <line x1="1220" y1="455" x2="1220" y2="655" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="14 10"/>
+    <text x="1220" y="720" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#9e1b1b">Inland maximum सीमा</text>
+    <g id="insurance"><rect x="360" y="518" width="270" height="64" rx="32" fill="#fff"/><text x="495" y="563" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">insurance</text></g>
+    <g id="same-limit"><rect x="1010" y="375" width="420" height="68" rx="14" fill="#fde9a6"/><text x="1220" y="423" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#8a5d00">उसी सीमा तक</text></g>
+  </g>
+  <g id="redirect">
+    <rect x="145" y="180" width="1630" height="135" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text id="redirect-word" x="230" y="270" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">Redirect</text>
+    <text x="478" y="270" font-family="Inter, sans-serif" font-size="57" fill="#6f6a63">/</text>
+    <text id="return-word" x="535" y="270" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">Return</text>
+    <text x="760" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">होकर आए insured parcel</text>
+    <g id="lands">
+      <path d="M145 710 Q300 655 455 710 L455 840 Q300 870 145 840 Z" fill="#f3ead6" stroke="#d8c8a5" stroke-width="4"/>
+      <path d="M805 710 Q960 655 1115 710 L1115 840 Q960 870 805 840 Z" fill="#f3ead6" stroke="#d8c8a5" stroke-width="4"/>
+      <path d="M1465 710 Q1620 655 1775 710 L1775 840 Q1620 870 1465 840 Z" fill="#f3ead6" stroke="#d8c8a5" stroke-width="4"/>
+      <text x="300" y="798" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">देश A</text>
+      <text x="960" y="798" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">देश B</text>
+      <text x="1620" y="798" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">भारत</text>
+    </g>
+    <g id="parcel" transform="translate(225 540)">
+      <rect x="0" y="0" width="150" height="130" rx="8" fill="#e6c99c" stroke="#2b2622" stroke-width="4"/>
+      <path d="M0 35 H150 M75 0 V130" fill="none" stroke="#2b2622" stroke-width="4"/>
+      <rect x="95" y="57" width="36" height="25" fill="#fff" stroke="#2b2622" stroke-width="2"/>
+    </g>
+    <path id="route" d="M390 620 C 520 430, 750 430, 900 620" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-dasharray="14 12"/>
+    <path id="arrow" d="M878 602 L902 620 L875 625" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="route-label"><rect x="525" y="430" width="235" height="64" rx="32" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="642" y="475" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">redirect</text></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#limit'], [3.03, '#redirect']],
+  on: [
+    [0.18, 'fade', '#insurance', {dur: 0.3}],
+    [1.66, 'color', '#beyond', {to: '#4b4f58', dur: 0.3}],
+    [1.66, 'stamp', '#same-limit'],
+    [3.33, 'highlight', '#redirect-word', {color: '#fde9a6', opacity: 0.8}],
+    [4.49, 'highlight', '#return-word', {color: '#fde9a6', opacity: 0.8}],
+    [7.25, 'fade', '#lands', {dur: 0.5}],
+    [7.25, 'pop', '#parcel'],
+    [11.21, 'reveal', '#route', {from: 'left', dur: 0.8}],
+    [11.21, 'fade', '#arrow', {dur: 0.8}],
+    [11.21, 'fade', '#route-label', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
