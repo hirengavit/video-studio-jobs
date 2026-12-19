@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s187" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 9 · COMPENSATION IN SDR" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="formula-card">
+      <rect x="100" y="170" width="660" height="450" rx="26" fill="#9e1b1b"/>
+      <rect x="111" y="181" width="638" height="428" rx="20" fill="none" stroke="#f3ead6" stroke-width="5" stroke-dasharray="2 22" stroke-linecap="round"/>
+      <text x="150" y="245" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#fde9a6">FORMULA · सूत्र</text>
+      <text x="150" y="326" font-family="Inter, sans-serif" font-size="51" font-weight="800" fill="#ffffff">International parcel</text>
+      <rect x="145" y="378" width="570" height="180" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="addition" x="175" y="425" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#8a5d00">जोड़ (+)</text>
+      <text id="base" x="175" y="505" font-family="Georgia, serif" font-size="51" fill="#2b2622">40 SDR</text>
+      <text id="plus" x="385" y="505" font-family="Georgia, serif" font-size="58" font-weight="700" fill="#2b2622">+</text>
+      <text id="weight" x="440" y="505" font-family="Georgia, serif" font-size="46" fill="#2b2622">4.5 SDR × kg</text>
+    </g>
+    <g aria-label="Parcel illustration" transform="translate(1100 240)">
+      <rect x="0" y="64" width="410" height="250" rx="10" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <path d="M0 64 L54 10 H356 L410 64 M205 10 V314 M0 122 H410" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="266" y="160" width="100" height="66" rx="4" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M282 181 H350 M282 198 H334" stroke="#b8afa0" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="choice">
+      <rect x="100" y="660" width="1720" height="230" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="wrong" x="160" y="793" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#4b4f58">40 या 4.5 — एक चुनना</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.48, 'fade', '#addition', {dur: 0.4}],
+      [3.16, 'type', '#base', {cps: 14}],
+      [5.12, 'pop', '#plus', {from: 0.8, spring: 'soft'}],
+      [5.12, 'highlight', '#plus', {color: '#f2b705', opacity: 0.5, dur: 0.45}],
+      [6.78, 'type', '#weight', {cps: 20}],
+      [8.42, 'fade', '#choice', {dur: 0.4}],
+      [10.48, 'strike', '#wrong', {color: '#4b4f58', dur: 0.35, dim: 0.45}],
+    ],
+  }
+  </script>
+</section>
