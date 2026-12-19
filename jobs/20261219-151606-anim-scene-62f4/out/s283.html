@@ -58,7 +58,8 @@
    attrs("#sec9-text",{x:[1512,1563],y:[495,427],"font-size":[34,36]});
    // Secondary chips yield only while the main labels pass into the new row.
    // Keep both card surfaces and the exam banner fully opaque at all times.
-   const chipOpacity = 1-.88*Math.pow(Math.sin(Math.PI*z),2);
+   const chipRamp = (v) => { const p=Math.min(1,Math.max(0,v)); return p*p*(3-2*p); };
+   const chipOpacity = 1-chipRamp(t/.075)+chipRamp((t-.40)/.08);
    for (const id of ["#sec9","#exam-handoff-pill","#exam-handoff"]) {
      const el = $(id)[0];
      if(el) el.setAttribute("opacity",chipOpacity);
