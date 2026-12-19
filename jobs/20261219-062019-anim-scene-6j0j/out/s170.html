@@ -37,17 +37,20 @@
 <text id="fact-4" x="1375" y="932" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="675" fill="#6f6a63">7 दिन free, 8वें दिन से</text></g>
 </svg>
 <script type="text/scene">
-{
- on:[[1.30,'draw','#tick-2',{dur:0.32}],[3.16,'draw','#tick-3',{dur:0.32}],[6.24,'draw','#tick-4',{dur:0.32}]],
- update(t, section, $) {
-   [[3,2.00],[4,3.82]].forEach(([n,at])=>{
-     const active=t>=at;
-     [['en',active?'#2b2622':'#6f6a63'],['hi',active?'#2b2622':'#6f6a63'],['fact',active?'#2b2622':'#6f6a63'],['pill',active?'#fff3cc':'#f5f1e9'],['bg',active?'#fffbef':'#ffffff']].forEach(([key,color])=>{
-       const e=$('#'+key+'-'+n);
-       if(e) e.setAttribute('fill',color);
-     });
-   });
- }
-}
+{on:[
+[1.30,'draw','#tick-2',{dur:0.32}],
+[2,'color','#en-3',{to:'#2b2622',dur:0.13}],
+[2,'color','#hi-3',{to:'#2b2622',dur:0.13}],
+[2,'color','#fact-3',{to:'#2b2622',dur:0.13}],
+[2,'color','#pill-3',{to:'#fff3cc',dur:0.13}],
+[2,'color','#bg-3',{to:'#fffbef',dur:0.13}],
+[3.16,'draw','#tick-3',{dur:0.32}],
+[3.82,'color','#en-4',{to:'#2b2622',dur:0.13}],
+[3.82,'color','#hi-4',{to:'#2b2622',dur:0.13}],
+[3.82,'color','#fact-4',{to:'#2b2622',dur:0.13}],
+[3.82,'color','#pill-4',{to:'#fff3cc',dur:0.13}],
+[3.82,'color','#bg-4',{to:'#fffbef',dur:0.13}],
+[6.24,'draw','#tick-4',{dur:0.32}]
+]}
 </script>
 </section>
