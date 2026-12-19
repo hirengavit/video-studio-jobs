@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s054" data-in="cut" data-section="PART 3 · UNPAID ITEMS AND POSTAGE DUE" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="130" y="235" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700">मान लीजिए…</text>
+  <g id="article">
+    <use id="envelope" href="piece:speed-post-article" transform="translate(220 180) scale(2)"/>
+    <circle id="empty-stamp" cx="473" cy="438" r="72" fill="none" stroke="#4b4f58" stroke-width="4" stroke-dasharray="12 10"/>
+    <g id="absent">
+      <rect x="389" y="410" width="168" height="64" rx="8" fill="#fbf7ee" stroke="#4b4f58" stroke-width="3"/>
+      <text x="473" y="458" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#4b4f58">नहीं</text>
+    </g>
+  </g>
+  <g id="case-one">
+    <rect x="1020" y="285" width="770" height="160" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1060" y="346" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Unpaid foreign item</text>
+    <text x="1060" y="402" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">बिना चुकाए डाक वाला विदेशी item</text>
+  </g>
+  <g id="term">
+    <text x="1060" y="520" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">T-stamp</text>
+    <text x="1060" y="574" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" fill="#6f6a63">origin office की T-stamp</text>
+  </g>
+  <g id="mistake-box">
+    <rect x="1020" y="644" width="770" height="195" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  </g>
+  <g id="mistake">
+    <text x="1060" y="748" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="41" font-weight="700" fill="#2b2622">Foreign Post Office ने भी</text>
+    <text x="1060" y="805" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">tax नहीं लगाया</text>
+  </g>
+  <g id="error-chip">
+    <rect x="1525" y="662" width="230" height="62" rx="12" fill="#fde9a6"/>
+    <text x="1640" y="706" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#8a5d00">साफ़ गलती</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}], [2.6, {zoom: 1}], [4.5, {on: '#envelope', zoom: 1.1, x: 310, y: -40}], [5.92, {on: '#envelope', zoom: 1.1, x: 310, y: -40}], [7.24, {zoom: 1}]],
+  on: [
+    [0.78, 'fade', '#case-one', {dur: 0.35}],
+    [2.60, 'fade', '#empty-stamp', {dur: 0.7}],
+    [2.60, 'fade', '#term', {dur: 0.4}],
+    [4.74, 'stamp', '#absent', {rot: 0}],
+    [5.92, 'fade', '#mistake-box', {dur: 0.4}],
+    [5.92, 'fade', '#error-chip', {dur: 0.4}],
+    [7.24, 'fade', '#mistake', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
