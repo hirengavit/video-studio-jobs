@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="PART 7 · PAYMENT AND DEMURRAGE" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="120" y="214" width="800" height="760" rx="36" fill="#f3ead6"/>
+  <path d="M218 553h600" fill="none" stroke="#d9c9a7" stroke-width="3"/>
+  <use href="piece:foreign-parcel-tagged" transform="translate(338 235) scale(.94)"/>
+  <path d="M485 338h113v28H485z" fill="#fbf7ee" stroke="#2b2622" stroke-width="3" stroke-linejoin="round" transform="rotate(-7 541 352)"/>
+  <text x="520" y="623" fill="#2b2622" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="800">Repacking charge</text>
+  <text x="520" y="688" fill="#6f6a63" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45">दोबारा पैकिंग का शुल्क</text>
+  <g id="once-chip">
+    <rect x="186" y="727" width="668" height="86" rx="43" fill="#2e7d4f"/>
+    <text x="520" y="785" fill="#ffffff" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="730">पूरे सफ़र में एक बार</text>
+  </g>
+  <g id="exception-chip" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#4b4f58" text-anchor="middle">
+    <rect x="186" y="832" width="668" height="120" rx="22" fill="#e9e8e6"/>
+    <text x="520" y="882" font-size="40" font-weight="650">सिर्फ़ customs जाँच के बाद पैकिंग</text>
+    <text x="520" y="931" font-size="44" font-weight="800">इस शुल्क से बाहर</text>
+    <path id="exclude-emphasis" d="M597 941h110" fill="none" stroke="#4b4f58" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g id="exam">
+    <rect x="985" y="214" width="815" height="760" rx="36" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1021 214H1764Q1800 214 1800 250V383H985V250Q985 214 1021 214Z" fill="#9e1b1b"/>
+    <text x="1393" y="294" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="54" font-weight="820">EXAM ANGLE</text>
+    <text x="1393" y="354" text-anchor="middle" fill="#ffffff" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650">परीक्षा के लिए</text>
+    <g id="row">
+      <circle cx="1073" cy="542" r="35" fill="#7d1414"/>
+      <text x="1073" y="557" fill="#ffffff" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800">1</text>
+      <text id="fee" x="1136" y="563" fill="#2b2622" font-family="Inter, sans-serif" font-size="67" font-weight="800">Clearance fee</text>
+      <text x="1136" y="623" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44">निकासी शुल्क</text>
+      <g id="amount">
+        <rect x="1136" y="670" width="338" height="134" rx="20" fill="#fde9a6"/>
+        <text x="1305" y="768" text-anchor="middle" fill="#2b2622" font-family="Inter, 'Noto Sans Devanagari', sans-serif" font-size="105" font-weight="850">₹30</text>
+      </g>
+      <text id="duty" x="1136" y="882" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700">duty लगने पर</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.06, 'pop', '#once-chip', {from: 0.86}],
+    [3.58, 'fade', '#exception-chip', {dur: 0.38}],
+    [7.02, 'draw', '#exclude-emphasis', {dur: 0.35}],
+    [8.15, 'slide', '#exam', {from: 'right', dist: 96}],
+    [9.31, 'fade', '#row', {dur: 0.22}],
+    [9.31, 'type', '#fee', {cps: 32}],
+    [10.13, 'fade', '#amount', {dur: 0.22}],
+    [11.29, 'fade', '#duty', {dur: 0.24}]
+  ]
+}
+</script>
+</section>
