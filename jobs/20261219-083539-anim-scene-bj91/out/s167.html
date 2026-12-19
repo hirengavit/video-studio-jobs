@@ -46,8 +46,8 @@
  const set=(id,k,v)=>{const el=$('#'+id)[0];if(el)el.setAttribute(k,v)};
  const ease=(a,b)=>{const p=Math.max(0,Math.min(1,(t-a)/(b-a)));return p*p*(3-2*p)};
  const rise=ease(5.12,5.82);
- set('exam-heading','opacity',1-ease(5.08,5.27));set('rows','transform','translate(0 '+(-120*rise)+')');
- set('muting','opacity',0.54*ease(5.08,5.78));
+ set('exam-heading','opacity',1-ease(5.08,5.27));set('exam-heading','display',t>=5.27?'none':'inline');set('rows','transform','translate(0 '+(-120*rise)+')');
+ set('muting','opacity',0.38*ease(5.08,5.78));
  set('day8','opacity',ease(.68,.96));set('poste','opacity',ease(2.14,2.39));
  set('posteMark','width',388*ease(2.18,2.55));set('arrival','opacity',ease(3.98,4.24));
  }
