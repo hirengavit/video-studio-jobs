@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s010" data-in="cut" data-section="PART 1 · THREE SERVICES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="registration">
+      <g id="term-card">
+        <rect x="120" y="220" width="700" height="500" rx="26" fill="#9e1b1b"/>
+        <rect x="120" y="220" width="700" height="500" rx="26" fill="none" stroke="#fbf7ee" stroke-width="18" stroke-dasharray="1 30" stroke-linecap="round"/>
+        <text x="180" y="435" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#fff">Registration</text>
+        <text x="180" y="540" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#fde9a6">रजिस्ट्री</text>
+      </g>
+      <g id="meaning-card">
+        <rect id="meaning-background" x="880" y="220" width="920" height="500" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <use id="registration-label" href="piece:registration-label" transform="translate(1170 265) scale(1.4)"/>
+        <text id="meaning-line" x="1340" y="625" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">eligible item registered service में आता है</text>
+        <use id="receipt-slip" href="piece:receipt-slip" transform="translate(920 505) scale(0.5)"/>
+        <text id="row-receipt" x="1080" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Booking receipt · बुकिंग रसीद</text>
+        <text id="row-accountable" x="1080" y="720" textLength="690" lengthAdjust="spacingAndGlyphs" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Accountable delivery · जवाबदेह delivery</text>
+      </g>
+    </g>
+    <g id="band">
+      <rect x="120" y="840" width="1680" height="120" rx="22" fill="#f3ead6"/>
+    </g>
+    <text id="band-text" x="180" y="916" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">सामग्री का पूरी कीमत वाला insurance</text>
+    <path id="band-strike" d="M180 898 H875" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+    <path id="slate-cross" d="M1680 875 L1730 925 M1730 875 L1680 925" fill="none" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"/>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.70, 'pop', '#receipt-slip', {spring: 'soft'}],
+      [0.70, 'words', '#row-receipt', {gap: 0.12}],
+      [3.12, 'words', '#row-accountable', {gap: 0.12}],
+      [5.96, 'fade', '#band', {dur: 0.4}],
+      [7.98, 'words', '#band-text', {gap: 0.12}],
+      [9.62, 'draw', '#band-strike', {dur: 0.35}],
+      [9.62, 'draw', '#slate-cross', {dur: 0.4}]
+    ],
+    update(t, section, $) {
+      const card = $('#meaning-background')[0];
+      const progress = Math.min(1, Math.max(0, (t - 0.7) / 0.3));
+      const label = $('#registration-label')[0];
+      if (label) label.setAttribute('transform', `translate(1170 ${265 - 25 * progress}) scale(1.4)`);
+      const line = $('#meaning-line')[0];
+      if (line) line.setAttribute('y', String  (625 - 135 * progress));
+      if (card) card.setAttribute('height', String(500 + 80 * Math.min(1, Math.max(0, (t - 0.7) / 0.3))));
+    }
+  }
+  </script>
+</section>
