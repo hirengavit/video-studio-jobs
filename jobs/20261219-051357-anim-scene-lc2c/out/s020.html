@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s020" data-section="PART 1 · THREE SERVICES" data-series="INTERNATIONAL MAIL" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:foreign-route-strip" transform="translate(160 200) scale(1)"/>
+    <g id="label-india">
+      <rect x="205" y="220" width="500" height="86" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="455" y="277" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">भारत का provision</text>
+    </g>
+    <g id="label-destination">
+      <rect x="1215" y="220" width="500" height="86" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1465" y="277" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">destination की व्यवस्था</text>
+    </g>
+    <g id="link-pill">
+      <rect x="697" y="463" width="526" height="86" rx="43" fill="#fde9a6"/>
+      <text x="960" y="520" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#8a5d00">साथ पढ़ा जाता है</text>
+    </g>
+    <g id="guide-card">
+      <rect x="160" y="650" width="1600" height="300" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="235" y="747" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Guide के निर्देश</text>
+      <text id="guide-line" x="235" y="855" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" fill="#2b2622">वहीं तक लागू, जहाँ provisions से मेल खाएँ</text>
+      <path id="tick" d="M 1530 820 l 35 35 l 72 -78" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.40, 'fade', '#label-india'],
+      [2.32, 'fade', '#label-destination'],
+      [4.04, 'draw', '#route', {dur: 0.7}],
+      [4.04, 'pop', '#link-pill'],
+      [5.60, 'slide', '#guide-card', {from: 'down', dist: 100}],
+      [6.66, 'words', '#guide-line', {gap: 0.12}],
+      [9.94, 'highlight', '#guide-line', {words: 'मेल', color: '#f2b705'}],
+      [9.94, 'draw', '#tick', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
