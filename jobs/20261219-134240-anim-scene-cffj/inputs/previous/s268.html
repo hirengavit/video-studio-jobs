@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s268" data-in="cut" data-section="PART 12 · EXCLUSIONS" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="two">
+    <text x="140" y="245" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">दो exclusions, जो अक्सर छूट जाते हैं</text>
+    <g id="cards">
+      <rect x="140" y="320" width="800" height="660" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <circle cx="215" cy="395" r="39" fill="#9e1b1b"/><text x="215" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#fff">1</text>
+      <rect x="980" y="320" width="800" height="660" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <circle cx="1055" cy="395" r="39" fill="#9e1b1b"/><text x="1055" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#fff">2</text>
+    </g>
+    <g id="bag"><use href="piece:m-bag-sack" transform="translate(396 364) scale(0.9)"/></g>
+    <text id="bag-title" x="540" y="775" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Registered M-Bag</text>
+    <text id="bag-desc" x="540" y="832" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">printed matter का खास bag</text>
+    <text id="bag-rule" x="540" y="913" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Registration ≠ compensation का हक़</text>
+    <g id="mailbox" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M1255 633 V512 C1255 443 1306 405 1380 405 C1454 405 1505 443 1505 512 V633 Z" fill="#f3ead6"/>
+      <path d="M1255 519 H1505 M1302 559 H1458 M1302 582 H1458" fill="none"/>
+      <rect x="1330" y="455" width="100" height="20" rx="5" fill="#9e1b1b"/>
+      <path d="M1315 633 V676 M1445 633 V676 M1285 676 H1475" fill="none"/>
+    </g>
+    <text id="destination" x="1380" y="765" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Destination के नियम</text>
+    <text id="private" x="1380" y="850" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">Private mailbox</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.66, 'pop', '#bag'],
+    [0.66, 'words', '#bag-title', {gap: 0.35}],
+    [1.74, 'fade', '#bag-desc', {dur: 0.35}],
+    [2.54, 'words', '#bag-rule', {gap: 0.48}],
+    [6.10, 'highlight', '#bag-rule', {words: '≠', color: '#f2b705', opacity: 0.5}],
+    [7.82, 'draw', '#mailbox', {dur: 0.8}],
+    [8.72, 'words', '#destination', {gap: 0.3}],
+    [11.18, 'type', '#private', {cps: 18}]
+  ]
+}
+</script>
+</section>
