@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s223" data-dur="11.320" data-in="cut" data-section="PART 9 · VALUABLES" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="hide">
+  <g id="customs">
+    <rect x="1100" y="400" width="530" height="260" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1100" y="400" width="530" height="15" rx="7" fill="#f2b705"/>
+    <text x="1580" y="551" text-anchor="end" font-family="Inter" font-weight="750" font-size="51" fill="#2b2622">Customs value</text>
+  </g>
+  <g id="insurance">
+    <rect x="300" y="400" width="620" height="260" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="300" y="400" width="620" height="15" rx="7" fill="#9e1b1b"/>
+    <text x="610" y="551" text-anchor="middle" font-family="Inter" font-weight="750" font-size="55" fill="#2b2622">Insurance value</text>
+  </g>
+  <g id="warning" fill="#4b4f58">
+    <path d="M561 776 l32 32 m0 -32 l-32 32" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    <text x="636" y="817" font-family="Noto Sans Devanagari, Inter" font-weight="750" font-size="70">कभी नहीं छिपाई जाती</text>
+  </g>
+</g>
+<g id="exam">
+  <rect id="exam-card" x="100" y="160" width="1720" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="154" y="229" font-family="Noto Sans Devanagari, Inter" font-size="54" font-weight="760" fill="#9e1b1b">Exam angle · परीक्षा की बात</text>
+  <path d="M154 254 H1766" stroke="#ead9a8" stroke-width="3"/>
+  <g id="exam-row1">
+    <rect x="141" y="275" width="1638" height="100" rx="14" fill="#fbf7ee"/>
+    <text x="175" y="338" font-family="Noto Sans Devanagari, Inter" font-size="56" font-weight="680" fill="#2b2622">तय कीमती चीज़ें</text>
+    <path d="M670 307 l31 31 m0 -31 l-31 31" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+    <text id="uninsured" x="744" y="341" fill="#2b2622" font-family="Inter" font-size="55" font-weight="710">uninsured letter post</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+({
+  shots: [[0, '#hide'], [5.70, '#exam']],
+  on: [
+    [1.36, 'move', '#customs', {by: [-300, 0], dur: 1.02}],
+    [4.04, 'strike', '#customs text', {color: '#4b4f58', width: 7, dim: 0.25}],
+    [4.04, 'fade', '#warning', {dur: 0.30}],
+    [6.78, 'fade', '#exam-row1', {dur: 0.29}],
+    [9.22, 'highlight', '#uninsured', {color: '#f2b705', opacity: 0.36, dur: 0.42, pad: 9}]
+  ]
+})
+</script>
+</section>
