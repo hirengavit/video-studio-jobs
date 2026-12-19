@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s286" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 13 · RECOVERY, RECALL, DISTINCTIONS" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="mythcard">
+      <rect x="160" y="200" width="1600" height="280" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="230" y="230" width="150" height="56" rx="28" fill="#e4e5e8"/>
+      <text x="305" y="270" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#4b4f58">भ्रम</text>
+      <text id="myth" x="230" y="382" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">3 महीने → insured recovery का हर कदम</text>
+      <g id="cross" stroke="#4b4f58" stroke-linecap="round" fill="none">
+        <circle cx="1630" cy="324" r="58" stroke-width="5"/>
+        <path d="M1608 302 L1652 346 M1652 302 L1608 346" stroke-width="8"/>
+      </g>
+    </g>
+    <g id="factcard">
+      <rect x="160" y="520" width="1600" height="440" rx="28" fill="#f3ead6"/>
+      <rect x="230" y="558" width="150" height="56" rx="28" fill="#2e7d4f"/>
+      <text x="305" y="598" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#ffffff">सही</text>
+      <g transform="translate(-140 0)"><use id="scales" href="piece:scales-icon" transform="translate(260 500) scale(1.2)"/></g>
+      <text x="570" y="640" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">मकसद:</text>
+      <text x="570" y="730" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">कोई <tspan id="compensation" font-family="Inter, sans-serif">compensation</tspan> और <tspan id="item" font-family="Inter, sans-serif">item,</tspan></text>
+      <text x="570" y="803" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">दोनों अपने पास <tspan id="notkeep">न रखे</tspan></text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [4.47, {zoom: 1}], [10.5, {zoom: 1.05, y: 20}]],
+    on: [
+      [3.31, 'strike', '#myth', {words: 'हर कदम', color: '#4b4f58', width: 7, dur: 0.4, dim: 0.55}],
+      [3.31, 'pop', '#cross', {from: 0.6, spring: 'soft'}],
+      [4.47, 'slide', '#factcard', {from: 'down', dist: 90, spring: 'soft'}],
+      [4.47, 'draw', '#scales', {dur: 0.8}],
+      [6.57, 'highlight', '#compensation', {color: '#f2b705', opacity: 0.4, dur: 0.45}],
+      [7.73, 'highlight', '#item', {color: '#f2b705', opacity: 0.4, dur: 0.45}],
+      [9.59, 'underline', '#notkeep', {color: '#2e7d4f', width: 5, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
