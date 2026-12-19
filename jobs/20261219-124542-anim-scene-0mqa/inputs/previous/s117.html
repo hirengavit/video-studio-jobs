@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s117" data-in="fade" data-in-dur="0.5" data-section="PART 6 · CUSTOMS DOCUMENTS AND FEES" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="divider">
+    <rect x="210" y="220" width="1500" height="640" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="5" stroke-dasharray="4 13"/>
+    <text x="290" y="326" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700">PART 6 · भाग 6</text>
+    <text x="290" y="428" fill="#2b2622" font-family="Inter, sans-serif" font-size="62" font-weight="700">Customs documents</text>
+    <text x="290" y="505" fill="#2b2622" font-family="Inter, sans-serif" font-size="62" font-weight="700">and insurance fees</text>
+    <text x="290" y="597" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">Customs documents और</text>
+    <text x="290" y="655" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">insurance fees</text>
+    <path d="M290 679 H705" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    <g id="equation">
+      <rect x="290" y="724" width="650" height="83" rx="12" fill="#f3ead6"/>
+      <text x="615" y="780" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Insurance ≠ customs</text>
+      <path id="neq-line" d="M609 790 H649" stroke="#f2b705" stroke-width="6" stroke-linecap="round"/>
+    </g>
+    <use href="piece:insured-envelope-emblem" transform="translate(1040 345) scale(1.2)"/>
+  </g>
+  <g id="route-shot">
+    <text x="960" y="263" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="68" font-weight="700">Outward item</text>
+    <g transform="translate(160 405)"><use href="piece:foreign-route-strip"/></g>
+    <g id="route-arrow">
+      <path d="M550 363 H1300" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/>
+      <path d="M1278 347 L1302 363 L1278 379" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="925" y="345" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="42" font-weight="700">Outward</text>
+    </g>
+    <g id="left-gate">
+      <path d="M360 685 V565 H510 V685 M340 685 H530 M385 565 V535 H485 V565" fill="#fff" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M435 535 V491 M435 493 H489 L475 512 H435" fill="#9e1b1b" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="408" y="608" width="54" height="77" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <rect x="230" y="745" width="410" height="80" rx="13" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="435" y="798" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Origin customs</text>
+    </g>
+    <g id="right-gate">
+      <path d="M1410 685 V565 H1560 V685 M1390 685 H1580 M1435 565 V535 H1535 V565" fill="#fff" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+      <path d="M1485 535 V491 M1485 493 H1539 L1525 512 H1485" fill="#9e1b1b" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="1458" y="608" width="54" height="77" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <rect x="1260" y="745" width="450" height="80" rx="13" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1485" y="798" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="40" font-weight="700">Destination customs</text>
+    </g>
+    <g id="both">
+      <rect x="780" y="854" width="360" height="80" rx="40" fill="#fde9a6"/>
+      <text x="960" y="908" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700">दोनों देश</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#divider'], [2.66, '#route-shot']],
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.84, 'fade', '#equation', {dur: 0.35}],
+    [1.08, 'draw', '#neq-line', {dur: 0.35}],
+    [3.20, 'draw', '#route-arrow', {dur: 0.9}],
+    [4.08, 'pop', '#left-gate'],
+    [5.10, 'pop', '#right-gate'],
+    [5.50, 'fade', '#both', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
