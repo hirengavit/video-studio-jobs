@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s229" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 11 · DAMAGE, COMPLAINTS, SETTLEMENT" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="960" y="215" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700">Delivery की 2 कोशिशें</text>
+  <g id="attempt1">
+    <circle cx="420" cy="365" r="99" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="420" y="388" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">1</text>
+    <g transform="translate(485 288)" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"><path d="M0 32 L36 2 L72 32 V72 H0 Z"/><path d="M27 72 V45 H45 V72" fill="#fff"/></g>
+  </g>
+  <g id="attempt2">
+    <circle cx="760" cy="365" r="99" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="760" y="388" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="72" font-weight="700">2</text>
+    <g transform="translate(825 288)" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"><path d="M0 32 L36 2 L72 32 V72 H0 Z"/><path d="M27 72 V45 H45 V72" fill="#fff"/></g>
+  </g>
+  <g id="cross1" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M353 298 L487 432 M487 298 L353 432"/></g>
+  <g id="cross2" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M693 298 L827 432 M827 298 L693 432"/></g>
+  <text id="no-more" x="590" y="535" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600">फिर delivery पर नहीं</text>
+  <path id="arrow" d="M930 365 H1040 M1016 341 L1040 365 L1016 389" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="notice">
+    <rect x="1080" y="255" width="650" height="220" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="1080" y="255" width="650" height="16" rx="8" fill="#9e1b1b"/>
+    <text x="1405" y="350" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="48" font-weight="700">Notice of arrival</text>
+    <text x="1405" y="416" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">आगमन की सूचना</text>
+  </g>
+  <g id="office" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M385 920 H780 M415 920 V705 L580 625 L745 705 V920" fill="#fff"/>
+    <path d="M400 705 L580 620 L760 705" fill="#f3ead6"/>
+    <rect x="480" y="735" width="200" height="108" rx="4" fill="#f3ead6"/>
+    <path d="M480 795 H680 M580 735 V795 M450 845 H710 M450 869 H710"/>
+    <rect x="535" y="675" width="90" height="28" rx="4" fill="#9e1b1b" stroke="none"/>
+  </g>
+  <g id="collect">
+    <rect x="865" y="682" width="850" height="208" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1290" y="760" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">Addressee / Authorised person</text>
+    <text x="1290" y="833" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">post office से लेता है</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.82, 'pop', '#attempt1'],
+    [1.00, 'pop', '#attempt2'],
+    [3.10, 'stamp', '#cross1'],
+    [3.40, 'stamp', '#cross2'],
+    [5.76, 'fade', '#no-more'],
+    [6.56, 'draw', '#arrow', {dur: 0.6}],
+    [6.56, 'slide', '#notice', {from: 'right', dist: 160}],
+    [9.14, 'draw', '#office', {dur: 0.7}],
+    [10.16, 'pop', '#collect']
+  ]
+}
+</script>
+</section>
