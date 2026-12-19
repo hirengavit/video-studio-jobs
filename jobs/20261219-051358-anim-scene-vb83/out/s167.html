@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s167" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 8 · ADVICE OF DELIVERY" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left">
+      <rect x="120" y="190" width="800" height="650" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M146 190H894Q920 190 920 216V352H120V216Q120 190 146 190Z" fill="#9e1b1b"/>
+      <text x="520" y="306" text-anchor="middle" font-family="Inter, sans-serif" font-size="108" font-weight="800" fill="#fff">AD</text>
+      <text x="520" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Advice of delivery</text>
+      <text x="520" y="503" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" fill="#6f6a63">वितरण की सूचना</text>
+      <text id="french" x="520" y="605" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#9e1b1b">Avis de réception</text>
+      <g id="leftfact">
+        <rect x="185" y="680" width="670" height="105" rx="16" fill="#f3ead6"/>
+        <text x="520" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">service का English नाम</text>
+      </g>
+    </g>
+    <g id="right">
+      <rect x="1000" y="190" width="800" height="650" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1026 190H1774Q1800 190 1800 216V352H1000V216Q1000 190 1026 190Z" fill="#f2b705"/>
+      <text x="1400" y="290" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Item पर निशान</text>
+      <g id="envelope">
+        <rect x="1125" y="400" width="550" height="205" rx="8" fill="#fbf7ee" stroke="#2b2622" stroke-width="3"/>
+        <path d="M1127 402L1400 555L1673 402" fill="none" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+        <g id="mark">
+          <rect x="1320" y="460" width="160" height="100" rx="6" fill="#fff" stroke="#9e1b1b" stroke-width="4"/>
+          <text x="1400" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="800" fill="#9e1b1b">AR</text>
+        </g>
+      </g>
+      <g id="rightfact">
+        <rect x="1065" y="680" width="670" height="105" rx="16" fill="#f3ead6"/>
+        <text x="1400" y="748" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">item पर postal निशान</text>
+      </g>
+    </g>
+    <g id="takeaway">
+      <rect x="270" y="886" width="1380" height="93" rx="18" fill="#9e1b1b"/>
+      <text x="960" y="948" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#fff">AD = service, AR = marking</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [2.58, 'type', '#french', {cps: 20}],
+      [5.64, 'slide', '#right', {from: 'right', dist: 150, spring: 'soft'}],
+      [5.64, 'draw', '#envelope', {dur: 0.8}],
+      [7.52, 'stamp', '#mark', {from: 1.6, rot: -4}],
+      [9.06, 'fade', '#leftfact', {dur: 0.45}],
+      [12.50, 'fade', '#rightfact', {dur: 0.45}],
+      [13.92, 'fade', '#takeaway', {dur: 0.4}],
+    ],
+  }
+  </script>
+</section>
