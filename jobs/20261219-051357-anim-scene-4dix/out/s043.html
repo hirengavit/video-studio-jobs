@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s043" data-in="fade" data-in-dur="0.5" data-section="PART 3 · UNPAID ITEMS AND POSTAGE DUE" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="divider">
+      <rect x="120" y="218" width="1680" height="710" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="200" y="337" font-family="Inter, sans-serif" font-size="37" font-weight="800" letter-spacing="3" fill="#9e1b1b">PART 3</text>
+      <text x="200" y="423" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">भाग 3</text>
+      <text x="200" y="566" font-family="Inter, sans-serif" font-size="75" font-weight="800" fill="#2b2622">Unpaid items and</text>
+      <text x="200" y="662" font-family="Inter, sans-serif" font-size="75" font-weight="800" fill="#2b2622">postage due</text>
+      <text x="200" y="770" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#6f6a63">बिना/कम postage वाली डाक</text>
+      <rect x="1320" y="308" width="360" height="500" rx="16" fill="#9e1b1b"/>
+      <rect x="1320" y="308" width="360" height="500" rx="16" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 25" stroke-linecap="round"/>
+      <rect x="1350" y="340" width="300" height="320" rx="8" fill="#fbf7ee"/>
+      <use href="piece:insured-envelope-emblem" transform="translate(1380 420) scale(0.58)"/>
+      <text x="1360" y="752" font-family="Inter, sans-serif" font-size="66" font-weight="800" fill="#ffffff">03</text>
+    </g>
+    <g id="terms">
+      <g id="left-card">
+        <rect x="120" y="260" width="810" height="600" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="120" y="260" width="810" height="238" rx="20" fill="#9e1b1b"/>
+        <path d="M120 470 H930 V498 H120 Z" fill="#9e1b1b"/>
+        <path d="M140 280 H910" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 24" stroke-linecap="round"/>
+        <text x="175" y="376" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Unpaid</text>
+        <text x="175" y="452" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fde9a6">बिना भुगतान</text>
+        <g id="left-meaning" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">
+          <text x="175" y="620">ज़रूरी postage का</text>
+          <text x="175" y="699">कोई valid भुगतान नहीं।</text>
+        </g>
+      </g>
+      <g id="right-card">
+        <rect x="990" y="260" width="810" height="600" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="990" y="260" width="810" height="238" rx="20" fill="#9e1b1b"/>
+        <path d="M990 470 H1800 V498 H990 Z" fill="#9e1b1b"/>
+        <path d="M1010 280 H1780" stroke="#fbf7ee" stroke-width="10" stroke-dasharray="0 24" stroke-linecap="round"/>
+        <text x="1045" y="376" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">Underpaid</text>
+        <text x="1045" y="452" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fde9a6">कम भुगतान</text>
+        <g id="right-meaning" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">
+          <text x="1045" y="620">कुछ दिया, पर</text>
+          <text id="less" x="1045" y="699">ज़रूरत से कम।</text>
+        </g>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#divider'], [1.30, '#terms']],
+    on: [
+      [1.30, 'pop', '#left-card', {spring: 'soft'}],
+      [2.50, 'fade', '#left-meaning', {dur: 0.45}],
+      [6.10, 'pop', '#right-card', {spring: 'soft'}],
+      [7.42, 'fade', '#right-meaning', {dur: 0.45}],
+      [9.36, 'underline', '#less', {words: 'कम', color: '#f2b705', dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
