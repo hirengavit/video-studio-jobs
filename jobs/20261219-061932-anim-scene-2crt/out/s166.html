@@ -6,7 +6,7 @@
  <rect x="160" y="601" width="620" height="84" rx="42" fill="#2e7d4f"/>
  <text x="470" y="659" text-anchor="middle" fill="white" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="48" font-weight="700">पूरे सफ़र में एक बार</text>
  <rect x="120" y="731" width="700" height="82" rx="24" fill="#4b4f58"/>
- <text x="470" y="787" text-anchor="middle" fill="white" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="39" font-weight="650">customs जाँच के बाद repacking → charge नहीं</text>
+ <text x="470" y="787" text-anchor="middle" fill="white" font-family="Noto Sans Devanagari,Inter,sans-serif" font-size="32" font-weight="650">customs जाँच के बाद repacking → charge नहीं</text>
 </g>
 <g transform="translate(140 200)">
  <g id="sheet">
@@ -37,7 +37,7 @@
 <script type="text/scene">
 ({
  update(t,section,$) {
-  const set=(id,k,v)=>{const el=$('#'+id); if(el)el.setAttribute(k,v)};
+  const set=(id,k,v)=>{const el=$('#'+id)[0]; if(el)el.setAttribute(k,v)};
   const unit=(a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
   const ease=(a,b)=>{const p=unit(a,b);return p*p*(3-2*p)};
   const expand=ease(.03,.68), x=840*(1-expand), w=800+840*expand;
@@ -45,7 +45,7 @@
   set('panel','width',w);set('banner','d','M0 106V33Q0 0 33 0H'+(w-33)+'Q'+w+' 0 '+w+' 33V106Z');
   for(const [id,a,b] of [['above',.72,1.00],['r2',1.58,1.85],['before',2.66,2.93],['r3',4.32,4.60],['office',5.72,6.17],['ten',9.15,9.34],['wrapper',10.51,10.79],['u',10.8,11.05]])set(id,'opacity',ease(a,b));
   set('tenMark','width',150*ease(9.32,9.62));
-  set('line1','opacity',ease(.25,.60));set('line2','opacity',ease(.25,.60));set('line3','opacity',ease(.25,.60));
+  set('line1','opacity',ease(.32,.65));set('line2','opacity',ease(.25,.60));set('line3','opacity',ease(.25,.60));
  }
 })
 </script>
