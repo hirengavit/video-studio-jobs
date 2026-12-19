@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s063" data-in="cut" data-section="PART 4 · INSURANCE AND VALUABLES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="reg">
+      <rect x="160" y="240" width="1600" height="650" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:insured-envelope-emblem" transform="translate(200 335) scale(1.3)"/>
+      <g id="reg-title">
+        <text x="980" y="485" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#2b2622">Insured</text>
+        <text x="980" y="578" font-family="Inter, sans-serif" font-size="70" font-weight="800" fill="#2b2622">letter-post item</text>
+        <text x="980" y="666" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" fill="#6f6a63">बीमाकृत पत्र डाक वस्तु</text>
+        <path d="M980 708 H1550" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+      </g>
+      <text id="no-register" x="980" y="765" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">अलग registration ज़रूरी नहीं</text>
+      <g id="fee-chip">
+        <rect x="980" y="793" width="550" height="65" rx="14" fill="#e8e8e9"/>
+        <text id="fee-text" x="1004" y="840" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">+ registration fee</text>
+      </g>
+    </g>
+    <g id="valuables">
+      <rect x="160" y="200" width="1600" height="760" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="220" y="287" font-family="Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b">Actual-value insurance</text>
+      <text id="actual-value" x="220" y="350" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#9e1b1b">असली कीमत पर ज़रूरी</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#reg'], [8.21, '#valuables']],
+    on: [
+      [0.74, 'fade', '#no-register', {dur: 0.4}],
+      [4.92, 'pop', '#fee-chip'],
+      [6.66, 'strike', '#fee-text', {color: '#4b4f58', width: 6, dim: 0.65}],
+      [10.51, 'highlight', '#actual-value', {words: 'असली कीमत', color: '#f2b705', opacity: 0.35}],
+    ],
+  }
+  </script>
+</section>
