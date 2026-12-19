@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s123" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 6 · CUSTOMS DOCUMENTS AND FEES" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="160" y="225" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="68">Merchandise booking</text>
+  <path d="M160 252 H1760" stroke="#ead9a8" stroke-width="3"/>
+  <!-- Sender identification -->
+  <rect x="160" y="300" width="650" height="535" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="225" y="355" width="520" height="245" rx="18" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+  <rect x="225" y="355" width="520" height="48" rx="16" fill="#9e1b1b"/>
+  <circle cx="345" cy="475" r="39" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+  <path d="M277 560 C282 509 407 509 413 560" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+  <path d="M456 460 H678 M456 500 H654 M456 540 H630" stroke="#6f6a63" stroke-width="7" stroke-linecap="round"/>
+  <g id="kyc"><rect x="238" y="660" width="220" height="85" rx="42" fill="#fde9a6"/><text x="348" y="717" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">KYC</text></g>
+  <g id="ekyc"><rect x="490" y="660" width="242" height="85" rx="42" fill="#fde9a6"/><text x="611" y="717" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">eKYC</text></g>
+  <text id="sender-docs" x="485" y="790" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" fill="#6f6a63">sender के documents</text>
+  <!-- Matching electronic and paper records -->
+  <rect id="right-panel" x="870" y="300" width="890" height="535" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <g id="screen">
+    <rect x="940" y="370" width="300" height="210" rx="14" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+    <rect x="960" y="390" width="260" height="151" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+    <path d="M982 425 H1198 M982 459 H1164 M982 493 H1180" stroke="#6f6a63" stroke-width="6" stroke-linecap="round"/>
+    <path d="M1090 580 V609 M1030 610 H1150" stroke="#2b2622" stroke-width="5" stroke-linecap="round"/>
+    <text x="1090" y="676" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Electronic</text>
+    <text x="1090" y="725" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">advance data</text>
+  </g>
+  <g id="form">
+    <rect x="1440" y="350" width="245" height="270" rx="12" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+    <path d="M1441 363 Q1441 350 1454 350 H1671 Q1684 350 1684 363 V408 H1441 Z" fill="#9e1b1b"/>
+    <path d="M1474 447 H1651 M1474 486 H1651 M1474 525 H1651 M1552 574 H1651" stroke="#6f6a63" stroke-width="6" stroke-linecap="round"/>
+    <text x="1562" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Customs form</text>
+  </g>
+  <g id="match"><path d="M1290 460 H1385 M1290 505 H1385" stroke="#2e7d4f" stroke-width="15" stroke-linecap="round"/></g>
+  <g id="caption"><rect x="1145" y="875" width="490" height="100" rx="50" fill="#e5f1e8"/><text x="1390" y="943" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2e7d4f">दोनों मेल खाएँ</text></g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [2.38, 'pop', '#kyc'],
+    [3.82, 'pop', '#ekyc'],
+    [4.82, 'fade', '#sender-docs', {dur: 0.3}],
+    [6.84, 'fade', '#right-panel', {dur: 0.2}],
+    [6.84, 'pop', '#screen'],
+    [9.98, 'pop', '#form'],
+    [11.20, 'draw', '#match', {dur: 0.35}],
+    [11.20, 'fade', '#caption', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
