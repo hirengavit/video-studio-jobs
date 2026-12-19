@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s112" data-section="PART 5 · EXPORT DUTY" data-series="FOREIGN POST" data-in="cut">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <rect x="145" y="194" width="1630" height="227" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g id="staff">
+  <rect x="215" y="255" width="475" height="103" rx="20" fill="#f3ead6"/>
+  <g stroke="#2b2622" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M259 328 H327 M265 326 V280 H320 V326 M271 284 H314 V307 H271 Z M266 314 H319"/>
+   <path d="M288 309 V302 H306 V309" fill="#f2b705"/>
+  </g>
+  <text x="352" y="325" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="740">Postal staff</text>
+ </g>
+ <g id="claim">
+  <path d="M721 307 H798 M780 290 L798 307 L780 324" stroke="#525866" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text id="tariff" x="841" y="325" font-family="Inter, sans-serif" font-size="53" font-weight="750" fill="#39404b">tariff classification</text>
+ </g>
+ <g id="verdict">
+  <circle cx="1575" cy="306" r="38" fill="#edf0f2" stroke="#515964" stroke-width="3"/>
+  <path d="M1560 291 L1590 321 M1590 291 L1560 321" fill="none" stroke="#515964" stroke-width="7" stroke-linecap="round"/>
+  <text x="1632" y="323" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="720" fill="#39404b">नहीं</text>
+ </g>
+ <g id="exam">
+  <rect x="145" y="470" width="1630" height="90" rx="18" fill="#9e1b1b"/>
+  <rect x="194" y="490" width="8" height="50" rx="4" fill="#f2b705"/>
+  <text x="224" y="530" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="790" fill="#fff">Exam angle · परीक्षा</text>
+ </g>
+ <g id="route">
+  <rect x="145" y="612" width="1630" height="331" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M346 772 H1580" fill="none" stroke="#c4b99f" stroke-width="4" stroke-dasharray="7 12" stroke-linecap="round"/>
+  <circle cx="346" cy="772" r="7" fill="#6f6a63"/>
+  <circle cx="960" cy="772" r="8" fill="#6f6a63"/>
+ </g>
+ <g id="parcel"><use href="piece:foreign-parcel-tagged" transform="translate(302 706) scale(.38)"/></g>
+ <g id="exchange">
+  <text x="960" y="858" text-anchor="middle" font-family="Inter, sans-serif" font-size="51" font-weight="780" fill="#2b2622">Outward Office of Exchange</text>
+  <text x="960" y="909" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="640" fill="#514840">बाहरी विनिमय कार्यालय</text>
+ </g>
+ <path id="barrier" d="M902 715 V805" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round"/>
+</svg>
+<script type="text/scene">
+{
+  on:[
+    [1.20,'fade','#claim',{dur:.25}],
+    [2.16,'strike','#tariff',{color:'#515964',width:6,dur:.31,dim:.68}],
+    [2.32,'pop','#verdict'],
+    [3.80,'fade','#exam',{dur:.27}],
+    [4.76,'fade','#route',{dur:.30}],
+    [4.77,'fade','#parcel',{dur:.30}],
+    [4.86,'move','#parcel',{by:[315,0],spring:'soft'}],
+    [7.02,'fade','#exchange',{dur:.34}],
+    [8.84,'move','#parcel',{by:[120,0],spring:'snap'}],
+    [9.06,'draw','#barrier',{dur:.30}]
+  ]
+}
+</script>
+</section>
