@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s207" data-in="cut" data-series="FOREIGN POST" data-section="PART 9 · VALUABLES">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-card" font-family="Inter,sans-serif">
+      <rect x="100" y="180" width="800" height="620" rx="32" fill="#fffdf7" stroke="#ead9a8" stroke-width="4"/>
+      <rect id="inward-glow" x="142" y="225" width="272" height="94" rx="21" fill="#fde9a6"/>
+      <text x="168" y="297" font-size="72" font-weight="800" fill="#9e1b1b">Inward</text>
+      <text x="168" y="378" font-size="48" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622">आवक</text>
+      <path d="M168 428H832" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="172" y="493" width="122" height="88" rx="13" fill="#f3ead6" stroke="#85432b" stroke-width="6"/>
+      <path d="m177 501 56 43 56-43" fill="none" stroke="#85432b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M324 537h145m-25-24 25 24-25 24" fill="none" stroke="#85432b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="delivery-tick">
+        <circle cx="755" cy="537" r="59" fill="#edf6ed" stroke="#2e7d4f" stroke-width="5"/>
+        <path d="m727 537 18 20 37-43" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+      <text x="168" y="709" font-size="52" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622">fee के साथ delivery</text>
+    </g>
+    <g id="right-card" font-family="Inter,sans-serif">
+      <rect x="1020" y="180" width="800" height="620" rx="32" fill="#fffdf7" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1088" y="297" font-size="72" font-weight="800" fill="#9e1b1b">Outward</text>
+      <text x="1088" y="378" font-size="48" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622">जावक</text>
+      <path d="M1088 428H1752" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="1091" y="493" width="122" height="88" rx="13" fill="#f3ead6" stroke="#85432b" stroke-width="6"/>
+      <path d="m1096 501 56 43 56-43" fill="none" stroke="#85432b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M1244 537h145m-25-24 25 24-25 24" fill="none" stroke="#85432b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="uninsured" x="1088" y="667" font-size="52" font-weight="700" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#2b2622">uninsured कीमती item</text>
+      <g id="outward-verdict">
+        <circle cx="1675" cy="537" r="59" fill="#edefef" stroke="#4b4f58" stroke-width="5"/>
+        <path d="m1654 516 42 42m0-42-42 42" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+        <text x="1088" y="746" font-size="45" font-weight="800" style="font-family:'Noto Sans Devanagari',Inter,sans-serif" fill="#4b4f58">स्वीकार नहीं</text>
+      </g>
+    </g>
+    <g id="ems-handoff">
+      <rect x="100" y="860" width="1720" height="120" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="938" text-anchor="middle" font-family="Inter,sans-serif" font-size="55" font-weight="800" fill="#9e1b1b">International EMS →</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.23, 'fade', '#inward-glow', {dur: 0.28}],
+      [0.23, 'pop', '#delivery-tick'],
+      [1.81, 'slide', '#right-card', {from: 'right', dist: 36}],
+      [2.41, 'fade', '#uninsured', {dur: 0.36}],
+      [5.39, 'stamp', '#outward-verdict', {from: 1.1, rot: -2}],
+      [6.81, 'fade', '#ems-handoff', {dur: 0.38}],
+    ],
+  }
+  </script>
+</section>
