@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s098" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 5 · PREPARING AN INSURED ARTICLE" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="100" y="200" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#9e1b1b">Insured parcel</text>
+  <path d="M100 220 H550" stroke="#f2b705" stroke-width="8" stroke-linecap="round"/>
+  <text x="100" y="274" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#9e1b1b">बीमित पार्सल</text>
+  <path d="M100 864 H1010" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+  <g id="parcel" transform="translate(-280 -148) scale(1.2)">
+  <!-- A parcel with a lid seam, flap edge and crossing packing string. -->
+  <g stroke="#2b2622" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="340" y="400" width="720" height="440" rx="14" fill="#f3ead6"/>
+    <path d="M340 535 H1060 M340 470 H1060" fill="none"/>
+    <path d="M675 400 V840 M725 400 V840 M340 645 H1060 M340 686 H1060" fill="none" stroke="#9b8057" stroke-width="14"/>
+    <path d="M675 400 V840 M725 400 V840 M340 645 H1060 M340 686 H1060" fill="none" stroke="#2b2622" stroke-width="3"/>
+    <path d="M675 645 C640 615 627 585 650 583 C675 580 700 626 700 645 C700 626 725 580 750 583 C773 585 760 615 725 645" fill="none"/>
+  </g>
+  <g id="joint-seals">
+    <use href="piece:wax-seal" transform="translate(423 411) scale(0.72)"/>
+    <use href="piece:wax-seal" transform="translate(884 411) scale(0.72)"/>
+  </g>
+  <g id="flap-seal"><use href="piece:wax-seal" transform="translate(815 492) scale(0.72)"/></g>
+  <g id="knot-seals">
+    <use href="piece:wax-seal" transform="translate(657 608) scale(0.72)"/>
+    <use href="piece:wax-seal" transform="translate(657 760) scale(0.72)"/>
+  </g>
+  </g>
+  <g id="panel">
+    <rect id="panel-bg" x="1080" y="200" width="740" height="210" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <g id="device-line">
+      <text x="1130" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">एक ही साफ़</text>
+      <text id="device" x="1130" y="343" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">private device</text>
+    </g>
+    <path d="M1130 382 H1770" stroke="#ead9a8" stroke-width="3"/>
+    <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#2b2622">
+      <g id="joint-label"><circle cx="1145" cy="610" r="7" fill="#9e1b1b"/><text x="1180" y="625">हर जोड़</text></g>
+      <g id="flap-label"><circle cx="1145" cy="690" r="7" fill="#9e1b1b"/><text x="1180" y="705"><tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">हर </tspan><tspan font-family="Inter, sans-serif">flap</tspan></text></g>
+      <g id="knot-label"><circle cx="1145" cy="770" r="7" fill="#9e1b1b"/><text x="1180" y="785">डोरी के बँधे सिरे</text></g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  update(t, section, $) {
+    const steps = [[4.50, 460], [5.54, 540], [7.22, 780]];
+    let h = 210;
+    for (const [at, target] of steps) {
+      const p = Math.max(0, Math.min(1, (t - at) / 0.25));
+      h += (target - h) * p;
+    }
+    $('#panel-bg').forEach(el => el.setAttribute('height', h));
+  },
+  on: [
+    [1.62, 'fade', '#panel', {dur: 0.35}],
+    [2.88, 'highlight', '#device', {color: '#fde9a6', opacity: 0.85, dur: 0.45}],
+    [4.50, 'pop', '#joint-seals'],
+    [4.50, 'fade', '#joint-label', {dur: 0.3}],
+    [5.54, 'pop', '#flap-seal'],
+    [5.54, 'fade', '#flap-label', {dur: 0.3}],
+    [7.22, 'pop', '#knot-seals'],
+    [7.22, 'fade', '#knot-label', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
