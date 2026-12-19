@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s061" data-in="fade" data-in-dur="0.5" data-section="PART 4 · INSURANCE AND VALUABLES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="divider">
+      <rect x="210" y="250" width="1500" height="640" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="210" y="250" width="1500" height="640" rx="16" fill="none" stroke="#fbf7ee" stroke-width="18" stroke-dasharray="0 30" stroke-linecap="round"/>
+      <text x="290" y="370" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">PART 4 · भाग 4</text>
+      <text x="290" y="500" font-family="Inter, sans-serif" font-size="82" font-weight="800" fill="#2b2622">Insurance</text>
+      <text x="290" y="600" font-family="Inter, sans-serif" font-size="82" font-weight="800" fill="#2b2622">and valuables</text>
+      <text x="290" y="710" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="700" fill="#9e1b1b">बीमा और कीमती सामान</text>
+      <path d="M290 746 H950" stroke="#f2b705" stroke-width="10" stroke-linecap="round"/>
+      <use href="piece:insured-envelope-emblem" transform="translate(1030 340) scale(1.2)"/>
+    </g>
+    <g id="three">
+      <g id="tile1">
+        <rect x="160" y="300" width="500" height="460" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <g fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="277" y="365" width="266" height="166" rx="10" fill="#f3ead6"/>
+          <path d="M279 375 L410 463 L541 375 M279 522 L365 449 M541 522 L455 449"/>
+        </g>
+        <text x="410" y="607" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">International</text>
+        <text x="410" y="657" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">letter post</text>
+        <text x="410" y="715" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">अंतरराष्ट्रीय पत्र डाक</text>
+      </g>
+      <g id="tile2">
+        <rect x="710" y="300" width="500" height="460" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <g stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+          <path d="M850 409 L960 356 L1070 409 L960 465 Z" fill="#f3ead6"/>
+          <path d="M850 409 V507 L960 559 V465 Z" fill="#f3ead6"/>
+          <path d="M1070 409 V507 L960 559 V465 Z" fill="#ead9a8"/>
+          <path d="M905 382 L1016 436 M960 465 V559" fill="none"/>
+        </g>
+        <text x="960" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="750" fill="#2b2622">Parcel post</text>
+        <text x="960" y="696" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">पार्सल डाक</text>
+      </g>
+      <g id="tile3">
+        <rect x="1260" y="300" width="500" height="460" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <use href="piece:speed-post-article" transform="translate(1360 320) scale(0.75)"/>
+        <text x="1510" y="630" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="750" fill="#2b2622">EMS</text>
+        <text x="1510" y="696" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">अंतरराष्ट्रीय स्पीड पोस्ट</text>
+      </g>
+      <g fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+        <path id="tick1" d="M570 345 l14 14 l27 -30"/>
+        <path id="tick2" d="M1120 345 l14 14 l27 -30"/>
+        <path id="tick3" d="M1670 345 l14 14 l27 -30"/>
+      </g>
+      <g id="bottom">
+        <rect x="230" y="815" width="1460" height="130" rx="18" fill="#f3ead6"/>
+        <text x="960" y="896" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="650" fill="#2b2622">post office पर · item और destination के हिसाब से</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#divider'], [1.84, '#three']],
+    on: [
+      [1.84, 'pop', '#tile2'],
+      [3.54, 'pop', '#tile3'],
+      [5.24, 'draw', '#tick1', {dur: 0.4}],
+      [5.39, 'draw', '#tick2', {dur: 0.4}],
+      [5.54, 'draw', '#tick3', {dur: 0.4}],
+      [6.66, 'fade', '#bottom', {dur: 0.5}],
+    ],
+  }
+  </script>
+</section>
