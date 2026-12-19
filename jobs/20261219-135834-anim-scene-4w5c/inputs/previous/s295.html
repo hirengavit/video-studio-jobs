@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s295" data-in="cut" data-section="PART 13 · RECOVERY, RECALL, DISTINCTIONS" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="suspend-shot">
+    <rect x="140" y="180" width="1640" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <use id="globe" href="piece:suspended-globe-icon" transform="translate(220 190) scale(0.7)"/>
+    <text x="460" y="305" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">Services suspend होने पर</text>
+    <g id="refund-row">
+      <rect x="140" y="420" width="1640" height="160" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text id="postage" x="205" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">Postage ·</text>
+      <text id="special" x="490" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">special fees ·</text>
+      <text id="air" x="890" y="518" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">air surcharge</text>
+      <text id="refund" x="1320" y="518" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="700">refund →</text>
+    </g>
+  </g>
+  <text id="tail" x="1750" y="642" text-anchor="end" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600">लागू instructions से</text>
+  <rect id="track" x="200" y="690" width="1520" height="8" rx="4" fill="#ead9a8"/>
+  <g id="date1">
+    <circle cx="400" cy="694" r="90" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="5"/>
+    <circle cx="400" cy="694" r="78" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+    <text x="400" y="706" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="31" font-weight="700">29.04.2026</text>
+  </g>
+  <g id="date2">
+    <circle cx="760" cy="694" r="90" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="5"/>
+    <circle cx="760" cy="694" r="78" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+    <text x="760" y="706" text-anchor="middle" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="31" font-weight="700">22.07.2026</text>
+  </g>
+  <g id="notice-card">
+    <rect x="200" y="805" width="800" height="200" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <text x="245" y="860" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="43" font-weight="700">Public notices</text>
+    <g id="recall"><text x="245" y="920" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">लिखित recall</text><text x="900" y="920" fill="#2e7d4f" font-family="Inter, sans-serif" font-size="50" font-weight="700">✓</text></g>
+    <g id="claim"><text x="245" y="980" fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="600">postage refund claim</text><text x="900" y="980" fill="#2e7d4f" font-family="Inter, sans-serif" font-size="50" font-weight="700">✓</text></g>
+  </g>
+  <g id="parcel"><image href="photo:india-post-parcel-cutout" x="1170" y="715" width="450" height="285" preserveAspectRatio="xMidYMid meet" filter="url(#vs-cutout)"/></g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'fade', '#tail', {dur: 0.3}],
+    [0, 'grow', '#track', {axis: 'x', origin: 'left', spring: 'soft'}],
+    [2.02, 'stamp', '#date1', {from: 1.5, rot: -5}],
+    [3.06, 'stamp', '#date2', {from: 1.5, rot: 5}],
+    [4.94, 'slide', '#notice-card', {from: 'down', dist: 30, spring: 'soft'}],
+    [6.20, 'fade', '#parcel', {dur: 0.4}],
+    [8.06, 'fade', '#recall', {dur: 0.3}],
+    [9.60, 'fade', '#claim', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
