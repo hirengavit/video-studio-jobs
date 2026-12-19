@@ -13,7 +13,7 @@
 <script type="text/scene">
 {on:[[0,"draw","#notify-arrow",{dur:.68}],[.28,"pop","#authority"],[2.42,"fade","#finding",{dur:.45}],[5.18,"pop","#outcome-1"],[8.22,"pop","#outcome-2"],[9.74,"pop","#outcome-3"]],
 update(t,section,$) {
-  const p=Math.max(0,Math.min(1,t/.63)), e=p*p*(3-2*p);
+  const p=Math.max(0,Math.min(1,t/.27)), e=p*p*(3-2*p);
   const val=(from,to)=>from+(to-from)*e;
   const at=(id,attr,from,to)=>{const q=$(id)[0];if(q)q.setAttribute(attr,val(from,to));};
   for(let j=1;j<=3;j++){
