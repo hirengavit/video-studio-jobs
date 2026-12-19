@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1640 640" width="1640" height="640">
+  <!-- hidden highlight bands (fade in for the part being taught) -->
+  <rect id="dc-lit" x="10" y="6" width="450" height="328" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="4" opacity="0"/>
+  <rect id="drc-lit" x="10" y="346" width="450" height="290" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="4" opacity="0"/>
+  <rect id="ni-lit" x="476" y="6" width="800" height="630" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="4" opacity="0"/>
+  <rect id="cm-lit" x="1292" y="150" width="340" height="400" rx="26" fill="#fde9a6" stroke="#f2b705" stroke-width="4" opacity="0"/>
+
+  <!-- WAN links: solid ink, Data Centre to the four offices -->
+  <g id="wan-links" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round">
+    <path id="wan-link-1" d="M372 140 L1100 100"/>
+    <path id="wan-link-2" d="M372 140 L1100 250"/>
+    <path id="wan-link-3" d="M372 140 L1100 400"/>
+    <path id="wan-link-4" d="M372 140 L1100 550"/>
+  </g>
+  <!-- backup link: dashed, from the DRC to the offices -->
+  <path id="backup-link" d="M312 462 C620 470 860 520 1100 556" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-dasharray="14 12"/>
+
+  <!-- Data Centre: sand server building with two racks -->
+  <g id="dc">
+    <rect x="90" y="52" width="282" height="186" rx="6" fill="#ead9a8" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M78 52 L384 52 L384 34 L78 34 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    <g id="dc-racks">
+      <rect x="126" y="76" width="96" height="150" rx="5" fill="#4b4f58" stroke="#2b2622" stroke-width="3"/>
+      <rect x="240" y="76" width="96" height="150" rx="5" fill="#4b4f58" stroke="#2b2622" stroke-width="3"/>
+      <g fill="#f3ead6" stroke="#2b2622" stroke-width="2">
+        <rect x="136" y="88" width="76" height="18" rx="2"/>
+        <rect x="136" y="114" width="76" height="18" rx="2"/>
+        <rect x="136" y="140" width="76" height="18" rx="2"/>
+        <rect x="136" y="166" width="76" height="18" rx="2"/>
+        <rect x="136" y="192" width="76" height="18" rx="2"/>
+        <rect x="250" y="88" width="76" height="18" rx="2"/>
+        <rect x="250" y="114" width="76" height="18" rx="2"/>
+        <rect x="250" y="140" width="76" height="18" rx="2"/>
+        <rect x="250" y="166" width="76" height="18" rx="2"/>
+        <rect x="250" y="192" width="76" height="18" rx="2"/>
+      </g>
+      <g id="dc-dots" fill="#9e1b1b">
+        <circle cx="200" cy="97" r="4"/><circle cx="200" cy="123" r="4"/><circle cx="200" cy="149" r="4"/><circle cx="200" cy="175" r="4"/><circle cx="200" cy="201" r="4"/>
+        <circle cx="314" cy="97" r="4"/><circle cx="314" cy="123" r="4"/><circle cx="314" cy="149" r="4"/><circle cx="314" cy="175" r="4"/><circle cx="314" cy="201" r="4"/>
+      </g>
+      <g stroke="#2b2622" stroke-width="2" stroke-linecap="round">
+        <path d="M146 97 H176 M146 123 H176 M146 149 H176 M146 175 H176 M146 201 H176"/>
+        <path d="M260 97 H290 M260 123 H290 M260 149 H290 M260 175 H290 M260 201 H290"/>
+      </g>
+    </g>
+  </g>
+  <rect id="dc-label" x="30" y="254" width="420" height="70" rx="10" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+
+  <!-- Disaster Recovery Centre: smaller sand building -->
+  <g id="drc">
+    <rect x="150" y="392" width="162" height="146" rx="6" fill="#ead9a8" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M140 392 L322 392 L322 376 L140 376 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+    <g id="drc-rack">
+      <rect x="186" y="412" width="90" height="116" rx="5" fill="#4b4f58" stroke="#2b2622" stroke-width="3"/>
+      <g fill="#f3ead6" stroke="#2b2622" stroke-width="2">
+        <rect x="196" y="424" width="70" height="18" rx="2"/>
+        <rect x="196" y="450" width="70" height="18" rx="2"/>
+        <rect x="196" y="476" width="70" height="18" rx="2"/>
+        <rect x="196" y="502" width="70" height="18" rx="2"/>
+      </g>
+      <g id="drc-dots" fill="#9e1b1b">
+        <circle cx="254" cy="433" r="4"/><circle cx="254" cy="459" r="4"/><circle cx="254" cy="485" r="4"/><circle cx="254" cy="511" r="4"/>
+      </g>
+      <path d="M206 433 H232 M206 459 H232 M206 485 H232 M206 511 H232" stroke="#2b2622" stroke-width="2" stroke-linecap="round"/>
+    </g>
+  </g>
+  <rect id="drc-label" x="30" y="556" width="420" height="70" rx="10" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+
+  <!-- four post-office fronts on the right -->
+  <g id="offices">
+    <g id="office-1" transform="translate(1100 100)" stroke="#2b2622" stroke-linejoin="round">
+      <rect x="6" y="-20" width="108" height="62" rx="4" fill="#f3ead6" stroke-width="3"/>
+      <path class="roof" d="M0 -20 L60 -54 L120 -20 Z" fill="#9e1b1b" stroke-width="3"/>
+      <rect x="20" y="-12" width="80" height="14" rx="3" fill="#ffffff" stroke-width="2.5"/>
+      <rect x="46" y="10" width="28" height="32" rx="3" fill="#ead9a8" stroke-width="3"/>
+      <rect x="18" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+      <rect x="84" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+    </g>
+    <g id="office-2" transform="translate(1100 250)" stroke="#2b2622" stroke-linejoin="round">
+      <rect x="6" y="-20" width="108" height="62" rx="4" fill="#f3ead6" stroke-width="3"/>
+      <path class="roof" d="M0 -20 L60 -54 L120 -20 Z" fill="#9e1b1b" stroke-width="3"/>
+      <rect x="20" y="-12" width="80" height="14" rx="3" fill="#ffffff" stroke-width="2.5"/>
+      <rect x="46" y="10" width="28" height="32" rx="3" fill="#ead9a8" stroke-width="3"/>
+      <rect x="18" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+      <rect x="84" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+    </g>
+    <g id="office-3" transform="translate(1100 400)" stroke="#2b2622" stroke-linejoin="round">
+      <rect x="6" y="-20" width="108" height="62" rx="4" fill="#f3ead6" stroke-width="3"/>
+      <path class="roof" d="M0 -20 L60 -54 L120 -20 Z" fill="#9e1b1b" stroke-width="3"/>
+      <rect x="20" y="-12" width="80" height="14" rx="3" fill="#ffffff" stroke-width="2.5"/>
+      <rect x="46" y="10" width="28" height="32" rx="3" fill="#ead9a8" stroke-width="3"/>
+      <rect x="18" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+      <rect x="84" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+    </g>
+    <g id="office-4" transform="translate(1100 550)" stroke="#2b2622" stroke-linejoin="round">
+      <rect x="6" y="-20" width="108" height="62" rx="4" fill="#f3ead6" stroke-width="3"/>
+      <path class="roof" d="M0 -20 L60 -54 L120 -20 Z" fill="#9e1b1b" stroke-width="3"/>
+      <rect x="20" y="-12" width="80" height="14" rx="3" fill="#ffffff" stroke-width="2.5"/>
+      <rect x="46" y="10" width="28" height="32" rx="3" fill="#ead9a8" stroke-width="3"/>
+      <rect x="18" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+      <rect x="84" y="12" width="18" height="16" rx="2" fill="#fbf7ee" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- Change Management: PC on a desk beside an easel with a tick -->
+  <g id="cm">
+    <g id="cm-desk" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1312" y="430" width="200" height="16" rx="4" fill="#ead9a8"/>
+      <path d="M1330 446 V528 M1494 446 V528"/>
+    </g>
+    <g id="cm-pc">
+      <rect x="1340" y="330" width="130" height="86" rx="8" fill="#ead9a8" stroke="#2b2622" stroke-width="3"/>
+      <rect x="1352" y="342" width="106" height="62" rx="4" fill="#fbf7ee" stroke="#2b2622" stroke-width="2.5"/>
+      <path d="M1405 416 V430 M1384 430 H1426" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    </g>
+    <g id="cm-easel">
+      <path d="M1540 392 L1524 528 M1592 392 L1608 528 M1566 392 V520" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+      <rect x="1522" y="296" width="92" height="96" rx="6" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <path id="cm-tick" d="M1544 346 L1562 364 L1594 324" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <circle data-anchor="base" cx="820" cy="640" r="0"/>
+  <circle data-anchor="top" cx="820" cy="0" r="0"/>
+  <circle data-anchor="dc" cx="231" cy="145" r="0"/>
+  <circle data-anchor="drc" cx="231" cy="460" r="0"/>
+  <circle data-anchor="ni" cx="800" cy="320" r="0"/>
+  <circle data-anchor="cm" cx="1462" cy="420" r="0"/>
+</svg>
