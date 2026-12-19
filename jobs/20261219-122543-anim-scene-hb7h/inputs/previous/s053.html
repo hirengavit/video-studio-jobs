@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s053" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 3 · UNPAID ITEMS AND POSTAGE DUE" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-card">
+      <rect x="160" y="300" width="700" height="520" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(510 410)" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-115 0 L0 -68 L115 0 M-96 -4 V105 H96 V-4 M-124 105 H124" fill="#f3ead6"/>
+        <path d="M-34 105 V36 H34 V105 M-78 20 H-52 V49 H-78 Z M52 20 H78 V49 H52 Z" fill="#fff"/>
+        <path d="M-75 -8 H75" stroke="#9e1b1b"/>
+      </g>
+      <text x="510" y="585" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="50">Delivery office</text>
+      <text x="510" y="647" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">वितरण डाकघर</text>
+      <g id="no-verdict">
+        <circle cx="340" cy="735" r="27" fill="#f1f1ef"/>
+        <path d="M330 725 L350 745 M350 725 L330 745" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+        <text x="385" y="749" fill="#4b4f58" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="42">खुद तय नहीं</text>
+      </g>
+    </g>
+    <g id="right-card">
+      <rect x="1060" y="300" width="700" height="520" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(1410 410)" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-125 0 L0 -68 L125 0 M-105 -4 V105 H105 V-4 M-134 105 H134" fill="#f3ead6"/>
+        <path d="M-34 105 V36 H34 V105 M-82 20 H-56 V49 H-82 Z M56 20 H82 V49 H56 Z" fill="#fff"/>
+        <path d="M-82 -8 H82" stroke="#9e1b1b"/>
+      </g>
+      <text x="1410" y="585" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="48">Foreign Post Office</text>
+      <text x="1410" y="647" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">विदेशी डाकघर</text>
+      <g id="yes-verdict">
+        <circle cx="1245" cy="735" r="27" fill="#e3f0e7"/>
+        <path d="M1232 735 L1242 745 L1259 724" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1290" y="749" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="42">तय करता है</text>
+      </g>
+    </g>
+    <g id="chip">
+      <rect x="610" y="190" width="700" height="84" rx="42" fill="#fde9a6"/>
+      <text x="960" y="246" text-anchor="middle" fill="#8a5d00" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="39">Postage due · देय डाक-शुल्क</text>
+    </g>
+    <text id="through" x="1410" y="899" text-anchor="middle" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40">जिससे item गुज़रता है</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.36, 'pulse', '#left-card', {amount: 0.025}],
+      [3.78, 'pop', '#chip'],
+      [5.00, 'stamp', '#no-verdict', {from: 1.2, rot: -3}],
+      [7.14, 'pulse', '#right-card', {amount: 0.025}],
+      [7.14, 'fade', '#yes-verdict', {dur: 0.35}],
+      [8.98, 'fade', '#through', {dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
