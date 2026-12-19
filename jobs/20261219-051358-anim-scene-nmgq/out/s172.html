@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s172" data-in="wipe" data-in-dur="0.4" data-in-opts='{"from":"right"}' data-section="PART 8 · ADVICE OF DELIVERY" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="return">
+      <rect x="125" y="185" width="1670" height="750" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <g transform="translate(220 366) scale(1.12)">
+        <use href="piece:ad-card-cn07"/>
+        <text x="260" y="73" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="47" font-weight="700">CN 07 · AD</text>
+      </g>
+      <path d="M 890 500 C 1020 390, 1110 390, 1230 500" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round"/>
+      <path d="M 1204 460 L 1230 500 L 1182 501" fill="none" stroke="#9e1b1b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="electronic">
+        <rect x="1280" y="345" width="355" height="235" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+        <rect x="1303" y="369" width="309" height="178" rx="8" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <path d="M1390 608 H1524 M1457 581 V608" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round"/>
+        <path d="M1370 447 H1538 M1507 418 L1538 447 L1507 476" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1457" y="690" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-weight="700" font-size="42">electronic exchange</text>
+      </g>
+    </g>
+    <g id="enquiry">
+      <text x="960" y="235" text-anchor="middle" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700">Free enquiry · मुफ़्त पूछताछ</text>
+      <g id="row1">
+        <rect x="150" y="310" width="1620" height="235" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <rect x="150" y="310" width="16" height="235" rx="8" fill="#2e7d4f"/>
+        <text x="215" y="405" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600">Paid AD सामान्य समय में न लौटे</text>
+        <text x="215" y="493" fill="#2b2622" font-family="Inter, sans-serif" font-size="51" font-weight="600">→ enquiry</text>
+        <g id="free"><rect x="545" y="435" width="190" height="78" rx="39" fill="#2e7d4f"/><text x="640" y="489" text-anchor="middle" fill="#fff" font-family="Inter, sans-serif" font-size="48" font-weight="700">free</text></g>
+      </g>
+      <g id="row2">
+        <rect x="150" y="585" width="1620" height="205" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <text x="215" y="706" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="600">सामान्य समय →</text>
+        <text id="instructions" x="680" y="706" fill="#2b2622" font-family="Inter, sans-serif" font-size="53" font-weight="700">instructions</text>
+        <text x="1017" y="706" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="600">से तय</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#return'], [2.92, '#enquiry']],
+    on: [
+      [0.70, 'pop', '#electronic'],
+      [4.60, 'slide', '#row1', {from: 'down', dist: 80}],
+      [9.06, 'stamp', '#free', {from: 1.5, rot: -3}],
+      [9.84, 'slide', '#row2', {from: 'down', dist: 70}],
+      [10.86, 'highlight', '#instructions', {color: '#f2b705', opacity: 0.4, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
