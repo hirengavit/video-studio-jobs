@@ -68,16 +68,15 @@
 ({
   on:[
     [2.01,"draw","#time-bar",{dur:0.42}],
-    [2.01,"pop","#reassessment-marker",{spring:false}],
-    [4.85,"grow","#segment-before",{axis:"x",origin:"right",dur:0.48,spring:false}],
+    [4.85,"grow","#segment-before",{axis:"x",origin:"right",spring:false}],
     [5.81,"fade","#label-before",{dur:0.24}],
-    [6.55,"grow","#segment-after",{axis:"x",origin:"left",dur:0.45,spring:false}],
+    [6.55,"grow","#segment-after",{axis:"x",origin:"left",spring:false}],
     [6.55,"fade","#label-after",{dur:0.28}],
     [7.19,"fade","#delivery-stay",{dur:0.40}]
   ],
   update(t,section,$) {
-    $("#prior-route")[0].setAttribute("visibility", t < 2.01 ? "visible" : "hidden");
-    $("#reassessment-timeline")[0].setAttribute("visibility", t < 2.01 ? "hidden" : "visible");
+    $("#prior-route")[0].setAttribute("display", t < 2.01 ? "inline" : "none");
+    $("#reassessment-timeline")[0].setAttribute("display", t < 2.01 ? "none" : "inline");
   }
 })
 </script>
