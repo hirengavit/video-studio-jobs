@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s195" data-in="cut" data-dur="12.500" data-section="PART 8 · PROHIBITIONS" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="insured-row">
+<rect id="insured-panel" x="140" y="220" width="1640" height="300" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="insured-art"><rect x="172" y="250" width="248" height="240" rx="20" fill="#f3ead6"/>
+<g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="208" y="320" width="176" height="106" rx="11" fill="#fff"/>
+<path d="m214 326 82 58 82-58m-165 94 48-43m118 43-47-43"/>
+<circle cx="296" cy="382" r="22" fill="#9e1b1b" stroke="#7d1414"/>
+<path d="m286 382 7 7 13-15" stroke="#fff" stroke-width="3.5"/>
+</g>
+</g><g id="insured-terms"><text x="483" y="337" font-family="Inter" font-weight="760" font-size="71" fill="#9e1b1b">Insured letters</text>
+<text id="duty-rule" x="486" y="428" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="640" font-size="52" fill="#2b2622">Destination देश duty वाला सामान मना कर सकता है</text></g>
+</g>
+<g id="print-row">
+<rect id="print-panel" x="140" y="560" width="1640" height="300" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<rect x="172" y="590" width="248" height="240" rx="20" fill="#f3ead6"/>
+<use href="piece:braille-book-icon" transform="translate(201 647) scale(0.365)"/>
+<text x="483" y="676" font-family="Inter" font-weight="760" font-size="61" fill="#9e1b1b">Printed papers · Literature for the blind</text>
+<g id="no-writing">
+<text x="486" y="759" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="680" font-size="55" fill="#2b2622">लिखावट या पत्र नहीं</text>
+<g id="no-writing-cross" fill="none" stroke="#4b4f58" stroke-linecap="round">
+<circle cx="1658" cy="743" r="29" fill="#f3f2f0" stroke-width="3"/>
+<path d="m1648 733 20 20m0-20-20 20" stroke-width="5"/>
+</g>
+</g>
+<g font-size="50" font-weight="650" fill="#2b2622">
+ <text id="stamps" x="486" y="836" font-family="Inter, sans-serif">Postage stamps,</text>
+ <text id="forms" x="902" y="836" font-family="Inter, sans-serif">prepayment forms,</text>
+ <text id="value" x="486" y="899" font-family="'Noto Sans Devanagari', Inter, sans-serif">पैसे जैसी value वाले कागज़ भी नहीं</text>
+</g>
+</g>
+<g id="exception">
+<rect x="140" y="861" width="1640" height="139" rx="23" fill="#eef6eb" stroke="#2e7d4f" stroke-width="4"/>
+<g transform="translate(192 902)"><rect width="119" height="68" rx="8" fill="#fff" stroke="#2e7d4f" stroke-width="4"/><rect x="84" y="9" width="21" height="25" rx="2" fill="#f3ead6" stroke="#2e7d4f" stroke-width="2"/><path d="M14 25h53m-53 15h49m-49 15h56" stroke="#6f6a63" stroke-width="2.5"/></g>
+<text id="exception-title" x="353" y="946" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800" fill="#2e7d4f">छूट एक ही</text>
+</g>
+<g id="printed-reply" font-size="50" font-weight="650" fill="#1e5335">
+ <text x="635" y="918" font-family="Inter, sans-serif">Sender <tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">या</tspan> authorised <tspan font-family="'Noto Sans Devanagari', Inter, sans-serif">व्यक्ति</tspan></text>
+ <text x="635" y="974" font-family="'Noto Sans Devanagari', Inter, sans-serif">के छपे पते वाला card,</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [0,'highlight','#duty-rule',{words:'duty वाला सामान',color:'#fde9a6',opacity:.85,dur:.01,pad:5}],
+  [0.16,'fade','#stamps',{dur:.33}],
+  [1.60,'fade','#forms',{dur:.35}],
+  [3.68,'fade','#value',{dur:.38}],
+  [6.96,'fade','#exception',{dur:.36}],
+  [8.48,'fade','#printed-reply',{dur:.40}]
+ ],
+ update(t,section,$){
+  const u=Math.max(0,Math.min(1,(t-.10)/.53)),v=u*u*(3-2*u);
+  const a=$("#insured-panel")[0],b=$("#insured-art")[0],c=$("#insured-terms")[0],p=$("#print-row")[0],r=$("#print-panel")[0],d=$("#duty-rule")[0];
+  if(a)a.setAttribute("height",300-100*v);
+  if(b)b.setAttribute("transform","translate(0 "+(-12*v)+") translate(172 250) scale("+(1-.33*v)+") translate(-172 -250)");
+  if(c)c.setAttribute("transform","translate(0 "+(-49*v)+")");
+  if(p)p.setAttribute("transform","translate(0 "+(-110*v)+")");
+  if(r)r.setAttribute("height",300+87*v);
+  if(d){
+   d.setAttribute("fill",v>.55?"#6f6a63":"#2b2622");
+   const mark=d.parentNode.querySelector("[data-vs-mark]");
+   if(mark)mark.setAttribute("opacity",.85*(1-v));
+  }
+ }
+}
+</script>
+</section>
