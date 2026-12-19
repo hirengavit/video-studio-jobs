@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s190" data-in="cut" data-section="PART 9 · COMPENSATION IN SDR" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="100" y="170" width="1720" height="810" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="155" y="240" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">INTERNATIONAL PARCEL · 5 kg</text>
+  <line x1="155" y1="270" x2="1765" y2="270" stroke="#ead9a8" stroke-width="3"/>
+  <use href="piece:parcel-box-icon" transform="translate(145 310) scale(0.85)"/>
+  <text x="560" y="365" font-family="Georgia, serif" font-size="62" fill="#2b2622">4.5 × 5 = 22.5</text>
+  <text x="560" y="458" font-family="Georgia, serif" font-size="62" fill="#2b2622">40 + 22.5 =</text>
+  <rect x="965" y="395" width="360" height="86" rx="43" fill="#e4f1e8"/>
+  <text id="worked" x="1145" y="455" text-anchor="middle" font-family="Georgia, serif" font-size="59" font-weight="700" fill="#2e7d4f">62.5 SDR</text>
+  <text x="560" y="540" font-family="Georgia, serif" font-size="52" fill="#2b2622">62.5 &lt; 130 <tspan fill="#2e7d4f">✓</tspan></text>
+  <text x="155" y="602" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">Source: Post Office Regulations 2024 · Schedule III, Table IX</text>
+  <g id="case-a">
+    <rect x="145" y="650" width="785" height="270" rx="18" fill="#f3ead6"/>
+    <circle cx="205" cy="708" r="33" fill="#9e1b1b"/>
+    <text x="205" y="721" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="38" fill="#fff">A</text>
+    <text x="260" y="716" font-family="Inter, sans-serif" font-size="39" font-weight="600" fill="#2b2622">Declared value</text>
+    <text x="260" y="770" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">60 SDR</text>
+    <text id="a-result" x="190" y="853" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#2e7d4f">→ 60 SDR</text>
+    <text id="a-postage" x="518" y="853" font-family="Inter, sans-serif" font-size="39" font-weight="600" fill="#2e7d4f">+ postage</text>
+  </g>
+  <g id="case-b">
+    <rect x="990" y="650" width="785" height="270" rx="18" fill="#f3ead6"/>
+    <circle cx="1050" cy="708" r="33" fill="#9e1b1b"/>
+    <text x="1050" y="721" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700" font-size="38" fill="#fff">B</text>
+    <text x="1105" y="716" font-family="Inter, sans-serif" font-size="39" font-weight="600" fill="#2b2622">Declared value</text>
+    <text x="1105" y="770" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">100 SDR</text>
+    <text id="b-result" x="1035" y="853" font-family="Inter, sans-serif" font-size="49" font-weight="700" fill="#2e7d4f">→ 62.5 SDR</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0.84, 'fade', '#a-result', {dur: 0.4}],
+    [2.84, 'fade', '#a-postage', {dur: 0.4}],
+    [3.86, 'slide', '#case-b', {from: 'up', dist: 100}],
+    [7.38, 'fade', '#b-result', {dur: 0.4}],
+    [7.38, 'highlight', '#worked', {color: '#fde9a6', opacity: 0.8, dur: 0.45}]
+  ]
+}
+</script>
+</section>
