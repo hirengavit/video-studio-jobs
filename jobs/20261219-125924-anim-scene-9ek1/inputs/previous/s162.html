@@ -1,0 +1,61 @@
+<section class="vs-scene" id="s162" data-section="PART 8 · ADVICE OF DELIVERY" data-series="INTERNATIONAL MAIL" data-in="cut">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="condition">
+      <rect x="190" y="174" width="1540" height="150" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="270" y="267" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">शर्त:</text>
+      <text x="430" y="267" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">लागू</text>
+      <text id="arrangement" x="560" y="267" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">international व्यवस्था</text>
+      <text x="1180" y="267" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#2b2622">भी पूरी हो</text>
+    </g>
+    <g id="fee-stack">
+      <g id="postage">
+        <rect x="660" y="790" width="600" height="125" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="960" y="867" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Postage · डाक शुल्क</text>
+      </g>
+      <g id="other-fees">
+        <rect x="660" y="665" width="600" height="125" rx="14" fill="#f3ead6" stroke="#d9c8a0" stroke-width="3"/>
+        <text x="960" y="742" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">दूसरी fees</text>
+      </g>
+      <g id="ad-fee">
+        <rect x="660" y="540" width="600" height="125" rx="14" fill="#fde9a6" stroke="#c69a26" stroke-width="3"/>
+        <text x="960" y="619" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#8a5d00">AD fee</text>
+      </g>
+    </g>
+    <g id="fee-table">
+      <rect x="1100" y="350" width="680" height="390" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1120 350 H1760 Q1780 350 1780 370 V444 H1100 V370 Q1100 350 1120 350Z" fill="#9e1b1b"/>
+      <text x="1142" y="414" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#fff">AD fee</text>
+      <path d="M1100 590 H1780" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1142" y="534" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Bhutan, Nepal</text>
+      <text id="ten" x="1730" y="534" text-anchor="end" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#8a5d00">₹10</text>
+      <text id="other-countries" x="1142" y="678" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">बाकी देश</text>
+      <text id="twenty" x="1730" y="678" text-anchor="end" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#8a5d00">₹20</text>
+    </g>
+    <text id="table-source" x="1100" y="790" font-family="Inter, sans-serif" font-size="32" fill="#6f6a63">Source: Post Office Regulations 2024</text>
+    <g id="insurance-line">
+      <text x="825" y="901" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Foreign insurance → AD</text>
+      <text id="free" x="1402" y="901" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">free</text>
+    </g>
+    <g id="fee-chip">
+      <rect x="1510" y="843" width="300" height="82" rx="18" fill="#e5f3e9" stroke="#2e7d4f" stroke-width="3"/>
+      <text x="1660" y="899" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">fee लगती है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  ({
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'move', '#fee-stack', {by: [-490, 0], spring: 'fast'}],
+      [0, 'fade', '#fee-table', {dur: 0.5}],
+      [0.6, 'fade', '#table-source', {dur: 0.4}],
+      [2.26, 'pop', '#ten'],
+      [2.94, 'fade', '#other-countries', {dur: 0.4}],
+      [4.92, 'pop', '#twenty'],
+      [7.18, 'fade', '#insurance-line', {dur: 0.4}],
+      [9.26, 'strike', '#free', {color: '#4b4f58', width: 5, dim: 0.55}],
+      [10.18, 'fade', '#fee-chip', {dur: 0.35}]
+    ]
+  })
+  </script>
+</section>
