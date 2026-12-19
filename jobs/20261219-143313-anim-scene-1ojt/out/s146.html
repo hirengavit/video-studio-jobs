@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s146" data-in="cut" data-dur="9.090" data-section="PART 7 · PAYMENT AND DEMURRAGE" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="kicker" x="360" y="210" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="800" fill="#9e1b1b">एक हिसाब</text>
+  <g id="working-card">
+    <rect x="360" y="260" width="1200" height="700" rx="32" fill="white" stroke="#ead9a8" stroke-width="4" filter="url(#vs-shadow)"/>
+    <text id="duty" x="462" y="380" font-family="Georgia, serif" font-size="67" fill="#2b2622">Duty = ₹400</text>
+    <text id="fee" x="462" y="500" font-family="Georgia, serif" font-size="67" fill="#2b2622">+ Clearance fee = ₹30</text>
+    <text id="other" x="462" y="620" font-family="Georgia, serif" font-size="62" fill="#6f6a63">Other charges = 0</text>
+    <g font-family="Inter, sans-serif" font-size="43" font-weight="600" fill="#5f564c">
+      <text id="duty-label" x="1458" y="380" text-anchor="end">customs duty</text>
+      <g id="fee-label"><text x="1458" y="483" text-anchor="end">postal</text><text x="1458" y="531" text-anchor="end">clearance fee</text></g>
+    </g>
+    <path id="total-rule" d="M462 680 H1458" fill="none" stroke="#bca97a" stroke-width="4" stroke-linecap="round"/>
+    <g id="total">
+      <rect x="462" y="728" width="345" height="117" rx="58.5" fill="#2e7d4f"/>
+      <text x="634.5" y="809" text-anchor="middle" font-family="Georgia, serif" font-size="79" font-weight="700" fill="#fff">₹430</text>
+    </g>
+    <g id="note">
+      <text y="923" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#6f6a63"><tspan x="1002" text-anchor="end">₹400 = सिर्फ उदाहरण,</tspan><tspan x="1124" text-anchor="middle">tariff दर</tspan><tspan x="1247" text-anchor="start">नहीं</tspan></text>
+      <path id="tariff-strike" d="M1010 909 Q1124 912 1237 908" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[7.34,{zoom:1}],[9.09,{zoom:1.05},"inOut"]],
+ on:[
+ [1.04,"highlight","#duty",{color:"#fde9a6",opacity:0.85,dur:0.4}],
+ [1.04,"fade","#duty-label",{dur:0.4}],
+ [2.82,"highlight","#fee",{color:"#fde9a6",opacity:0.85,dur:0.4}],
+ [2.82,"fade","#fee-label",{dur:0.45}],
+ [5.22,"fade","#note",{dur:0.42}],
+ [6.90,"draw","#tariff-strike",{dur:0.38}]
+ ],
+ update(t,section,$){
+   const other=$("#other")[0],u=Math.max(0,Math.min(1,t/.42));
+   if(other)other.setAttribute("font-size",62+5*u*u*(3-2*u));
+ }
+}
+</script>
+</section>
