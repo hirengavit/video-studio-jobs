@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s016" data-in="cut" data-section="PART 1 · THREE SERVICES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="hero">
+      <rect x="120" y="220" width="640" height="480" rx="28" fill="#9e1b1b"/>
+      <rect x="120" y="220" width="640" height="480" rx="28" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="170" y="270" width="540" height="380" rx="14" fill="none" stroke="#b8403a" stroke-width="3"/>
+    </g>
+    <text id="ad-big" x="440" y="445" text-anchor="middle" font-family="Inter, sans-serif" font-size="176" font-weight="800" fill="#ffffff">AD</text>
+    <text id="ad-full" x="440" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Advice of delivery</text>
+    <text id="ad-hi" x="440" y="609" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fde9a6">डिलीवरी की सूचना</text>
+    <g id="old-route">
+      <rect x="820" y="260" width="980" height="640" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g id="sender-icon"><rect x="900" y="430" width="250" height="165" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><path d="M905 438 L1025 520 L1145 438 M905 587 L986 526 M1145 587 L1064 526" fill="none" stroke="#2b2622" stroke-width="4"/><text x="1025" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Sender</text></g>
+      <g id="house"><path d="M1470 475 L1600 365 L1730 475 M1490 464 L1490 595 L1710 595 L1710 464" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><rect x="1574" y="516" width="52" height="79" fill="#ffffff" stroke="#2b2622" stroke-width="4"/><text x="1600" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Addressee</text></g>
+      <path id="return-arrow" d="M1455 443 C1370 327 1240 327 1155 443 M1155 443 L1167 405 M1155 443 L1194 435" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="caption" x="1310" y="795" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">sender को formal जवाबी सूचना</text>
+    </g>
+    <text id="upu-label" x="1600" y="410" text-anchor="middle" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">UPU form</text>
+    <g id="cn07"><use href="piece:ad-card-cn07" transform="translate(860 240)"/><text id="cn07-text" x="1120" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">CN 07</text></g>
+    <g id="receipt-card">
+      <rect x="820" y="680" width="475" height="280" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:receipt-slip" transform="translate(840 720) scale(0.50)"/>
+      <text x="990" y="745" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Booking</text>
+      <text x="990" y="792" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">receipt</text>
+      <text x="990" y="846" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">बुकिंग रसीद</text>
+      <g id="neq-1"><rect x="990" y="868" width="190" height="62" rx="31" fill="#4b4f58"/><text x="1085" y="913" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#ffffff">≠ AD</text></g>
+    </g>
+    <g id="tracking-card">
+      <rect x="1325" y="680" width="475" height="280" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <g fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><rect x="1350" y="738" width="120" height="92" rx="7" fill="#f3ead6"/><path d="M1410 830 v24 m-37 0 h74 M1368 761 h84 M1368 780 h52 M1368 799 h70"/></g>
+      <text x="1495" y="770" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">Tracking</text>
+      <text x="1495" y="830" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">ट्रैकिंग</text>
+      <g id="neq-2"><rect x="1495" y="868" width="190" height="62" rx="31" fill="#4b4f58"/><text x="1590" y="913" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#ffffff">≠ AD</text></g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'out', '#old-route', {dur: 0.3}],
+      [0.4, 'fade', '#upu-label', {dur: 0.4}],
+      [1.74, 'pop', '#cn07'],
+      [1.74, 'type', '#cn07-text', {cps: 10}],
+      [3.62, 'slide', '#receipt-card', {from: 'down', dist: 100}],
+      [5.74, 'pop', '#neq-1'],
+      [7.16, 'slide', '#tracking-card', {from: 'down', dist: 100}],
+      [8.62, 'pop', '#neq-2']
+    ]
+  }
+  </script>
+</section>

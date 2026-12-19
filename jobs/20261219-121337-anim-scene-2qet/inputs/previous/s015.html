@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s015" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 1 · THREE SERVICES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="hero">
+      <rect x="120" y="220" width="640" height="480" rx="28" fill="#9e1b1b"/>
+      <rect x="120" y="220" width="640" height="480" rx="28" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="170" y="270" width="540" height="380" rx="14" fill="none" stroke="#b8403a" stroke-width="3"/>
+    </g>
+    <text id="ad-big" x="440" y="445" text-anchor="middle" font-family="Inter, sans-serif" font-size="176" font-weight="800" fill="#ffffff">AD</text>
+    <text id="ad-full" x="440" y="535" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Advice of delivery</text>
+    <text id="ad-hi" x="440" y="609" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fde9a6">डिलीवरी की सूचना</text>
+    <g id="route-panel">
+      <rect x="820" y="260" width="980" height="640" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g id="sender-icon">
+      <rect x="900" y="430" width="250" height="165" rx="12" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <path d="M905 438 L1025 520 L1145 438 M905 587 L986 526 M1145 587 L1064 526" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1025" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Sender</text>
+    </g>
+    <g id="house">
+      <path d="M1470 475 L1600 365 L1730 475 M1490 464 L1490 595 L1710 595 L1710 464" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="1574" y="516" width="52" height="79" fill="#ffffff" stroke="#2b2622" stroke-width="4"/>
+      <text x="1600" y="665" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#6f6a63">Addressee</text>
+    </g>
+    <path id="return-arrow" d="M1455 443 C1370 327 1240 327 1155 443 M1155 443 L1167 405 M1155 443 L1194 435" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <text id="caption" x="1310" y="795" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">sender को formal जवाबी सूचना</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.24, 'stamp', '#ad-big'],
+      [1.84, 'words', '#ad-full', {gap: 0.35}],
+      [2.84, 'fade', '#ad-hi', {dur: 0.45}],
+      [3.66, 'fade', '#route-panel', {dur: 0.4}],
+      [3.66, 'fade', '#house', {dur: 0.4}],
+      [3.66, 'fade', '#sender-icon', {dur: 0.4}],
+      [4.46, 'draw', '#return-arrow', {dur: 1.2}],
+      [6.48, 'words', '#caption', {gap: 0.18}],
+      [6.48, 'highlight', '#caption', {words: 'formal जवाबी सूचना', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
