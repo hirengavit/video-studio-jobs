@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s164" data-in="cut" data-dur="12.870" data-section="PART 7 · PAYMENT AND DEMURRAGE" data-series="FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="timeline-shift">
+<g id="reassessment-timeline">
+  <rect x="150" y="226" width="1620" height="430" rx="30" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="time-bar">
+    <path d="M200 520H1720" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    <path d="M200 502V538M1720 502V538" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <rect id="segment-before" x="204" y="506" width="736" height="28" rx="14" fill="#ead9a8" stroke="#6f6a63" stroke-width="3"/>
+  <rect id="segment-after" x="980" y="506" width="736" height="28" rx="14" fill="#ead9a8" stroke="#6f6a63" stroke-width="3"/>
+  <g id="reassessment-marker">
+    <path d="M960 461V550" stroke="#8a5d00" stroke-width="6"/>
+    <circle cx="960" cy="520" r="19" fill="#fde9a6" stroke="#8a5d00" stroke-width="5"/>
+    <rect x="714" y="382" width="492" height="81" rx="38" fill="#fde9a6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="960" y="438" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Reassessment</text>
+  </g>
+  <text id="label-before" x="572" y="609" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="760" font-size="53" fill="#4b4f58">पहले</text>
+  <text id="label-after" x="1348" y="609" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="760" font-size="53" fill="#4b4f58">बाद</text>
+  <text id="delivery-stay" x="960" y="321" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="790" font-size="58" fill="#2b2622">delivery Post Office में रुकने का समय</text>
+</g>
+<path id="charge-bracket" d="M240 665V690H1680V665" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text id="storage-en" x="960" y="750" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-weight="780" font-size="58" fill="#2b2622">Warehousing charges</text>
+<text id="storage-hi" x="960" y="808" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="720" font-size="52" fill="#6f6a63">भंडारण शुल्क</text>
+</g>
+<g id="free-warning" transform="translate(0,-8)">
+<rect x="506" y="852" width="908" height="88" rx="42" fill="#eeeae4"/>
+<text id="free-phrase" x="570" y="908" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="760" font-size="48" fill="#4b4f58">नई free अवधि</text>
+<text x="927" y="908" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="42" fill="#4b4f58">✕</text>
+<text x="1002" y="908" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="760" font-size="48" fill="#4b4f58">अपने आप नहीं</text>
+</g>
+<g id="repacking-card">
+<rect x="325" y="679" width="1270" height="302" rx="40" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+<g id="repacking-parcel" transform="translate(594,822)">
+<path d="M-129 -52L-95 -88H93L128 -52V83H-129Z" fill="#f3ead6" stroke="#2b2622" stroke-width="6" stroke-linejoin="round"/>
+<path d="M-129 -52H128" stroke="#2b2622" stroke-width="5"/>
+<path d="M-17 -88H25L26 82H-17Z" fill="#fde9a6" stroke="#a36a05" stroke-width="3"/>
+<path d="M-129 12H128" stroke="#9e1b1b" stroke-width="5" opacity=".72"/>
+<path d="M-15 -52H24" stroke="#a36a05" stroke-width="3"/>
+</g>
+<path d="M782 725V939" stroke="#ead9a8" stroke-width="4"/>
+<text id="repacking-en" x="851" y="792" font-family="Inter, Arial, sans-serif" font-weight="790" font-size="79" fill="#2b2622">Repacking</text>
+<text id="repacking-hi" x="853" y="856" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="730" font-size="57" fill="#6f6a63">दोबारा पैकिंग</text>
+<text id="repacking-caption" x="853" y="931" font-family="Noto Sans Devanagari, Inter, sans-serif" font-weight="690" font-size="48" fill="#4b4f58">सफ़र में बचाने के लिए</text>
+</g>
+</svg>
+<script type="text/scene">
+({
+  on:[
+    [0,"draw","#charge-bracket",{dur:.48}],
+    [.10,"type","#storage-en",{cps:34}],
+    [.60,"fade","#storage-hi",{dur:.25}],
+    [4.36,"fade","#free-warning",{dur:.27}],
+    [6.68,"strike","#free-phrase",{color:"#4b4f58",width:5,dur:.35,dim:.25}],
+    [8.01,"out","#free-warning",{dur:.40,scale:.98}],
+    [8.65,"pop","#repacking-card"],
+    [11.75,"fade","#repacking-caption",{dur:.27}]
+  ],
+  update(t,section,$){
+    const v=Math.max(0,Math.min(1,(t-8.01)/.62)), p=v*v*(3-2*v);
+    $("#timeline-shift")[0].setAttribute("transform","translate("+(212*p)+","+(-15*p)+") scale("+(1-.22*p)+")");
+  }
+})
+</script>
+</section>
