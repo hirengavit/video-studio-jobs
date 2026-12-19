@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s008" data-in="fade" data-in-dur="0.5" data-section="PART 1 · THREE SERVICES" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="divider">
+      <rect x="210" y="240" width="1500" height="640" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="210" y="240" width="1500" height="640" rx="20" fill="none" stroke="#fbf7ee" stroke-width="22" stroke-dasharray="1 32" stroke-linecap="round"/>
+      <rect x="265" y="310" width="12" height="50" rx="6" fill="#f2b705"/>
+      <text x="300" y="350" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">PART 1 · भाग 1</text>
+      <text id="title-en" x="290" y="470" font-family="Inter, sans-serif" font-size="79" font-weight="800" fill="#2b2622">Three services,</text>
+      <text x="290" y="570" font-family="Inter, sans-serif" font-size="79" font-weight="800" fill="#2b2622">three jobs</text>
+      <text id="title-hi" x="290" y="685" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#9e1b1b">तीन services, तीन अलग काम</text>
+      <rect x="290" y="765" width="182" height="57" rx="28" fill="#f3ead6"/>
+      <text x="381" y="804" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63">1 / 13</text>
+      <rect x="1015" y="310" width="655" height="480" rx="18" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:insured-envelope-emblem" transform="translate(1030 335) scale(1.2)"/>
+    </g>
+    <g id="needs">
+      <g id="need-1">
+        <rect x="120" y="300" width="540" height="460" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <circle cx="390" cy="464" r="112" fill="#fbf7ee"/>
+        <use href="piece:receipt-slip" transform="translate(329 360) scale(0.55)"/>
+        <text x="390" y="667" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Posting का record</text>
+      </g>
+      <g id="need-2">
+        <rect x="690" y="300" width="540" height="460" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <circle cx="960" cy="464" r="112" fill="#fbf7ee"/>
+        <path d="M960 358 L1040 388 V455 C1040 517 1003 551 960 573 C917 551 880 517 880 455 V388 Z" fill="#f4c9c4" stroke="#9e1b1b" stroke-width="6" stroke-linejoin="round"/>
+        <text x="960" y="487" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="92" font-weight="700" fill="#9e1b1b">₹</text>
+        <text x="960" y="646" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">पैसे के नुकसान से</text>
+        <text x="960" y="706" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">सुरक्षा</text>
+      </g>
+      <g id="need-3">
+        <rect x="1260" y="300" width="540" height="460" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+        <circle cx="1530" cy="464" r="112" fill="#fbf7ee"/>
+        <rect x="1437" y="405" width="186" height="125" rx="9" fill="#fff" stroke="#2b2622" stroke-width="6"/>
+        <path d="M1441 411 L1530 480 L1619 411" fill="none" stroke="#2b2622" stroke-width="6" stroke-linejoin="round"/>
+        <path d="M1590 544 C1652 545 1670 497 1656 458 M1656 458 L1641 477 M1656 458 L1674 472" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="1530" y="646" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">Delivery की</text>
+        <text x="1530" y="706" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">पक्की ख़बर</text>
+      </g>
+      <path id="bracket" d="M390 809 V835 Q390 850 405 850 H1515 Q1530 850 1530 835 V809 M960 850 V872" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text id="bracket-label" x="960" y="932" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">कई एक साथ</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#divider'], [4.38, '#needs']],
+    on: [
+      [0, 'reveal', '#title-en', {dur: 0.6}],
+      [0.66, 'fade', '#title-hi', {dur: 0.5}],
+      [0.66, 'underline', '#title-hi', {color: '#f2b705', width: 9, dur: 0.6}],
+      [4.38, 'pop', '#need-1'],
+      [5.82, 'pop', '#need-2'],
+      [8.12, 'pop', '#need-3'],
+      [10.26, 'draw', '#bracket', {dur: 0.6}],
+      [10.26, 'fade', '#bracket-label', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
