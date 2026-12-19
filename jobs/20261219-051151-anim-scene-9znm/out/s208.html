@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s208" data-in="cut" data-section="PART 9 · VALUABLES" data-series="FOREIGN POST">
+ <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text id="ems-term" x="160" y="260" fill="#2b2622" font-family="Inter, sans-serif" font-size="88" font-weight="800">International EMS</text>
+  <text id="ems-hindi" x="162" y="336" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="53" font-weight="650">अंतरराष्ट्रीय EMS</text>
+  <text id="insured-line" x="160" y="448" fill="#2b2622" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="62" font-weight="750">कीमती चीज़ें → सिर्फ़ insured EMS</text>
+  <g id="ceiling-stamp">
+   <rect x="410" y="560" width="1100" height="300" rx="14" fill="#9e1b1b" stroke="#fbf7ee" stroke-width="12" stroke-linecap="round" stroke-dasharray="1 18"/>
+   <rect x="430" y="580" width="1060" height="260" rx="8" fill="none" stroke="#b8403a" stroke-width="3"/>
+   <text id="ceiling-label" x="960" y="653" text-anchor="middle" fill="#fde9a6" font-family="Inter, sans-serif" font-size="52" font-weight="730">Insurance ceiling</text>
+   <path d="M704 678H1216" fill="none" stroke="#b8403a" stroke-width="3"/>
+  </g>
+  <text id="ceiling-amount" x="960" y="807" text-anchor="middle" fill="#ffffff" font-family="Inter, Noto Sans Devanagari, sans-serif" font-size="112" font-weight="850">₹1,00,000</text>
+  <text id="ceiling-qualifier" x="960" y="951" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="52" font-weight="600">जब तक ज़्यादा value अलग से तय न हो</text>
+ </svg>
+ <script type="text/scene">
+ {
+  camera: [[0, {zoom:1}], [5.52, {zoom:1.016}], [9.25, {zoom:1.04}]],
+  on: [
+    [0.50, "fade", "#ems-hindi", {dur:0.30}],
+    [1.42, "words", "#insured-line", {gap:0.13, dist:12}],
+    [2.76, "underline", "#insured-line", {words:"सिर्फ़", color:"#9e1b1b", width:5, dur:0.38, gap:9}],
+    [4.24, "stamp", "#ceiling-stamp", {from:1.13, rot:-2}],
+    [5.52, "pop", "#ceiling-amount", {spring:"soft", from:0.82}],
+    [7.00, "fade", "#ceiling-qualifier", {dur:0.29}]
+  ]
+ }
+ </script>
+</section>
