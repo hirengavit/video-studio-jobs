@@ -1,0 +1,30 @@
+<section class="vs-scene" id="s222" data-in="cut" data-section="PART 10 · INSURED COMPENSATION" data-series="INTERNATIONAL MAIL">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="refund">
+    <rect x="100" y="170" width="1720" height="810" rx="32" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="295" text-anchor="middle" font-family="Inter, sans-serif" font-size="76" font-weight="700" fill="#9e1b1b">Refunds</text>
+    <text id="separate" x="960" y="386" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">compensation से अलग</text>
+    <g id="loss"><rect x="200" y="425" width="420" height="95" rx="22" fill="#f3ead6"/><text x="410" y="488" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पूरा loss</text></g>
+    <g id="damage"><rect x="660" y="425" width="420" height="95" rx="22" fill="#f3ead6"/><text x="870" y="488" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पूरा damage</text></g>
+    <g id="abstraction"><rect x="1120" y="425" width="600" height="95" rx="22" fill="#f3ead6"/><text x="1420" y="488" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सारा सामान निकला</text></g>
+    <g id="postage"><rect x="200" y="560" width="1520" height="115" rx="20" fill="#fbf7ee"/><text x="275" y="635" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Postage</text></g>
+    <g id="postage-result"><circle cx="1295" cy="617" r="31" fill="#2e7d4f"/><path d="M1279 617 l11 11 22 -24" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="1350" y="635" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2e7d4f">वापस</text></g>
+    <g id="insurance"><rect x="200" y="700" width="1520" height="115" rx="20" fill="#fbf7ee"/><text x="275" y="775" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Insurance fee</text></g>
+    <g id="insurance-result"><circle cx="1295" cy="757" r="31" fill="#4b4f58"/><path d="M1284 746 l22 22 M1306 746 l-22 22" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round"/><text x="1350" y="775" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#4b4f58">वापस नहीं</text></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'pop', '#loss'],
+  [1.08, 'pop', '#damage'],
+  [2.46, 'pop', '#abstraction'],
+  [4.44, 'fade', '#postage', {dur: 0.35}],
+  [4.82, 'pop', '#postage-result'],
+  [6.20, 'fade', '#insurance', {dur: 0.35}],
+  [7.82, 'pop', '#insurance-result']
+ ]
+}
+</script>
+</section>
