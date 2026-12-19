@@ -21,15 +21,14 @@
   
 <rect id="act-year-mark" x="215" y="630" width="237" height="54" rx="12" fill="#f2b705" opacity=".34"/>
 <text x="224" y="672" font-family="Georgia, serif" font-size="52" font-weight="680" fill="#2b2622">Act 1992</text>
+<rect id="policy-card" x="860" y="170" width="920" height="430" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
 <g id="policy-prior">
-    <rect x="860" y="170" width="920" height="430" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
     <path d="M914 355h775M914 465h727M914 507h595" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
     <text x="914" y="305" font-family="Inter, sans-serif" style="font-family:Inter, sans-serif" font-size="81" font-weight="790" fill="#9e1b1b">Policy</text>
     <text x="914" y="425" font-family="'Noto Sans Devanagari', Inter, sans-serif" style="font-family:'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="630" fill="#6f6a63">लागू नीति</text>
   </g>
 <g id="policy">
-  <rect x="860" y="170" width="920" height="430" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
-  <path d="M916 255h52" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
+  <path id="policy-accent" d="M916 255h52" stroke="#f2b705" stroke-width="12" stroke-linecap="round"/>
   <text id="policy-name" x="912" y="361" font-family="Inter, sans-serif" font-size="63" font-weight="800" fill="#9e1b1b">Foreign Trade Policy 2023</text>
   <path d="M914 401h812" stroke="#ead9a8" stroke-width="3"/>
   <g id="date">
@@ -51,7 +50,8 @@
 {
 on:[
 [0.02,'out','#policy-prior',{dur:.24,scale:.99}],
-[.29,'pop','#policy',{spring:'fast',from:.97}],
+[.32,'pulse','#policy-card',{amount:.014}],
+[.32,'fade','#policy-accent',{dur:.26}],
 [.33,'words','#policy-name',{gap:.25,dist:10,spring:'fast'}],
 [2.40,'fade','#date',{dur:.44}],
 [2.68,'highlight','#date-words',{color:'#fde9a6',opacity:.8,dur:.48,pad:9}],
