@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s032" data-in="cut" data-section="PART 2 · INTERNATIONAL REGISTRATION" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="checks">
+      <text x="120" y="225" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Counter की जाँच</text>
+      <rect x="820" y="220" width="980" height="740" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <g id="disc-1"><circle cx="170" cy="310" r="38" fill="#9e1b1b"/><text x="170" y="325" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">1</text></g>
+      <g id="disc-2"><circle cx="170" cy="450" r="38" fill="#9e1b1b"/><text x="170" y="465" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">2</text></g>
+      <g id="disc-3"><circle cx="170" cy="590" r="38" fill="#9e1b1b"/><text x="170" y="605" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">3</text></g>
+      <g id="disc-4"><circle cx="170" cy="730" r="38" fill="#9e1b1b"/><text x="170" y="745" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">4</text></g>
+      <g id="disc-5"><circle cx="170" cy="870" r="38" fill="#9e1b1b"/><text x="170" y="885" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">5</text></g>
+      <rect x="226" y="264" width="310" height="98" rx="8" fill="#fde9a6" opacity="0.35"/>
+      <g id="label-1" fill="#2b2622"><text x="235" y="302" font-family="Inter, sans-serif" font-size="44" font-weight="700">Prepayment</text><text x="235" y="354" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32">अग्रिम भुगतान</text></g>
+      <g id="label-2"><rect x="226" y="404" width="300" height="98" rx="8" fill="#fde9a6"/><text x="235" y="442" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Address</text><text x="235" y="494" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">पता</text></g>
+      <text id="panel-heading" x="890" y="292" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#9e1b1b">पूरा पहले से</text>
+      <g id="panel-1-chips" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">
+        <g id="chip-postage"><rect x="880" y="320" width="860" height="94" rx="16" fill="#f3ead6"/><text x="930" y="382">Postage</text></g>
+        <g id="chip-regfee"><rect x="880" y="430" width="860" height="94" rx="16" fill="#f3ead6"/><text x="930" y="492">Registration fee</text></g>
+        <g id="chip-extra"><rect x="880" y="540" width="860" height="94" rx="16" fill="#f3ead6"/><text x="930" y="602">Extra service charge</text></g>
+        <g id="chip-air"><rect x="880" y="650" width="860" height="94" rx="16" fill="#f3ead6"/><text x="930" y="712">Air charge</text></g>
+        <g id="chip-adfee"><rect x="880" y="760" width="860" height="94" rx="16" fill="#f3ead6"/><text x="930" y="822">AD fee</text></g>
+      </g>
+      <g id="ticks" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+        <path id="tick-1" d="M1630 366 l16 16 32 -35"/><path id="tick-2" d="M1630 476 l16 16 32 -35"/><path id="tick-3" d="M1630 586 l16 16 32 -35"/><path id="tick-4" d="M1630 696 l16 16 32 -35"/><path id="tick-5" d="M1630 806 l16 16 32 -35"/>
+      </g>
+      <use id="envelope" href="piece:registered-intl-envelope" transform="translate(895 240) scale(0.9)"/>
+      <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700">
+        <text id="row-clear" x="1010" y="760" fill="#2b2622">साफ़ और ink में</text>
+        <text id="row-initials" x="1010" y="850" fill="#4b4f58">सिर्फ initials</text>
+        <text id="row-pencil" x="1010" y="940" fill="#4b4f58">आम pencil</text>
+      </g>
+      <path id="tick-clear" d="M927 740 l16 16 32 -35" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      <path id="cross-initials" d="M927 811 l34 34 M961 811 l-34 34" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      <path id="cross-pencil" d="M927 901 l34 34 M961 901 l-34 34" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'out', '#panel-1-chips, #ticks, #panel-heading'],
+      [0.30, 'color', '#label-1', {to: '#6f6a63'}],
+      [0.30, 'slide', '#envelope', {from: 'right'}],
+      [0.68, 'fade', '#label-2', {dur: 0.35}],
+      [1.94, 'words', '#row-clear'],
+      [3.16, 'draw', '#tick-clear'],
+      [4.68, 'words', '#row-initials'],
+      [4.68, 'draw', '#cross-initials'],
+      [7.20, 'words', '#row-pencil'],
+      [7.20, 'draw', '#cross-pencil']
+    ]
+  }
+  </script>
+</section>
