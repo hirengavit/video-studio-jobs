@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s235" data-in="cut" data-section="PART 11 · DAMAGE, COMPLAINTS, SETTLEMENT" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="card1">
+      <rect x="160" y="200" width="1600" height="240" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="265" cy="320" r="46" fill="#9e1b1b"/>
+      <text x="265" y="337" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="52" font-weight="700">1</text>
+      <text id="identity" x="360" y="340" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="600">पहचान, Postmaster की तसल्ली तक</text>
+    </g>
+    <g id="card2">
+      <rect x="160" y="500" width="1600" height="280" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="265" cy="640" r="46" fill="#9e1b1b"/>
+      <text x="265" y="657" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="52" font-weight="700">2</text>
+      <text id="objection" x="360" y="610" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="600">Delivery पर लिखित आपत्ति</text>
+      <text id="complaint" x="360" y="707" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54">या तुरंत complaint · गायब या खराब सामान</text>
+      <path d="M447 721 Q496 728 548 721" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="card3">
+      <rect x="160" y="820" width="1600" height="160" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <circle cx="265" cy="900" r="46" fill="#9e1b1b"/>
+      <text x="265" y="917" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="52" font-weight="700">3</text>
+    </g>
+    <g id="wrapper">
+      <path d="M360 849 L405 849 L413 858 L404 867 L413 876 L405 885 L360 885 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M369 858 L393 858 M369 867 L391 867" stroke="#6f6a63" stroke-width="2"/>
+      <text x="425" y="878" font-family="Inter, sans-serif" font-size="33" fill="#2b2622">Wrapper</text>
+    </g>
+    <g id="packing">
+      <path d="M600 854 L621 844 L642 854 L642 882 L621 892 L600 882 Z M600 854 L621 865 L642 854 M621 865 L621 892" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round"/>
+      <text x="652" y="878" font-family="Inter, sans-serif" font-size="33" fill="#2b2622">Packing</text>
+    </g>
+    <g id="seals">
+      <use href="piece:wax-seal" transform="translate(820 843) scale(0.42)"/>
+      <text x="880" y="878" font-family="Inter, sans-serif" font-size="33" fill="#2b2622">Seals</text>
+    </g>
+    <text id="keep" x="360" y="949" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="600">संभालकर रखें और दिखाएँ</text>
+    <g id="parcel-chip">
+      <rect x="1050" y="840" width="680" height="120" rx="18" fill="#f3ead6"/>
+      <text x="1074" y="886" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="600">Parcel: enquiry पूरी होने तक</text>
+      <text x="1074" y="934" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35">Post Office के पास</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'pop', '#wrapper'],
+      [0.82, 'pop', '#packing'],
+      [1.74, 'pop', '#seals'],
+      [2.36, 'fade', '#keep', {dur: 0.4}],
+      [4.76, 'slide', '#parcel-chip', {from: 'right', dist: 90, spring: 'soft'}],
+      [6.36, 'highlight', '#parcel-chip text:first-of-type', {words: 'enquiry पूरी होने तक', color: '#fde9a6', opacity: 0.8, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
