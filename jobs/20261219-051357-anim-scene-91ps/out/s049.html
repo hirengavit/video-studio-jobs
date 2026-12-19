@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s049" data-section="PART 3 · UNPAID ITEMS AND POSTAGE DUE" data-series="INTERNATIONAL MAIL" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="title" text-anchor="middle">
+    <text x="960" y="220" font-family="Inter, sans-serif" font-weight="700" font-size="65" fill="#9e1b1b">Inward item</text>
+    <text x="960" y="275" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#6f6a63">विदेश से आया item</text>
+  </g>
+  <use href="piece:foreign-route-strip" transform="translate(160 305)"/>
+  <text x="390" y="397" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">विदेश</text>
+  <text x="1530" y="397" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">भारत</text>
+  <g id="arrival" transform="translate(1440 490)">
+    <rect x="0" y="0" width="190" height="120" rx="8" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+    <path d="M4 8 L95 69 L186 8 M4 115 L70 62 M186 115 L120 62" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="140" y="13" width="30" height="30" fill="#f4c9c4" stroke="#9e1b1b" stroke-width="3"/>
+  </g>
+  <g id="return-arrow" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-dasharray="15 13" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1335 690 C1100 780 820 780 580 690"/>
+    <path d="M580 690 L608 684 M580 690 L597 714" stroke-dasharray="none"/>
+  </g>
+  <g id="sender">
+    <path d="M300 840 L400 760 L500 840 V941 H300 Z" fill="#fff" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M282 841 L400 746 L518 841" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="377" y="870" width="46" height="71" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+  </g>
+  <g id="addressee">
+    <path d="M1420 840 L1520 760 L1620 840 V941 H1420 Z" fill="#fff" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M1402 841 L1520 746 L1638 841" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="1497" y="870" width="46" height="71" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+  </g>
+  <g id="delivery-chip">
+    <rect x="1020" y="800" width="355" height="133" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1197" y="849" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">₹ delivery के समय</text>
+    <text x="1197" y="904" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">addressee से</text>
+  </g>
+  <g id="return-chip">
+    <rect x="545" y="816" width="360" height="100" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="725" y="878" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#9e1b1b">लौटे तो sender से</text>
+  </g>
+</svg>
+<script type="text/scene">
+({on: [
+ [0.2, 'fade', '#title', {dur: 0.45}],
+ [1.76, 'pop', '#arrival'],
+ [3.46, 'pop', '#addressee'],
+ [3.46, 'fade', '#delivery-chip', {dur: 0.4}],
+ [7.76, 'draw', '#return-arrow', {dur: 1.0}],
+ [7.76, 'pop', '#sender'],
+ [10.24, 'fade', '#return-chip', {dur: 0.35}]
+]})
+</script>
+</section>
