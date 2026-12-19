@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s038" data-in="cut" data-section="PART 2 · INTERNATIONAL REGISTRATION" data-series="INTERNATIONAL MAIL">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <style>#s038 text { font-family: 'Noto Sans Devanagari', Inter, sans-serif; } #s038 .en { font-family: Inter, sans-serif; }</style>
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="exam">
+      <text x="120" y="225" font-size="52" font-weight="700" fill="#9e1b1b">Exam angle · परीक्षा में</text>
+      <rect x="120" y="260" width="1680" height="700" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M160 415 H1760 M160 550 H1760 M160 685 H1760 M160 820 H1760" stroke="#ead9a8" stroke-width="2"/>
+      <text id="e1" class="en" x="180" y="364" font-size="50" font-weight="700" fill="#2b2622">Letter-post article</text>
+      <g id="e1-pill"><rect x="1120" y="290" width="600" height="94" rx="47" fill="#fde9a6"/><text class="en" x="1420" y="352" text-anchor="middle" font-size="48" font-weight="700" fill="#8a5d00">₹150 per article</text></g>
+      <text id="e2" class="en" x="180" y="499" font-size="50" font-weight="700" fill="#2b2622">M-Bag</text>
+      <g id="e2-pill"><rect x="1120" y="425" width="600" height="94" rx="47" fill="#fde9a6"/><text class="en" x="1420" y="487" text-anchor="middle" font-size="48" font-weight="700" fill="#8a5d00">₹750 per bag</text></g>
+      <text id="e3" class="en" x="180" y="634" font-size="48" font-weight="700" fill="#2b2622">Literature for the blind</text>
+      <g id="e3-pill"><rect x="1120" y="560" width="600" height="94" rx="47" fill="#e2f2e7"/><text class="en" x="1420" y="622" text-anchor="middle" font-size="48" font-weight="700" fill="#2e7d4f">free</text></g>
+      <text id="e4" class="en" x="180" y="769" font-size="50" font-weight="700" fill="#2b2622">Date stamp</text>
+      <g id="e4-pill"><rect x="1120" y="695" width="600" height="94" rx="47" fill="#fde9a6"/><text x="1420" y="756" text-anchor="middle" font-size="39" font-weight="700" fill="#8a5d00">बंद करने वाली tape पर</text></g>
+      <text id="e5" class="en" x="180" y="904" font-size="50" font-weight="700" fill="#2b2622">Small packets</text>
+      <g id="e5-pill"><rect x="1120" y="830" width="600" height="94" rx="47" fill="#eef0f2"/><text x="1430" y="891" text-anchor="middle" font-size="40" font-weight="700" fill="#4b4f58">registration में नहीं</text></g>
+      <path id="e5-cross" d="M1160 858 l32 32 m0 -32 l-32 32" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+      <text x="160" y="1000" class="en" font-size="28" fill="#6f6a63">Post Office Regulations 2024 · Schedule IV, Table VI</text>
+    </g>
+    <g id="trap">
+      <g id="flag"><rect x="120" y="200" width="1680" height="160" rx="28" fill="#9e1b1b"/><text x="180" y="300" font-size="55" font-weight="800" fill="#fff">TRAP · परीक्षा का जाल</text></g>
+      <g id="card-receipt">
+        <rect x="120" y="400" width="790" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="180" y="480" class="en" font-size="52" font-weight="800" fill="#2b2622">Booking receipt</text>
+        <text x="180" y="535" font-size="39" font-weight="600" fill="#6f6a63">बुकिंग रसीद</text>
+        <use href="piece:receipt-slip" transform="translate(360 570) scale(0.85)"/>
+      </g>
+      <g id="card-ad">
+        <rect x="1010" y="400" width="790" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1070" y="480" class="en" font-size="52" font-weight="800" fill="#2b2622">AD form · CN 07</text>
+        <text x="1070" y="535" font-size="39" font-weight="600" fill="#6f6a63">प्राप्ति सूचना प्रपत्र</text>
+        <use href="piece:ad-card-cn07" transform="translate(1160 610) scale(0.9)"/>
+        <text x="1210" y="650" class="en" font-size="30" font-weight="700" fill="#fff">CN 07</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#exam'], [8.30, '#trap']],
+    on: [
+      [0, 'words', '#e3'],
+      [0.98, 'pop', '#e3-pill'],
+      [1.58, 'words', '#e4'],
+      [3.24, 'pop', '#e4-pill'],
+      [5.36, 'words', '#e5'],
+      [6.50, 'pop', '#e5-pill'],
+      [7.52, 'draw', '#e5-cross', {dur: 0.4}],
+      [9.14, 'slide', '#card-receipt', {from: 'left', dist: 100, spring: 'fast'}],
+      [10.40, 'slide', '#card-ad', {from: 'right', dist: 100, spring: 'fast'}]
+    ]
+  }
+  </script>
+</section>
