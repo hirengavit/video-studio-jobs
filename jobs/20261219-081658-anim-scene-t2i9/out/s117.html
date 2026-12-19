@@ -9,6 +9,7 @@
 </g>
 <use href="piece:foreign-parcel-tagged" transform="translate(1221 147) scale(.4)"/>
 </g>
+<g fill="#f8f1e3" stroke="#eee2c7" stroke-width="3"><rect x="140" y="410" width="800" height="550" rx="28"/><rect x="980" y="410" width="800" height="550" rx="28"/></g>
 <g id="carried-layout"><text x="960" y="383" font-family="Noto Sans Devanagari, sans-serif" font-weight="750" font-size="49" fill="#9e1b1b" text-anchor="middle">दो शब्द, दो काम</text>
 <g id="exam-card">
 <rect x="140" y="410" width="800" height="550" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
@@ -42,7 +43,6 @@
 <g id="duty-chip"><rect x="1480" y="897" width="225" height="53" rx="16" fill="#fde9a6"/><text x="1592" y="935" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">+ duty तय</text></g>
 </g>
 </g>
-<rect id="dim-prior" x="125" y="350" width="1670" height="621" fill="#fbf7ee" opacity=".88"/>
 <g id="inward-chip">
   <rect x="815" y="350" width="290" height="62" rx="31" fill="#fde9a6" stroke="#ead9a8" stroke-width="2"/>
   <path d="M848 380h42m-14-14 14 14-14 14" fill="none" stroke="#8a5d00" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -61,8 +61,8 @@
 <script type="text/scene">
 {
   on: [
-    [0.00,"fade","#dim-prior",{dur:.52}],
-    [0.14,"fade","#inward-chip",{dur:.25}],
+    [0.03,"out","#carried-layout",{dur:.54,scale:1}],
+    [0.58,"fade","#inward-chip",{dur:.25}],
     [2.64,"pop","#fpo"],
     [3.14,"fade","#fpo-hi",{dur:.25}],
     [4.88,"pop","#sub-fpo"],
