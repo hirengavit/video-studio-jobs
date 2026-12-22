@@ -1,0 +1,82 @@
+<section class="vs-scene" id="s133" data-in="cut" data-section="PART 6 · UNDELIVERABLE ARTICLES" data-series="RULES · FOREIGN POST" data-dur="10.760">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="deposit">
+ <rect x="140" y="180" width="1640" height="780" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <path d="M164 180H1756Q1780 180 1780 204V276H140V204Q140 180 164 180Z" fill="#9e1b1b"/>
+ <text x="189" y="245" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="760" fill="#fff">Deposit और वापसी · छोटे में</text>
+<rect x="160" y="284" width="1600" height="96" rx="12" fill="#f3ead6"/>
+ <rect x="160" y="392" width="1600" height="96" rx="12" fill="#fbf7ee"/>
+ <rect x="160" y="500" width="1600" height="96" rx="12" fill="#f3ead6"/>
+ <rect x="160" y="608" width="1600" height="96" rx="12" fill="#fbf7ee"/>
+ <rect x="160" y="716" width="1600" height="96" rx="12" fill="#f3ead6"/>
+ <rect x="160" y="824" width="1600" height="96" rx="12" fill="#fbf7ee"/>
+ <rect id="deposit-band" x="160" y="716" width="1600" height="96" rx="12" fill="#fde9a6"/>
+ <g id="deposit-row-1">
+  
+  <circle cx="220" cy="332" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="343" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">1</text>
+  <text id="deposit-label-1" x="283" y="347" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#2b2622">आम deposit: 7 दिन, पूछताछ असफल होने के बाद</text>
+ </g>
+ <g id="deposit-row-2">
+  
+  <circle cx="220" cy="440" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="451" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">2</text>
+  <text id="deposit-label-2" x="283" y="455" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#2b2622">Addressee ने माँगा: अवधि administrative instructions से</text>
+ </g>
+ <g id="deposit-row-3">
+  
+  <circle cx="220" cy="548" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="559" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">3</text>
+  <text id="deposit-label-3" x="283" y="563" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#2b2622">मना / न लेना / बिना बताए पता छोड़ना → तुरंत वापसी</text>
+ </g>
+ <g id="deposit-row-4">
+  
+  <circle cx="220" cy="656" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="667" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">4</text>
+  <text id="deposit-label-4" x="283" y="671" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#2b2622">Sender साफ़ → sender, नहीं तो RLO</text>
+  <g id="rlo-full-name">
+   <rect x="1274" y="622" width="451" height="67" rx="26" fill="#9e1b1b"/>
+   <text x="1499.5" y="667" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="720" fill="#fff">Returned Letter Office</text>
+  </g>
+ </g>
+ <g id="deposit-row-5">
+  
+  <circle cx="220" cy="764" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="775" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">5</text>
+  <text id="deposit-label-5" x="283" y="779" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#6f6a63">Proof of delivery: रोककर नष्ट</text>
+  <line id="pod-destroy-underline" x1="650" y1="791" x2="650" y2="791" stroke="#f2b705" stroke-width="6" stroke-linecap="round" opacity="0"/>
+ </g>
+ <g id="deposit-row-6">
+  
+  <circle cx="220" cy="872" r="23" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <text x="220" y="883" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="760" fill="#9e1b1b">6</text>
+  <text id="deposit-label-6" x="283" y="887" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#6f6a63">मृत addressee: sender, नहीं तो RLO</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1,x:0,y:0}]],
+ update(t,section,$){
+  const clamp=v=>Math.max(0,Math.min(1,v));const smooth=v=>v*v*(3-2*v);
+  const b=smooth(clamp((t-6.08)/.40));const band=$("#deposit-band")[0];if(band)band.setAttribute("y",String(716+108*b));
+  const ink=(id,start)=>{const el=$(id)[0];if(el){const p=smooth(clamp((t-start)/.40));el.setAttribute("fill","rgb("+[111,106,99].map((v,i)=>Math.round(v+([43,38,34][i]-v)*p)).join(",")+")");}};
+  ink("#deposit-label-5",0);ink("#deposit-label-6",6.08);
+  const line=$("#pod-destroy-underline")[0],label=$("#deposit-label-5")[0];if(line&&label){const prefix="Proof of delivery: ";const x=Number(label.getAttribute("x"))+label.getSubStringLength(0,prefix.length),end=Number(label.getAttribute("x"))+label.getComputedTextLength();const p=clamp((t-5.14)/.40);line.setAttribute("x1",String(x));line.setAttribute("x2",String(x+(end-x)*p));line.setAttribute("opacity",p>0?"1":"0");}
+ },
+ on: [
+  [0,"highlight","#deposit-label-1",{words:"7 दिन",color:"#f2b705",opacity:0.38,dur:.001}],
+  [0,"highlight","#deposit-label-2",{words:"administrative instructions",color:"#f2b705",opacity:0.4,dur:.001}],
+  [0,"highlight","#deposit-label-3",{words:"मना",color:"#f2b705",opacity:0.38,dur:.001}],
+  [0,"highlight","#deposit-label-3",{words:"न लेना",color:"#f2b705",opacity:0.38,dur:.001}],
+  [0,"highlight","#deposit-label-3",{words:"पता छोड़ना",color:"#f2b705",opacity:0.38,dur:.001}],
+  [0,"highlight","#deposit-label-3",{words:"तुरंत वापसी",color:"#f2b705",opacity:0.49,dur:.001}],
+  [0,"highlight","#deposit-label-4",{words:"sender,",color:"#f2b705",opacity:0.4,dur:.001}],
+  [0,"highlight","#deposit-label-4",{words:"RLO",color:"#f2b705",opacity:0.4,dur:.001}],
+  [3.22,"highlight","#deposit-label-5",{words:"Proof of delivery",color:"#f2b705",opacity:.39,dur:.43}],
+  [8.02,"highlight","#deposit-label-6",{words:"sender",color:"#f2b705",opacity:.42,dur:.43}]
+ ]
+}
+</script>
+</section>
