@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s246" data-in="cut" data-section="PART 11 · AVAILABILITY AND RECALL" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="redirect">
+      <g id="term-card">
+        <rect x="180" y="220" width="1560" height="440" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+        <rect x="180" y="220" width="1560" height="24" rx="12" fill="#9e1b1b"/>
+        <text x="960" y="340" text-anchor="middle" font-size="52" font-weight="700" fill="#6f6a63" font-family="Inter, sans-serif">Inward accountable item</text>
+        <text x="960" y="463" text-anchor="middle" font-size="96" font-weight="800" fill="#9e1b1b" font-family="Inter, sans-serif">Redirection</text>
+        <text x="960" y="562" text-anchor="middle" font-size="56" font-weight="600" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">पता बदलकर भेजना</text>
+      </g>
+      <g id="request-slip">
+        <rect x="300" y="720" width="1320" height="150" rx="20" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+        <rect x="356" y="752" width="82" height="86" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+        <path d="M369 775 L425 775 M369 792 L425 792 M369 809 L411 809" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+        <text x="988" y="817" text-anchor="middle" font-size="56" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">addressee की लिखित request</text>
+      </g>
+      <text id="office" x="960" y="632" text-anchor="middle" font-size="42" font-weight="700" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif">delivery office से</text>
+      <g id="fee">
+        <circle cx="1500" cy="458" r="156" fill="#ffffff" stroke="#9e1b1b" stroke-width="7"/>
+        <circle cx="1500" cy="458" r="139" fill="none" stroke="#9e1b1b" stroke-width="3"/>
+        <text x="1500" y="458" text-anchor="middle" font-size="94" font-weight="800" fill="#9e1b1b" font-family="Inter, sans-serif">₹6</text>
+        <text x="1500" y="519" text-anchor="middle" font-size="40" font-weight="700" fill="#2b2622" font-family="Inter, sans-serif">per item</text>
+      </g>
+      <g id="free">
+        <rect x="345" y="902" width="1230" height="96" rx="48" fill="#e5f2e8" stroke="#2e7d4f" stroke-width="4"/>
+        <text x="960" y="965" text-anchor="middle" font-size="48" font-weight="700" fill="#2e7d4f" font-family="'Noto Sans Devanagari', Inter, sans-serif">एक ही delivery area में दोनों पते → free</text>
+      </g>
+    </g>
+    <g id="dest">
+      <g id="dest-card">
+        <rect x="180" y="250" width="1560" height="370" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+        <rect x="180" y="250" width="1560" height="24" rx="12" fill="#9e1b1b"/>
+        <text x="300" y="430" font-size="72" font-weight="800" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif">Destination देश में delivery</text>
+        <text x="300" y="516" font-size="48" font-weight="500" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif">गंतव्य देश में वितरण</text>
+        <use href="piece:globe-icon" transform="translate(1390 300) scale(0.85)"/>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#redirect'], [8.73, '#dest']],
+    on: [
+      [0, 'fade', '#office', {dur: 0.4}],
+      [1.66, 'stamp', '#fee', {from: 1.4, rot: -5}],
+      [3.76, 'fade', '#free', {dur: 0.4}],
+      [8.73, 'pop', '#dest-card'],
+    ],
+  }
+  </script>
+</section>
