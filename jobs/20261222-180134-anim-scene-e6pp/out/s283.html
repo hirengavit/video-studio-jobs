@@ -1,0 +1,37 @@
+<section class="vs-scene" id="s283" data-in="fade" data-in-dur="0.3" data-section="KEY POINTS" data-series="RULES · FOREIGN POST" data-dur="11.760">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="env4">
+<use href="piece:recap-envelope-card" transform="translate(260 200)"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="282" text-anchor="middle" font-weight="740" font-size="42" fill="#ffffff">मुख्य बातें · दोहराव</text>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="361" text-anchor="middle" font-weight="720" font-size="42" fill="#9e1b1b">Demurrage · Recall</text>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="424" text-anchor="middle" font-weight="740" font-size="27" fill="#ffffff">4</text>
+<g id="term-1"><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="476" font-size="44" fill="#2b2622" font-weight="730">Air parcel</text><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="517" font-size="34" fill="#6f6a63">हवाई पार्सल</text></g>
+<g id="fact-1"><rect x="910" y="450" width="530" height="66" rx="33" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1175" y="496" text-anchor="middle" font-size="36" fill="#2b2622" font-weight="680">₹1/दिन · ceiling ₹24.50</text></g>
+<path id="tick-1" d="M1494 482l8 8 15 -16" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="term-2"><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="590" font-size="44" fill="#2b2622" font-weight="730">Poste restante</text><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="631" font-size="34" fill="#6f6a63">डाकघर से प्राप्त डाक</text></g>
+<g id="fact-2"><rect x="910" y="564" width="530" height="66" rx="33" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1175" y="610" text-anchor="middle" font-size="36" fill="#2b2622" font-weight="680">ceiling ₹40</text></g>
+<path id="tick-2" d="M1494 596l8 8 15 -16" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="term-3"><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="704" font-size="44" fill="#2b2622" font-weight="730">Outward recall</text><text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="370" y="745" font-size="34" fill="#6f6a63">विदेश भेजी डाक वापस मँगाना</text></g>
+<g id="fact-3"><rect x="910" y="678" width="530" height="66" rx="33" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text font-family="'Noto Sans Devanagari', Inter, sans-serif" id="fact-3-text" x="1175" y="724" text-anchor="middle" font-size="32" fill="#2b2622" font-weight="680">booking office · request fee नहीं</text></g>
+<path id="tick-3" d="M1494 710l8 8 15 -16" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
+<script type="text/scene">
+{on:[
+[0.00,'fade','#term-1',{dur:0.35}],
+[0.94,'pop','#fact-1'],
+[2.94,'draw','#tick-1',{dur:0.34}],
+[5.14,'fade','#term-2',{dur:0.35}],
+[6.20,'pop','#fact-2'],
+[6.48,'draw','#tick-2',{dur:0.34}],
+[7.50,'fade','#term-3',{dur:0.35}],
+[8.84,'fade','#fact-3',{dur:0.36}],
+[11.10,'draw','#tick-3',{dur:0.34}]
+],
+update(t,section,$){
+ const tx=$('#fact-3-text')[0]; if(tx){tx.removeAttribute('textLength');tx.setAttribute('font-size',32); const w=tx.getComputedTextLength(); if(w>494)tx.setAttribute('textLength',494);else tx.removeAttribute('textLength');tx.setAttribute('lengthAdjust','spacingAndGlyphs');}
+}
+}
+</script>
+</section>
