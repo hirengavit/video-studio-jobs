@@ -2,7 +2,7 @@
 <svg viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <text x="140" y="190" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="740" fill="#9e1b1b">Withdrawal · वापस लेना</text>
-<rect x="140" y="210" width="1640" height="150" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect id="sender-card" x="140" y="210" width="1640" height="150" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
 <text x="185" y="263" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="650" fill="#9e1b1b">शर्तें</text>
 <text id="sender" x="185" y="325" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="650" fill="#2b2622">Sender → recall · addressee की सहमति के बिना</text>
 <g id="condition-1" transform="translate(0 -20)">
@@ -41,7 +41,7 @@
 </svg>
 <script type="text/scene">
 {
-  update(t,section,$){const k=Math.max(0,Math.min(1,t/.62));const u=k*k*(3-2*k);for(let i=1;i<=3;i++){const e=$('#condition-'+i)[0];if(e)e.setAttribute('transform','translate(0 '+(-20*i*u)+')');}},
+  update(t,section,$){const k=Math.max(0,Math.min(1,t/.62));const u=k*k*(3-2*k);const card=$('#sender-card')[0];if(card)card.setAttribute('width',String(1640-460*u));for(let i=1;i<=3;i++){const e=$('#condition-'+i)[0];if(e)e.setAttribute('transform','translate(0 '+(-20*i*u)+')');}},
   on:[
     [0,'highlight','#sender',{words:'सहमति के बिना',dur:.001}],
     [0,'slide','#condition-4',{from:'down',dist:42,spring:'soft'}],
