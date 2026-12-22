@@ -23,9 +23,7 @@
 <circle cx="234" cy="715" r="28" fill="#9e1b1b"/>
 <text x="234" y="727" text-anchor="middle" font-size="35" font-weight="740" fill="#fff">3</text>
 <text id="exam-unpaid" x="293" y="690" font-size="44" font-weight="680">Inward unpaid: prepaid rate × 2 ·</text>
-<text id="exam-short" x="293" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680">Inward कम:</text>
- <text id="exam-short-double" x="522" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680">कमी × 2</text>
- <text id="exam-minimum" x="692" y="760" font-family="Inter, sans-serif" font-size="44" font-weight="680">· minimum ₹1</text>
+<text id="exam-short" x="293" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="680">Inward कम: कमी × 2 · minimum ₹1</text>
 </g>
 <g id="exam-row4">
  <rect x="174" y="810" width="1572" height="120" rx="19" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
@@ -36,16 +34,12 @@
 </g>
 </svg>
 <script type="text/scene">
-{camera:[[0,{zoom:1}]],on:[
+{camera:[[0,{zoom:1}]],update(t,section,$){const e=$('#exam-short')[0];if(e)e.textContent='Inward कम:'+(t>=0.08?' कमी':'')+(t>=0.56?' ×':'')+(t>=0.74?' 2':'')+(t>=1.62?' · minimum':'')+(t>=1.82?' ₹1':'');},on:[
  [0,"highlight","#exam-unpaid",{words:"× 2",color:"#f2b705",opacity:.35,dur:.01}],
- [0,"type","#exam-short-double",{cps:19}],
- [1.62,"type","#exam-minimum",{cps:26}],
  [2.92,"fade","#exam-row4",{dur:.40}],
  [2.92,"color","#exam-line2",{to:"#6f6a63",dur:.42}],
  [2.92,"color","#exam-unpaid",{to:"#6f6a63",dur:.42}],
  [2.92,"color","#exam-short",{to:"#6f6a63",dur:.42}],
- [2.92,"color","#exam-short-double",{to:"#6f6a63",dur:.42}],
- [2.92,"color","#exam-minimum",{to:"#6f6a63",dur:.42}],
  [6.92,"highlight","#exam-line4",{words:"बिना charge",color:"#f2b705",opacity:.35,dur:.44}]
 ]}
 </script>
