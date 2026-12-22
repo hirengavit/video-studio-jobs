@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s192" data-in="fade" data-in-dur="0.4" data-section="PART 8 · INSURANCE AND AD" data-series="RULES · FOREIGN POST" data-dur="12.190">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="onward">
+<rect x="140" y="220" width="760" height="580" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M166 221H874Q899 221 899 246V417H141V246Q141 221 166 221Z" fill="#9e1b1b"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="520" y="300" text-anchor="middle" font-size="62" font-weight="780" fill="#ffffff">Fresh insurance fee</text>
+<text id="insurance-hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="520" y="362" text-anchor="middle" font-size="40" font-weight="670" fill="#ffffff">नया बीमा शुल्क</text>
+<g id="redirect-fact"><rect x="191" y="449" width="658" height="125" rx="20" fill="#fbf7ee"/>
+<text id="redirect" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="520" y="530" text-anchor="middle" font-size="48" font-weight="670" fill="#2b2622">हर redirection, देश से देश</text></g>
+<g id="onward-fact"><rect x="191" y="623" width="658" height="125" rx="20" fill="#f3ead6"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="520" y="704" text-anchor="middle" font-size="47" font-weight="680" fill="#2b2622">आगे के insured सफ़र की fee</text></g>
+</g>
+<g id="address">
+<rect x="1020" y="220" width="760" height="580" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1046 221H1754Q1779 221 1779 246V417H1021V246Q1021 221 1046 221Z" fill="#f3ead6"/>
+<text id="request-fee" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1400" y="338" text-anchor="middle" font-size="62" font-weight="780" fill="#4b4f58">₹6 request fee</text>
+<line id="fee-strike" x1="1400" x2="1400" y1="316" y2="316" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" opacity="0"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1400" y="523" text-anchor="middle" font-size="52" font-weight="670" fill="#2b2622">पता बदलने की</text>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1400" y="591" text-anchor="middle" font-size="52" font-weight="670" fill="#2b2622">request fee</text>
+<path id="cross" d="M1375 675L1425 725M1425 675L1375 725" fill="none" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+</g>
+<g id="takeaway"><rect x="560" y="900" width="800" height="80" rx="24" fill="#f3ead6"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="960" y="956" text-anchor="middle" font-size="48" font-weight="750" fill="#2b2622">दोनों अलग हैं</text></g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1,x:0,y:0}]],update(t,section,$){const line=$("#fee-strike")[0],txt=$("#request-fee")[0];if(line&&txt){const p=Math.max(0,Math.min(1,(t-10.70)/.31)),w=txt.getComputedTextLength(),x=1400-w/2-4;line.setAttribute("x1",String(x));line.setAttribute("x2",String(x+(w+8)*p));line.setAttribute("opacity",p>0?"1":"0");}},on:[
+[1.92,'pop','#redirect-fact',{spring:'soft'}],
+[3.28,'fade','#insurance-hi',{dur:0.44}],
+[5.76,'fade','#onward-fact',{dur:0.42}],
+[8.04,'slide','#address',{from:'right',dist:64,spring:'soft'}],
+[10.70,'draw','#cross',{dur:0.42}],
+[10.70,'fade','#takeaway',{dur:0.40}]
+]}
+</script>
+</section>
