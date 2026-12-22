@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s254" data-in="cut" data-section="PART 10 · COMPENSATION" data-series="RULES · FOREIGN POST" data-dur="10.340">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="worked-example">
+<rect x="140" y="200" width="620" height="760" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<use href="piece:key-term-stamp" transform="translate(140 224) scale(0.815789)"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="450" y="331" text-anchor="middle" font-size="52" font-weight="760" fill="#9e1b1b">International parcel</text>
+<text font-family="Georgia, serif" x="450" y="419" text-anchor="middle" font-size="45" font-weight="700" fill="#2b2622">40 SDR + 4.5 SDR × kg</text>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="450" y="580" text-anchor="middle" font-size="43" font-weight="690" fill="#6f6a63">kg = वज़न</text>
+<path d="M230 864H665" stroke="#ead9a8" stroke-width="3"/>
+<g id="parcel-weight">
+<use href="piece:parcel-icon" transform="translate(185 480) scale(1.30)"/>
+<rect x="496" y="770" width="132" height="62" rx="14" fill="#fde9a6" stroke="#ead9a8" stroke-width="2"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="562" y="812" text-anchor="middle" font-size="42" font-weight="750" fill="#2b2622">2 kg</text>
+</g>
+<rect x="820" y="200" width="960" height="760" rx="25" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="889" y="263" width="450" height="78" rx="18" fill="#9e1b1b"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1114" y="317" text-anchor="middle" font-size="42" font-weight="740" fill="#ffffff">Example · उदाहरण</text>
+<text id="question" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="889" y="412" font-size="56" font-weight="748" fill="#2b2622">2 kg का international parcel</text>
+<path d="M889 456H1711" stroke="#ead9a8" stroke-width="3"/>
+<text id="work-one" font-family="Georgia, serif" x="905" y="545" font-size="64" fill="#2b2622">40 SDR</text>
+<text id="work-two" font-family="Georgia, serif" x="905" y="636" font-size="64" fill="#2b2622">+ 4.5 × 2</text>
+
+<text id="work-three" font-family="Georgia, serif" x="905" y="727" font-size="64" fill="#2b2622">= 40 + 9</text>
+<g id="work-estimate" fill="#2b2622">
+<text x="905" y="824" font-family="Georgia, serif" font-size="64">=</text>
+<text id="estimate-number" x="969" y="824" font-family="Georgia, serif" font-size="64">49</text>
+<text id="estimate-unit" x="1057" y="824" font-family="Georgia, serif" font-size="64">SDR</text>
+</g>
+<line id="estimate-strike" x1="969" x2="969" y1="802" y2="802" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" opacity="0"/>
+<g id="declared-value">
+<rect x="1247" y="498" width="481" height="133" rx="21" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text x="1487.5" y="547" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">Declared value:</text>
+<text x="1487.5" y="602" text-anchor="middle" font-family="Georgia, serif" font-size="58" font-weight="700" fill="#2b2622">35 SDR</text>
+</g>
+<g id="answer-value">
+<rect x="1307" y="660" width="361" height="107" rx="52" fill="#2e7d4f"/>
+<text x="1487.5" y="734" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="780" fill="#fff">35 SDR</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1,x:0,y:0}]],update(t,section,$){const txt=$("#estimate-number")[0],line=$("#estimate-strike")[0];if(txt&&line&&t>=6.90){const p=Math.max(0,Math.min(1,(t-6.90)/.32)),x=Number(txt.getAttribute("x"))-3,w=txt.getComputedTextLength()+6;line.setAttribute("x1",String(x));line.setAttribute("x2",String(x+w*p));line.setAttribute("opacity",p>0?"1":"0");}},on:[
+[.38,'type','#work-three',{cps:16}],
+[2.12,'fade','#work-estimate',{dur:.12}],
+[2.12,'type','#estimate-number',{cps:14}],
+[2.50,'type','#estimate-unit',{cps:14}],
+[3.96,'slide','#declared-value',{from:'down',dist:34,spring:'soft'}],
+[8.20,'pop','#answer-value',{from:.96,spring:'soft'}]
+]}
+</script>
+</section>
+
