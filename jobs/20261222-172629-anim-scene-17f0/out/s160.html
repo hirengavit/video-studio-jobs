@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s160" data-dur="10.28" data-in="fade" data-in-dur="0.4" data-section="PART 7 · PARCEL INSTRUCTIONS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <rect x="160" y="220" width="1600" height="540" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622" font-size="48" font-weight="650">
+  <text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="220" y="320">Destination देश की अवधि</text>
+  <text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="220" y="566">Sender की अवधि</text>
+ </g>
+ <rect id="destination-period" x="220" y="414" width="814" height="36" rx="18" fill="#9e1b1b"/>
+ <rect id="sender-period" x="220" y="638" width="1480" height="36" rx="18" fill="#e3cf9f" stroke="#2b2622" stroke-opacity=".6" stroke-width="3"/>
+ <line id="return-mark" x1="1034" y1="450" x2="1034" y2="450" stroke="#2b2622" stroke-width="3" stroke-dasharray="10 8" opacity="0"/>
+ <g id="return-parcel">
+  <use href="piece:parcel-icon" transform="translate(914 238) scale(.6)"/>
+  <text x="1140" y="395" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700">यहीं वापसी</text>
+ </g>
+ <g id="takeaway">
+  <rect x="160" y="800" width="1600" height="160" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="184" y="834" width="7" height="92" rx="3" fill="#9e1b1b"/>
+  <text id="takeaway-line" x="960" y="902" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">Sender का निर्देश, कानूनी अवधि नहीं बढ़ाता</text>
+  <line id="takeaway-underline" x1="0" y1="917" x2="0" y2="917" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round" opacity="0"/>
+ </g>
+</svg>
+<script type="text/scene">
+{
+  camera:[[0,{zoom:1,x:0,y:0}]],
+  update(t,section,$){
+    const clamp=v=>Math.max(0,Math.min(1,v));const line=$("#return-mark")[0];if(line){const p=clamp((t-4.22)/.40);line.setAttribute("y2",String(450+188*p));line.setAttribute("opacity",p>0?"1":"0");}
+    const txt=$("#takeaway-line")[0],u=$("#takeaway-underline")[0];if(txt&&u){const full=txt.textContent,phrase="नहीं बढ़ाता",i=full.indexOf(phrase),left=960-txt.getComputedTextLength()/2,x=left+txt.getSubStringLength(0,i),end=left+txt.getComputedTextLength(),p=clamp((t-8.84)/.40);u.setAttribute("x1",String(x));u.setAttribute("x2",String(x+(end-x)*p));u.setAttribute("opacity",p>0?"1":"0");}
+  },
+  on: [
+    [0.32, 'grow', '#destination-period', {axis:'x', origin:'left'}],
+    [1.68, 'grow', '#sender-period', {axis:'x', origin:'left'}],
+    [4.62, 'pop', '#return-parcel'],
+    [6.24, 'slide', '#takeaway', {from:'down',dist:42,spring:'soft'}]
+  ]
+}
+</script>
+</section>
