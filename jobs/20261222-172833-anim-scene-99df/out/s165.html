@@ -1,0 +1,67 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="PART 7 · PARCEL INSTRUCTIONS" data-series="RULES · FOREIGN POST" data-dur="10.700">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="noredirect">
+<rect x="180" y="220" width="720" height="110" rx="24" fill="#fff" stroke="#f2b705" stroke-width="5"/>
+<text x="540" y="290" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="790" fill="#9e1b1b">Redirect न करें</text>
+<path d="M190 760H1730" fill="none" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+<use id="kept-parcel" href="piece:parcel-icon" transform="translate(18 250) scale(1.6)"/>
+<g id="first-address">
+<use href="piece:post-office-icon" transform="translate(653 483) scale(.88)"/>
+<text x="790" y="831" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="710" fill="#2b2622">पहला पता</text>
+</g>
+<g id="delivery-failed">
+<path d="M762 561l60 59m0-59-60 59" fill="none" stroke="#fbf7ee" stroke-width="23" stroke-linecap="round"/>
+<path d="M762 561l60 59m0-59-60 59" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+<text x="790" y="898" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">delivery असफल</text>
+</g>
+<g id="tentative-arrow"><path d="M951 624Q1125 514 1337 602" fill="none" stroke="#6f6a63" stroke-width="5" stroke-dasharray="15 14" stroke-linecap="round"/><path d="M1310 576L1337 602L1300 607" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="second-address">
+<use href="piece:post-office-icon" transform="translate(1363 483) scale(.88)" opacity="0.66"/>
+<text x="1500" y="831" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="710" fill="#6f6a63">दूसरा पता</text>
+</g>
+<g id="redirect-cross">
+<path d="M1131 553l64 64m0-64-64 64" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+<path d="M1392 816H1608" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+</g>
+</g>
+<g id="none">
+<text x="960" y="227" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="59" font-weight="760" fill="#9e1b1b">कोई निर्देश नहीं?</text>
+<use href="piece:foreign-route-strip" transform="translate(160 410)"/>
+<use href="piece:globe-icon" transform="translate(310 488.4) scale(.56)"/>
+<use href="piece:post-office-icon" transform="translate(1368 502.7) scale(.57)"/>
+<text x="429" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">विदेश</text>
+<text x="1490" y="754" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#2b2622">भारत · sender</text>
+<g id="actual-return-arrow">
+<path d="M482 567C780 350 1400 350 1640 508" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-dasharray="15 10"/>
+<path d="M1604 500L1640 508L1622 475" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<!-- The route strip is a piece, not an engine set; these are its adjacent landing surfaces on the actual land contour. -->
+<g id="post-left"><ellipse cx="600" cy="674" rx="47" ry="7" fill="#d4c294"/><circle data-anchor="top" cx="600" cy="674" r="0"/></g>
+<g id="post-right"><ellipse cx="1640" cy="654" rx="47" ry="7" fill="#d4c294"/><circle data-anchor="top" cx="1640" cy="654" r="0"/></g>
+<g id="mark-return-parcel"><use href="piece:parcel-icon" transform="scale(.8)"/><circle data-anchor="base" cx="160" cy="231.2" r="0"/></g>
+<g id="advice-chip">
+<rect x="200" y="846" width="736" height="144" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text x="292" y="905" font-family="Inter, sans-serif" font-size="43" font-weight="730" fill="#4b4f58" textLength="551" lengthAdjust="spacingAndGlyphs">Advice of non-delivery</text>
+<text x="568" y="955" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" font-weight="610" fill="#756f67">अवितरण की सूचना</text>
+</g>
+<path id="advice-strike" d="M292 889H843" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linecap="round"/>
+<g id="return-fees">
+<rect x="984" y="846" width="736" height="144" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<use href="piece:rupee-coin-icon" transform="translate(1020 891) scale(.33)"/>
+<text x="1110" y="931" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="730" fill="#2b2622">वापसी charges: sender</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{shots:[[0,'#noredirect'],[1.22,'#none']],on:[
+[.22,'draw','#redirect-cross',{dur:.35}],
+[0,'place','#mark-return-parcel',{on:'#post-left',x:600}],
+[2.92,'place','#mark-return-parcel',{on:'#post-right',x:1640}],
+[2.92,'reveal','#actual-return-arrow',{from:'left',dur:.78}],
+[4.98,'pop','#advice-chip',{spring:'soft'}],
+[5.62,'draw','#advice-strike',{dur:.36}],
+[7.94,'pop','#return-fees',{spring:'soft'}]
+]}
+</script>
+</section>
