@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s122" data-dur="8.940" data-in="cut" data-section="PART 5 · REDIRECTION CHARGES" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<defs><clipPath id="exam-two-clip"><rect id="exam-two-clip-mask" x="290" y="510" width="0" height="76"/></clipPath></defs>
+<g id="exam">
+  <rect x="140" y="190" width="1640" height="720" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="140" y="214" width="16" height="672" rx="8" fill="#f2b705"/>
+  <text x="207" y="270" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="750" fill="#9e1b1b">Exam angle · परीक्षा की नज़र</text>
+  <path d="M207 300H1711" stroke="#ead9a8" stroke-width="3"/>
+  <g id="exam-one">
+    <circle cx="240" cy="352" r="30" fill="#fde9a6"/>
+    <text x="240" y="364" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">1</text>
+    <text x="294" y="360" font-family="Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">Accountable international request:</text>
+    <text id="exam-one-detail" x="294" y="421" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="600" fill="#2b2622">खास recall + redirection ढाँचा (Reg. 119A)</text>
+  </g>
+  <g id="exam-two">
+    <circle cx="240" cy="492" r="30" fill="#fde9a6"/>
+    <text x="240" y="504" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="700" fill="#2b2622">2</text>
+    <text id="exam-two-title" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="294" y="500" font-size="54" font-weight="700" fill="#2b2622">Free हवाई redirection:</text>
+    <g clip-path="url(#exam-two-clip)"><text id="exam-two-items" x="294" y="561" font-family="Inter,sans-serif" font-size="46" font-weight="600" fill="#2b2622">letters · aerogrammes · postcards</text></g>
+  </g>
+  <g id="exam-three">
+    <circle cx="240" cy="632" r="30" fill="#fde9a6"/>
+    <text x="240" y="644" text-anchor="middle" font-family="Inter,sans-serif" font-size="37" font-weight="700" fill="#2b2622">3</text>
+    <text id="exam-three-title" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="294" y="640" font-size="54" font-weight="700" fill="#2b2622">कम postage वाली redirection:</text>
+    <text id="exam-three-detail" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="294" y="701" font-size="46" font-weight="700" fill="#2b2622">सिर्फ ज़रूरी अंतर</text>
+  </g>
+</g>
+</svg>
+<script type="text/scene">
+{update(t,section,$) {
+ const text=$('#exam-two-items')[0], mask=$('#exam-two-clip-mask')[0];
+ if(!text||!mask)return;
+ const ends=[7, 'letters · aerogrammes'.length, 'letters · aerogrammes · postcards'.length], ts=[1.82,2.72,4.08];
+ const fallback=[142,480,715];
+ let width=0, prev=0;
+ for(let i=0;i<3;i++){
+   let next=fallback[i];
+   try { next=text.getSubStringLength(0,ends[i])+5; } catch(e) {}
+   const q=Math.max(0,Math.min(1,(t-ts[i])/.26));
+   width+=(next-prev)*q;
+   prev=next;
+ }
+ mask.setAttribute('width',String(Math.max(0,width)));
+},on:[
+[0,'fade','#exam-two',{dur:0.10}],
+[0,'words','#exam-two-title',{gap:0.14,dist:13}],
+[5.16,'fade','#exam-three',{dur:0.13}],
+[5.16,'words','#exam-three-title',{gap:0.28,dist:13}],
+[7.40,'fade','#exam-three-detail',{dur:0.27}],
+[7.71,'highlight','#exam-three-detail',{words:'ज़रूरी अंतर',color:'#f2b705',opacity:0.43,pad:6,dur:0.32}]
+]}
+</script>
+</section>
