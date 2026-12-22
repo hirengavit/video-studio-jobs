@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s035" data-in="fade" data-in-dur="0.4" data-dur="11.16" data-section="PART 2 · CUSTOMS AND POSTAGE DUE" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="duty">
+<rect x="140" y="170" width="760" height="550" rx="23" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M162 171H878Q899 171 899 192V368H141V192Q141 171 162 171Z" fill="#9e1b1b"/>
+<text x="520" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="760" fill="#ffffff">Customs duty</text>
+<text x="520" y="327" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#ffffff">सीमा शुल्क</text>
+<path d="M220 528H820" stroke="#ead9a8" stroke-width="2"/>
+<text id="duty-fact" x="520" y="512" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="660" fill="#2b2622">customs कानून से</text>
+</g>
+<g id="fee">
+<rect x="1020" y="170" width="760" height="550" rx="23" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1042 171H1758Q1779 171 1779 192V368H1021V192Q1021 171 1042 171Z" fill="#f2b705"/>
+<text x="1400" y="258" text-anchor="middle" font-family="Inter, sans-serif" font-size="69" font-weight="760" fill="#2b2622">Postal fee</text>
+<text x="1400" y="327" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="650" fill="#2b2622">डाक शुल्क</text>
+<path d="M1100 528H1700" stroke="#ead9a8" stroke-width="2"/>
+<text id="fee-fact" x="1400" y="512" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="660" fill="#2b2622">डाक सेवा या handling का पैसा</text>
+</g>
+<g id="takeaway">
+<rect x="140" y="790" width="1640" height="170" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<text x="352" y="861" font-family="Inter, sans-serif" font-size="45" font-weight="750" fill="#9e1b1b">Inward international items:</text>
+<text id="control" x="352" y="921" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="620" fill="#2b2622">customs control + लागू कानून के नीचे</text>
+<g id="barrier" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M198 921h36m-18 0v-68l97-30 5 16-102 32m25-8-5-15m28 7-5-14m28 7-5-14" />
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ on:[
+  [0.00,'slide','#fee',{from:'right',dist:67,spring:'soft'}],
+  [1.04,'fade','#fee-fact',{dur:.35}],
+  [2.68,'highlight','#fee-fact',{words:'handling'}],
+  [5.06,'reveal','#takeaway',{from:'left',dur:.55}],
+  [7.20,'draw','#barrier',{dur:.65}],
+  [7.20,'underline','#control',{words:'customs control'}]
+ ]
+}
+</script>
+</section>
