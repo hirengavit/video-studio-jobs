@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 7 · PARCEL INSTRUCTIONS" data-series="RULES · FOREIGN POST" data-dur="9.300">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cod-settled">
+<rect x="160" y="220" width="840" height="540" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="212" y="322" font-size="68" font-weight="780" fill="#9e1b1b">COD parcel</text>
+<path d="M211 356H947" stroke="#ead9a8" stroke-width="2"/>
+<use href="piece:parcel-icon" transform="translate(101 297) scale(1.2)"/>
+<rect x="343" y="584" width="121" height="57" rx="11" fill="#9e1b1b"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="404" y="624" text-anchor="middle" font-size="37" font-weight="780" fill="#ffffff">COD</text>
+<text id="collect" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="515" y="494" font-size="44" font-weight="690" fill="#2b2622">COD रकम वसूलकर</text>
+<g id="other-recipient">
+<path d="M518 534H575M559 522L575 534L559 546" stroke="#9e1b1b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="515" y="606" font-size="43" font-weight="690" fill="#2b2622">किसी और को delivery</text>
+</g>
+<g id="charge-coin"><use href="piece:rupee-coin-icon" transform="translate(1270 256) scale(1.5)"/></g>
+<g id="charge-chip">
+<rect x="1080" y="605" width="680" height="111" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1420" y="675" text-anchor="middle" font-size="45" font-weight="735" fill="#2b2622">नए निर्देश पर: एक charge</text>
+</g>
+</g>
+<g id="transmission-band">
+ <line id="instruction-route" x1="160" y1="982" x2="160" y2="982" fill="none" stroke="#2b2622" stroke-width="3" stroke-dasharray="10 8" opacity="0"/>
+ <g id="instruction-envelope" opacity="0">
+  <use href="piece:envelope-icon" transform="translate(-97.2 850) scale(.812)"/>
+  <rect x="-66" y="900" width="132" height="42" rx="7" fill="#fbf7ee"/>
+  <text x="0" y="930" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">निर्देश</text>
+ </g>
+ <g id="route-plane"><use href="piece:airmail-plane-icon" transform="translate(160 765) scale(1.1)"/></g>
+ <text id="fastest-route" x="590" y="839" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">सबसे तेज़ air या surface रास्ता</text>
+ <g id="extra-charge-chip">
+  <rect x="1080" y="856" width="680" height="100" rx="22" fill="#fff" stroke="#d9d4cb" stroke-width="2"/>
+  <text id="extra-charge-text" x="1400" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">extra transmission charge</text>
+ </g>
+ <line id="extra-charge-strike" x1="1100" y1="903" x2="1100" y2="903" stroke="#4b4f58" stroke-width="4" stroke-linecap="round" opacity="0"/>
+ <g id="extra-cross" opacity="0" stroke="#4b4f58" stroke-width="4" stroke-linecap="round">
+   <path d="M1714 894l22 22M1736 894l-22 22" fill="none"/>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1,x:0,y:0}]],
+ update(t,section,$){const clamp=v=>Math.max(0,Math.min(1,v));const line=$("#instruction-route")[0];if(line){const p=clamp((t-.84)/.96);line.setAttribute("x2",String(160+840*p));line.setAttribute("opacity",p>0?"1":"0");}
+ const env=$("#instruction-envelope")[0];if(env){const p=clamp((t-.84)/1.36),q=1-Math.pow(1-p,3);env.setAttribute("transform","translate("+(260+440*q)+" 0)");env.setAttribute("opacity",String(clamp((t-.84)/.18)));}
+ const txt=$("#extra-charge-text")[0],strike=$("#extra-charge-strike")[0];if(txt&&strike){const q=clamp((t-6.48)/.40),w=txt.getComputedTextLength(),x=1400-w/2-3;strike.setAttribute("x1",String(x));strike.setAttribute("x2",String(x+(w+6)*q));strike.setAttribute("opacity",q>0?"1":"0");}
+ const cross=$("#extra-cross")[0];if(cross)cross.setAttribute("opacity",String(clamp((t-6.6)/.2)));
+ },
+ on:[
+ [.84,"slide","#route-plane",{from:"left",dist:100,spring:"soft"}],
+ [1.90,"fade","#fastest-route",{dur:.42}],
+ [5.62,"pop","#extra-charge-chip",{spring:"soft"}]
+ ]
+}
+</script>
+</section>
