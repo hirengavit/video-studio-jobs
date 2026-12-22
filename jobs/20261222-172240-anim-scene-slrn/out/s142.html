@@ -60,6 +60,7 @@ update(t,section,$){
  const p=Math.max(0,Math.min(1,(t-11.0)/.40)),a=p*p*(3-2*p);
  const elt=id=>$(id)[0],attr=(el,k,v)=>{if(el)el.setAttribute(k,String(v));},lerp=(v,w)=>v+(w-v)*a;
  const row2=elt("#exception-row-2");if(row2){for(const r of Array.from(row2.children).filter(el=>el.localName==="rect"))attr(r,"height",lerp(134,174));attr(row2.querySelector("circle"),"cy",lerp(492,513));attr(row2.querySelector("text"),"y",lerp(504,525));}
+ attr(elt("#exception-band-2"),"height",lerp(134,174));
  attr(elt("#exception-2-case"),"y",lerp(477,466));attr(elt("#exception-2-rule"),"y",lerp(533,514));
  for(const [id,y0,y1,c0,c1,n0,n1,t0,t1,b0,b1] of [[3,574,612,640,673,652,685,625,659,681,711],[4,722,746,788,807,800,819,773,793,829,845]]){const g=elt("#exception-row-"+id);if(!g)continue;const r=g.querySelector("rect");attr(r,"y",lerp(y0,y1));attr(r,"height",lerp(134,122));attr(g.querySelector("circle"),"cy",lerp(c0,c1));attr(g.querySelector("text"),"y",lerp(n0,n1));attr(elt("#exception-"+id+"-case"),"y",lerp(t0,t1));attr(elt("#exception-"+id+"-rule"),"y",lerp(b0,b1));}
  const ln=elt("#books-exception-underline"),txt=elt("#exception-2-case");if(ln&&txt){const phrase="books नहीं",i=txt.textContent.indexOf(phrase),x=Number(txt.getAttribute("x")),y=Number(txt.getAttribute("y"))+11;const start=x+txt.getSubStringLength(0,i),end=x+txt.getSubStringLength(0,i+phrase.length);const q=Math.max(0,Math.min(1,(t-4.28)/.45));attr(ln,"x1",start);attr(ln,"x2",start+(end-start)*q);attr(ln,"y1",y);attr(ln,"y2",y);attr(ln,"opacity",q>0?1:0);}
