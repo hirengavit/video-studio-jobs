@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s088" data-dur="13.320" data-in="fade" data-in-dur="0.4" data-section="PART 4 · RECALL AND REDIRECTION" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080" font-family="Inter,sans-serif">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="request-column">
+<g id="chip-1"><rect x="140" y="260" width="500" height="104" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text id="chip-text-1" x="390" y="325" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">लिखित request</text></g>
+<g id="chip-2"><rect x="140" y="400" width="500" height="104" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text id="chip-text-2" x="390" y="465" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2b2622">कोई भी कारण</text></g>
+<g id="chip-3"><rect x="140" y="540" width="500" height="104" rx="19" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text id="chip-text-3" x="390" y="581" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">administrative</text><text x="390" y="622" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#2b2622">instructions</text></g>
+</g>
+<g id="quote-card-frame">
+<rect x="700" y="220" width="1100" height="540" rx="21" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M722 221H1778Q1799 221 1799 242V252H701V242Q701 221 722 221Z" fill="#9e1b1b"/>
+<path d="M775 660H1491" stroke="#ead9a8" stroke-width="2"/>
+<text x="779" y="711" font-size="34" fill="#6f6a63">Regulation 119(2)</text>
+</g>
+<g id="quote-line"><text id="quote-text" x="780" y="425" font-family="Georgia,serif" font-size="69" fill="#2b2622">… may be refunded …</text></g>
+<g id="gist"><rect x="773" y="500" width="725" height="100" rx="15" fill="#f3ead6"/><text x="805" y="541" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622" font-weight="650">सार (gist): refund हो सकता है,</text><text x="805" y="588" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#2b2622" font-weight="650">पक्का नहीं</text></g>
+<g id="reg-stamp" transform="translate(1650 608) scale(1.25)"><circle r="95" fill="#fff" stroke="#9e1b1b" stroke-width="5"/><circle r="82" fill="none" stroke="#9e1b1b" stroke-width="2"/><text y="-2" text-anchor="middle" font-size="33" font-weight="750" fill="#9e1b1b">REG.</text><text y="38" text-anchor="middle" font-size="35" font-weight="750" fill="#9e1b1b">119(2)</text></g>
+<g id="pill-1"><rect x="720" y="832" width="315" height="64" rx="32" fill="#2b2622"/><text x="877.5" y="877" text-anchor="middle" font-size="38" font-weight="680" fill="#fff">Postage</text></g>
+<g id="pill-2"><rect x="1075" y="832" width="315" height="64" rx="32" fill="#2b2622"/><text x="1232.5" y="877" text-anchor="middle" font-size="38" font-weight="680" fill="#fff">Special fee</text></g>
+<g id="pill-3"><rect x="1430" y="832" width="315" height="64" rx="32" fill="#2b2622"/><text x="1587.5" y="877" text-anchor="middle" font-size="38" font-weight="680" fill="#fff">Air surcharge</text></g>
+</svg>
+<script type="text/scene">
+{update(t,section,$) {
+ const col = $('#request-column')[0];
+ if (!col) return;
+ const u = Math.max(0,Math.min(1,(t-5.78)/.62));
+ const q = 1-u*u*(3-2*u);
+ col.setAttribute('transform','translate(' + (570*q) + ' ' + (114*q) + ') translate(390 452) scale(' + (1+.2*q) + ') translate(-390 -452)');
+},on:[
+[0.74,'underline','#chip-text-1',{words:'लिखित'}],
+[2.34,'slide','#chip-2',{from:'down'}],
+[4.00,'slide','#chip-3',{from:'down'}],
+[6.40,'fade','#quote-card-frame',{dur:.4}],
+[7.00,'fade','#quote-line',{dur:.4}],
+[8.46,'highlight','#quote-text',{words:'may'}],
+[8.46,'stamp','#reg-stamp',{from:1.08,rot:-4,spring:'soft'}],
+[8.65,'fade','#gist'],
+[9.30,'pop','#pill-1'],
+[10.60,'pop','#pill-2'],
+[12.02,'pop','#pill-3']
+]}
+</script>
+</section>
