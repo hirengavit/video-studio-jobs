@@ -49,11 +49,8 @@
   <use href="piece:parcel-icon" transform="translate(164 477) scale(1.23)"/>
   <path d="M530 806H302m31-24-31 24 31 24" fill="none" stroke="#9e1b1b" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
   <text x="651" y="615" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="760" fill="#2b2622">Foreign parcel की वापसी से</text>
-  <g id="not-cancelled" fill="#9e1b1b" font-size="55" font-weight="760">
-   <text x="651" y="717" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#9e1b1b">charges अपने आप</text>
-   <text id="not-cancelled-phrase" x="1080" y="717" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#9e1b1b">रद्द नहीं</text>
-   <text x="1260" y="717" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#9e1b1b">होते</text>
-  </g>
+  <text id="not-cancelled" x="651" y="717" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="760" fill="#9e1b1b">charges अपने आप रद्द नहीं होते</text>
+  <path id="not-cancelled-mark" d="M1115 735H1115" stroke="#f2b705" stroke-width="6" stroke-linecap="round" fill="none" opacity="0"/>
   <g id="warehousing-chip"><rect x="651" y="790" width="370" height="80" rx="38" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="836" y="843" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">Warehousing</text></g>
   <g id="return-charge-chip"><rect x="1045" y="790" width="472" height="80" rx="38" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1281" y="843" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="720" fill="#2b2622">वापसी के charges</text></g>
  </g>
@@ -69,9 +66,19 @@
   [3.80,'slide','#return-card',{from:'down',dist:56,spring:'soft'}],
   [6.44,'pop','#warehousing-chip',{spring:'soft'}],
   [7.14,'pop','#return-charge-chip',{spring:'soft'}],
-  [8.90,'fade','#not-cancelled',{dur:.30}],
-  [10.00,'underline','#not-cancelled-phrase',{color:'#f2b705',width:6,gap:8,dur:.45}]
- ]
+  [8.90,'fade','#not-cancelled',{dur:.30}]
+ ],
+ update(t, section, $) {
+  const text = $('#not-cancelled')[0], mark = $('#not-cancelled-mark')[0];
+  if (!text || !mark) return;
+  if (t < 10) { mark.setAttribute('opacity','0'); return; }
+  const phrase = 'रद्द नहीं', start = text.textContent.indexOf(phrase), end = start + phrase.length;
+  const left = Number(text.getAttribute('x')) + text.getSubStringLength(0,start);
+  const right = Number(text.getAttribute('x')) + text.getSubStringLength(0,end);
+  const along = Math.min(1,Math.max(0,(t-10)/.45));
+  mark.setAttribute('d', 'M'+left+' 735H'+(left+(right-left)*along));
+  mark.setAttribute('opacity','1');
+ }
 }
 </script>
 </section>
