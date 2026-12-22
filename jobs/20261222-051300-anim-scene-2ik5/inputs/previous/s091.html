@@ -1,0 +1,75 @@
+<section class="vs-scene" id="s091" data-in="cut" data-section="PART 4 · LABELS AND INSCRIPTIONS" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+
+    <!-- carried over from s090, leaving as the envelope takes the stage -->
+    <g id="ceco-card">
+      <use id="braille-card" href="piece:braille-stamp-card" transform="translate(140 250) scale(1.5)"/>
+    </g>
+    <text id="ceco-term" x="1290" y="350" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="96" fill="#2b2622">Cecogrammes</text>
+    <text id="ceco-mean" x="1290" y="430" text-anchor="middle" font-family="Inter, sans-serif" font-weight="600" font-size="52" fill="#9e1b1b">Literature for the Blind</text>
+    <text id="ceco-hi" class="hi" x="1290" y="500" text-anchor="middle" font-size="40" fill="#6f6a63">नेत्रहीनों के लिए साहित्य</text>
+    <g id="tag-cap">
+      <rect x="1250" y="702" width="256" height="64" rx="32" fill="#fde9a6"/>
+      <text class="hi" x="1378" y="748" text-anchor="middle" font-size="44" font-weight="600" fill="#8a5d00">छपा label</text>
+    </g>
+
+    <!-- the envelope: local coords = s090's mini envelope frame (translate 1000 600, scale 0.79 → unit 1) -->
+    <g id="env-grow" transform="translate(1000 600) scale(0.79)">
+      <use id="mini-envelope" href="piece:domestic-envelope" transform="translate(0 0) scale(1)"/>
+      <g id="tag">
+        <rect x="217.7" y="17.7" width="521.5" height="96.2" rx="7.6" fill="#ffffff" stroke="#2b2622" stroke-width="3.8"/>
+        <text x="478.5" y="86.1" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="55.7" fill="#2b2622">CECOGRAMMES</text>
+      </g>
+      <g id="from-lines">
+        <line x1="36" y1="330" x2="206" y2="330" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+        <line x1="36" y1="360" x2="176" y2="360" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- sender callout, left of the envelope beside the From lines -->
+    <g id="sender-call">
+      <text x="270" y="752" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="60" fill="#2b2622">Sender</text>
+      <text class="hi" x="270" y="814" text-anchor="middle" font-size="40" font-weight="500" fill="#6f6a63">प्रेषक का पता</text>
+      <path d="M392 790 L 455 790" class="ink-line"/>
+      <path d="M441 778 L 457 790 L 441 802" class="ink-line"/>
+    </g>
+
+    <!-- heading -->
+    <text id="heading" x="960" y="212" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="62" fill="#9e1b1b">Reduced-rate items</text>
+    <text id="heading-hi" class="hi" x="960" y="272" text-anchor="middle" font-size="38" font-weight="500" fill="#6f6a63">कम दर वाली डाक</text>
+
+    <!-- name strip along the top of the address side -->
+    <g id="top-strip">
+      <rect x="467" y="356" width="626" height="108" rx="8" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <text class="hi" x="497" y="428" font-size="52" font-weight="700" fill="#2b2622">नाम:</text>
+      <line x1="625" y1="430" x2="1058" y2="430" stroke="#6f6a63" stroke-width="4" stroke-dasharray="18 12" stroke-linecap="round"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.03}], [0.9, {zoom: 1}, 'inOut'], [8.54, {zoom: 1.02}]],
+    on: [
+      [0.0, 'out', '#ceco-card', {dur: 0.4}],
+      [0.0, 'out', '#ceco-term', {dur: 0.35}],
+      [0.0, 'out', '#ceco-mean', {dur: 0.35}],
+      [0.0, 'out', '#ceco-hi', {dur: 0.35}],
+      [0.0, 'out', '#tag-cap', {dur: 0.3}],
+      [0.88, 'highlight', '#from-lines', {color: '#f2b705', opacity: 0.45, dur: 0.45, pad: 10}],
+      [1.20, 'fade', '#sender-call', {dur: 0.4}],
+      [2.20, 'out', '#tag', {dur: 0.3}],
+      [2.46, 'type', '#heading', {cps: 20}],
+      [3.54, 'fade', '#heading-hi', {dur: 0.4}],
+      [6.02, 'reveal', '#top-strip', {from: 'left', dur: 0.6}],
+      [7.12, 'pulse', '#top-strip', {amount: 0.06}],
+    ],
+    update(t, section, $) {
+      const k = Math.min(1, Math.max(0, (t - 0.1) / 0.8));
+      const e = k * k * (3 - 2 * k);
+      const x = 1000 + (440 - 1000) * e, y = 600 + (330 - 600) * e, s = 0.79 + (1.35 - 0.79) * e;
+      const g = $('#env-grow');
+      for (const el of g) el.setAttribute('transform', 'translate(' + x + ' ' + y + ') scale(' + s + ')');
+    },
+  }
+  </script>
+</section>
