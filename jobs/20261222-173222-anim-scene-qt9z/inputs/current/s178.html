@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s178" data-in="cut" data-section="PART 7 · PARCEL INSTRUCTIONS" data-series="RULES · FOREIGN POST" data-dur="9.300">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cod-settled">
+<rect x="160" y="220" width="840" height="540" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="212" y="322" font-size="68" font-weight="780" fill="#9e1b1b">COD parcel</text>
+<path d="M211 356H947" stroke="#ead9a8" stroke-width="2"/>
+<use href="piece:parcel-icon" transform="translate(101 297) scale(1.2)"/>
+<rect x="343" y="584" width="121" height="57" rx="11" fill="#9e1b1b"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="404" y="624" text-anchor="middle" font-size="37" font-weight="780" fill="#ffffff">COD</text>
+<text id="collect" font-family="'Noto Sans Devanagari', Inter, sans-serif" x="515" y="494" font-size="44" font-weight="690" fill="#2b2622">COD रकम वसूलकर</text>
+<g id="other-recipient">
+<path d="M518 534H575M559 522L575 534L559 546" stroke="#9e1b1b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="515" y="606" font-size="43" font-weight="690" fill="#2b2622">किसी और को delivery</text>
+</g>
+<g id="charge-coin"><use href="piece:rupee-coin-icon" transform="translate(1270 256) scale(1.5)"/></g>
+<g id="charge-chip">
+<rect x="1080" y="605" width="680" height="111" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="1420" y="675" text-anchor="middle" font-size="45" font-weight="735" fill="#2b2622">नए निर्देश पर: एक charge</text>
+</g>
+</g>
+<g id="transmission-band">
+ <path id="instruction-route" d="M178 944C276 954 382 955 491 924C513 918 540 908 564 892" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-dasharray="12 11" stroke-linecap="round"/>
+ <g id="route-plane"><use href="piece:airmail-plane-icon" transform="translate(178 791) scale(.8)"/></g>
+ <g id="instruction-envelope">
+  <use href="piece:envelope-icon" transform="translate(483 851) scale(.58)"/>
+  <rect x="509" y="899" width="87" height="31" rx="6" fill="#fbf7ee"/>
+  <text x="552.5" y="922" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="26" font-weight="700" fill="#2b2622">निर्देश</text>
+ </g>
+ <text id="fastest-route" x="655" y="881" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">सबसे तेज़ air या surface रास्ता</text>
+ <g id="extra-charge-chip">
+  <rect x="1230" y="820" width="530" height="94" rx="22" fill="#eee8e1" stroke="#cabeb5" stroke-width="2"/>
+  <text x="1495" y="878" text-anchor="middle" textLength="447" lengthAdjust="spacingAndGlyphs" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#4b4f58">extra transmission charge</text>
+ </g>
+ <path id="extra-charge-strike" d="M1271 864H1719" stroke="#4b4f58" stroke-width="6" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+on: [
+ [.84,"draw","#instruction-route",{dur:.52}],
+ [.84,"slide","#route-plane",{from:"left",dist:132,spring:"soft"}],
+ [1.16,"slide","#instruction-envelope",{from:"left",dist:103,spring:"soft"}],
+ [1.80,"fade","#fastest-route",{dur:.42}],
+ [5.62,"pop","#extra-charge-chip",{spring:"soft"}],
+ [6.48,"draw","#extra-charge-strike",{dur:.40}]
+]
+}
+</script>
+</section>
