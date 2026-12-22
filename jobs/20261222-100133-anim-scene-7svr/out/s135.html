@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s135" data-in="cut" data-section="PART 6 · UNDELIVERABLE ARTICLES" data-series="RULES · FOREIGN POST" data-dur="12.560">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="route">
+ <text id="route-heading" x="960" y="230" text-anchor="middle" font-family="Inter, sans-serif" font-size="56" font-weight="740" fill="#9e1b1b">International refused / unclaimed item</text>
+ <use id="route-strip" href="piece:foreign-route-strip" transform="translate(160 410)"/>
+ <use id="route-globe" href="piece:globe-icon" transform="translate(364 465) scale(.60)"/>
+ <use id="route-post-office" href="piece:post-office-icon" transform="translate(1322 465) scale(.61)"/>
+ <g id="route-parcel"><use href="piece:parcel-icon" transform="translate(1435 550) scale(.51)"/></g>
+ <rect x="1133" y="738" width="653" height="75" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+ <text id="delivery-office-label" x="1459.5" y="789" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Delivery office · वितरण डाकघर</text>
+ <g id="fpo-tag">
+  <rect x="702" y="307" width="516" height="139" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="960" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="760" fill="#9e1b1b">Foreign Post Office</text>
+  <text x="960" y="414" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="670" fill="#2b2622">विदेश डाकघर</text>
+ </g>
+ <g id="deceased-rule">
+  <rect x="140" y="880" width="1640" height="100" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <path d="M170 906V954" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+  <text x="960" y="945" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">मृत addressee वाला international article: यही शर्त</text>
+ </g>
+ <path id="alternative-arrow" d="M1554 613Q1642 606 1730 549" stroke="#4b4f58" stroke-width="5" stroke-dasharray="10 10" stroke-linecap="round" fill="none"/>
+ <path id="alternative-tip" d="M1705 547L1730 549L1721 573" stroke="#4b4f58" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+ <path id="alternative-strike" d="M1619 551L1666 620" stroke="#4b4f58" stroke-width="8" stroke-linecap="round" fill="none"/>
+</g>
+</svg>
+<script type="text/scene">
+{
+ update(t,section,$) {
+   const parcel = $('#route-parcel')[0];
+   if (parcel) {
+     const u = Math.max(0,Math.min(1,(t-1.42)/1.30));
+     const e = u*u*(3-2*u);
+     parcel.setAttribute('transform','translate('+(-577*e)+' '+(-17*e-83*Math.sin(Math.PI*u))+')');
+   }
+ },
+ on:[
+ [0,"pop","#fpo-tag",{spring:"soft",from:.96}],
+ [4.14,"fade","#deceased-rule",{dur:.44}],
+ [8.22,"reveal","#alternative-arrow",{from:"left",dur:.45}],
+ [8.63,"draw","#alternative-tip",{dur:.22}],
+ [10.70,"draw","#alternative-strike",{dur:.36}]
+ ]
+}
+</script>
+</section>
