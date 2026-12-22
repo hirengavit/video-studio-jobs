@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s226" data-dur="10.260" data-in="cut" data-section="PART 9 · INQUIRIES AND COMPLAINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080" fill="#2b2622" font-family="Inter,sans-serif">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="960" y="229" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="58" font-weight="750" fill="#9e1b1b">Records कितने समय रखे जाते हैं</text>
+<g id="records">
+<rect x="140" y="280" width="1640" height="680" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="175" y="333" width="184" height="508" rx="18" fill="#f3ead6"/>
+<use href="piece:calendar-icon" transform="translate(191 511) scale(.76)"/>
+<rect id="row1-back" x="389" y="333" width="1356" height="118" rx="16" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+<rect id="row2-back" x="389" y="463" width="1356" height="118" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+<rect id="row3-back" x="389" y="593" width="1356" height="118" rx="16" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+<rect id="row4-back" x="389" y="723" width="1356" height="118" rx="16" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+<text id="record1" x="425" y="409" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="680">Foreign articles पाने/भेजने के records</text>
+<g id="retention1"><rect x="1441" y="355" width="257" height="75" rx="16" fill="#9e1b1b"/><rect x="1449" y="363" width="241" height="59" rx="11" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="2" stroke-dasharray="6 5"/><text x="1569" y="406" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="46" font-weight="740" fill="#fff">18 महीने</text></g>
+<text id="record2" x="425" y="517" font-size="52" font-weight="680">Customs assessment records</text>
+<text id="customs-basis" x="425" y="561" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="500" fill="#6f6a63">assessed / रोके गए items के अंतिम निपटान के बाद</text>
+<g id="retention2"><rect x="1441" y="485" width="257" height="75" rx="16" fill="#9e1b1b"/><rect x="1449" y="493" width="241" height="59" rx="11" fill="none" stroke="#fff" stroke-opacity=".52" stroke-width="2" stroke-dasharray="6 5"/><text x="1569" y="536" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="46" font-weight="740" fill="#fff">18 महीने</text></g>
+<text id="record3" x="425" y="671" font-family="Inter, sans-serif" font-size="50" font-weight="680">Foreign account settlement</text>
+<g id="settlement-date">
+<rect id="settlement-chip" x="1219" y="624" width="479" height="56" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<rect id="settlement-mark" x="1458" y="630" width="0" height="44" rx="6" fill="#fde9a6" opacity="0"/>
+<text id="settlement-basis" x="1458.5" y="665" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="34" font-weight="730" fill="#2b2622">settlement की तारीख से</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'fade','#customs-basis',{dur:.48}],
+ [3.68,'stamp','#retention2'],
+ [5.22,'words','#record3',{gap:.28}],
+ [7.92,'pop','#settlement-date',{spring:'soft'}]
+ ],
+ update(t,section,$){
+  const line=$('#settlement-basis')[0], chip=$('#settlement-chip')[0], mark=$('#settlement-mark')[0];
+  if(!line||!chip||!mark)return;
+  const total=line.getComputedTextLength(), w=total+36, center=1698-w/2;
+  chip.setAttribute('x',1698-w);chip.setAttribute('width',w);line.setAttribute('x',center);
+  const phrase='तारीख से', start=line.textContent.indexOf(phrase), end=start+phrase.length;
+  const left=center-total/2+line.getSubStringLength(0,start);
+  const width=line.getSubStringLength(0,end)-line.getSubStringLength(0,start);
+  const p=Math.max(0,Math.min(1,(t-8.68)/.35));
+  mark.setAttribute('x',left-6);mark.setAttribute('width',(width+12)*p);
+  mark.setAttribute('opacity',t<8.68?'0':'1');
+  line.setAttribute('fill',t<8.68?'#2b2622':'#8a5d00');
+ }
+}
+</script>
+</section>
