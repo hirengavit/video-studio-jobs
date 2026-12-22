@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s208" data-dur="8.900" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 9 · INQUIRIES AND COMPLAINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080" fill="#2b2622" font-family="Inter,sans-serif">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="inquiry">
+<rect x="140" y="240" width="760" height="700" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M164 240H876Q900 240 900 264V400H140V264Q140 240 164 240Z" fill="#9e1b1b"/>
+<text x="520" y="319" text-anchor="middle" font-size="72" font-weight="750" fill="#fff">Inquiry</text>
+<text id="inquiry-hi" x="520" y="373" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="40" font-weight="650" fill="#fff">पूछताछ</text>
+<use href="piece:envelope-icon" transform="translate(330 413) scale(1.4)"/>
+<circle cx="640" cy="510" r="62" fill="#fbf7ee" fill-opacity=".7" stroke="#2b2622" stroke-width="6"/>
+<path d="M684 554L739 608" fill="none" stroke="#2b2622" stroke-linecap="round" stroke-width="13"/>
+<text id="inquiry-fact" x="520" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="48" font-weight="670">article कहाँ है,</text>
+<text id="inquiry-fact-2" x="520" y="748" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="48" font-weight="670">या उसका क्या हुआ?</text>
+<rect id="info-mark" x="375" y="773" width="0" height="55" rx="7" fill="#fde9a6" opacity="0"/>
+<text id="info" x="520" y="816" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="44" font-weight="620">जानकारी माँगती है</text>
+</g>
+<g id="complaint">
+<rect x="1020" y="240" width="760" height="700" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1044 240H1756Q1780 240 1780 264V400H1020V264Q1020 240 1044 240Z" fill="#fde9a6"/>
+<text x="1400" y="319" text-anchor="middle" font-size="72" font-weight="750">Complaint</text>
+<text x="1400" y="373" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="40" font-weight="650">शिकायत</text>
+<use href="piece:complaint-form-sheet" transform="translate(1274 402) scale(.7)"/>
+<text id="complaint-fact" x="1400" y="795" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="670">service की कमी</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.30,'fade','#inquiry-hi',{dur:.30}],
+  [.98,'fade','#inquiry-fact',{dur:.36}],
+  [2.44,'fade','#inquiry-fact-2',{dur:.36}],
+  [4.34,'fade','#info',{dur:.32}],
+  [6.60,'slide','#complaint',{from:'right',dist:80,spring:'soft'}],
+  [7.42,'fade','#complaint-fact',{dur:.36}]
+ ],
+ update(t,section,$){
+  const line=$('#info')[0], mark=$('#info-mark')[0];
+  if(!line||!mark)return;
+  if(t<4.74){mark.setAttribute('opacity','0');return;}
+  const left=520-line.getComputedTextLength()/2;
+  const width=line.getSubStringLength(0,'जानकारी'.length);
+  const p=Math.max(0,Math.min(1,(t-4.74)/.35));
+  mark.setAttribute('x',left-6);mark.setAttribute('width',(width+12)*p);
+  mark.setAttribute('opacity','1');
+ }
+}
+</script>
+</section>
