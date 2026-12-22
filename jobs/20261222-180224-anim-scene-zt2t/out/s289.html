@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s289" data-dur="2.770" data-in="cut" data-section="KEY POINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+ <rect x="-960" y="-1080" width="3840" height="3240" fill="#fbf7ee"/>
+<g id="fm">
+<g id="delay-card">
+<rect x="140" y="300" width="760" height="520" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M164 300H876Q900 300 900 324V440H140V324Q140 300 164 300Z" fill="#9e1b1b"/>
+<text x="520" y="389" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="750" fill="#fff">Force majeure देर</text>
+<text id="no-compensation" x="520" y="616" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">Compensation नहीं</text>
+<path id="no-compensation-cross" d="M498 684l44 44m0-44-44 44" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g id="refund-card">
+<rect x="1020" y="300" width="760" height="520" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1044 300H1756Q1780 300 1780 324V440H1020V324Q1020 300 1044 300Z" fill="#fde9a6"/>
+<text x="1400" y="389" text-anchor="middle" font-family="Inter,sans-serif" font-size="55" font-weight="750" fill="#2b2622">Postage refund</text>
+<text id="separate-right" x="1400" y="616" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="740" fill="#2b2622">अलग हक</text>
+<path id="refund-tick" d="M1371 704l19 20 40-43" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="refund-summary">
+<rect x="140" y="860" width="1640" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<path d="M167 874V966" stroke="#f2b705" stroke-width="7" stroke-linecap="round"/>
+<text id="refund-instructions" x="204" y="905" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">Suspension refund: administrative instructions से</text>
+<rect id="refund-india-mark" x="204" y="926" width="0" height="42" rx="6" fill="#fde9a6" opacity="0"/>
+<text id="refund-india" x="204" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">2026 की सुविधा: सिर्फ भारत में पड़े,</text>
+<rect id="refund-suffix-mark" x="950" y="926" width="0" height="42" rx="6" fill="#fde9a6" opacity="0"/>
+<text id="refund-suffix" x="950" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">विदेश न भेजे</text>
+<g id="refund-article-pulse" opacity="0"><rect id="refund-articles-mark" x="1180" y="926" width="0" height="42" rx="6" fill="#fde9a6"/><text id="refund-articles" x="1180" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">articles</text></g>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1,x:0,y:0}],[1.60,{on:'#refund-summary',zoom:1.15},'inOut']],update(t,section,$){
+ const prefix=$('#refund-india')[0],suffix=$('#refund-suffix')[0],mark=$('#refund-india-mark')[0],suffixMark=$('#refund-suffix-mark')[0];
+ const total=prefix.getComputedTextLength(),content=prefix.textContent,sx=204+total+10,sw=suffix.getComputedTextLength();
+ suffix.setAttribute('x',sx);suffixMark.setAttribute('x',sx-5);suffixMark.setAttribute('width',sw+10);suffixMark.setAttribute('opacity','1');
+ const phrase='भारत में',i=content.indexOf(phrase),x=204+prefix.getSubStringLength(0,i),w=prefix.getSubStringLength(i,phrase.length);
+ mark.setAttribute('x',x-5);mark.setAttribute('width',w+10);mark.setAttribute('opacity','1');
+ const word=$('#refund-articles')[0],wordMark=$('#refund-articles-mark')[0],g=$('#refund-article-pulse')[0],ax=sx+sw+10,aw=word.getComputedTextLength();
+ word.setAttribute('x',ax);wordMark.setAttribute('x',ax-5);wordMark.setAttribute('width',aw+10);
+ const p=Math.max(0,Math.min(1,(t-1.38)/.40)),z=t<1.38?1:1+.08*Math.sin(Math.PI*p),cx=ax+aw/2,cy=947;
+ g.setAttribute('opacity',t<1.38?'0':'1');
+ g.setAttribute('transform','translate('+cx+' '+cy+') scale('+z+') translate('+(-cx)+' '+(-cy)+')');
+}}
+</script>
+</section>
