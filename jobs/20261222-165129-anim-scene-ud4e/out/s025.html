@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s025" data-dur="11.840" data-in="cut" data-section="PART 1 · DELIVERY" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="120" y="194" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#9e1b1b">भारत में delivery · छोटे में</text>
+<rect x="120" y="210" width="1680" height="790" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<g class="delivery-row" id="row-1">
+ <rect x="147" y="226" width="1626" height="172" rx="13" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+ <use href="piece:envelope-icon" transform="translate(170 293) scale(.55)"/><text x="308" y="313" font-family="Inter, sans-serif" font-size="47" font-weight="800" fill="#9e1b1b">2×</text>
+ <text id="delivery-1-1" x="380" y="328" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">2 कोशिशें असफल → घर पर फिर नहीं; arrival notice</text>
+</g>
+<g class="delivery-row" id="row-2">
+ <rect x="147" y="416" width="1626" height="172" rx="13" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+ 
+ <g id="identity-icon" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="190" y="449" width="150" height="105" rx="11" fill="#fff"/>
+  <rect x="200" y="464" width="52" height="56" rx="5" fill="#e9e6df"/>
+  <circle cx="226" cy="479" r="9" fill="#f3ead6"/>
+  <path d="M208 513V507Q210 492 226 492Q242 492 244 507V513Z" fill="#f3ead6"/>
+  <path d="M264 472H328M264 487H328M264 502H314M202 534H328" stroke="#6f6a63" stroke-opacity=".7"/>
+ </g>
+ <text id="delivery-2-1" x="380" y="493" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">पहचान: Passport, PAN card, driving licence वाले items</text>
+<text id="delivery-2-2" x="380" y="548" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="500" fill="#2b2622">और administrative instructions वाले items</text>
+</g>
+<g class="delivery-row" id="row-3">
+ <rect x="147" y="606" width="1626" height="172" rx="13" fill="#fbf7ee" stroke="#ead9a8" stroke-width="2"/>
+ 
+ <use id="inventory-sheet" href="piece:inventory-sheet" transform="translate(196 632) scale(.28)"/>
+ <text id="delivery-3-1" x="380" y="683" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">छेड़छाड़ का शक: Postmaster के सामने खोलें · inventory 2 copies</text>
+<text id="delivery-3-2" x="380" y="738" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="500" fill="#2b2622">signed copy + बिना sign वाला POD sender को</text>
+</g>
+<g class="delivery-row" id="row-4">
+ <rect x="147" y="796" width="1626" height="172" rx="13" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+ 
+ <use id="damaged-parcel-focus" href="piece:parcel-damaged-icon" transform="translate(177 832) scale(.43)"/>
+ <g id="delivery-4-1">
+<text x="380" y="873" font-family="'Noto Sans Devanagari', Inter, sans-serif" textLength="607" lengthAdjust="spacingAndGlyphs" font-size="40" font-weight="650" fill="#2b2622">Damaged accountable item का</text>
+<text id="delivery-notice" x="1002" y="873" font-family="Inter, sans-serif" textLength="124" lengthAdjust="spacingAndGlyphs" font-size="40" font-weight="650" fill="#2b2622">notice:</text>
+</g>
+<path id="delivery-notice-line" d="M1002 884H1115" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+<text id="delivery-4-2" x="380" y="928" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="500" fill="#2b2622">International 15 दिन · Domestic 7 दिन</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{on:'#row-3',zoom:1.08,y:-172}],[3.40,{on:'#row-3',zoom:1.08,y:-172}],[4.20,{on:'#row-4',zoom:1.08,y:-327},'inOut']],
+ on:[
+  [0,'underline','#delivery-1-1',{words:'arrival notice',color:'#9e1b1b',width:4,dur:.001}],
+  [0,'highlight','#delivery-2-1',{words:'driving licence',color:'#f2b705',opacity:.30,dur:.001}],
+  [0,'highlight','#delivery-2-2',{words:'administrative instructions',color:'#f2b705',opacity:.30,dur:.001}],
+  [0,'underline','#delivery-2-1',{words:'पहचान',color:'#9e1b1b',width:4,dur:.001}],
+  [0,'highlight','#delivery-3-1',{words:'inventory 2 copies',color:'#f2b705',opacity:.30,dur:.001}],
+  [0,'highlight','#delivery-3-2',{words:'signed copy',color:'#f2b705',opacity:.30,dur:.001}],
+  [.80,'highlight','#delivery-3-2',{words:'बिना sign वाला POD sender को',color:'#f2b705',opacity:.30}],
+  [3.52,'highlight','#delivery-4-1',{color:'#f2b705',opacity:.30}],
+  [8.96,'draw','#delivery-notice-line',{dur:.36}]
+ ]
+}
+</script>
+</section>
