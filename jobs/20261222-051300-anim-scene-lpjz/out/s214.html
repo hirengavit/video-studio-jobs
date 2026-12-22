@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s214" data-in="cut" data-section="PART 10 · BIOLOGICAL PACKING AND LABELS" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="why">
+      <text x="140" y="248" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">वजह</text>
+      <rect x="140" y="290" width="1640" height="224" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="140" y="548" width="1640" height="224" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <!-- Both starting materials are present at the opening. -->
+      <g id="wet">
+        <path d="M223 347 L284 320 L350 349 L350 421 L284 450 L223 421 Z" fill="#dcecf1" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M223 347 L284 377 L350 349 M284 377 V450" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <text x="405" y="398" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">Wet ice</text>
+      </g>
+      <g id="dry">
+        <path d="M223 605 L284 578 L350 607 L350 679 L284 708 L223 679 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M223 605 L284 635 L350 607 M284 635 V708" fill="none" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M245 625 L263 633 M303 652 L326 641" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round"/>
+        <text x="405" y="656" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">Dry ice</text>
+      </g>
+      <path id="arrow1" d="M760 400 H995 M972 378 L995 400 L972 422" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="water">
+        <path d="M1122 341 C1104 370 1076 392 1076 420 A46 46 0 0 0 1168 420 C1168 392 1140 370 1122 341 Z" fill="#dcecf1" stroke="#2b2622" stroke-width="4"/>
+        <text x="1210" y="417" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">पानी</text>
+      </g>
+      <path id="arrow2" d="M760 658 H995 M972 636 L995 658 L972 680" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="gas">
+        <path d="M1084 685 C1051 685 1047 646 1078 637 C1074 607 1111 594 1130 616 C1149 597 1185 609 1184 637 C1213 640 1215 685 1184 685 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4" stroke-linejoin="round"/>
+        <text x="1230" y="653" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">carbon dioxide</text>
+        <text x="1230" y="710" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">gas</text>
+      </g>
+      <g id="takeaway">
+        <rect x="140" y="824" width="1640" height="142" rx="24" fill="#f3ead6"/>
+        <rect x="185" y="851" width="9" height="88" rx="4" fill="#9e1b1b"/>
+        <text id="takeaway-text" x="225" y="913" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Package अपने refrigerant का खतरा संभाले</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.03, x: 0}]],
+    shots: [[0, '#why']],
+    on: [
+      [1.92, 'draw', '#arrow1', {dur: 0.5}],
+      [2.56, 'pop', '#water', {from: 0.8, spring: 'soft'}],
+      [3.64, 'draw', '#arrow2', {dur: 0.5}],
+      [4.76, 'pop', '#gas', {from: 0.8, spring: 'soft'}],
+      [7.14, 'fade', '#takeaway', {dur: 0.5}],
+      [9.62, 'highlight', '#takeaway-text', {words: 'खतरा', color: '#fde9a6', opacity: 1, dur: 0.45}],
+    ],
+  }
+  </script>
+</section>
