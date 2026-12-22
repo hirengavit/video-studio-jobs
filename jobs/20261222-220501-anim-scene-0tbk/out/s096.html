@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s096" data-in="cut" data-section="PART 4 · RECALL AND REDIRECTION" data-series="RULES · FOREIGN POST" data-dur="13.740">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="offices">
+<text x="960" y="208" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="750" fill="#9e1b1b">Office का फ़र्क</text>
+<path d="M960 280V870" stroke="#ead9a8" stroke-width="3"/>
+<path d="M274 700H916 M1074 700H1646" stroke="#ead9a8" stroke-width="3"/>
+<use id="exchange" href="piece:office-of-exchange" transform="translate(329 326) scale(1.1)"/>
+<text x="510.5" y="522" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="780" fill="#2b2622">OFFICE OF EXCHANGE</text>
+<text x="560" y="782" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Office of Exchange</text>
+<text x="560" y="861" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#6f6a63">विनिमय कार्यालय</text>
+<use id="delivery-office" href="piece:post-office-icon" transform="translate(1160 325) scale(1.25)"/>
+<text id="recall-label" x="560" y="294" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="730" fill="#2b2622">विदेशी sender · inward recall</text>
+
+<path id="exchange-request" d="M823 649Q709 652 541 630m23-11-23 11 18 18" fill="none" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="delivery-request" stroke="#9e1b1b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1600 640Q1624 723 1490 723Q1430 722 1408 688"/><path d="M1432 699L1408 688L1415 713"/></g>
+<text id="redirect-label" x="1360" y="294" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="730" fill="#2b2622">Inward addressee · redirection</text>
+<g id="delivery-caption"><text x="1360" y="782" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Office of delivery</text><text x="1360" y="861" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#6f6a63">वितरण कार्यालय</text></g>
+</g>
+<g id="exam">
+<rect x="120" y="190" width="1680" height="800" rx="26" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<rect x="143" y="213" width="10" height="752" rx="5" fill="#f2b705"/>
+<text x="180" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="760" fill="#9e1b1b">EXAM ANGLE · परीक्षा की नज़र</text>
+<path d="M180 291H1740" stroke="#ead9a8" stroke-width="2"/>
+<g id="exam-badge-1"><circle cx="221" cy="367" r="28" fill="#9e1b1b"/><text x="221" y="379" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="780" fill="#fff">1</text></g>
+<text id="exam-line-1" x="276" y="380" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="670" fill="#2b2622">Outward recall: sender · booking office · कोई request fee नहीं</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ shots:[[0,'#offices'],[7.64,'#exam']],
+ update(t,section,$) {
+   const barrier = $('#exchange #barrier')[0];
+   if (!barrier) return;
+   const u = Math.max(0,Math.min(1,(t-.66)/.68));
+   barrier.setAttribute('transform','rotate('+(-66*u*u*(3-2*u))+' 325 259)');
+ },
+ on:[
+ [0,'highlight','#recall-label',{words:'recall',color:'#f2b705',opacity:.35,pad:5,dur:.01}],
+ [.66,'draw','#exchange-request',{dur:.72}],
+ [3.20,'words','#redirect-label',{gap:.24}],
+ [5.62,'fade','#delivery-caption',{dur:.38}],
+ [5.62,'draw','#delivery-request',{dur:.8}],
+ [8.82,'pop','#exam-badge-1',{from:.96,spring:'soft'}],
+ [8.82,'words','#exam-line-1',{gap:.27}],
+ [12.06,'highlight','#exam-line-1',{words:'कोई request fee नहीं',color:'#f2b705',opacity:.32,pad:5,dur:.52}]
+ ]
+}
+</script>
+</section>
