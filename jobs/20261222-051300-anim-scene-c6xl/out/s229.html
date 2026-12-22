@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s229" data-in="cut" data-section="PART 10 · BIOLOGICAL PACKING AND LABELS" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="b">
+      <g id="headB">
+        <rect x="120" y="170" width="1680" height="116" rx="26" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+        <text x="190" y="248" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#ffffff">Category B</text>
+        <text x="560" y="246" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#fde9a6">श्रेणी B · बाहर के निशान</text>
+      </g>
+      <g id="leftCard">
+        <rect x="120" y="310" width="800" height="370" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <g id="chip">
+          <rect x="160" y="332" width="720" height="80" rx="40" fill="#fde9a6" stroke="#f2b705" stroke-width="3"/>
+          <text x="520" y="384" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#2b2622">Biological substance, Category B</text>
+        </g>
+        <g id="diam">
+          <use href="piece:un3373-diamond" transform="translate(400 420) scale(0.8)"/>
+          <text x="520" y="553" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="900" fill="#2b2622">UN3373</text>
+        </g>
+      </g>
+      <g id="rightCard">
+        <rect x="960" y="310" width="840" height="370" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text x="1380" y="365" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#2b2622">Noninfectious label</text>
+        <g id="vlabel">
+          <use href="piece:violet-bio-label" transform="translate(1210 385) scale(0.53)"/>
+          <text x="1448" y="477" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#111111">MATIERES</text>
+          <text x="1448" y="503" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#111111">BIOLOGIQUES</text>
+          <text x="1448" y="529" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="800" fill="#111111">PERISSABLES</text>
+        </g>
+        <text id="dims" x="1380" y="657" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#8a5d00">violet · 64 × 44 mm</text>
+      </g>
+    </g>
+    <g id="usa">
+      <rect x="390" y="710" width="1140" height="100" rx="50" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="470" y="776" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="800" fill="#2b2622">USA की सीमा:</text>
+      <text id="limit" x="1000" y="776" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">0.5</text>
+      <text id="litre" x="1110" y="776" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b">litre</text>
+    </g>
+    <g id="trap">
+      <rect x="120" y="840" width="1680" height="140" rx="26" fill="#9e1b1b" filter="url(#vs-shadow)"/>
+      <text x="170" y="924" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#fde9a6">TRAP</text>
+      <text id="traptext" x="345" y="924" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#ffffff">packing या label → admissibility की रोक नहीं हटती</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#usa'],
+      [1.98, 'count', '#limit', {to: 0.5, dur: 0.7, decimals: 1}],
+      [2.98, 'fade', '#litre', {dur: 0.25}],
+      [3.78, 'slide', '#trap', {from: 'right', dist: 180}],
+      [7.04, 'underline', '#traptext', {words: 'रोक', color: '#f2b705', width: 5}],
+    ],
+  }
+  </script>
+</section>
