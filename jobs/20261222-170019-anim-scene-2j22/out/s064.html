@@ -1,0 +1,57 @@
+<section class="vs-scene" id="s064" data-in="fade" data-in-dur="0.4" data-dur="10.880" data-section="PART 3 · DEMURRAGE" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<rect x="140" y="173" width="1640" height="180" rx="25" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<use href="piece:rupee-coin-icon" transform="translate(178 183) scale(.8)"/>
+<text x="380" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="750" fill="#9e1b1b">रकम: delivery के समय वसूल</text>
+<path d="M220 716H1640" fill="none" stroke="#dec998" stroke-width="3" stroke-linecap="round"/>
+<g id="house-original" transform="translate(348 440)" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 118H309V276H35Z"/><path d="M6 123L172 10l166 113Z" fill="#9e1b1b"/>
+<path d="M136 274V178H208V274" fill="#fff"/><path d="M60 155h51v55H60zm177 0h51v55h-51z" fill="#fff"/><path d="M85.5 155v55m-25.5-27.5h51m151.5-27.5v55m-25.5-27.5h51M193 224h2" fill="none" stroke-width="3"/>
+</g>
+<g id="house-alternate" transform="translate(1228 440)" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M35 118H309V276H35Z"/><path d="M6 123L172 10l166 113Z" fill="#8b6754"/>
+<path d="M136 274V178H208V274" fill="#fff"/><path d="M60 155h51v55H60zm177 0h51v55h-51z" fill="#fff"/><path d="M85.5 155v55m-25.5-27.5h51m151.5-27.5v55m-25.5-27.5h51M193 224h2" fill="none" stroke-width="3"/>
+</g>
+<path id="alternate-route" d="M829 674H1086M1060 654l26 20-26 20" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-dasharray="12 10" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="address-labels" text-anchor="middle" fill="#2b2622">
+<text x="520" y="806" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720">पहला पता</text>
+<text x="1400" y="806" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="720">दूसरा पता (alternate)</text>
+</g>
+<g id="parcel-travel">
+<g id="parcel-appearance" transform="translate(223 -16)">
+<path d="M457 654l30-23h84l18 23v78H457Z" fill="#f3ead6" stroke="#2b2622" stroke-width="5" stroke-linejoin="round"/>
+<path d="M457 654H589M521 631v101M457 686h132" fill="none" stroke="#8b6754" stroke-width="4"/>
+<rect x="539" y="700" width="34" height="17" rx="2" fill="#fff" stroke="#2b2622" stroke-width="2"/>
+</g>
+<g id="parcel-fee-tag">
+<path d="M674 579L708 632" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+<path d="M449 535H665L688 567L665 600H449Q440 600 440 591V544Q440 535 449 535Z" fill="#fde9a6" stroke="#b68905" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="669" cy="567" r="5" fill="#fff" stroke="#2b2622" stroke-width="2"/>
+<text x="551" y="579" text-anchor="middle" font-family="Inter,sans-serif" font-size="33" font-weight="740" fill="#2b2622">demurrage</text>
+</g>
+</g>
+<g id="delivery-rule-caption">
+<rect x="200" y="868" width="1520" height="110" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+<text id="caption-text" x="960" y="937" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#2b2622">दूसरा addressee पहले पते का demurrage भी देता है</text>
+</g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1}]],
+update(t,section,$) {
+ const g = $('#parcel-travel')[0];
+ if (!g) return;
+ const u = Math.min(1,Math.max(0,(t-5.74)/1.36));
+ g.setAttribute('transform','translate('+(427*u*u*(3-2*u))+' 0)');
+},
+on:[
+[3.50,'draw','#house-original,#house-alternate',{dur:0.61}],
+[3.58,'fade','#address-labels',{dur:0.40}],
+[4.82,'pop','#parcel-appearance',{from:.96,spring:'soft'}],
+[5.74,'draw','#alternate-route',{dur:0.91}],
+[7.62,'fade','#delivery-rule-caption',{dur:0.40}],
+[8.90,'pop','#parcel-fee-tag',{from:.96,spring:'soft'}],
+[8.90,'highlight','#caption-text',{words:'भी',color:'#f2b705',opacity:0.48,pad:5,dur:0.39}]
+]}
+</script>
+</section>
