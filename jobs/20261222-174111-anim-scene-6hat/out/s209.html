@@ -1,0 +1,72 @@
+<section class="vs-scene" id="s209" data-dur="9.440" data-in="cut" data-section="PART 9 · INQUIRIES AND COMPLAINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080" fill="#2b2622" font-family="Inter,sans-serif">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="inquiry">
+<rect id="inquiry-shell" x="140" y="240" width="760" height="700" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M164 240H876Q900 240 900 264V400H140V264Q140 240 164 240Z" fill="#9e1b1b"/>
+<text x="520" y="319" text-anchor="middle" font-size="72" font-weight="750" fill="#fff">Inquiry</text>
+<text id="inquiry-hi" x="520" y="373" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="40" font-weight="650" fill="#fff">पूछताछ</text>
+<g id="inquiry-illustration"><use href="piece:envelope-icon" transform="translate(330 413) scale(1.4)"/>
+<circle cx="640" cy="510" r="62" fill="#fbf7ee" fill-opacity=".7" stroke="#2b2622" stroke-width="6"/>
+<path d="M684 554L739 608" fill="none" stroke="#2b2622" stroke-linecap="round" stroke-width="13"/></g>
+<text id="inquiry-fact" x="520" y="690" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="48" font-weight="670">article कहाँ है,</text>
+<text id="inquiry-fact-2" x="520" y="748" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="48" font-weight="670">या उसका क्या हुआ?</text>
+<rect id="info-mark" x="375" y="773" width="0" height="55" rx="7" fill="#fde9a6" opacity="0"/>
+<text id="info" x="520" y="816" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="44" font-weight="620">जानकारी माँगती है</text>
+</g>
+<g id="complaint">
+<rect id="complaint-shell" x="1020" y="240" width="760" height="700" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1044 240H1756Q1780 240 1780 264V400H1020V264Q1020 240 1044 240Z" fill="#fde9a6"/>
+<text x="1400" y="319" text-anchor="middle" font-size="72" font-weight="750">Complaint</text>
+<text x="1400" y="373" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="40" font-weight="650">शिकायत</text>
+<use id="complaint-form" href="piece:complaint-form-sheet" transform="translate(1274 402) scale(.7)"/>
+<text id="complaint-fact" x="1400" y="795" font-family="'Noto Sans Devanagari', Inter, sans-serif" text-anchor="middle" font-size="52" font-weight="670">service की कमी</text>
+<g id="complaint-loss"><rect x="1060" y="585" width="330" height="60" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1225" y="627" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="700">loss</text></g>
+<g id="complaint-damage"><rect x="1410" y="585" width="330" height="60" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1575" y="627" text-anchor="middle" font-family="Inter,sans-serif" font-size="40" font-weight="700">damage</text></g>
+<g id="complaint-theft"><rect x="1060" y="662" width="330" height="60" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1225" y="704" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">चोरी</text></g>
+<g id="complaint-other"><rect x="1410" y="662" width="330" height="60" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/><text x="1575" y="704" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700">और शिकायत</text></g>
+</g>
+<g id="compensation-band">
+<rect x="140" y="860" width="1640" height="140" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<use id="receipt-proof" href="piece:receipt-slip" transform="translate(156 867) scale(.34)"/>
+<text x="260" y="947" font-family="Inter, sans-serif" font-size="52" font-weight="760" fill="#9e1b1b">Compensation =</text>
+<text id="timely-complaint" x="738" y="947" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740">समय पर complaint</text>
+<text id="proof-of-booking" x="1250" y="947" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="740">+ booking का सबूत</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'pop','#complaint-loss',{spring:'soft'}],
+ [.90,'pop','#complaint-damage',{spring:'soft'}],
+ [1.76,'pop','#complaint-theft',{spring:'soft'}],
+ [2.40,'pop','#complaint-other',{spring:'soft'}],
+ [4.64,'fade','#compensation-band',{dur:.34}],
+ [6.46,'fade','#timely-complaint',{dur:.35}],
+ [8.20,'fade','#proof-of-booking',{dur:.35}],
+ [8.20,'pop','#receipt-proof',{spring:'soft'}]
+ ],
+ update(t,section,$){
+  const p=Math.max(0,Math.min(1,t/.55)), q=p*p*(3-2*p);
+  const set=(id,k,v)=>{const e=$(id)[0];if(e)e.setAttribute(k,String(v));};
+  set('#inquiry-shell','height',700-110*q);set('#complaint-shell','height',700-110*q);
+  const z=1-.13*q;
+  set('#inquiry-illustration','transform','translate(520 413) scale('+z+') translate(-520 -413)');
+  set('#inquiry-fact','y',690-38*q);set('#inquiry-fact-2','y',748-38*q);
+  set('#info','y',816-42*q);set('#info-mark','y',773-42*q);
+  const info=$('#info')[0];
+  if(info){
+    const left=520-info.getComputedTextLength()/2;
+    set('#info-mark','x',left-6);
+    set('#info-mark','width',info.getSubStringLength(0,'जानकारी'.length)+12);
+    set('#info-mark','opacity',1);
+  }
+  const formScale=.70-.455*q;
+  set('#complaint-form','transform','translate('+(1400-180*formScale)+' 402) scale('+formScale+')');
+  set('#complaint-fact','y',795-245*q);
+  set('#complaint-loss','transform','translate(0 '+(280*(1-q))+')');
+ }
+}
+</script>
+</section>
