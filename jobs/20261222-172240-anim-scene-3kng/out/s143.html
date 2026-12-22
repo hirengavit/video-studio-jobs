@@ -22,9 +22,8 @@
 <circle cx="224" cy="513" r="26" fill="#9e1b1b"/>
 <text x="224" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="730" fill="#fff">2</text>
 <g id="exception-text-2">
-<text id="exception-2-case" x="275" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">बिना registration, बिना कीमत printed papers</text>
-<text id="books-exception" x="1285" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">(books नहीं)</text>
-<path id="books-exception-underline" d="M1301 477q88 6 175 0" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
+<text id="exception-2-case" x="275" y="466" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">बिना registration, बिना कीमत printed papers (books नहीं)</text>
+<line id="books-exception-underline" x1="1150" x2="1300" y1="477" y2="477" fill="none" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round"/>
 <text id="exception-2-rule" x="275" y="514" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="630" fill="#2b2622">नहीं लौटते, जब तक sender का note न हो</text>
 <text id="destination-language" x="275" y="561" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="620" fill="#6f6a63">destination देश में समझी जाने वाली भाषा में</text>
 
@@ -59,8 +58,10 @@
 </svg>
 <script type="text/scene">
 {
- camera:[[0,{zoom:1.034,x:0,y:-6}],[.8,{zoom:1,x:0,y:0},'inOut']],
+ camera:[[0,{zoom:1,x:0,y:0}]],
+ update(t,section,$){const ln=$("#books-exception-underline")[0],txt=$("#exception-2-case")[0];if(ln&&txt){const phrase="books नहीं",i=txt.textContent.indexOf(phrase),x=Number(txt.getAttribute("x"));ln.setAttribute("x1",String(x+txt.getSubStringLength(0,i)));ln.setAttribute("x2",String(x+txt.getSubStringLength(0,i+phrase.length)));}},
  on:[
+ [0,'highlight','#exception-1-rule',{words:'नहीं लौटता',color:'#f2b705',dur:.001}],
  [0,'highlight','#exception-2-rule',{words:'sender का note',color:'#f2b705',opacity:.44,dur:.01}],
  [0,'color','#exception-band-2',{to:'#faf0d3',dur:.35}],
  [0,'fade','#exception-band-3',{dur:.33}],
