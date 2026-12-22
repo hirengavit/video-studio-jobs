@@ -1,0 +1,74 @@
+<section class="vs-scene" id="s131" data-in="cut" data-section="PART 6 · PREPAYMENT AND SHIP MAIL" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+
+    <!-- the newspaper front page, as s129 ended -->
+    <g id="paper">
+      <rect x="140" y="200" width="960" height="800" rx="10" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+      <rect x="140" y="200" width="960" height="110" rx="10" fill="#9e1b1b"/>
+      <text x="620" y="276" font-family="Inter, sans-serif" font-weight="800" font-size="58" fill="#ffffff" text-anchor="middle">THE DAILY NEWS</text>
+      <rect x="182" y="336" width="452" height="56" fill="#fde9a6" opacity="0.9"/>
+      <g id="regn">
+        <text x="190" y="378" font-family="Inter, sans-serif" font-weight="700" font-size="46" fill="#6f6a63">Regn. No. ________</text>
+      </g>
+      <line x1="190" y1="408" x2="1050" y2="408" stroke="#6f6a63" stroke-width="3"/>
+      <g id="lines-a" stroke="#d9d3c7" stroke-width="12" stroke-linecap="round">
+        <line x1="190" y1="935" x2="590" y2="935"/>
+        <line x1="190" y1="965" x2="540" y2="965"/>
+        <line x1="650" y1="935" x2="1050" y2="935"/>
+        <line x1="650" y1="965" x2="990" y2="965"/>
+      </g>
+    </g>
+
+    <g id="licensed-box">
+      <rect x="170" y="700" width="900" height="200" rx="12" fill="#fbf7ee" stroke="#2b2622" stroke-width="4"/>
+    </g>
+    <text id="lic-l1" x="620" y="782" font-family="Inter, sans-serif" font-weight="900" font-size="54" fill="#2b2622" text-anchor="middle">LICENSED TO POST UNDER</text>
+    <text id="lic-l2" x="620" y="858" font-family="Inter, sans-serif" font-weight="900" font-size="54" fill="#2b2622" text-anchor="middle">CASH PAYMENT SYSTEM</text>
+
+    <!-- the bordered Postage Paid / Port Paye mark (20 × 15 proportion) -->
+    <rect id="box-fill" x="440" y="424" width="360" height="270" fill="#fde9a6"/>
+    <rect id="border-box" x="440" y="424" width="360" height="270" fill="none" stroke="#2b2622" stroke-width="10"/>
+    <g id="pp-words">
+      <text id="pp1" x="620" y="535" font-family="Inter, sans-serif" font-weight="800" font-size="44" fill="#2b2622" text-anchor="middle">POSTAGE PAID</text>
+      <text id="pp2" x="620" y="625" font-family="Inter, sans-serif" font-weight="800" font-size="44" fill="#9e1b1b" text-anchor="middle">PORT PAYE</text>
+    </g>
+
+    <!-- the area card -->
+    <g id="area-card">
+      <rect x="1150" y="300" width="410" height="420" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="5"/>
+      <rect x="1150" y="300" width="410" height="90" rx="18" fill="#9e1b1b"/>
+      <rect x="1150" y="360" width="410" height="30" fill="#9e1b1b"/>
+    </g>
+    <text id="area-head" x="1355" y="362" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="46" fill="#ffffff" text-anchor="middle">कम से कम</text>
+    <text id="area" x="1355" y="540" font-family="Inter, sans-serif" font-weight="900" font-size="120" fill="#2b2622" text-anchor="middle">≥ 300</text>
+    <text id="area-unit" x="1355" y="630" font-family="Inter, sans-serif" font-weight="800" font-size="64" fill="#9e1b1b" text-anchor="middle">sq mm</text>
+    <text id="area-hi" x="1355" y="690" class="hi" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63" text-anchor="middle">border वाला हिस्सा</text>
+    <!-- Dimensions attach to the same 20:15 postage impression. -->
+    <g id="dim20" fill="none" stroke="#9e1b1b" stroke-width="4">
+      <path d="M440 462 H800 M440 452 V472 M800 452 V472"/>
+      <path d="M440 462 l16 -8 v16 Z M800 462 l-16 -8 v16 Z" fill="#9e1b1b"/>
+      <text x="620" y="450" fill="#9e1b1b" stroke="none" font-family="Inter, sans-serif" font-size="38" font-weight="800" text-anchor="middle">20 mm</text>
+    </g>
+    <g id="dim15" fill="none" stroke="#9e1b1b" stroke-width="4">
+      <path d="M840 424 V694 M830 424 H850 M830 694 H850"/>
+      <path d="M840 424 l-8 16 h16 Z M840 694 l-8 -16 h16 Z" fill="#9e1b1b"/>
+      <text x="858" y="572" fill="#9e1b1b" stroke="none" font-family="Inter, sans-serif" font-size="38" font-weight="800">15 mm</text>
+    </g>
+    <text id="eq" x="1150" y="815" font-family="Inter, sans-serif" font-weight="800" font-size="54" fill="#2b2622">20 × 15 = 300 sq mm</text>
+    <text id="sqcm" x="1150" y="905" font-family="Inter, sans-serif" font-weight="700" font-size="54" fill="#4b4f58">300 sq cm</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {on: '#border-box', zoom: 1.15, x: 215, y: -22}], [1.0, {zoom: 1}, 'inOut']],
+    on: [
+      [0.44, 'fade', '#dim20', {dur: 0.35}],
+      [1.84, 'fade', '#dim15', {dur: 0.35}],
+      [3.28, 'words', '#eq', {gap: 0.1}],
+      [4.90, 'highlight', '#eq', {words: 'sq mm', color: '#f2b705', dur: 0.45}],
+      [6.46, 'fade', '#sqcm', {dur: 0.35}],
+      [8.02, 'strike', '#sqcm', {color: '#4b4f58', dur: 0.35}]
+    ],
+  }
+  </script>
+</section>
