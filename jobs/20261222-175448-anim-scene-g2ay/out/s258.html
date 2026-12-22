@@ -1,0 +1,70 @@
+<section class="vs-scene" id="s258" data-dur="9.460" data-in="cut" data-section="PART 10 · COMPENSATION" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="compensation-exam">
+ <rect x="140" y="170" width="1640" height="810" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+ <rect x="140" y="170" width="14" height="810" rx="7" fill="#f2b705"/>
+ <text x="202" y="254" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="800" fill="#9e1b1b">Exam angle · परीक्षा की नज़र</text>
+ <path d="M198 279H1722" stroke="#ead9a8" stroke-width="2"/>
+ <g id="exam-row-1">
+  <rect x="198" y="309" width="1524" height="108" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <circle cx="264" cy="363" r="31" fill="#9e1b1b"/>
+  <text x="264" y="376" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">1</text>
+  <text id="exam-line-1" x="330" y="380" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="650" fill="#6f6a63">International compensation: accountable items पर, शर्तों के साथ</text>
+ </g>
+<g id="exam-row-2">
+  <rect x="198" y="449" width="1524" height="108" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <circle cx="264" cy="503" r="31" fill="#9e1b1b"/>
+  <text x="264" y="516" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">2</text>
+  <text id="exam-line-2" x="330" y="520" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="650" fill="#6f6a63">Force majeure से देर → compensation नहीं</text>
+ </g>
+ <path id="force-majeure-cross" d="M1641 488l28 28m0 -28l-28 28" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+<g id="exam-row-3">
+  <rect x="198" y="589" width="1524" height="108" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <circle cx="264" cy="643" r="31" fill="#9e1b1b"/>
+  <text x="264" y="656" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">3</text>
+  <text id="exam-line-3" x="330" y="660" font-family="Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">Registered loss:</text>
+  <text id="registered-sdr" x="705" y="660" font-family="Inter, sans-serif" font-size="45" font-weight="750" fill="#2b2622">30 SDR</text>
+  <text id="registered-value" x="893" y="660" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">या declared value (कम)</text>
+  <text id="registered-postage" x="1430" y="660" font-family="Inter, sans-serif" font-size="43" font-weight="650" fill="#2b2622">+ postage</text>
+</g>
+<g id="exam-row-4">
+  <rect id="row4-bg" x="198" y="729" width="1524" height="108" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <circle id="row4-disc" cx="264" cy="783" r="31" fill="#9e1b1b"/>
+  <text id="row4-number" x="264" y="796" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">4</text>
+  <text id="exam-line-4" x="330" y="800" font-family="Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">Parcel: 40 SDR per item +</text>
+  <text id="parcel-per-kg" x="900" y="800" font-family="Inter, sans-serif" font-size="40" font-weight="650" fill="#2b2622">4.5 SDR/kg</text>
+  <text id="parcel-declared" x="330" y="829" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="650" fill="#2b2622">या declared value (जो कम हो) ·</text>
+  <rect id="ceiling-marker" x="875" y="795" width="0" height="44" rx="7" fill="#f2b705" opacity="0"/>
+  <text id="parcel-ceiling" x="875" y="829" font-family="Inter, sans-serif" font-size="36" font-weight="750" fill="#9e1b1b">130 SDR ceiling</text>
+  <text id="parcel-postage" x="1195" y="829" font-family="Inter, sans-serif" font-size="43" font-weight="650" fill="#2b2622">· + postage</text>
+ </g>
+ <g id="exam-row-5">
+  <rect x="198" y="808" width="1524" height="108" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="2"/>
+  <circle cx="264" cy="862" r="31" fill="#9e1b1b"/>
+  <text x="264" y="875" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#fff">5</text>
+  <text id="exam-line-5" x="330" y="879" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">EMS document: सिर्फ postage</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{update(t,section,$){
+ const v=Math.max(0,Math.min(1,t/.40)),q=v*v*(3-2*v);
+ const set=(sel,k,v)=>$(sel)[0].setAttribute(k,String(v));
+ for(const [id,dy] of [['#exam-row-1',-3],['#exam-row-2',-23],['#force-majeure-cross',-23],['#exam-row-3',-43],['#exam-row-4',-63]])set(id,'transform','translate(0 '+(dy*q)+')');
+ set('#row4-bg','height',108+22*q);set('#row4-disc','cy',783+11*q);set('#row4-number','y',796+11*q);
+ set('#exam-line-4','y',800-24*q);set('#parcel-per-kg','y',800-24*q);
+ const prefix=$('#exam-line-4')[0];set('#parcel-per-kg','x',330+prefix.getComputedTextLength()+12);
+ const d=$('#parcel-declared')[0],c=$('#parcel-ceiling')[0],cx=330+d.getComputedTextLength()+18;
+ set('#parcel-ceiling','x',cx);set('#parcel-postage','x',cx+c.getComputedTextLength()+22);
+ const h=Math.max(0,Math.min(1,(t-4.50)/.44));set('#ceiling-marker','x',cx-5);set('#ceiling-marker','width',(c.getComputedTextLength()+10)*h);set('#ceiling-marker','opacity',.34*h);
+},on:[
+ [0,"highlight","#registered-sdr",{dur:.01}],
+ [0,"fade","#parcel-per-kg",{dur:.34}],
+ [2.14,"fade","#parcel-declared",{dur:.38}],
+ [4.30,"fade","#parcel-ceiling",{dur:.16}],
+ [5.78,"fade","#parcel-postage",{dur:.38}],
+ [6.74,"fade","#exam-row-5",{dur:.36}]
+]}
+</script>
+</section>
