@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s018" data-in="cut" data-section="PART 1 · DELIVERY" data-series="RULES · FOREIGN POST" data-dur="11.160">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="three">
+<text x="140" y="213" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="760" fill="#9e1b1b">Accountable item: 3 बातें</text>
+<g id="point-cards">
+<rect x="140" y="260" width="1640" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="140" y="510" width="1640" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<rect x="140" y="760" width="1640" height="220" rx="23" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+</g>
+<g id="point-badge-1"><circle cx="225" cy="369" r="37" fill="#9e1b1b"/><text x="225" y="383" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="750" fill="#fff">1</text></g>
+<text id="point-line-1" x="301" y="385" font-family="Inter, sans-serif" font-size="51" font-weight="680" fill="#2b2622">Outward accountable item</text>
+
+<text id="point-line-1-tail" x="1000" y="385" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="680" fill="#2b2622">→ post office में पेश करना</text>
+<text id="presenter-receipt" x="301" y="450" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="650" fill="#2b2622" opacity=".8">पेश करने वाले को receipt</text>
+<g id="presentation-slip"><use href="piece:receipt-slip" transform="translate(1658 282) scale(.42)"/></g>
+<g id="point-badge-2"><circle cx="225" cy="619" r="37" fill="#9e1b1b"/><text x="225" y="633" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="750" fill="#fff">2</text></g>
+<text id="tracking-title" x="301" y="604" font-family="Inter, sans-serif" font-size="51" font-weight="680" fill="#2b2622">Tracking</text>
+<text id="tracking-exchange" x="301" y="671" font-family="Inter, sans-serif" font-size="47" font-weight="680" fill="#2b2622">→ electronic data exchange</text>
+<g id="tracking-levels" fill="none" stroke="#ead9a8" stroke-width="4">
+ <rect id="tracking-chip-1" x="1100" y="520" width="210" height="72" rx="22"/>
+ <rect id="tracking-chip-2" x="1326" y="520" width="210" height="72" rx="22"/>
+ <rect id="tracking-chip-3" x="1552" y="520" width="210" height="72" rx="22"/>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{camera:[[0,{zoom:1}]],on:[
+ [0,'words','#point-line-1-tail',{gap:.15}],
+ [2.52,'fade','#presenter-receipt',{dur:.34}],
+ [4.90,'pop','#presentation-slip',{spring:'soft'}],
+ [6.26,'pop','#point-badge-2',{from:.95,spring:'soft'}],
+ [6.26,'words','#tracking-title'],
+ [7.04,'words','#tracking-exchange',{gap:.19}],
+ [8.06,'highlight','#tracking-exchange',{words:'electronic data exchange',color:'#f2b705',opacity:.28,dur:.43}],
+ [10.00,'draw','#tracking-chip-1, #tracking-chip-2, #tracking-chip-3',{dur:.43,stagger:.14}]
+]}
+</script>
+</section>
