@@ -1,0 +1,31 @@
+<section class="vs-scene" id="s158" data-in="fade" data-in-dur="0.4" data-dur="9.32" data-section="PART 7 · PARCEL INSTRUCTIONS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="envelope">
+<use href="piece:envelope-icon" transform="translate(120 230) scale(3.9166667)"/>
+<rect x="138" y="252" width="904" height="650" rx="18" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+<rect x="860" y="320" width="112" height="117" rx="7" fill="#fbf7ee" stroke="#d4c7a4" stroke-width="3" stroke-dasharray="8 9"/>
+<g stroke="#cec6b7" stroke-width="5" stroke-linecap="round"><path d="M515 345h280m-280 44h235m-235 43h260"/></g>
+<g id="instruction-strip"><rect x="226" y="470" width="750" height="380" rx="13" fill="#fffdf5" stroke="#f2b705" stroke-width="4"/>
+<path d="M252 540h698M252 660h698M252 780h698" stroke="#ead9a8" stroke-width="2"/>
+</g></g>
+<text x="1120" y="350" font-family="Inter, sans-serif" font-size="48" font-weight="750" fill="#9e1b1b">Outward foreign article</text>
+<text id="address-side" x="1120" y="429" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="650" fill="#2b2622">पते वाली तरफ़ निर्देश</text>
+<text id="sender-line" x="1120" y="496" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">Sender लिख सकता है</text>
+<g id="address-arrow" fill="none" stroke="#9e1b1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path id="address-arrow-shaft" d="M1120 535C1080 550 1045 585 976 586"/><path id="address-arrow-tip" d="M992 575L976 586l16 11"/></g>
+<g id="language-chip">
+<rect x="1120" y="620" width="660" height="91" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<text x="1450" y="679" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="650" fill="#2b2622">destination देश की भाषा में</text></g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [2.10,'fade','#sender-line'],
+    [3.64,'draw','#address-arrow-shaft',{dur:.5}],
+    [4.04,'fade','#address-arrow-tip',{dur:.1}],
+    [4.14,'fade','#instruction-strip',{dur:.30}],
+    [5.70,'slide','#language-chip',{from:'down',dist:38,spring:'soft'}]
+  ]
+}
+</script>
+</section>
