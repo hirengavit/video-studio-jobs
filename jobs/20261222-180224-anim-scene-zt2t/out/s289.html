@@ -29,7 +29,9 @@
 </g>
 </svg>
 <script type="text/scene">
-{camera:[[0,{zoom:1,x:0,y:0}],[1.60,{on:'#refund-summary',zoom:1.15},'inOut']],update(t,section,$){
+{camera:[[0,{zoom:1,x:0,y:0}],[1.60,{zoom:1.04,x:0,y:10},'inOut']],update(t,section,$){
+ const v=Math.max(0,Math.min(1,t/1.60)),e=v*v*(3-2*v),zs=1+.105*e;
+ $('#refund-summary')[0].setAttribute('transform','translate(960 920) scale('+zs+') translate(-960 -920)');
  const prefix=$('#refund-india')[0],suffix=$('#refund-suffix')[0],mark=$('#refund-india-mark')[0],suffixMark=$('#refund-suffix-mark')[0];
  const total=prefix.getComputedTextLength(),content=prefix.textContent,sx=204+total+10,sw=suffix.getComputedTextLength();
  suffix.setAttribute('x',sx);suffixMark.setAttribute('x',sx-5);suffixMark.setAttribute('width',sw+10);suffixMark.setAttribute('opacity','1');
