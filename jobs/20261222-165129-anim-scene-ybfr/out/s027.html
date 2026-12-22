@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s027" data-dur="11.010" data-in="cut" data-section="PART 1 · DELIVERY" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="exchange">
+<text x="140" y="231" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="780" fill="#9e1b1b">एक आखिरी सुविधा</text>
+<path d="M140 901H1780" fill="none" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+<g id="exchange-building" transform="translate(224 356) scale(1.6)">
+<use href="piece:office-of-exchange"/>
+<text x="165" y="179" text-anchor="middle" font-family="Inter,sans-serif" font-size="20" font-weight="810" fill="#2b2622" textLength="176" lengthAdjust="spacingAndGlyphs">OFFICE OF EXCHANGE</text>
+</g>
+<rect id="exchange-gate" x="492" y="857" width="4" height="4" fill="transparent"/>
+<text id="incoming-addressee" x="1060" y="398" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#2b2622">Inward addressee आए:</text>
+<g id="customs-visit"><rect x="1060" y="475" width="650" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1100" y="535" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="710" fill="#2b2622">customs जाँच के लिए</text></g>
+<g id="document-visit"><rect x="1060" y="635" width="650" height="90" rx="23" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1100" y="695" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="710" fill="#2b2622">documents देने</text></g>
+
+ <g id="exchange-stamp">
+  <use href="piece:key-term-stamp" transform="translate(1060 202) scale(.6)"/>
+  <text x="1288" y="298" text-anchor="middle" font-family="Inter, sans-serif" font-size="41" font-weight="790" fill="#9e1b1b">Office of Exchange</text>
+  <text id="exchange-hindi" x="1288" y="360" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="680" fill="#2b2622">विनिमय कार्यालय</text>
+ </g>
+ <g id="gate-parcel"><use href="piece:parcel-icon" transform="translate(374 685.6) scale(.6)"/></g>
+ <text id="can-deliver-here" x="1060" y="822" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">अनुरोध पर delivery वहीं हो सकती है</text>
+ <g id="exchange-identity">
+  <rect x="1060" y="870" width="718" height="161" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="1089" y="927" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="730" fill="#2b2622">पहचान का सबूत</text>
+  <text id="approval-text" x="1089" y="994" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" font-weight="700" fill="#2b2622">officer in charge को मंज़ूर</text>
+  <use href="piece:id-card-icon" transform="translate(1627 874) scale(.36)"/>
+  <text x="1699" y="1010" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="20" fill="#6f6a63">उदाहरण</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1,x:0,y:0}],[8.40,{zoom:1.048,x:0,y:0}],[9.74,{zoom:1.048,x:0,y:0}],[10.90,{zoom:1,x:0,y:0}]],
+ on:[
+  [.02,'move','#incoming-addressee',{by:[0,80],spring:'soft'}],
+  [.04,'move','#customs-visit',{by:[0,45],spring:'soft'}],
+  [0,'pop','#exchange-stamp',{spring:'snap'}],
+  [.80,'fade','#exchange-hindi',{dur:.34}],
+  [3.26,'fade','#gate-parcel',{dur:.34}],
+  [3.26,'fade','#can-deliver-here',{dur:.38}],
+  [3.88,'highlight','#can-deliver-here',{words:'delivery वहीं',color:'#f2b705',opacity:.33,dur:.38}],
+  [5.64,'pop','#exchange-identity',{from:.96,spring:'soft'}],
+  [8.16,'highlight','#approval-text',{words:'officer in charge',color:'#f2b705',opacity:.33,dur:.44}],
+  [9.74,'underline','#approval-text',{words:'मंज़ूर',color:'#9e1b1b',width:4,gap:4,dur:.42}]
+ ]
+}
+</script>
+</section>
