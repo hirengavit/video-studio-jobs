@@ -1,0 +1,58 @@
+<section class="vs-scene" id="s216" data-in="cut" data-dur="10.220" data-section="PART 9 · INQUIRIES AND COMPLAINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="ways">
+<text x="140" y="247" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="61" font-weight="750" fill="#9e1b1b">Complaint और claim, छोटे में</text>
+<path d="M140 286h1640" stroke="#ead9a8" stroke-width="3"/>
+<svg id="way-icon-1" x="165" y="330" width="300" height="240" viewBox="0 0 300 240" overflow="hidden"><use href="piece:complaint-channel-icons"/></svg>
+<g id="way-label-1">
+<text x="315" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Complaints book</text>
+<text x="315" y="683" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="530" fill="#6f6a63">शिकायत पुस्तिका</text></g>
+<svg id="way-icon-2" x="490" y="330" width="300" height="240" viewBox="300 0 300 240" overflow="hidden"><use href="piece:complaint-channel-icons"/></svg>
+<g id="way-label-2"><rect id="web-band" x="505" y="584" width="270" height="56" rx="12" fill="#fde9a6"/>
+<text x="640" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Web portal</text>
+<text x="640" y="683" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="530" fill="#6f6a63">वेब पोर्टल</text></g>
+<svg id="way-icon-3" x="770" y="330" width="300" height="240" viewBox="600 0 300 240" overflow="hidden"><use href="piece:complaint-channel-icons"/></svg>
+<g id="way-label-3">
+<text x="920" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Social media</text>
+<text x="920" y="683" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="530" fill="#6f6a63">सोशल मीडिया</text></g>
+<svg id="way-icon-4" x="1085" y="330" width="300" height="240" viewBox="900 0 300 240" overflow="hidden"><use href="piece:complaint-channel-icons"/></svg>
+<g id="way-label-4"><rect id="toll-band" x="1057" y="584" width="356" height="56" rx="12" fill="#fde9a6"/>
+<text x="1235" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Toll-free numbers</text>
+<text x="1235" y="683" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="530" fill="#6f6a63">टोल-फ्री नंबर</text></g>
+<svg id="way-icon-5" x="1450" y="330" width="300" height="240" viewBox="1200 0 300 240" overflow="hidden"><use href="piece:complaint-channel-icons"/></svg>
+<g id="way-label-5"><rect id="written-band" x="1422" y="584" width="356" height="56" rx="12" fill="#fde9a6"/>
+<text x="1600" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="740" fill="#2b2622">Written complaint</text>
+<text x="1600" y="683" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="530" fill="#6f6a63">लिखित शिकायत</text></g>
+</g>
+<g id="compensation-rules">
+<rect x="140" y="700" width="1640" height="300" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<text id="appointed-officers" x="185" y="770" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">Compensation complaints के officers</text>
+<text id="officer-meaning" x="185" y="840" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">Director General तय कर सकते हैं</text>
+<path id="dg-underline" d="M185 854H185" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" fill="none" opacity="0"/>
+<path d="M185 880H1735" fill="none" stroke="#ead9a8" stroke-width="2"/>
+<text id="reason-and-hearing" x="185" y="950" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="690" fill="#2b2622">निपटान: कारण + सुनवाई का उचित मौका</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'fade','#toll-band',{dur:.30}],
+ [1.00,'fade','#written-band',{dur:.30}],
+ [2.16,'fade','#compensation-rules',{dur:.36}],
+ [2.40,'words','#appointed-officers',{gap:.075}],
+ [4.76,'fade','#officer-meaning',{dur:.32}],
+ [6.89,'fade','#reason-and-hearing',{dur:.36}]
+ ],
+ update(t,section,$){
+  const line=$('#officer-meaning')[0], mark=$('#dg-underline')[0];
+  if(!line||!mark)return;
+  if(t<4.76){mark.setAttribute('opacity','0');return;}
+  const width=line.getSubStringLength(0,'Director General'.length);
+  const p=Math.max(0,Math.min(1,(t-4.76)/.46));
+  mark.setAttribute('d','M185 854H'+(185+width*p));mark.setAttribute('opacity','1');
+ }
+}
+</script>
+</section>
