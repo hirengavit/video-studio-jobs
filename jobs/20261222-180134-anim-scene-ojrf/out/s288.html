@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s288" data-dur="9.660" data-in="cut" data-section="KEY POINTS" data-series="RULES · FOREIGN POST">
+<svg viewBox="0 0 1920 1080"><defs><clipPath id="refund-prefix-clip"><rect id="refund-prefix-window" x="204" y="920" width="0" height="60"/></clipPath></defs>
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="fm">
+<g id="delay-card">
+<rect x="140" y="300" width="760" height="520" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M164 300H876Q900 300 900 324V440H140V324Q140 300 164 300Z" fill="#9e1b1b"/>
+<text x="520" y="389" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="750" fill="#fff">Force majeure देर</text>
+<text id="no-compensation" x="520" y="616" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="720" fill="#4b4f58">Compensation नहीं</text>
+<path id="no-compensation-cross" d="M498 684l44 44m0-44-44 44" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"/>
+</g>
+<g id="refund-card">
+<rect x="1020" y="300" width="760" height="520" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M1044 300H1756Q1780 300 1780 324V440H1020V324Q1020 300 1044 300Z" fill="#fde9a6"/>
+<text x="1400" y="389" text-anchor="middle" font-family="Inter,sans-serif" font-size="55" font-weight="750" fill="#2b2622">Postage refund</text>
+<text id="separate-right" x="1400" y="616" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="740" fill="#2b2622">अलग हक</text>
+<path id="refund-tick" d="M1371 704l19 20 40-43" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="refund-summary">
+<rect x="140" y="860" width="1640" height="120" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<path d="M167 874V966" stroke="#f2b705" stroke-width="7" stroke-linecap="round"/>
+<text id="refund-instructions" x="204" y="905" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="710" fill="#2b2622">Suspension refund: administrative instructions से</text>
+<rect id="refund-india-mark" x="204" y="926" width="0" height="42" rx="6" fill="#fde9a6" opacity="0"/>
+<text id="refund-india" x="204" y="958" clip-path="url(#refund-prefix-clip)" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">2026 की सुविधा: सिर्फ भारत में पड़े,</text>
+<rect id="refund-suffix-mark" x="950" y="926" width="0" height="42" rx="6" fill="#fde9a6" opacity="0"/>
+<text id="refund-suffix" x="950" y="958" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="650" fill="#2b2622">विदेश न भेजे</text>
+</g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'words','#separate-right',{gap:.44}],
+ [1.16,'draw','#refund-tick',{dur:.32}],
+ [1.40,'slide','#refund-summary',{from:'down',dist:19,spring:'soft'}],
+ [1.40,'words','#refund-instructions',{gap:.46}],
+ [9.30,'fade','#refund-suffix',{dur:.34}]
+ ],
+ update(t,section,$){
+  const prefix=$('#refund-india')[0],suffix=$('#refund-suffix')[0],suffixMark=$('#refund-suffix-mark')[0],window=$('#refund-prefix-window')[0],mark=$('#refund-india-mark')[0];
+  if(!prefix||!suffix||!suffixMark||!window||!mark)return;
+  const total=prefix.getComputedTextLength(), content=prefix.textContent;
+  suffix.setAttribute('x',204+total+10);
+  const q=Math.max(0,Math.min(1,(t-9.30)/.34));
+  suffixMark.setAttribute('x',204+total+5);suffixMark.setAttribute('width',(suffix.getComputedTextLength()+10)*q);suffixMark.setAttribute('opacity',t<9.30?'0':'1');
+  const cues=[[6.10,'2026'],[7.26,'2026 की'],[7.56,'2026 की सुविधा:'],[8.02,'2026 की सुविधा: सिर्फ'],[8.74,'2026 की सुविधा: सिर्फ भारत'],[9.18,'2026 की सुविधा: सिर्फ भारत में'],[9.34,content]];
+  let w=0,last=0;
+  for(const [at,phrase] of cues){
+    if(t<at)break;
+    const next=prefix.getSubStringLength(0,phrase.length);
+    const p=Math.max(0,Math.min(1,(t-at)/.20));
+    w=last+(next-last)*p;last=next;
+  }
+  window.setAttribute('width',w+1);
+  const phrase='भारत में', i=content.indexOf(phrase);
+  const x=204+prefix.getSubStringLength(0,i), width=prefix.getSubStringLength(i,phrase.length);
+  const p=Math.max(0,Math.min(1,(t-8.74)/.63));
+  mark.setAttribute('x',x-5);mark.setAttribute('width',(width+10)*p);mark.setAttribute('opacity',t<8.74?'0':'1');
+ }
+}
+</script>
+</section>
+</section>
