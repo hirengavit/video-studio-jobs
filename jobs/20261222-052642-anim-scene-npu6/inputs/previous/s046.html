@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s046" data-in="cut" data-section="PART 2 · CHARGES, LC/AO AND AIR SURCHARGE" data-series="FOREIGN POST">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="sum">
+      <g id="sumcard">
+        <rect x="200" y="200" width="1520" height="780" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3" filter="url(#vs-shadow)"/>
+        <path d="M228 200 L1692 200 A28 28 0 0 1 1720 228 L1720 300 L200 300 L200 228 A28 28 0 0 1 228 200 Z" fill="#9e1b1b"/>
+        <rect x="244" y="228" width="10" height="46" rx="5" fill="#f2b705"/>
+        <text x="276" y="266" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="800" fill="#ffffff">पूरा हिसाब</text>
+        <text x="1680" y="264" text-anchor="end" font-family="Inter, sans-serif" font-size="34" font-weight="600" fill="#fde9a6">Airmail · Letter</text>
+      </g>
+      <text id="ex" x="260" y="420" font-family="Inter, sans-serif" font-size="84" font-weight="800" fill="#9e1b1b">41 g letter</text>
+      <text id="europe" x="735" y="420" font-family="Inter, sans-serif" font-size="84" font-weight="800" fill="#9e1b1b">→ Europe</text>
+      <use id="bar" href="piece:weight-step-bar" transform="translate(480 480) scale(0.8)"/>
+      <rect id="first-highlight" x="482" y="482" width="466" height="108" fill="#f2b705" opacity="0.33"/>
+      <g id="old-details">
+        <g id="basic"><text x="260" y="690" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">Basic postage</text><text x="260" y="746" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" fill="#6f6a63">मूल डाक शुल्क</text></g>
+        <g id="first"><text x="730" y="702" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#2b2622">पहले 20 g</text><text x="1030" y="702" font-family="Georgia, serif" font-size="66" font-weight="700" fill="#9e1b1b">₹25</text></g>
+        <g id="remain"><path d="M950 610 V635 H1440 V610" fill="none" stroke="#8a5d00" stroke-width="5" stroke-linecap="round"/><text x="1300" y="770" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#8a5d00">बचे 21 g</text></g>
+        <text id="unit" x="960" y="847" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">= 1 पूरी unit + 1 g</text>
+      </g>
+      <text id="formula" x="320" y="710" font-family="Georgia, 'Noto Sans Devanagari', serif" font-size="72" font-weight="700" fill="#2b2622">₹25 + ₹15 + ₹15</text>
+      <g id="thirty"><rect x="685" y="746" width="230" height="70" rx="35" fill="#fde9a6"/><text x="800" y="797" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="800" fill="#8a5d00">₹30</text></g>
+      <g id="total"><rect x="1050" y="635" width="530" height="172" rx="18" fill="#9e1b1b"/><text x="1315" y="709" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#ffffff">Basic postage</text><text id="total-number" x="1315" y="778" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#ffffff">55</text></g>
+      <g id="air"><text x="320" y="890" font-family="Inter, sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">Air surcharge:</text><text x="320" y="940" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">वायु अधिभार</text></g><text id="air-units" x="725" y="890" font-family="Inter, sans-serif" font-size="53" font-weight="800" fill="#9e1b1b">3 units</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1.02}]],
+    on: [
+      [0, 'out', '#old-details', {dur: 0.3}],
+      [0.35, 'type', '#formula', {cps: 14}],
+      [3.84, 'pop', '#thirty', {spring: 'soft'}],
+      [4.68, 'stamp', '#total', {spring: 'soft', from: 1.2, rot: -2}],
+      [4.68, 'count', '#total-number', {to: 55, prefix: '= ₹', dur: 1.4}],
+      [7.38, 'fade', '#air', {dur: 0.4}],
+      [8.84, 'fade', '#air-units', {dur: 0.3}],
+    ],
+  }
+  </script>
+</section>
