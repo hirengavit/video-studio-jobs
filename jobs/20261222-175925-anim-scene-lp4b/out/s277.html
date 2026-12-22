@@ -2,7 +2,7 @@
 <svg viewBox="0 0 1920 1080">
 <rect width="1920" height="1080" fill="#fbf7ee"/>
 <g id="exam">
-<rect id="exam-frame" x="140" y="170" width="1640" height="810" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+<rect id="exam-frame" x="140" y="170" width="1640" height="450" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
 <rect x="190" y="222" width="11" height="56" rx="5" fill="#f2b705"/>
 <text font-family="'Noto Sans Devanagari', Inter, sans-serif" x="224" y="269" font-size="56" font-weight="780" fill="#9e1b1b">Exam angle · परीक्षा की नज़र</text>
 <g id="row-one"><rect x="192" y="320" width="1536" height="100" rx="18" fill="#ffffff"/><circle cx="251" cy="370" r="28" fill="#9e1b1b"/>
@@ -21,7 +21,7 @@
 </g>
 </svg>
 <script type="text/scene">
-{camera:[[0,{zoom:1,x:0,y:0}]],update(t,section,$){const clamp=v=>Math.max(0,Math.min(1,v));const b=$("#row-two-bg")[0];if(b){const p=clamp(t/.4),q=p*p*(3-2*p);b.setAttribute("height",String(132+14*q));}const txt=$("#row-four-text")[0],mark=$("#products-marker")[0];if(txt&&mark&&t>=9.34){const phrase="कुछ products,",i=txt.textContent.indexOf(phrase);if(i>=0){const p=clamp((t-9.34)/.28);mark.setAttribute("x",String(txt.getStartPositionOfChar(i).x-4));mark.setAttribute("width",String((txt.getSubStringLength(i,phrase.length)+8)*p));}}},on:[
+{camera:[[0,{zoom:1,x:0,y:0}]],update(t,section,$){const clamp=v=>Math.max(0,Math.min(1,v)),smooth=v=>{v=clamp(v);return v*v*(3-2*v);};const frame=$("#exam-frame")[0];if(frame)frame.setAttribute("height",String(450+130*smooth((t-2.20)/.35)+230*smooth((t-7.84)/.35)));const b=$("#row-two-bg")[0];if(b){const p=clamp(t/.4),q=p*p*(3-2*p);b.setAttribute("height",String(132+14*q));}const txt=$("#row-four-text")[0],mark=$("#products-marker")[0];if(txt&&mark&&t>=9.34){const phrase="कुछ products,",i=txt.textContent.indexOf(phrase);if(i>=0){const p=clamp((t-9.34)/.28);mark.setAttribute("x",String(txt.getStartPositionOfChar(i).x-4));mark.setAttribute("width",String((txt.getSubStringLength(i,phrase.length)+8)*p));}}},on:[
 [0,'words','#row-two-rest',{gap:0.15,dist:13}],
 [2.44,'fade','#row-three',{dur:0.25}],
 [2.44,'words','#row-three-text',{gap:0.32,dist:16}],
