@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 680" width="1600" height="680">
+<defs>
+  <g id="sepm-pc-shape">
+    <rect x="-82" y="-62" width="112" height="80" rx="8" fill="#f3ead6"/>
+    <rect x="-72" y="-52" width="92" height="60" rx="4" fill="#ffffff"/>
+    <path d="M-34,18 V34 M-50,36 H-18" fill="none"/>
+    <rect x="40" y="-70" width="44" height="108" rx="6" fill="#f3ead6"/>
+    <rect x="-84" y="44" width="120" height="18" rx="5" fill="#ffffff"/>
+  </g>
+  <path id="sepm-shield" d="M0,-18.6 L15,-13.2 V-1.8 C15,9 8.4,15 0,19.2 C-8.4,15 -15,9 -15,-1.8 V-13.2 Z"/>
+</defs>
+<g stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+
+<!-- links (drawable) -->
+<g fill="none" stroke-width="4">
+  <path id="link-small" d="M760,210 C660,300 420,280 345,410"/>
+  <path id="link-gup" d="M840,210 C920,250 1040,250 1100,320"/>
+  <path id="link-big" d="M1160,372 V420"/>
+</g>
+
+<!-- small office: three PCs -->
+<g id="office-small">
+  <rect x="150" y="410" width="390" height="230" rx="18" fill="#f3ead6"/>
+  <g stroke-width="4.8">
+    <use href="#sepm-pc-shape" transform="translate(230 525) scale(0.62)"/>
+    <use href="#sepm-pc-shape" transform="translate(345 525) scale(0.62)"/>
+    <use href="#sepm-pc-shape" transform="translate(460 525) scale(0.62)"/>
+  </g>
+</g>
+
+<!-- big office: twelve small PCs -->
+<g id="office-big">
+  <rect x="780" y="420" width="760" height="240" rx="18" fill="#f3ead6"/>
+  <g stroke-width="6">
+    <use href="#sepm-pc-shape" transform="translate(860 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(980 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1100 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1220 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1340 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1460 500) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(860 606) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(980 606) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1100 606) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1220 606) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1340 606) scale(0.42)"/>
+    <use href="#sepm-pc-shape" transform="translate(1460 606) scale(0.42)"/>
+  </g>
+</g>
+
+<!-- central manager server (slate, green dot) -->
+<g id="manager">
+  <rect x="740" y="30" width="120" height="180" rx="12" fill="#4b4f58"/>
+  <g fill="#6f6a63" stroke-width="2">
+    <rect x="756" y="50" width="88" height="30" rx="4"/>
+    <rect x="756" y="92" width="88" height="30" rx="4"/>
+    <rect x="756" y="134" width="88" height="30" rx="4"/>
+  </g>
+  <path d="M766,65 H806 M766,107 H806 M766,149 H806 M766,186 H834" fill="none" stroke="#fbf7ee"/>
+  <circle cx="826" cy="65" r="8" fill="#2e7d4f" stroke-width="2"/>
+</g>
+
+<!-- relay box (GUP) and its hidden ring -->
+<g id="gup">
+  <rect x="1100" y="296" width="120" height="76" rx="10" fill="#ffffff"/>
+  <path d="M1124,334 H1196 M1182,320 L1196,334 L1182,348" fill="none" stroke="#9e1b1b" stroke-width="4"/>
+</g>
+<circle id="gup-lit" cx="1160" cy="334" r="80" fill="none" stroke="#f2b705" stroke-width="8" opacity="0"/>
+
+<!-- shield badges on the PCs (hidden until drawn) -->
+<g id="shields" opacity="0" fill="#2e7d4f">
+  <use href="#sepm-shield" x="256" y="494"/>
+  <use href="#sepm-shield" x="371" y="494"/>
+  <use href="#sepm-shield" x="486" y="494"/>
+  <use href="#sepm-shield" x="878" y="484"/>
+  <use href="#sepm-shield" x="998" y="484"/>
+  <use href="#sepm-shield" x="1118" y="484"/>
+  <use href="#sepm-shield" x="1238" y="484"/>
+  <use href="#sepm-shield" x="1358" y="484"/>
+  <use href="#sepm-shield" x="1478" y="484"/>
+  <use href="#sepm-shield" x="878" y="590"/>
+  <use href="#sepm-shield" x="998" y="590"/>
+  <use href="#sepm-shield" x="1118" y="590"/>
+  <use href="#sepm-shield" x="1238" y="590"/>
+  <use href="#sepm-shield" x="1358" y="590"/>
+  <use href="#sepm-shield" x="1478" y="590"/>
+</g>
+
+</g>
+<g id="anchors">
+  <circle data-anchor="base" cx="800" cy="660" r="0"/>
+  <circle data-anchor="manager" cx="800" cy="120" r="0"/>
+  <circle data-anchor="gup" cx="1160" cy="334" r="0"/>
+  <circle data-anchor="office-small" cx="345" cy="525" r="0"/>
+  <circle data-anchor="office-big" cx="1160" cy="540" r="0"/>
+</g>
+</svg>
