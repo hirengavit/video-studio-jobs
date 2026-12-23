@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s108" data-in="cut" data-section="PART 5 · COUNTER CHECKS" data-series="POSB · KYC">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif" fill="#2b2622">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="left">
+    <rect x="110" y="240" width="810" height="660" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="adult" transform="translate(112 345) scale(1.65)" fill="#ead9a8" stroke="#2b2622" stroke-width="3" stroke-linejoin="round">
+      <path d="M53 290 V146 A38 38 0 0 1 91 108 H133 A38 38 0 0 1 171 146 V290 Z"/>
+      <circle cx="112" cy="57" r="35"/>
+    </g>
+    <text x="296" y="865" text-anchor="middle" font-size="39" font-weight="700">Depositor</text>
+    <use id="photo-card" href="piece:id-card" transform="translate(480 415) scale(1.25)"/>
+    <text x="665" y="453" text-anchor="middle" font-size="33" font-weight="700">Photo-ID</text>
+    <use id="mg" href="piece:magnifying-glass" transform="translate(427 426) scale(.72)"/>
+    <g id="l-label">
+      <rect x="149" y="263" width="732" height="77" rx="14" fill="#f3ead6"/>
+      <text x="515" y="315" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700">Responsible officer मिलाता है</text>
+    </g>
+  </g>
+  <rect id="right" x="1000" y="240" width="800" height="660" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <g id="ag1">
+    <rect x="1060" y="270" width="680" height="85" rx="20" fill="#9e1b1b"/>
+    <text x="1400" y="328" text-anchor="middle" font-size="49" font-weight="700" fill="#ffffff">Authorised agent</text>
+  </g>
+  <text id="ag2" x="1400" y="430" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700">अकेला application लाए →</text>
+  <g id="ag3">
+    <rect x="1100" y="496" width="184" height="184" rx="10" fill="#e4dfd7" stroke="#6f6a63" stroke-width="3"/>
+    <circle cx="1192" cy="550" r="31" fill="#a9a29a"/>
+    <path d="M1135 665Q1140 593 1192 593Q1244 593 1249 665Z" fill="#a9a29a"/>
+    <text x="1192" y="735" text-anchor="middle" font-size="40" font-weight="700">Photo</text>
+  </g>
+  <text id="ag-photo-id" x="1604" y="735" text-anchor="middle" font-size="40" font-weight="700">Photo-ID</text>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [2.64,'slide','#mg',{from:'right',dist:90,spring:'soft'}],
+  [3.70,'fade','#l-label',{dur:.45}],
+  [4.90,'fade','#right',{dur:.25}],
+  [4.90,'pop','#ag1',{spring:'soft'}],
+  [6.64,'type','#ag2',{cps:22}],
+  [8.30,'pop','#ag3',{spring:'soft'}],
+  [8.96,'fade','#ag-photo-id',{dur:.3}]
+ ]
+}
+</script>
+</section>
