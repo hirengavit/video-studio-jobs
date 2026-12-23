@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s084" data-in="cut" data-dur="13.800" data-section="PART 4 · PAN" data-series="POSB · KYC">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif" fill="#2b2622">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="doc">
+  <rect x="140" y="180" width="1640" height="580" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <text x="200" y="252" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#9e1b1b">Rule 6(1)(b)</text>
+  <path d="M200 278 H1720" stroke="#ead9a8" stroke-width="3"/>
+  <text id="quote-earliest" x="200" y="365" font-family="Georgia, serif" font-size="58" fill="#2b2622">…within 2 months from the earliest occurrence…</text>
+  <text x="200" y="448" font-family="Georgia, serif" font-size="58" fill="#2b2622">…The balance at any time in the account</text>
+  <text id="quote-exceeds" x="200" y="521" font-family="Georgia, serif" font-size="58" fill="#2b2622">exceeds Rs. 50,000…</text>
+  <text x="200" y="573" font-family="Inter, sans-serif" font-size="34" fill="#6f6a63">GSP General Rules, 2018 · Rule 6(1)(b) · G.S.R. 238(E), 31 March 2023</text>
+  <text x="200" y="642" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="700" fill="#2b2622">सार (gist): सीमा पार होते ही, सबसे पहली घटना से 2 महीने में PAN</text>
+  <g id="chip1">
+   <rect x="140" y="840" width="480" height="140" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="380" y="895" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">Exceeds =</text>
+   <text x="380" y="951" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">सीमा से ऊपर</text>
+  </g>
+  <g id="chip2">
+   <rect x="660" y="840" width="520" height="140" rx="20" fill="#ececed" stroke="#c9c8c6" stroke-width="3"/>
+   <text x="900" y="895" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="800" fill="#4b4f58">₹50,000 ठीक</text>
+   <text x="900" y="951" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#4b4f58">सीमा पार नहीं</text>
+   <g id="chip-cross">
+    <circle cx="1128" cy="911" r="30" fill="#4b4f58"/>
+    <path d="M1115 898L1141 924M1141 898L1115 924" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+   </g>
+  </g>
+  <g id="chip3">
+   <rect x="1220" y="840" width="560" height="140" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="1500" y="895" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">Earliest =</text>
+   <text x="1500" y="951" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">सबसे पहली घटना</text>
+  </g>
+  <g id="line">
+    <rect x="185" y="664" width="1550" height="81" rx="14" fill="#fde9a6"/>
+    <text id="line-text" x="960" y="716" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="750" fill="#2b2622">बाद की घटना → 2 महीने फिर से शुरू नहीं</text>
+  </g>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+   [0.00,'highlight','#quote-exceeds',{words:'exceeds',color:'#fde9a6',opacity:1,dur:0.01}],
+   [0.00,'highlight','#quote-earliest',{words:'earliest',color:'#fde9a6',opacity:1,dur:0.01}],
+   [1.00,'pop','#chip2',{from:0.96,spring:'soft'}],
+   [3.36,'draw','#chip-cross',{dur:0.4}],
+   [4.16,'pop','#chip3',{from:0.96,spring:'soft'}],
+   [7.02,'reveal','#line',{from:'left',dur:0.55}],
+   [12.08,'underline','#line-text',{words:'शुरू नहीं',color:'#8a5d00',width:5,dur:0.45,gap:5}]
+ ]
+}
+</script>
+</section>
