@@ -1,0 +1,64 @@
+<section class="vs-scene" id="s240" data-in="cut" data-section="PART 10 · INCOME-TAX FORMS" data-series="POSB · KYC" data-dur="9.400">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="minor">
+ <text id="minor-label" x="960" y="262" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="750" fill="#9e1b1b">minor · taxable income नहीं</text>
+ <g id="guardian" stroke="#2b2622" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="664" cy="444" r="78" fill="#f3ead6"/>
+  <path d="M518 820 V664 Q518 553 664 553 Q810 553 810 664 V820Z" fill="#f3ead6"/>
+  <circle cx="872" cy="588" r="55" fill="#fde9a6"/>
+  <path d="M775 820 V756 Q775 676 872 676 Q969 676 969 756 V820Z" fill="#fde9a6"/>
+  <path d="M776 625 Q808 638 825 690" fill="none" stroke="#2b2622" stroke-width="13"/>
+  <path d="M776 625 Q808 638 825 690" fill="none" stroke="#f3ead6" stroke-width="7"/>
+ </g>
+ <path d="M495 823 H992" stroke="#ead9a8" stroke-width="4" stroke-linecap="round"/>
+ <g id="pan">
+   <rect x="1115" y="408" width="520" height="310" rx="24" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+   <rect x="1139" y="430" width="472" height="82" rx="14" fill="#9e1b1b"/>
+   <text x="1375" y="489" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="800" fill="#fff">PAN</text>
+   <text x="1375" y="603" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#2b2622">माता-पिता या guardian</text>
+   <text x="1375" y="674" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600" fill="#6f6a63">का PAN</text>
+ </g>
+</g>
+<g id="rule161">
+<g id="rule">
+ <rect x="120" y="180" width="440" height="440" rx="18" fill="#9e1b1b"/>
+ <rect x="120" y="180" width="440" height="440" rx="18" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+ <rect x="149" y="209" width="382" height="382" rx="12" fill="#7d1414" stroke="#b8403a" stroke-width="3"/>
+ <text id="rule-en" x="340" y="342" text-anchor="middle" font-family="Inter, sans-serif" font-size="78" font-weight="800" fill="#ffffff">Rule 161</text>
+
+ <text x="340" y="564" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="600" fill="#ffffff">Income-tax Rules, 2026</text>
+</g>
+ <g id="separate">
+  <rect x="120" y="660" width="440" height="100" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text x="340" y="726" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="750" fill="#6f6a63">अलग नियम</text>
+ </g>
+ <rect x="620" y="180" width="1180" height="580" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <rect x="622" y="182" width="1176" height="288" fill="#fbf7ee"/>
+ <path d="M650 470 H1770" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+ <g id="r1">
+  <g id="r1-en">
+   <text x="675" y="251" font-family="Inter, sans-serif" font-size="48" font-weight="750" fill="#2b2622">Cash deposits or withdrawals</text>
+   <text id="r1-threshold" x="675" y="315" font-family="Inter, sans-serif" font-size="45" font-weight="750" fill="#2b2622">₹20 lakh or more in a FY</text>
+  </g>
+  <g id="r1-hi">
+   <text x="675" y="386" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#6f6a63">एक financial year में cash जमा या निकासी,</text>
+   <text x="675" y="444" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">कुल ₹20 lakh या ज़्यादा</text>
+  </g>
+ </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ shots:[[0,'#minor'],[2.78,'#rule161']],
+ on:[
+  [0,'underline','#minor-label',{words:'नहीं',color:'#f2b705',width:7,dur:.01,gap:7}],
+  [.56,'slide','#pan',{from:'right',dist:50,spring:'soft'}],
+  [1.34,'pulse','#pan',{amount:.04}],
+  [2.78,'stamp','#rule',{from:1.06,rot:0,spring:'soft'}],
+  [4.10,'fade','#separate',{dur:.35}],
+  [5.08,'reveal','#r1-en',{from:'left',dur:.55}],
+  [6.84,'fade','#r1-hi',{dur:.45}]
+ ]
+}</script>
+</section>
