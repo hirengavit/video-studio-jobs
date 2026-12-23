@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s217" data-in="cut" data-section="PART 9 · BO eKYC" data-series="POSB · KYC" data-dur="11.640">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="io">
+  <text x="960" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="80" font-weight="800" fill="#9e1b1b">Interoperability</text>
+  <text id="io-hi" x="960" y="335" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">एक office से दूसरे office के खाते में लेनदेन</text>
+  <g id="o1">
+    <use href="piece:office-building-icon" transform="translate(300 420) scale(1.1)"/>
+    <text x="520" y="920" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#2b2622">BO</text>
+  </g>
+  <g id="o2">
+    <use href="piece:office-building-icon" transform="translate(1180 420) scale(1.1)"/>
+    <text x="1400" y="920" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">दूसरा post office</text>
+  </g>
+  <g id="arr">
+    <use href="piece:posb-passbook" transform="translate(846 430) scale(.38)"/>
+    <path d="M754 650 H1166 M1130 617 L1166 650 L1130 683" fill="none" stroke="#2b2622" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g id="rowA">
+    <rect x="160" y="520" width="1600" height="200" rx="24" fill="#fff" stroke="#2e7d4f" stroke-width="4"/>
+    <rect x="163" y="523" width="12" height="194" rx="6" fill="#2e7d4f"/>
+    <text id="A-term" x="225" y="589" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2e7d4f">Aadhaar-authenticated</text>
+    <text id="A-meaning" x="225" y="657" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#2b2622">किसी भी post office का eligible खाता</text>
+    <use id="A-office1" class="eligible-office" href="piece:office-building-icon" transform="translate(1200 536) scale(.41)"/>
+    <use id="A-office2" class="eligible-office" href="piece:office-building-icon" transform="translate(1370 536) scale(.41)"/>
+    <use id="A-office3" class="eligible-office" href="piece:office-building-icon" transform="translate(1540 536) scale(.41)"/>
+  </g>
+  <g id="rowB">
+    <rect x="160" y="744" width="1600" height="216" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text id="B-term" x="225" y="822" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">बिना Aadhaar authentication</text>
+    <text id="B-meaning" x="225" y="899" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="750" fill="#2b2622">सिर्फ उसी BO के खाते</text>
+    <use id="B-office" href="piece:office-building-icon" transform="translate(1385 760) scale(.46)"/>
+  </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'out','#o1,#o2,#arr',{dur:.3,scale:.96}],
+  [.30,'slide','#rowA',{from:'down',dist:55,spring:'soft'}],
+  [.30,'words','#A-term',{gap:.1,dist:10}],
+  [2.30,'words','#A-meaning',{gap:.12,dist:10}],
+  [2.82,'pop','.eligible-office',{from:.96,stagger:.15}],
+  [5.98,'slide','#rowB',{from:'down',dist:55,spring:'soft'}],
+  [5.98,'words','#B-term',{gap:.18,dist:10}],
+  [9.28,'words','#B-meaning',{gap:.13,dist:10}],
+  [9.28,'pop','#B-office',{from:.96}],
+  [9.55,'underline','#B-meaning',{words:'सिर्फ उसी BO',color:'#4b4f58',width:6,dur:.35}]
+ ]
+}</script>
+</section>
