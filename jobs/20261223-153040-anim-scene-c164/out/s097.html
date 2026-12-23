@@ -1,0 +1,50 @@
+<section class="vs-scene" id="s097" data-section="PART 4 · PAN" data-series="POSB · KYC" data-in="cut" data-dur="14.750">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="flag">
+  <rect x="100" y="170" width="1720" height="210" rx="26" fill="#9e1b1b"/>
+  <text x="960" y="220" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#fde9a6" text-anchor="middle">EXAM TRAP · परीक्षा का जाल</text>
+  <g font-family="Inter, sans-serif" font-size="62" font-weight="800" fill="#ffffff">
+   <text x="906" y="287" text-anchor="end">Existing PAN</text>
+   <text x="960" y="287" text-anchor="middle">≠</text>
+   <text x="1014" y="287">operative PAN</text>
+  </g>
+  <path id="not-equal" d="M927 301H993" stroke="#f2b705" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <text x="960" y="354" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#ffffff" text-anchor="middle">मौजूद होना और चालू होना, अलग</text>
+ </g>
+ <g id="left">
+  <rect x="100" y="420" width="840" height="340" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="164" y="564" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#2b2622">Existing</text>
+  <text x="164" y="638" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">मौजूद</text>
+  <rect x="684" y="472" width="192" height="224" rx="16" fill="#9e1b1b"/>
+  <rect x="694" y="482" width="172" height="204" rx="12" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="1 21" stroke-linecap="round"/>
+  <text x="780" y="622" font-family="Inter, sans-serif" font-size="94" font-weight="800" fill="#ffffff" text-anchor="middle">R?</text>
+ </g>
+ <g id="right">
+  <rect x="980" y="420" width="840" height="340" rx="26" fill="#fff" stroke="#f2b705" stroke-width="4"/>
+  <text x="1044" y="564" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#2b2622">Operative</text>
+  <text x="1044" y="638" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" fill="#6f6a63">चालू</text>
+  <rect x="1564" y="472" width="192" height="224" rx="16" fill="#9e1b1b"/>
+  <rect x="1574" y="482" width="172" height="204" rx="12" fill="none" stroke="#fff" stroke-width="8" stroke-dasharray="1 21" stroke-linecap="round"/>
+  <text x="1660" y="622" font-family="Inter, sans-serif" font-size="94" font-weight="800" fill="#ffffff" text-anchor="middle">Y</text>
+ </g>
+ <g id="remember">
+  <rect x="100" y="800" width="1720" height="180" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+  <text x="960" y="862" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="600" text-anchor="middle" fill="#2b2622">दूसरे नाम या जन्म तिथि का PAN →</text>
+  <rect id="barHighlight" x="705" y="888" width="510" height="64" rx="10" fill="#fde9a6"/>
+  <text x="960" y="937" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" text-anchor="middle" fill="#2b2622">इस customer का नहीं</text>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [2.94,'slide','#left',{from:'down',dist:42,spring:'soft'}],
+  [5.10,'slide','#right',{from:'down',dist:42,spring:'soft'}],
+  [6.74,'draw','#not-equal',{dur:0.45}],
+  [7.76,'reveal','#remember',{from:'left',dur:0.6}],
+  [13.10,'reveal','#barHighlight',{from:'left',dur:0.45}]
+ ]
+}
+</script>
+</section>
