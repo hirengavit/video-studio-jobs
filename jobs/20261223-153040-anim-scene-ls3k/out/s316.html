@@ -1,0 +1,55 @@
+<section class="vs-scene" id="s316" data-section="KEY POINTS" data-series="POSB · KYC" data-in="fade" data-in-dur="0.6" data-dur="11.440">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="tiles">
+  <g id="tile1">
+   <rect x="300" y="200" width="340" height="340" rx="18" fill="#ffffff" stroke="#9e1b1b" stroke-width="6"/>
+   <rect x="310" y="210" width="320" height="320" rx="12" fill="none" stroke="#ead9a8" stroke-width="7" stroke-dasharray="1 20" stroke-linecap="round"/>
+   <g id="i1">
+    <use href="piece:id-card" transform="translate(342 265) scale(.85)"/>
+    <text x="470" y="501" font-family="Inter, sans-serif" font-size="45" font-weight="700" text-anchor="middle" fill="#2b2622">Photo</text>
+   </g>
+  </g>
+  <g id="tile2">
+   <rect x="790" y="200" width="340" height="340" rx="18" fill="#ffffff" stroke="#9e1b1b" stroke-width="6"/>
+   <rect x="800" y="210" width="320" height="320" rx="12" fill="none" stroke="#ead9a8" stroke-width="7" stroke-dasharray="1 20" stroke-linecap="round"/>
+   <g id="i2">
+    <use href="piece:consent-form-sheet" transform="translate(876 238) scale(.4)"/>
+    <text x="960" y="501" font-family="Inter, sans-serif" font-size="44" font-weight="700" text-anchor="middle" fill="#2b2622">Signature</text>
+    <path id="inkMark" d="M899 438q6-14 13-3t13 0q8-15 15-3l7 5" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+   </g>
+  </g>
+  <g id="tile3">
+   <rect x="1280" y="200" width="340" height="340" rx="18" fill="#ffffff" stroke="#9e1b1b" stroke-width="6"/>
+   <rect x="1290" y="210" width="320" height="320" rx="12" fill="none" stroke="#ead9a8" stroke-width="7" stroke-dasharray="1 20" stroke-linecap="round"/>
+   <g id="i3">
+    <use href="piece:padlock-icon" transform="translate(1370 246) scale(.8)"/>
+    <text x="1450" y="501" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" text-anchor="middle" fill="#2b2622">गोपनीय report</text>
+   </g>
+  </g>
+ </g>
+ <g id="h">
+  <text x="1080" y="656" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="800" fill="#9e1b1b">मेहनत की कमाई की</text>
+  <rect id="highlight" x="1100" y="588" width="265" height="89" rx="13" fill="#fde9a6"/>
+  <text x="1110" y="656" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="800" fill="#9e1b1b">हिफ़ाज़त</text>
+ </g>
+ <g id="savings">
+  <use href="piece:posb-passbook" transform="translate(650 757) scale(.55)"/>
+  <use href="piece:rupee-note-stack" transform="translate(1050 847) scale(.88)"/>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}],[11.44,{zoom:1.05},'inOut']],
+ on:[
+  [0.92,'pop','#i1'],
+  [2.02,'fade','#i2',{dur:0.3}],
+  [2.02,'draw','#inkMark',{dur:0.6}],
+  [4.06,'pop','#i3'],
+  [5.28,'fade','#savings',{dur:0.5}],
+  [6.52,'fade','#h',{dur:0.45}],
+  [9.56,'reveal','#highlight',{from:'left',dur:0.55}]
+ ]
+}
+</script>
+</section>
