@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s210" data-in="cut" data-section="PART 9 · BO eKYC" data-series="POSB · KYC" data-dur="11.320">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="cond">
+  <text x="960" y="226" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">CIF conversion की शर्त</text>
+  <g id="cif">
+    <rect x="760" y="420" width="400" height="160" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="526" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#9e1b1b">CIF</text>
+  </g>
+  <g id="aad">
+    <rect x="240" y="420" width="380" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="430" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="750" fill="#2b2622">Aadhaar</text>
+  </g>
+  <g id="mob">
+    <rect x="1300" y="420" width="400" height="160" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1500" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="750" fill="#2b2622">mobile number</text>
+  </g>
+  <path id="link-aad" d="M620 500 H760" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10" fill="none"/>
+  <path id="link-mob" d="M1160 500 H1300" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 10" fill="none"/>
+
+ <g id="valid-links">
+  <path id="valid-aad" d="M620 500 H760" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path id="valid-mob" d="M1160 500 H1300" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <text id="linked-label" x="960" y="640" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2e7d4f">दोनों जुड़े हों</text>
+ </g>
+ <g id="p1">
+  <rect x="140" y="690" width="520" height="114" rx="18" fill="#f6f5f3" stroke="#4b4f58" stroke-width="3"/>
+  <text x="400" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="750" fill="#4b4f58">कोई एक न जुड़ा हो</text>
+ </g>
+ <g id="p2">
+  <rect x="680" y="690" width="620" height="114" rx="18" fill="#f6f5f3" stroke="#4b4f58" stroke-width="3"/>
+  <text x="990" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="750" fill="#4b4f58">एक Aadhaar → कई CIFs</text>
+ </g>
+ <g id="correction">
+  <path id="correct-arrow" d="M1322 746 H1394 M1375 728 L1394 746 L1375 764" fill="none" stroke="#8a5d00" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1412" y="690" width="368" height="114" rx="18" fill="#fde9a6" stroke="#f2b705" stroke-width="4"/>
+  <text x="1596" y="760" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="800" fill="#8a5d00">पहले सुधार</text>
+ </g>
+ <g id="bpm">
+  <rect x="140" y="846" width="306" height="130" rx="20" fill="#9e1b1b"/>
+  <text x="293" y="930" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="800" fill="#ffffff">BPM</text>
+ </g>
+ <g id="request">
+  <rect x="468" y="846" width="668" height="130" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+  <text x="802" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#6f6a63">customer की</text>
+  <text x="802" y="954" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="750" fill="#2b2622">update request</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'draw','#valid-aad, #valid-mob',{dur:.45}],
+ [0,'fade','#linked-label',{dur:.4}],
+ [1.50,'pop','#p1',{from:.96,spring:'soft'}],
+ [3.28,'pop','#p2',{from:.96,spring:'soft'}],
+ [6.76,'pop','#correction',{from:.96,spring:'soft'}],
+ [8.00,'color','#p1 text, #p2 text',{to:'#6f6a63',dur:.35}],
+ [8.00,'pop','#bpm',{from:.96,spring:'soft'}],
+ [9.84,'fade','#request',{dur:.4}]
+ ]
+}</script>
+</section>
