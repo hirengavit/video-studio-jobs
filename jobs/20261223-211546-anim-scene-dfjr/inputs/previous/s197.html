@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s197" data-in="cut" data-section="PART 8 · eKYC" data-series="POSB · KYC" data-dur="9.64">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="rd">
+    <rect x="100" y="180" width="1720" height="800" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="265" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="800" fill="#9e1b1b">RD, PPF, RD Loan, PPF Loan — तय eKYC काम</text>
+    <g id="rd-chip">
+      <rect x="135" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="333" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#2b2622">RD</text>
+    </g>
+    <g id="ppf-chip">
+      <rect x="551" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="749" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#2b2622">PPF</text>
+    </g>
+    <g id="rd-loan-chip">
+      <rect x="967" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1165" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">RD Loan</text>
+    </g>
+    <g id="ppf-loan-chip">
+      <rect x="1383" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1581" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">PPF Loan</text>
+    </g>
+  
+    <g id="cv">
+      <use href="piece:invoice-sheet" transform="translate(648 480) scale(.48)"/>
+      <text x="720" y="715" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">credit voucher</text>
+    </g>
+    <g id="dv">
+      <use href="piece:invoice-sheet" transform="translate(1128 480) scale(.48)"/>
+      <text x="1200" y="715" text-anchor="middle" font-family="Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">debit voucher</text>
+    </g>
+    <path id="cv-cross" d="M647 487 L793 666 M793 487 L647 666" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+    <path id="dv-cross" d="M1127 487 L1273 666 M1273 487 L1127 666" fill="none" stroke="#4b4f58" stroke-width="11" stroke-linecap="round"/>
+    <g id="waiver">
+      <rect x="460" y="833" width="1000" height="104" rx="20" fill="#fbf7ee" stroke="#2e7d4f" stroke-width="3"/>
+      <text id="waiver-text" x="960" y="900" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2e7d4f">नहीं लगते · रकम कोई भी</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [.44,'pop','#rd-loan-chip',{from:.96,spring:'soft'}],
+  [2.44,'pop','#ppf-loan-chip',{from:.96,spring:'soft'}],
+  [5.72,'pop','#cv',{from:.96,spring:'soft'}],
+  [6.48,'pop','#dv',{from:.96,spring:'soft'}],
+  [7.30,'draw','#cv-cross',{dur:.35}],
+  [7.30,'draw','#dv-cross',{dur:.35}],
+  [7.64,'fade','#waiver',{dur:.25}],
+  [8.14,'highlight','#waiver-text',{words:'रकम कोई भी',color:'#f2b705',opacity:.33,pad:5,dur:.45}]
+ ]
+}</script>
+</section>
