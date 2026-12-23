@@ -18,10 +18,10 @@
       <g id="c1">
         <circle cx="985" cy="372" r="31" fill="#9e1b1b"/>
         <text x="985" y="386" text-anchor="middle" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#fff">1</text>
-        <text x="1040" y="358" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">Qualifying घटना की तारीख पर</text>
-        <text x="1040" y="417" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">beneficiary</text>
+        <text id="first-condition" x="1040" y="358" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">Qualifying घटना की तारीख पर</text>
+        <text id="beneficiary" x="1040" y="417" font-family="Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">beneficiary</text>
         <rect id="age-highlight" x="1305" y="370" width="254" height="64" rx="12" fill="#fde9a6"/>
-        <text x="1320" y="417" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">18 से कम</text>
+        <text id="age-1" x="1320" y="417" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">18 से कम</text>
       </g>
       <g id="c2">
         <circle cx="985" cy="504" r="31" fill="#9e1b1b"/>
@@ -49,13 +49,21 @@
 {
  camera:[[0,{zoom:1}]],
  on:[
-  [0,'slide','#c2',{from:'left',dist:44,spring:'soft'}],
-  [1.72,'reveal','#age-highlight2',{from:'left',dur:.45}],
-  [4.20,'pop','#dm',{from:.98}],
-  [5.62,'fade','#joint',{dur:.4}],
-  [8.14,'fade','#guardian',{dur:.4}],
-  [10.44,'color','#c1 text:not([fill="#fff"]),#second-condition,#age-2,#dm-en,#joint-text,#guardian-text',{to:'#6f6a63',dur:.48}],
-  [10.44,'color','#age-highlight,#age-highlight2',{to:'#f3ead6',dur:.48}]
+  [0.00,'fade','#c2',{dur:0.35}],
+  [1.72,'reveal','#age-highlight2',{from:'left',dur:0.45}],
+  [4.20,'fade','#dm',{dur:0.42}],
+  [5.62,'fade','#joint',{dur:0.4}],
+  [8.14,'fade','#guardian',{dur:0.4}],
+  [10.44,'color','#first-condition',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#beneficiary',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#age-1',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#second-condition',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#age-2',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#dm-en',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#joint-text',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#guardian-text',{to:'#6f6a63',dur:0.48}],
+  [10.44,'color','#age-highlight',{to:'#f3ead6',dur:0.48}],
+  [10.44,'color','#age-highlight2',{to:'#f3ead6',dur:0.48}]
  ]
 }
 </script>
