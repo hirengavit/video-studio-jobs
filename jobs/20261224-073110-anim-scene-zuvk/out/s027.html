@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s027" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="120" y="239" width="9" height="43" rx="4" fill="#f2b705"/>
+      <text x="152" y="273" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">PART 2</text>
+      <text x="302" y="273" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">· भाग 2</text>
+      <text x="120" y="431" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#2b2622">Changing</text>
+      <text x="120" y="542" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#2b2622">nomination</text>
+      <text x="120" y="654" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="68" font-weight="700" fill="#9e1b1b">नामांकन बदलना</text>
+    </g>
+    <g id="motif">
+      <rect x="1260" y="205" width="470" height="565" rx="20" fill="#9e1b1b"/>
+      <rect x="1260" y="205" width="470" height="565" rx="20" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="1300" y="245" width="390" height="425" rx="12" fill="#fbf7ee"/>
+      <line x1="1340" y1="640" x2="1652" y2="640" stroke="#2b2622" stroke-width="3"/>
+      <use href="piece:passbook" transform="translate(1365 305) scale(1.05)"/>
+      <use href="piece:nomination-slip" transform="translate(1435 189) scale(0.82)"/>
+      <path id="tick" d="M1566 351 l18 18 l36 -41" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1304" y="742" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#ffffff">02</text>
+      <text x="1685" y="735" text-anchor="end" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#fde9a6">POSB</text>
+    </g>
+    <g id="chip1">
+      <rect x="100" y="820" width="680" height="150" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="130" y="872" font-family="Inter, sans-serif" font-size="42" font-weight="800" fill="#2b2622">GSPR Form 10</text>
+      <text id="newform" x="130" y="928" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#6f6a63">नया form</text>
+      <text id="passbook" x="468" y="872" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#9e1b1b">+ passbook</text>
+    </g>
+    <g id="chip2">
+      <rect x="805" y="820" width="480" height="150" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1045" y="882" text-anchor="middle" font-family="Inter, sans-serif" font-size="39" font-weight="800" fill="#2b2622">Accounts Office</text>
+      <text x="1045" y="930" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="33" fill="#6f6a63">लेखा कार्यालय</text>
+    </g>
+    <g id="chip3">
+      <rect x="1310" y="820" width="510" height="150" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1565" y="905" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">maturity से पहले</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.58, 'draw', '#tick', {dur: 0.5}],
+      [2.54, 'pop', '#chip1', {spring: 'soft'}],
+      [3.04, 'fade', '#newform', {dur: 0.4}],
+      [4.28, 'fade', '#passbook', {dur: 0.4}],
+      [6.18, 'pop', '#chip2', {spring: 'soft'}],
+      [7.32, 'pop', '#chip3', {spring: 'soft'}]
+    ]
+  }
+  </script>
+</section>
