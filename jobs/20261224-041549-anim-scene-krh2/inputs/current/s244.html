@@ -1,0 +1,69 @@
+<section class="vs-scene" id="s244" data-in="cut" data-section="PART 10 · INCOME-TAX FORMS" data-series="POSB · KYC" data-dur="11.980">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="sft">
+ <g id="sft-stamp">
+  <rect x="120" y="180" width="440" height="440" rx="18" fill="#9e1b1b"/>
+  <rect x="120" y="180" width="440" height="440" rx="18" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+  <rect x="149" y="209" width="382" height="382" rx="12" fill="#7d1414" stroke="#b8403a" stroke-width="3"/>
+  <text x="340" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="102" font-weight="800" fill="#ffffff">SFT</text>
+  <text x="340" y="432" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#ffffff">Form 165</text>
+  <text id="sft-hi" x="340" y="520" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#fde9a6">सालाना reporting</text>
+ </g>
+ <g id="sft-card">
+  <rect x="620" y="180" width="1180" height="780" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <rect x="622" y="182" width="1176" height="116" rx="14" fill="#f3ead6" fill-opacity=".55"/>
+  <rect x="622" y="300" width="1176" height="222" fill="#fbf7ee"/>
+  <rect x="622" y="746" width="1176" height="212" rx="14" fill="#fbf7ee"/>
+  <path d="M650 300 H1770 M650 522 H1770 M650 746 H1770" stroke="#ead9a8" stroke-width="3" stroke-linecap="round"/>
+ </g>
+
+ <g id="cash-heading">
+  <text x="650" y="229" font-family="Inter, sans-serif" font-size="43" font-weight="750" fill="#9e1b1b">Cash deposits</text>
+  <text x="650" y="279" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">बाकी खातों में cash जमा</text>
+ </g>
+ <g id="current">
+  <rect x="1285" y="214" width="320" height="64" rx="13" fill="#f6f5f3" stroke="#4b4f58" stroke-width="2.5"/>
+  <text id="current-label" x="1428" y="257" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#4b4f58">Current account</text>
+  <path d="M1565 238 L1581 254 M1581 238 L1565 254" fill="none" stroke="#4b4f58" stroke-width="4.5" stroke-linecap="round"/>
+ </g>
+ <g id="td">
+  <rect x="1618" y="214" width="156" height="64" rx="13" fill="#f6f5f3" stroke="#4b4f58" stroke-width="2.5"/>
+  <text id="td-label" x="1679" y="257" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="750" fill="#4b4f58">TD</text>
+  <path d="M1738 238 L1754 254 M1754 238 L1738 254" fill="none" stroke="#4b4f58" stroke-width="4.5" stroke-linecap="round"/>
+ </g>
+ <g id="r1">
+  <text id="r1-en" x="675" y="382" font-family="Inter, sans-serif" font-size="51" font-weight="750" fill="#2b2622">With PAN · ₹10 lakh or more</text>
+  <text id="r1-hi" x="675" y="467" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">PAN वाले व्यक्ति के लिए, साल में ₹10 lakh या ज़्यादा</text>
+ </g>
+
+ <g id="r2">
+  <text id="r2-en" x="675" y="604" font-family="Inter, sans-serif" font-size="51" font-weight="750" fill="#2b2622">Without PAN · ₹5 lakh or more</text>
+  <text id="r2-hi" x="675" y="689" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">बिना PAN वाले के लिए, ₹5 lakh या ज़्यादा</text>
+ </g>
+ <g id="r3">
+  <text id="r3-en" x="675" y="824" font-family="Inter, sans-serif" font-size="51" font-weight="750" fill="#2b2622">TDs · ₹10 lakh or more</text>
+  <text id="r3-hi" x="675" y="909" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#6f6a63">साल में TDs, ₹10 lakh या ज़्यादा</text>
+ </g>
+ <g id="renew-chip">
+  <rect x="1350" y="779" width="420" height="150" rx="16" fill="#f6f5f3" stroke="#4b4f58" stroke-width="3"/>
+  <text id="renew-label" x="1560" y="864" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="750" fill="#4b4f58">renewal से बना TD</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'strike','#current-label, #td-label',{color:'#4b4f58',width:4,dim:.82,dur:.01}],
+ [0,'highlight','#r1-en',{words:'₹10 lakh',color:'#f2b705',opacity:.4,dur:.01,pad:5}],
+ [.40,'reveal','#r2-en',{from:'left',dur:.4}],
+ [.40,'fade','#r2-hi',{dur:.35}],
+ [1.46,'highlight','#r2-en',{words:'₹5 lakh',color:'#f2b705',opacity:.4,dur:.4,pad:5}],
+ [3.84,'color','#r1-en, #r1-hi, #r2-en, #r2-hi',{to:'#6f6a63',dur:.35}],
+ [4.04,'reveal','#r3-en',{from:'left',dur:.45}],
+ [4.92,'fade','#r3-hi',{dur:.4}],
+ [8.04,'pop','#renew-chip',{from:.96,spring:'soft'}],
+ [10.74,'strike','#renew-label',{color:'#4b4f58',width:5,dim:.82,dur:.35}]
+ ]
+}</script>
+</section>
