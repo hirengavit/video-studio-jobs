@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s137" data-in="fade" data-in-dur="0.4" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="ppf">
+      <rect x="220" y="220" width="440" height="210" rx="10" fill="#9e1b1b"/>
+      <rect x="235" y="235" width="410" height="180" rx="3" fill="none" stroke="#f3ead6" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+      <text x="440" y="322" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="80" font-weight="700">PPF</text>
+      <text id="ppf-hi" x="440" y="386" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">लोक भविष्य निधि</text>
+    </g>
+    <g id="ssa">
+      <rect x="740" y="220" width="440" height="210" rx="10" fill="#9e1b1b"/>
+      <rect x="755" y="235" width="410" height="180" rx="3" fill="none" stroke="#f3ead6" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+      <text x="960" y="322" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="80" font-weight="700">SSA</text>
+      <text id="ssa-hi" x="960" y="386" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">सुकन्या समृद्धि खाता</text>
+    </g>
+    <g id="scss">
+      <rect x="1260" y="220" width="440" height="210" rx="10" fill="#9e1b1b"/>
+      <rect x="1275" y="235" width="410" height="180" rx="3" fill="none" stroke="#f3ead6" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+      <text x="1480" y="322" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="80" font-weight="700">SCSS</text>
+      <text id="scss-hi" x="1480" y="386" text-anchor="middle" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36">वरिष्ठ नागरिक बचत योजना</text>
+    </g>
+    <use href="piece:icon-bank-building" transform="translate(364 620) scale(1.2)"/>
+    <use href="piece:post-office-icon" transform="translate(1240 580) scale(1)"/>
+    <g id="arrow" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M720 715 H1195 M1165 685 L1195 715 L1165 745"/>
+      <path d="M1195 782 H720 M750 752 L720 782 L750 812"/>
+    </g>
+    <text id="label" x="960" y="960" text-anchor="middle" fill="#6f6a63" font-family="Inter, sans-serif" font-size="48" font-weight="600">bank ↔ post office</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [8.26, {zoom: 1}], [9.88, {zoom: 1.04}]],
+    on: [
+      [1.16, 'pop', '#ppf'], [1.66, 'fade', '#ppf-hi', {dur: 0.3}],
+      [2.32, 'pop', '#ssa'], [2.82, 'fade', '#ssa-hi', {dur: 0.3}],
+      [4.08, 'pop', '#scss'], [4.58, 'fade', '#scss-hi', {dur: 0.3}],
+      [5.96, 'draw', '#arrow', {dur: 0.9}],
+      [8.26, 'fade', '#label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
