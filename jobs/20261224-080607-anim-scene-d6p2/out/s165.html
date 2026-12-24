@@ -1,0 +1,34 @@
+<section class="vs-scene" id="s165" data-in="cut" data-section="PART 8 · CHANGE OF HOLDER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="trap">
+      <rect x="160" y="260" width="1600" height="360" rx="28" fill="#ffffff" stroke="#d7d5cf" stroke-width="3"/>
+      <rect x="225" y="302" width="180" height="64" rx="32" fill="#e4e5e8"/>
+      <text x="315" y="346" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#4b4f58">Option</text>
+      <text id="option1" x="225" y="463" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">guardian की death से बच्चे का खाता</text>
+      <text id="option2" x="225" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">deceased खाता बन गया</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round">
+        <path d="M1570 410 l74 74 M1644 410 l-74 74"/>
+      </g>
+    </g>
+    <g id="factband">
+      <rect x="160" y="680" width="1600" height="260" rx="28" fill="#f3ead6"/>
+      <text id="first" x="225" y="796" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">पहले: death किसकी हुई?</text>
+      <text id="then" x="225" y="885" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">फिर: प्रक्रिया</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0, 'highlight', '#option2', {words: 'deceased खाता', color: '#fde9a6', opacity: 0.7, dur: 0.01}],
+      [0.32, 'strike', '#option1', {color: '#4b4f58', width: 5, dim: 0.7}],
+      [0.32, 'strike', '#option2', {color: '#4b4f58', width: 5, dim: 0.7}],
+      [0.32, 'pop', '#cross'],
+      [1.50, 'slide', '#factband', {from: 'down', dist: 80}],
+      [1.50, 'words', '#first', {gap: 0.35, dist: 10}],
+      [3.64, 'fade', '#then', {dur: 0.5}],
+      [3.64, 'underline', '#first', {words: 'किसकी', color: '#4b4f58', width: 4, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
