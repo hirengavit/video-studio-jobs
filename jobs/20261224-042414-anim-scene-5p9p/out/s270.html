@@ -13,7 +13,8 @@
  </g>
  <g id="cpc-rule">
   <rect x="900" y="300" width="860" height="120" rx="18" fill="#f6f5f3" stroke="#4b4f58" stroke-width="3"/>
-  <text id="cpc-label" x="1290" y="377" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="750" fill="#4b4f58">CPC · 1 साल नियम</text>
+  <text id="cpc-label" opacity=".82" x="1290" y="377" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="750" fill="#4b4f58">CPC · 1 साल नियम</text>
+  <path id="held-cpc-strike" d="M1050 355 Q1290 359 1530 353" fill="none" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
   <g id="cpc-cross" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round">
    <circle cx="1694" cy="360" r="32" stroke-width="3.5"/>
    <path d="M1681 347 L1707 373 M1707 347 L1681 373"/>
@@ -86,9 +87,12 @@
 </svg>
 <script type="text/scene">{
  camera:[[0,{zoom:1}]],
+ update(t, section, $) {
+   const text=$("#cpc-label")[0], line=$("#held-cpc-strike")[0];
+   if(text&&line){const b=text.getBBox();const y=b.y+b.height*.55,w=b.height*.06;line.setAttribute("d",`M${b.x-6} ${y} Q${b.x+b.width/2} ${y+w} ${b.x+b.width+6} ${y-w*.5}`);}
+ },
  shots:[[0,'#consent'],[5.26,'#office']],
  on:[
- [0,'strike','#cpc-label',{color:'#4b4f58',width:6,dim:.82,dur:.01}],
  [.54,'fade','#physical-slot,#physical-label',{dur:.35}],
  [2.60,'fade','#digital-slot,#digital-label',{dur:.35}],
  [3.70,'pulse','#digital-label',{amount:.10}],
