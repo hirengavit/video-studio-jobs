@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s198" data-in="cut" data-section="PART 10 · PASSBOOKS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="120" y="235" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="66" font-weight="700" fill="#9e1b1b">Depositor देता है</text>
+  <text id="question" x="1800" y="235" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" fill="#6f6a63">पर आज की passbook?</text>
+  <path d="M120 900 H1800" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+  <g id="application">
+    <use href="piece:complaint-form-sheet" transform="translate(175 467) scale(0.9)"/>
+    <text x="337" y="523" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Application</text>
+  </g>
+  <g id="fee">
+    <rect x="622" y="605" width="265" height="150" rx="75" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+    <text x="754" y="700" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#2b2622">Fee</text>
+  </g>
+  <g id="bond">
+    <use href="piece:indemnity-agreement-paper" transform="translate(975 424) scale(0.85)"/>
+    <text x="1153" y="340" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">Bond of indemnity</text>
+    <text id="hindi-bond" x="1153" y="398" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="37" fill="#6f6a63">क्षतिपूर्ति बंधपत्र</text>
+  </g>
+  <g id="certificate">
+    <use href="piece:security-certificate" transform="translate(1478 680) scale(0.56)"/>
+    <path d="M1498 684 l23 -11 19 11 20 -11 20 11 20 -11 20 11 20 -11 20 11 20 -11 20 11 20 -11 20 11" fill="none" stroke="#4b4f58" stroke-width="5" stroke-linejoin="round"/>
+    <text x="1624" y="630" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#6f6a63">जमा</text>
+  </g>
+</svg>
+<script type="text/scene">
+{ on: [
+  [0.68, 'pop', '#application'],
+  [1.82, 'pop', '#fee'],
+  [2.60, 'pop', '#bond'],
+  [3.30, 'fade', '#hindi-bond', {dur: 0.4}],
+  [5.00, 'slide', '#certificate', {from: 'right', dist: 100}],
+  [7.80, 'fade', '#question', {dur: 0.4}]
+] }
+</script>
+</section>
