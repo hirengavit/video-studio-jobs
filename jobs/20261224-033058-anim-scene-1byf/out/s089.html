@@ -42,12 +42,24 @@
   <rect x="970" y="814" width="793" height="172" rx="17" fill="#ffffff" stroke="#2e7d4f" stroke-width="4"/>
   <text id="p2a" x="1366.5" y="879" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="750" fill="#2b2622">कोई घटना नहीं → छोटा खाता</text>
   <text id="p2b" x="1366.5" y="936.2" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="400" fill="#2b2622">खोलते समय PAN पर ज़ोर नहीं</text>
+  <path id="pan-underline" d="M1480 950 H1605" fill="none" stroke="#2e7d4f" stroke-width="5" stroke-linecap="round" opacity="0"/>
  </g>
 </g>
 </g>
 </svg>
 <script type="text/scene">{
  camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const p=$("#pan-underline")[0];
+  const k=Math.max(0,Math.min(1,(t-7.50)/.35));
+  p.setAttribute("opacity",k>0?"1":"0");
+  if(k<=0)return;
+  const tx=$("#p2b")[0],phrase="ज़ोर नहीं";
+  let x0=1480,x1=1605;
+  const i=tx.textContent.indexOf(phrase);
+  if(i>=0){try{const b=tx.getBBox();const w=tx.getSubStringLength(i,phrase.length);if(w>30&&w<300){x1=b.x+b.width;x0=x1-w;}}catch(e){}}
+  p.setAttribute("d",`M${x0} 950 H${x0+(x1-x0)*k}`);
+ },
  on:[
  [0,'color','#c1 text, #c2 text, #c3',{to:'#6f6a63',dur:.18}],
  [0,'out','#c1, #c2, #c3',{dur:.28,scale:1}],
@@ -57,8 +69,8 @@
  [1.90,'pulse','#p1b',{amount:.035}],
  [3.26,'fade','#p2',{dur:.35}],
  [3.26,'type','#p2a',{cps:25}],
- [3.26,'type','#p2b',{cps:25}],
- [7.50,'underline','#p2b',{words:'ज़ोर नहीं',color:'#2e7d4f',width:5,dur:.35,gap:5}]
+ [3.26,'type','#p2b',{cps:25}]
  ]
 }</script>
 </section>
+
