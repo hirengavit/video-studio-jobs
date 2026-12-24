@@ -1,0 +1,54 @@
+<section class="vs-scene" id="s219" data-in="fade" data-in-dur="0.4" data-section="PART 11 · CLOSURE" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="notclose">
+    <use href="piece:posb-passbook" transform="translate(600 340) scale(1.2)"/>
+    <g id="duplicate">
+      <rect x="105" y="400" width="420" height="175" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="315" y="463" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Duplicate</text>
+      <text x="315" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">passbook</text>
+      <text x="315" y="559" text-anchor="middle" font-family="Caveat, cursive" font-size="38" fill="#9e1b1b">Duplicate</text>
+    </g>
+    <g id="transfer">
+      <rect x="1395" y="400" width="420" height="175" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1605" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">Office transfer</text>
+      <path d="M1535 520 H1670 M1650 502 L1670 520 L1650 538" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="closed">
+      <text id="closed-text" x="960" y="940" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="60" font-weight="700" fill="#4b4f58">खाता बंद</text>
+    </g>
+    <g id="cross" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"><path d="M776 865 L803 892 M803 865 L776 892"/></g>
+  </g>
+  <g id="changes">
+    <rect x="120" y="175" width="1680" height="825" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="120" y="175" width="1680" height="105" rx="24" fill="#9e1b1b"/>
+    <rect x="120" y="255" width="1680" height="25" fill="#9e1b1b"/>
+    <text x="170" y="246" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#fff">क्या बदलता है?</text>
+    <g id="rows" font-family="'Noto Sans Devanagari', Inter, sans-serif" fill="#2b2622">
+      <path d="M150 383 H1770 M150 485 H1770 M150 587 H1770 M150 689 H1770 M150 791 H1770 M150 893 H1770" stroke="#e8e0d1" stroke-width="2"/>
+      <g font-size="39" font-weight="700" font-family="Inter, sans-serif">
+        <text x="205" y="325">Nomination</text><text x="205" y="427">Deceased claim</text><text x="205" y="529">Office transfer</text><text x="205" y="631">Holder transfer</text><text x="205" y="733">Pledge</text><text x="205" y="835">Duplicate</text><text x="205" y="937">Closure</text>
+      </g>
+      <g font-size="32" fill="#6f6a63">
+        <text x="205" y="365">नामांकन</text><text x="205" y="467">मृत्यु दावा</text><text x="205" y="569">कार्यालय स्थानांतरण</text><text x="205" y="671">खाताधारक स्थानांतरण</text><text x="205" y="773">गिरवी</text><text x="205" y="875">डुप्लीकेट</text><text x="205" y="977">खाता बंद करना</text>
+      </g>
+      <g font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b" text-anchor="middle"><text x="850" y="347">→</text><text x="850" y="449">→</text><text x="850" y="551">→</text><text x="850" y="653">→</text><text x="850" y="755">→</text><text x="850" y="857">→</text><text x="850" y="959">→</text></g>
+      <g font-size="42" font-weight="500"><text x="930" y="348">depositor के बाद किसे मिलेगा</text><text x="930" y="450">भुगतान या खाता चलना</text><text x="930" y="552">office बदलता</text><text x="930" y="654">मालिक बदलता</text><text x="930" y="756">खाता security बनता</text><text x="930" y="858">document बदलता</text><text x="930" y="960">खाता खत्म</text></g>
+      <g font-family="Inter, sans-serif" font-size="31" fill="#6f6a63" text-anchor="middle"><text x="170" y="347">1</text><text x="170" y="449">2</text><text x="170" y="551">3</text><text x="170" y="653">4</text><text x="170" y="755">5</text><text x="170" y="857">6</text><text x="170" y="959">7</text></g>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#notclose'], [6.38, '#changes']],
+  on: [
+    [1.2, 'pop', '#duplicate'],
+    [3.06, 'pop', '#transfer'],
+    [4.32, 'fade', '#closed', {dur: 0.35}],
+    [5.12, 'strike', '#closed-text', {color: '#4b4f58', dur: 0.35, dim: 1}],
+    [5.12, 'pop', '#cross'],
+    [7.12, 'fade', '#rows', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
