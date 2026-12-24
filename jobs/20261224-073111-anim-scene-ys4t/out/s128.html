@@ -1,0 +1,66 @@
+<section class="vs-scene" id="s128" data-in="fade" data-in-dur="0.4" data-section="PART 6 · LOSS AND FRAUD" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="pao">
+    <rect x="460" y="260" width="1000" height="560" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <rect x="460" y="260" width="1000" height="18" rx="9" fill="#9e1b1b"/>
+    <text x="960" y="359" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" fill="#6f6a63">पूरी details के साथ</text>
+    <text x="960" y="460" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Postal Accounts Office</text>
+    <line x1="560" y1="503" x2="1360" y2="503" stroke="#ead9a8" stroke-width="3"/>
+    <g fill="#f3ead6" stroke="#b6aaa0" stroke-width="3">
+      <rect x="560" y="570" width="230" height="130" rx="12"/>
+      <rect x="845" y="570" width="230" height="130" rx="12"/>
+      <rect x="1130" y="570" width="230" height="130" rx="12"/>
+    </g>
+    <g stroke="#b6aaa0" stroke-width="4" stroke-linecap="round">
+      <path d="M610 615h130 M610 650h95 M895 615h130 M895 650h95 M1180 615h130 M1180 650h95"/>
+    </g>
+    <g id="correct-head">
+      <path d="M915 735 l30 30 58 -70" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="1028" y="770" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#2e7d4f">सही head</text>
+    </g>
+  </g>
+  <g id="rule24">
+    <rect x="100" y="180" width="1720" height="780" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="175" y="274" font-family="Inter, sans-serif" font-size="37" fill="#6f6a63">GSPR 2018 · Rule 24(6)</text>
+    <line x1="175" y1="305" x2="1745" y2="305" stroke="#ead9a8" stroke-width="3"/>
+    <text x="175" y="390" font-family="Georgia, serif" font-size="51" fill="#2b2622">“not responsible for a fraudulent withdrawal …</text>
+    <text x="175" y="458" font-family="Georgia, serif" font-size="51" fill="#2b2622">where the office applied all due diligence and caution”</text>
+    <g id="postmark" transform="translate(1510 510)">
+      <circle cx="105" cy="105" r="89" fill="none" stroke="#9e1b1b" stroke-width="5"/>
+      <circle cx="105" cy="105" r="75" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="105" y="100" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" font-weight="700" fill="#9e1b1b">RULE</text>
+      <text x="105" y="143" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#9e1b1b">24</text>
+    </g>
+    <line x1="175" y1="535" x2="1400" y2="535" stroke="#ead9a8" stroke-width="3"/>
+    <g id="passbook-icon">
+      <use href="piece:passbook" transform="translate(370 565) scale(0.65)"/>
+      <text x="448" y="835" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">Passbook</text>
+    </g>
+    <g id="certificate-icon">
+      <use href="piece:security-certificate" transform="translate(760 590) scale(0.52)"/>
+      <text x="895" y="835" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">Certificate</text>
+    </g>
+    <g id="cheque-icon">
+      <rect x="1170" y="595" width="260" height="167" rx="8" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/>
+      <rect x="1190" y="612" width="260" height="167" rx="8" fill="#fff" stroke="#2b2622" stroke-width="4"/>
+      <path d="M1220 650h198 M1220 685h140 M1220 720h170" fill="none" stroke="#b6aaa0" stroke-width="4"/>
+      <text x="1320" y="835" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">Cheque book</text>
+    </g>
+    <text id="depositor-label" x="960" y="914" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">depositor के पास</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#pao'], [6.61, '#rule24']],
+  on: [
+    [4.86, 'draw', '#correct-head', {dur: 0.5}],
+    [7.61, 'stamp', '#postmark'],
+    [9.05, 'pop', '#passbook-icon'],
+    [9.81, 'pop', '#certificate-icon'],
+    [10.75, 'pop', '#cheque-icon'],
+    [12.27, 'fade', '#depositor-label', {dur: 0.35}]
+  ]
+}
+</script>
+</section>
