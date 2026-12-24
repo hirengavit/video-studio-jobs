@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s030" data-in="fade" data-in-dur="0.4" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:register-book" transform="translate(300 220) scale(1.2)"/>
+    <text id="register" x="660" y="442" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#2b2622">register</text>
+    <text id="details" x="1400" y="272" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#9e1b1b">Registration की details</text>
+    <g id="sign-icon"><use href="piece:icon-sign-pen" transform="translate(1050 340) scale(1.6)"/></g>
+    <g id="seal">
+      <use href="piece:postmark-ring" transform="translate(1400 380) scale(1)"/>
+      <text x="1510" y="483" text-anchor="middle" font-family="Inter, sans-serif" font-size="35" font-weight="700" fill="#9e1b1b">SEAL</text>
+      <text x="1510" y="525" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#9e1b1b">मुहर</text>
+    </g>
+    <text id="role" x="1400" y="760" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#2b2622">Postmaster / Manager</text>
+    <text id="sign-label" x="1400" y="836" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">हस्ताक्षर + मुहर</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.48, 'type', '#register', {cps: 18}],
+      [3.18, 'fade', '#details', {dur: 0.5}],
+      [5.14, 'words', '#role', {gap: 0.5}],
+      [7.02, 'pop', '#sign-icon'],
+      [7.02, 'draw', '#signature', {dur: 0.7}],
+      [8.04, 'stamp', '#seal', {from: 1.12, spring: 'soft'}],
+      [8.04, 'fade', '#sign-label', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
