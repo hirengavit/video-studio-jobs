@@ -50,15 +50,6 @@
 <text id="note-text" x="1437.5" y="1010" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#2b2622">नकली या बेमेल PAN से अलग</text>
 
 </g>
-<path id="active5-held-end" d="M132 636 H973 Q985 636 985 648 V714 Q985 726 973 726 H132 Q120 726 120 714 V648 Q120 636 132 636 Z" fill="none" stroke="none"/>
-<path id="table-card-end" d="M118 160 H1802 Q1820 160 1820 178 V724 Q1820 742 1802 742 H118 Q100 742 100 724 V178 Q100 160 118 160 Z" fill="none" stroke="none"/>
-<path id="header-bg-end" d="M114 162 H1806 Q1818 162 1818 174 V210 Q1818 222 1806 222 H114 Q102 222 102 210 V174 Q102 162 114 162 Z" fill="none" stroke="none"/>
-<path id="row-bg1-end" d="M102 222 H1818 V324 H102 Z" fill="none" stroke="none"/>
-<path id="row-bg2-end" d="M102 324 H1818 V426 H102 Z" fill="none" stroke="none"/>
-<path id="row-bg3-end" d="M102 426 H1818 V528 H102 Z" fill="none" stroke="none"/>
-<path id="row-bg4-end" d="M102 528 H1818 V630 H102 Z" fill="none" stroke="none"/>
-<path id="row-bg5-end" d="M102 630 H1818 V732 H102 Z" fill="none" stroke="none"/>
-<path id="vertical-divider-end" d="M1005 222 V732" fill="none" stroke="none"/>
 </g>
 <g id="codes">
  <text id="codes-heading" x="100" y="1022" font-family="Inter, sans-serif" font-size="44" font-weight="750" fill="#9e1b1b">Aadhaar-PAN linking codes</text>
@@ -94,49 +85,8 @@
 <script type="text/scene">{
  camera:[[0,{zoom:1}]],
  on:[
- [0,'morph','#table-card',{to:'#table-card-end',dur:.6,ease:'inOut'}],
- [0,'morph','#header-bg',{to:'#header-bg-end',dur:.6,ease:'inOut'}],
- [0,'move','#head-text',{by:[0,-20],spring:'fast'}],
- [0,'morph','#row-bg1',{to:'#row-bg1-end',dur:.6,ease:'inOut'}],
- [0,'move','#divider1',{by:[0,-76],spring:'fast'}],
- [0,'move','#r1a',{by:[0,-50],spring:'fast'}],
- [0,'move','#r1b',{by:[0,-62],spring:'fast'}],
- [0,'move','#v1a',{by:[0,-50],spring:'fast'}],
- [0,'move','#v1b',{by:[0,-62],spring:'fast'}],
- [0,'move','#v1',{by:[0,-57],spring:'fast'}],
- [0,'morph','#row-bg2',{to:'#row-bg2-end',dur:.6,ease:'inOut'}],
- [0,'move','#divider2',{by:[0,-114],spring:'fast'}],
- [0,'move','#r2a',{by:[0,-88],spring:'fast'}],
- [0,'move','#r2b',{by:[0,-100],spring:'fast'}],
- [0,'move','#v2a',{by:[0,-88],spring:'fast'}],
- [0,'move','#v2b',{by:[0,-100],spring:'fast'}],
- [0,'move','#v2',{by:[0,-95],spring:'fast'}],
- [0,'morph','#row-bg3',{to:'#row-bg3-end',dur:.6,ease:'inOut'}],
- [0,'move','#divider3',{by:[0,-152],spring:'fast'}],
- [0,'move','#r3a',{by:[0,-126],spring:'fast'}],
- [0,'move','#r3b',{by:[0,-138],spring:'fast'}],
- [0,'move','#v3a',{by:[0,-126],spring:'fast'}],
- [0,'move','#v3b',{by:[0,-138],spring:'fast'}],
- [0,'move','#v3',{by:[0,-133],spring:'fast'}],
- [0,'morph','#row-bg4',{to:'#row-bg4-end',dur:.6,ease:'inOut'}],
- [0,'move','#divider4',{by:[0,-190],spring:'fast'}],
- [0,'move','#r4a',{by:[0,-173],spring:'fast'}],
- [0,'move','#v4a',{by:[0,-164],spring:'fast'}],
- [0,'move','#v4b',{by:[0,-176],spring:'fast'}],
- [0,'move','#v4',{by:[0,-171],spring:'fast'}],
- [0,'morph','#active5-held',{to:'#active5-held-end',dur:.6,ease:'inOut'}],
  [0,'out','#active5-held',{dur:.3,scale:1}],
- [0,'morph','#row-bg5',{to:'#row-bg5-end',dur:.6,ease:'inOut'}],
- [0,'move','#divider5',{by:[0,-228],spring:'fast'}],
- [0,'move','#r5a',{by:[0,-211],spring:'fast'}],
- [0,'move','#high-tds-band',{by:[0,-196],spring:'fast'}],
- [0,'move','#v5a',{by:[0,-202],spring:'fast'}],
- [0,'move','#v5b',{by:[0,-214],spring:'fast'}],
- [0,'move','#v5',{by:[0,-209],spring:'fast'}],
- [0,'morph','#vertical-divider',{to:'#vertical-divider-end',dur:.6,ease:'inOut'}],
- [0,'move','#note',{by:[0,-228],spring:'fast'}],
  [0,'underline','#note-text',{words:'अलग',color:'#9e1b1b',width:4,gap:7,dur:.01}],
- [0,'move','#codes-heading',{by:[0,-227],spring:'fast'}],
  [1.24,'pulse','#codes-heading',{amount:.035}],
  [2.78,'pop','#y',{from:.95}],
  [4.74,'pop','#rr',{from:.95}],
@@ -144,6 +94,21 @@
  [7.06,'out','#mark5',{dur:.04,scale:1}],
  [7.10,'pop','#na',{from:.95}],
  [7.10,'reveal','#mark4',{from:'left',dur:.4}]
- ]
+],
+ update(t, section, $) {
+  const p=Math.max(0,Math.min(1,t/.6));
+  const k=p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2;
+  const tok=d=>d.match(/[a-zA-Z]|-?\d*\.?\d+(?:e-?\d+)?/g)||[];
+  for(const [id,a,b] of [["table-card","M118 160 H1802 Q1820 160 1820 178 V982 Q1820 1000 1802 1000 H118 Q100 1000 100 982 V178 Q100 160 118 160 Z","M118 160 H1802 Q1820 160 1820 178 V724 Q1820 742 1802 742 H118 Q100 742 100 724 V178 Q100 160 118 160 Z"],["header-bg","M114 162 H1806 Q1818 162 1818 174 V248 Q1818 260 1806 260 H114 Q102 260 102 248 V174 Q102 162 114 162 Z","M114 162 H1806 Q1818 162 1818 174 V210 Q1818 222 1806 222 H114 Q102 222 102 210 V174 Q102 162 114 162 Z"],["row-bg1","M102 260 H1818 V400 H102 Z","M102 222 H1818 V324 H102 Z"],["row-bg2","M102 400 H1818 V540 H102 Z","M102 324 H1818 V426 H102 Z"],["row-bg3","M102 540 H1818 V680 H102 Z","M102 426 H1818 V528 H102 Z"],["row-bg4","M102 680 H1818 V820 H102 Z","M102 528 H1818 V630 H102 Z"],["active5-held","M132 828 H973 Q985 828 985 840 V940 Q985 952 973 952 H132 Q120 952 120 940 V840 Q120 828 132 828 Z","M132 636 H973 Q985 636 985 648 V714 Q985 726 973 726 H132 Q120 726 120 714 V648 Q120 636 132 636 Z"],["row-bg5","M102 820 H1818 V960 H102 Z","M102 630 H1818 V732 H102 Z"],["vertical-divider","M1005 260 V960","M1005 222 V732"],["divider1","M102 400 H1818","M102 324 H1818"],["divider2","M102 540 H1818","M102 426 H1818"],["divider3","M102 680 H1818","M102 528 H1818"],["divider4","M102 820 H1818","M102 630 H1818"],["divider5","M102 960 H1818","M102 732 H1818"]]) {
+   const aa=tok(a),bb=tok(b);
+   const d=aa.map((v,i)=>/[a-zA-Z]/.test(v)?v:(Number(v)+(Number(bb[i])-Number(v))*k).toFixed(2)).join(" ");
+   $("#"+id)[0].setAttribute("d",d);
+  }
+  for(const [id,attr,base,dy] of [["head-text","transform","",-20],["r1a","y",312,-50],["r1b","y",368,-62],["v1a","y",312,-50],["v1b","y",368,-62],["v1","transform","translate(1062 330)",-57],["r2a","y",452,-88],["r2b","y",508,-100],["v2a","y",452,-88],["v2b","y",508,-100],["v2","transform","translate(1062 470)",-95],["r3a","y",592,-126],["r3b","y",648,-138],["v3a","y",592,-126],["v3b","y",648,-138],["v3","transform","translate(1062 610)",-133],["r4a","y",764,-173],["v4a","y",732,-164],["v4b","y",788,-176],["v4","transform","translate(1062 750)",-171],["r5a","y",904,-211],["high-tds-band","y",829,-196],["v5a","y",872,-202],["v5b","y",928,-214],["v5","transform","translate(1062 890)",-209],["note","transform","",-228],["codes-heading","y",1022,-227]]) {
+   const el=$("#"+id)[0];
+   if(attr==="y") el.setAttribute("y",(base+dy*k).toFixed(2));
+   else el.setAttribute("transform","translate(0 "+(dy*k).toFixed(2)+") "+base);
+  }
+ }
 }</script>
 </section>
