@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s005" data-in="fade" data-in-dur="0.4" data-section="BIG PICTURE" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="a">
+    <rect x="240" y="250" width="620" height="650" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="1060" y="250" width="620" height="650" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="550" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">Scheme A</text>
+    <text x="1370" y="335" text-anchor="middle" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#9e1b1b">Scheme B</text>
+    <use href="piece:passbook" transform="translate(406 390) scale(1.2)"/>
+    <use href="piece:passbook" transform="translate(1226 390) scale(1.2)"/>
+    <g><rect x="414" y="805" width="272" height="64" rx="32" fill="#2e7d4f"/><path d="M446 837 l13 13 24 -28" fill="none" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><text x="548" y="849" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="white">सुविधा</text></g>
+    <g id="arrow"><path d="M770 550 H1145" stroke="#4b4f58" stroke-width="7" stroke-dasharray="18 14" fill="none"/><path d="M1122 530 l28 20 -28 20" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <g id="notauto"><rect x="730" y="605" width="460" height="74" rx="37" fill="#4b4f58"/><path d="M755 626 l28 28 m0 -28 l-28 28" stroke="white" stroke-width="6" stroke-linecap="round"/><text x="982" y="654" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="white">अपने-आप लागू नहीं</text></g>
+  </g>
+  <g id="b">
+    <text x="960" y="250" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="800" fill="#9e1b1b">पूरी तस्वीर</text>
+    <g id="row1">
+      <rect x="160" y="360" width="1600" height="200" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="160" y="360" width="600" height="200" rx="24" fill="#9e1b1b"/>
+      <text x="205" y="440" font-family="Inter, sans-serif" font-size="62" font-weight="800" fill="#ffffff">Nomination</text>
+      <text id="hindi1" x="205" y="507" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#fde9a6">नामांकन</text>
+      <text id="meaning1" x="810" y="475" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="700" fill="#2b2622">depositor के बाद पैसा किसे मिलेगा</text>
+    </g>
+    <g id="row2">
+      <rect x="160" y="620" width="1600" height="200" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="160" y="620" width="600" height="200" rx="24" fill="#9e1b1b"/>
+      <text x="205" y="699" font-family="Inter, sans-serif" font-size="58" font-weight="800" fill="#ffffff">Deceased claim</text>
+      <text x="205" y="765" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="600" fill="#fde9a6">मृत जमाकर्ता का दावा</text>
+      <text id="meaning2" x="810" y="738" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">वो पैसा दिलाता है</text>
+      <use href="piece:claim-envelope-black" transform="translate(1500 620) scale(0.5)"/>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0, '#a'], [3.94, '#b']],
+ on: [
+  [1.40, 'draw', '#arrow', {dur: 0.6}],
+  [2.56, 'pop', '#notauto'],
+  [6.00, 'slide', '#row1', {from: 'left', dist: 100}],
+  [6.50, 'fade', '#hindi1', {dur: 0.3}],
+  [7.66, 'fade', '#meaning1', {dur: 0.35}],
+  [10.56, 'slide', '#row2', {from: 'left', dist: 100}],
+  [11.86, 'fade', '#meaning2', {dur: 0.35}]
+ ]
+}
+</script>
+</section>
