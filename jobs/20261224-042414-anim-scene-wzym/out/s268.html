@@ -1,0 +1,68 @@
+<section class="vs-scene" id="s268" data-dur="13.480" data-in="cut" data-section="PART 11 · RECORDS" data-series="POSB · KYC">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="ex97">
+ <text x="960" y="220" font-family="Inter, sans-serif" font-size="60" font-weight="750" text-anchor="middle" fill="#9e1b1b">Form 97 · example</text>
+ <rect x="120" y="320" width="1680" height="580" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+ <g id="timeline">
+ <rect id="track" x="360" y="590" width="1200" height="40" rx="20" fill="#f3ead6"/>
+ <g id="markers">
+ <circle cx="360" cy="610" r="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle cx="960" cy="610" r="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ <circle id="marker3" cx="1560" cy="610" r="31" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+ </g>
+
+ <path id="arrow1" d="M401 610 H919 M895 592 L919 610 L895 628" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+ <path id="arrow2" d="M1001 610 H1479 M1455 592 L1479 610 L1455 628" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="m1" x="360" y="533" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">24 Oct 2026</text>
+ <text id="m1-label" x="360" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">लेनदेन</text>
+ <text id="m2" x="960" y="533" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#2b2622">31 Mar 2027</text>
+ <text id="m2-label" x="960" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#6f6a63">FY ख़त्म</text>
+ <path id="bracket" d="M960 472 V456 H1520 V472" fill="none" stroke="#8a5d00" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+ <text id="years" x="1240" y="435" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="800" fill="#8a5d00">6 साल</text>
+ <g id="m3-reflow">
+ <g id="m3">
+  <rect id="m3-pill" x="1300" y="474" width="440" height="90" rx="21" fill="#2e7d4f"/>
+  <text id="m3-date" x="1520" y="533" text-anchor="middle" font-family="Inter, sans-serif" font-size="60" font-weight="800" fill="#fff">31 Mar 2033</text>
+  <text id="m3-label" x="1520" y="710" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#2e7d4f">record तक</text>
+ </g>
+ </g>
+ </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'fade','#m1-label',{dur:.35}],
+  [.86,'pop','#m1',{from:.96}],
+  [3.78,'draw','#arrow1',{dur:.5}],
+  [4.82,'pop','#m2',{from:.96}],
+  [7.32,'fade','#m2-label',{dur:.35}],
+  [8.40,'draw','#bracket',{dur:.55}],
+  [8.40,'fade','#years',{dur:.4}],
+  [10.44,'draw','#arrow2',{dur:.5}],
+  [10.44,'pop','#m3',{from:.96}]
+ ],
+ update(t, section, $){
+   const ease=(a,b)=>{const q=Math.max(0,Math.min(1,(t-a)/(b-a)));return q*q*(3-2*q);};
+   const enter=ease(0,.45), k=ease(12.82,13.46);
+   const marker=1560-40*enter*(1-k);
+   $("#track")[0].setAttribute("width",marker-360);
+   $("#marker3")[0].setAttribute("cx",marker);
+   $("#timeline")[0].setAttribute("transform","translate(0 "+(-30*k)+")");
+   $("#m3-reflow")[0].setAttribute("transform","translate("+(40*k)+" 0)");
+   $("#m3-pill")[0].setAttribute("x",1300-8*k);
+   $("#m3-pill")[0].setAttribute("width",440+16*k);
+   $("#arrow2")[0].setAttribute("d","M1001 610 H"+(1479+40*k)+" M"+(1455+40*k)+" 592 L"+(1479+40*k)+" 610 L"+(1455+40*k)+" 628");
+   const y=456-30*k, tip=472-21*k, end=1520+40*k;
+   $("#bracket")[0].setAttribute("d","M960 "+tip+" V"+y+" H"+end+" V"+tip);
+   $("#bracket")[0].setAttribute("stroke-width",3+2*k);
+   $("#years")[0].setAttribute("x",1240+20*k);
+   $("#years")[0].setAttribute("y",435-23*k);
+   $("#years")[0].setAttribute("font-size",52-5*k);
+   for(const id of ["#m1","#m2","#m3-date"]) $(id)[0].setAttribute("font-size",60-7*k);
+   for(const id of ["#m1-label","#m2-label","#m3-label"]) $(id)[0].setAttribute("font-size",40+8*k);
+ }
+}</script>
+</section>
+
