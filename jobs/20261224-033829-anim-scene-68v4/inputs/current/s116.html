@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s116" data-in="cut" data-section="PART 5 · COUNTER CHECKS" data-series="POSB · KYC">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg" font-family="Inter, sans-serif" fill="#2b2622">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="bo">
+    <use href="piece:office-building-icon" transform="translate(140 365) scale(0.85)"/>
+    <text x="310" y="325" text-anchor="middle" font-weight="700" font-size="47">BO · BPM</text>
+    <text x="310" y="727" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">शाखा डाकघर</text>
+  </g>
+  <g id="ao">
+    <use href="piece:office-building-icon" transform="translate(1440 365) scale(0.85)"/>
+    <text x="1610" y="325" text-anchor="middle" font-weight="700" font-size="45">Account Office</text>
+    <text x="1610" y="727" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" fill="#6f6a63">लेखा कार्यालय</text>
+  </g>
+  <g id="route" fill="none" stroke="#6f6a63" stroke-width="3" stroke-linecap="round">
+    <path d="M470 550H1440" stroke-dasharray="10 12"/>
+    <path d="M1426 538l16 12-16 12" stroke="#2b2622" stroke-width="4"/>
+  </g>
+  <g id="i1">
+    <rect x="540" y="245" width="328" height="162" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:consent-form-sheet" transform="translate(554 257) scale(0.24)"/>
+    <text x="760" y="306" text-anchor="middle" font-weight="700" font-size="32">Account-</text>
+    <text x="760" y="348" text-anchor="middle" font-weight="700" font-size="32">opening form</text>
+  </g>
+  <g id="i2">
+    <rect x="540" y="467" width="328" height="162" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:consent-form-sheet" transform="translate(554 479) scale(0.24)"/>
+    <text x="760" y="560" text-anchor="middle" font-weight="700" font-size="38">KYC form</text>
+  </g>
+  <g id="i3">
+    <rect x="540" y="689" width="328" height="162" rx="14" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:id-card" transform="translate(553 734) scale(0.35)"/>
+    <text x="760" y="766" text-anchor="middle" font-weight="700" font-size="34">Documents</text>
+    <text x="760" y="810" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="32" fill="#6f6a63">दस्तावेज़</text>
+  </g>
+  <g id="gf">
+    <use href="piece:record-box-file" transform="translate(1485 736) scale(0.72)"/>
+    <text id="glabel" x="1618" y="873" text-anchor="middle" font-size="32" font-weight="700" fill="#9e1b1b">Guard</text>
+    <text id="glabel2" x="1618" y="911" text-anchor="middle" font-size="32" font-weight="700" fill="#9e1b1b">file</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.04,'slide','#i1',{from:'left',dist:46,spring:'soft'}],
+  [2.86,'slide','#i2',{from:'left',dist:46,spring:'soft'}],
+  [4.38,'slide','#i3',{from:'left',dist:46,spring:'soft'}],
+  [5.24,'move','#i1,#i2,#i3',{by:[530,0],spring:'soft',stagger:0.15}],
+  [6.24,'pulse','#ao',{amount:0.025}],
+  [9.28,'pop','#gf',{spring:'soft'}],
+  [11.32,'type','#glabel',{cps:32}],
+  [11.50,'type','#glabel2',{cps:32}]
+ ]
+}
+</script>
+</section>
