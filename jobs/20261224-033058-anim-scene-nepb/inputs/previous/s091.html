@@ -1,0 +1,46 @@
+<section class="vs-scene" id="s091" data-in="fade" data-in-dur="0.4" data-section="PART 4 · PAN" data-series="POSB · KYC" data-dur="8.600">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<text x="960" y="210" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">PAN की जाँच</text>
+<g id="mon">
+ <use href="piece:system-screen-icon" transform="translate(140 280) scale(1.4)"/>
+ <text id="screen1" x="420" y="477" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622" text-anchor="middle">Finacle</text>
+ <text id="screen2" x="420" y="545" font-family="Inter, sans-serif" font-size="43" font-weight="600" fill="#2b2622" text-anchor="middle">PAN validation</text>
+</g>
+<g fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+ <path class="match-arrow" d="M648 493 H732 V360 H875 M855 345 L875 360 L855 375"/>
+ <path class="match-arrow" d="M648 530 H875 M855 515 L875 530 L855 545"/>
+ <path class="match-arrow" d="M648 567 H732 V760 H875 M855 745 L875 760 L855 775"/>
+</g>
+<g id="f1">
+ <rect x="900" y="280" width="880" height="160" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+ <rect x="902" y="282" width="9" height="156" rx="4" fill="#9e1b1b"/>
+ <text x="954" y="382" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">PAN number</text>
+</g>
+<g id="f2">
+ <rect x="900" y="480" width="880" height="160" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+ <rect x="902" y="482" width="9" height="156" rx="4" fill="#9e1b1b"/>
+ <text x="954" y="547" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Full name</text>
+ <text x="954" y="607" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">पूरा नाम</text>
+</g>
+<!-- Third category arrives in s092; the arrow already points to its reserved row. -->
+<g id="f3" opacity="0">
+ <rect x="900" y="680" width="880" height="160" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+ <rect x="902" y="682" width="9" height="156" rx="4" fill="#9e1b1b"/>
+ <text x="954" y="747" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">Date of birth</text>
+ <text x="954" y="807" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#6f6a63">जन्म तिथि</text>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [1.98,'type','#screen1',{cps:20}],
+  [2.76,'type','#screen2',{cps:22}],
+  [4.10,'draw','.match-arrow',{dur:0.75,stagger:0.2}],
+  [6.12,'pop','#f1',{spring:'soft'}],
+  [7.08,'pop','#f2',{spring:'soft'}]
+ ]
+}
+</script>
+</section>
