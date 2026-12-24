@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s119" data-in="fade" data-in-dur="0.4" data-section="PART 6 · LOSS AND FRAUD" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g font-family="Inter, sans-serif" font-size="44" font-weight="700" text-anchor="middle">
+      <g id="sanction"><rect x="120" y="180" width="400" height="88" rx="18" fill="#9e1b1b"/><text x="320" y="238" fill="#fff">Sanction</text></g>
+      <path id="arrow1" d="M540 224 H602 M588 211 L603 224 L588 237" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="head"><rect x="625" y="180" width="550" height="88" rx="18" fill="#9e1b1b"/><text x="900" y="238" fill="#fff">Head Postmaster</text></g>
+      <path id="arrow2" d="M1195 224 H1257 M1243 211 L1258 224 L1243 237" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <g id="principal"><rect x="1280" y="180" width="520" height="88" rx="18" fill="#9e1b1b"/><text x="1540" y="238" fill="#fff">principal restore</text></g>
+    </g>
+    <use href="piece:posb-passbook" transform="translate(130 310) scale(1.6)"/>
+    <g id="entry">
+      <rect x="650" y="458" width="360" height="51" rx="5" fill="#fde9a6"/>
+      <text id="entry-text" x="664" y="494" fill="#2b2622" font-family="Inter, sans-serif" font-size="36" font-weight="700">Back-value-dated</text>
+    </g>
+    <g id="dates">
+      <g fill="#fff" stroke="#ead9a8" stroke-width="4">
+        <rect x="1190" y="368" width="530" height="160" rx="18"/>
+        <rect x="1190" y="657" width="530" height="160" rx="18"/>
+      </g>
+      <g fill="#9e1b1b"><path d="M1192 386 Q1192 370 1210 370 H1700 Q1718 370 1718 386 V405 H1192Z"/><path d="M1192 675 Q1192 659 1210 659 H1700 Q1718 659 1718 675 V694 H1192Z"/></g>
+      <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622" text-anchor="middle">
+        <text x="1455" y="480">पुरानी तारीख</text>
+        <text x="1455" y="769">बाद की तारीख</text>
+      </g>
+      <path d="M1455 645 C1350 625 1350 560 1455 540 M1431 529 L1455 540 L1436 556" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text id="meaning" x="960" y="1030" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700">पुरानी तारीख से entry</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [1.20, 'pop', '#head'],
+      [1.20, 'fade', '#arrow1', {dur: 0.2}],
+      [2.36, 'pop', '#principal'],
+      [2.36, 'fade', '#arrow2', {dur: 0.2}],
+      [4.12, 'fade', '#entry', {dur: 0.1}],
+      [4.12, 'type', '#entry-text', {cps: 24}],
+      [7.12, 'fade', '#dates', {dur: 0.5}],
+      [7.12, 'fade', '#meaning', {dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
