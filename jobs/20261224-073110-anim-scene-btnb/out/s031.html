@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s031" data-in="fade" data-in-dur="0.4" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="record">
+    <rect x="100" y="205" width="800" height="555" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="155" y="290" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Account record</text>
+    <line x1="155" y1="326" x2="845" y2="326" stroke="#ead9a8" stroke-width="3"/>
+    <line x1="190" y1="380" x2="810" y2="380" stroke="#d9d0bf" stroke-width="3"/>
+    <line x1="190" y1="440" x2="810" y2="440" stroke="#d9d0bf" stroke-width="3"/>
+    <line x1="190" y1="500" x2="810" y2="500" stroke="#d9d0bf" stroke-width="3"/>
+    <line x1="190" y1="680" x2="810" y2="680" stroke="#d9d0bf" stroke-width="3"/>
+  </g>
+  <g id="passbook">
+    <rect x="1020" y="205" width="800" height="555" rx="22" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="1075" y="290" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Passbook</text>
+    <line x1="1075" y1="326" x2="1765" y2="326" stroke="#ead9a8" stroke-width="3"/>
+    <use href="piece:posb-passbook" transform="translate(1138 350) scale(0.94)"/>
+  </g>
+  <g id="reg-left">
+    <rect x="160" y="540" width="680" height="82" rx="10" fill="#fde9a6"/>
+    <text x="190" y="596" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Reg. No.</text>
+  </g>
+  <g id="reg-right">
+    <rect x="1080" y="540" width="680" height="82" rx="10" fill="#fde9a6"/>
+    <text x="1110" y="596" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">Reg. No.</text>
+  </g>
+  <text id="date-left" x="425" y="596" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">· तारीख</text>
+  <text id="date-right" x="1345" y="596" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#2b2622">· तारीख</text>
+  <g id="distinction">
+    <rect x="100" y="830" width="1720" height="165" rx="20" fill="#f3ead6"/>
+    <text x="155" y="900" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#9e1b1b">एक बारीक फर्क</text>
+  </g>
+  <text id="request" x="155" y="960" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">Depositor की request…</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [1.42, 'slide', '#passbook', {from: 'right', dist: 180}],
+    [3.90, 'pop', '#reg-left'],
+    [4.20, 'pop', '#reg-right'],
+    [5.56, 'fade', '#date-left', {dur: 0.4}],
+    [5.56, 'fade', '#date-right', {dur: 0.4}],
+    [7.22, 'reveal', '#distinction', {from: 'left', dur: 0.6}],
+    [9.08, 'fade', '#request', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
