@@ -1,0 +1,32 @@
+<section class="vs-scene" id="s141" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB" data-in="fade" data-in-dur="0.4">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <text id="heading" x="960" y="230" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#9e1b1b">Application: दो जगह</text>
+  <path d="M210 765 H1710" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+  <g id="officeA"><use href="piece:post-office-icon" transform="translate(320 465)"/></g>
+  <g id="officeB"><use href="piece:post-office-icon" transform="translate(1280 465)"/></g>
+  <g id="formA"><use href="piece:complaint-form-sheet" transform="translate(390 280) scale(0.5)"/></g>
+  <g id="formB"><use href="piece:complaint-form-sheet" transform="translate(1350 280) scale(0.5)"/></g>
+  <rect id="bandB" x="1260" y="790" width="360" height="70" rx="15" fill="#fde9a6"/>
+  <text x="480" y="842" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">पुराना office</text>
+  <text x="1440" y="842" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">नया office</text>
+  <g id="arrow" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1230 560 H690" stroke-dasharray="16 15"/>
+    <path d="M714 540 L690 560 L714 580"/>
+  </g>
+  <text id="arrowLabel" x="960" y="523" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#9e1b1b">request भेजता है</text>
+</svg>
+<script type="text/scene">
+({
+  on: [
+    [0.54, 'words', '#heading', {gap: 0.16, from: 'none'}],
+    [2.94, 'pop', '#formA'],
+    [2.94, 'pulse', '#officeA', {amount: 0.04}],
+    [5.44, 'pop', '#formB'],
+    [5.44, 'pulse', '#officeB', {amount: 0.04}],
+    [8.38, 'fade', '#bandB', {dur: 0.3}],
+    [9.88, 'draw', '#arrow', {dur: 1.2}],
+    [11.0, 'fade', '#arrowLabel', {dur: 0.35}]
+  ]
+})
+</script>
+</section>
