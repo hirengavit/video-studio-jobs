@@ -114,12 +114,12 @@
      for(const node of $("#o"+i+" text")){
        const isNum=node.id.includes("-num");
        node.setAttribute("fill",mix(grey,isNum?red:ink,w));
-       node.setAttribute("opacity",String(1-.4*q*(1-w)));
+       node.setAttribute("opacity",String(.6+.4*w));
      }
    }
    for(const [id,w] of [["#era19",0],["#era23",w7],["#era24",w8],["#era25",Math.max(wy,w9,w10)],["#era26",0]]){
      put(id,"fill",mix(grey,ink,w));
-     put(id,"opacity",1-.4*q*(1-w));
+     put(id,"opacity", .6+.4*w);
    }
  }
 }
