@@ -49,21 +49,31 @@
 {
  camera:[[0,{zoom:1}]],
  on:[
-  [0,'color','#bg1',{to:'#ffffff',dur:.3}],
-  [0,'color','#bg2',{to:'#fde9a6',dur:.3}],
-  [0,'color','#r2-en',{to:'#2b2622',dur:.30}],
-  [2.64,'color','#r2-basis',{to:'#2b2622',dur:.3}],
-  [3.96,'color','#r2-val',{to:'#8a5d00',dur:.3}],
   [3.96,'pulse','#r2-val',{amount:.04}],
-  [5.04,'color','#bg2',{to:'#fbf7ee',dur:.34}],
-  [5.04,'color','#bg3',{to:'#fde9a6',dur:.34}],
-  [5.04,'color','#r2-en,#r2-val,#r2-basis',{to:'#6f6a63',dur:.34}],
-  [5.04,'color','#r1-en,#r1-val,#r1-basis',{to:'#6f6a63',dur:.34}],
-  [5.04,'color','#r3-en',{to:'#2b2622',dur:.3}],
-  [7.64,'color','#r3-basis',{to:'#2b2622',dur:.3}],
-  [8.92,'color','#r3-val',{to:'#8a5d00',dur:.3}],
   [8.92,'pulse','#r3-val',{amount:.04}]
- ]
+ ],
+ update(t, section, $) {
+   const ramp=(start,dur)=>Math.max(0,Math.min(1,(t-start)/dur));
+   const mix=(a,b,p)=>{
+     const q=[1,3,5].map(i=>Math.round(parseInt(a.slice(i,i+2),16)*(1-p)+parseInt(b.slice(i,i+2),16)*p).toString(16).padStart(2,"0"));
+     return "#"+q.join("");
+   };
+   const fill=(id,v)=>$(id)[0].setAttribute("fill",v);
+   const grey="#6f6a63", ink="#2b2622", amber="#8a5d00", soft="#fde9a6", cream="#fbf7ee", white="#ffffff";
+   const a=ramp(.05,.3), b=ramp(2.64,.3), c=ramp(3.96,.3), d=ramp(5.04,.34), e=ramp(7.64,.3), f=ramp(8.92,.3);
+   fill("#bg1",mix(soft,white,a));
+   fill("#r1-en",mix(ink,grey,a));
+   fill("#r1-val",mix(amber,grey,a));
+   fill("#r1-basis",mix(ink,grey,a));
+   fill("#bg2",mix(mix(cream,soft,a),cream,d));
+   fill("#r2-en",mix(mix(grey,ink,a),grey,d));
+   fill("#r2-basis",mix(mix(grey,ink,b),grey,d));
+   fill("#r2-val",mix(mix(grey,amber,c),grey,d));
+   fill("#bg3",mix(white,soft,d));
+   fill("#r3-en",mix(grey,ink,d));
+   fill("#r3-basis",mix(grey,ink,e));
+   fill("#r3-val",mix(grey,amber,f));
+ }
 }
 </script>
 </section>
