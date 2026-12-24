@@ -1,9 +1,14 @@
 <section class="vs-scene" id="s197" data-in="fade" data-in-dur="0.4" data-section="PART 10 · PASSBOOKS" data-series="POSB">
 <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
   <rect width="1920" height="1080" fill="#fbf7ee"/>
-  <!-- The archival image is fully clipped because its record fields may contain private data. -->
-  <defs><clipPath id="private-photo-clip"><rect width="0" height="0"/></clipPath></defs>
-  <image href="photo:nsc-certificate-paper" x="0" y="0" width="1" height="1" clip-path="url(#private-photo-clip)"/>
+  <!-- Only the printed masthead (source x=145–1225, y=48–134) is visible. -->
+  <defs><clipPath id="masthead-clip" clipPathUnits="userSpaceOnUse"><rect x="160" y="270" width="570" height="45"/></clipPath></defs>
+  <g clip-path="url(#masthead-clip)">
+    <svg x="160" y="270" width="570" height="45" viewBox="145 48 1080 86" preserveAspectRatio="none" overflow="hidden">
+      <image href="photo:nsc-certificate-paper" x="0" y="0" width="1388" height="1446"/>
+    </svg>
+  </g>
+  <text x="445" y="370" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="36" fill="#6f6a63">NSC · ऐतिहासिक शीर्षक</text>
   <g transform="translate(150 440) rotate(-2 286 198)">
     <use href="piece:security-certificate" transform="scale(1.1)"/>
     <text x="286" y="104" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Certificate</text>
