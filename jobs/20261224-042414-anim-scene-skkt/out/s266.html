@@ -64,7 +64,7 @@
   <text x="519.5" y="645" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="750" fill="#ffffff">eKYC consent forms</text>
  </g>
  <g id="cpc-arrow" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
-  <path id="cpc-arrow-shaft" d="M815 620 H1020"/>
+  <path id="cpc-arrow-shaft" d="M815 620 H815" opacity="0"/>
   <path id="cpc-arrow-head" d="M984 586 L1020 620 L984 654"/>
  </g>
  <g id="cpc">
@@ -82,7 +82,6 @@
  on:[
   [1.14,'pop','#r5-val',{from:.96}],
   [6.09,'draw','#tie',{dur:.42}],
-  [7.05,'draw','#cpc-arrow-shaft',{dur:.4}],
   [7.40,'fade','#cpc-arrow-head',{dur:.15}],
   [7.60,'pop','#cpc',{from:.94,spring:'soft'}]
  ],
@@ -100,7 +99,11 @@
    const ca=lerp(1.38461538,1), by=lerp(600,580);
    put("#cpc-art","transform","translate(1390 "+by+") scale("+ca+") translate(-1390 -580)");
    const start=lerp(815,785), end=lerp(1020,1080), hs=lerp(984,1044);
-   put("#cpc-arrow-shaft","d","M"+start+" 620 H"+end);
+   const draw=ramp(7.05,.40);
+   put("#cpc-arrow-shaft","opacity",t>7.05?1:0);
+   put("#cpc-arrow-shaft","d","M"+start+" 620 H"+(start+(end-start)*draw));
+   $("#cpc-arrow-shaft")[0].removeAttribute("stroke-dasharray");
+   $("#cpc-arrow-shaft")[0].removeAttribute("stroke-dashoffset");
    put("#cpc-arrow-head","d","M"+hs+" 586 L"+end+" 620 L"+hs+" 654");
  }
 }
