@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s279" data-in="cut" data-section="PART 12 · IPPB AND FEES" data-series="POSB · KYC" data-dur="10.74">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="ippb"><rect x="100" y="200" width="1720" height="780" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+<text x="155" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="62" font-weight="750" fill="#9e1b1b">IPPB के चार खाते</text><rect id="row1-band" x="102" y="310" width="1716" height="165" fill="#ffffff"/><path d="M102 475H1818" stroke="#ead9a8" stroke-width="2"/><text id="r1" x="165" y="407" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Premium Savings</text>
+<rect id="row2-band" x="102" y="475" width="1716" height="165" fill="#fbf7ee"/><path d="M102 640H1818" stroke="#ead9a8" stroke-width="2"/><text id="r2" x="165" y="572" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Regular Savings</text>
+<rect x="102" y="640" width="1716" height="165" fill="#ffffff"/><path d="M102 805H1818" stroke="#ead9a8" stroke-width="2"/><text id="r3" x="165" y="737" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Basic Savings</text>
+<rect x="102" y="805" width="1716" height="165" fill="#fbf7ee"/><path d="M102 970H1818" stroke="#ead9a8" stroke-width="2"/><text id="r4" x="165" y="902" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">DigiSmart</text><path d="M740 310V970" stroke="#ead9a8" stroke-width="3"/>
+<g id="d1">
+ <text id="d1a" x="790" y="407" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">10 साल से ऊपर</text>
+ <text id="d1b" x="1115" y="407" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">· ज़रूरी KYC</text>
+</g>
+<text id="d2a" x="790" y="572" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="650" fill="#2b2622">10 साल से ऊपर</text>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ update(t, section, $) {
+   const ease = u=>{const x=Math.max(0,Math.min(1,u));return x*x*(3-2*x);};
+   const blend=(a,b,q)=>"#"+a.map((v,i)=>Math.round(v+(b[i]-v)*q).toString(16).padStart(2,"0")).join("");
+   const first=ease(t/.25), shift=ease((t-6.40)/.3);
+   const yellow=[253,233,166], white=[255,255,255], cream=[251,247,238];
+   for(const el of $("#row1-band")) el.setAttribute("fill",blend(white,yellow,first*(1-shift)));
+   for(const el of $("#row2-band")) el.setAttribute("fill",blend(cream,yellow,shift));
+   const a=$("#d1a")[0], b=$("#d1b")[0]; if(a&&b){const m=a.getBBox();b.setAttribute("x",String(m.x+m.width+14));}
+ },
+ on:[
+ [1.40,'fade','#d1a',{dur:.35}],
+ [4.90,'fade','#d1b',{dur:.35}],
+ [7.74,'fade','#d2a',{dur:.35}]
+ ]
+}</script>
+</section>
