@@ -1,0 +1,45 @@
+<section class="vs-scene" id="s032" data-in="cut" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="cmp">
+    <g id="left-card">
+      <rect id="left-bg" x="140" y="240" width="760" height="580" rx="24" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="520" y="330" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">Depositor की request</text>
+      <g transform="translate(390 390)">
+        <rect width="260" height="315" rx="7" fill="#fff" stroke="#2b2622" stroke-width="3"/>
+        <rect x="26" y="28" width="160" height="40" rx="3" fill="#9e1b1b"/>
+        <path d="M30 112 H230 M30 156 H230 M30 200 H200 M30 244 H220" stroke="#bcb5a9" stroke-width="4" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g id="right-card">
+      <rect x="1020" y="240" width="760" height="580" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1400" y="330" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="700" fill="#2b2622">खाते पर दर्ज nomination</text>
+      <use href="piece:register-book" transform="translate(1262 390) scale(0.6)"/>
+      <path id="tick" d="M1575 625 l35 36 l72 -82" fill="none" stroke="#2e7d4f" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="verdict">
+      <rect x="322" y="858" width="1276" height="100" rx="18" fill="#f3ead6"/>
+      <text id="verdict-text" x="960" y="925" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">गिना वही, जो खाते पर दर्ज</text>
+    </g>
+  </g>
+  <g id="q">
+    <rect x="260" y="300" width="1400" height="480" rx="30" fill="#9e1b1b"/>
+    <text x="960" y="460" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="80" font-weight="700" fill="#fff">Witness कब चाहिए?</text>
+    <path d="M430 515 H1490" stroke="#b8403a" stroke-width="3"/>
+    <text id="condition" x="960" y="620" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600" fill="#fff">अनपढ़ depositor nomination करे या बदले</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#cmp'], [6.97, '#q']],
+  on: [
+    [1.12, 'pop', '#right-card'],
+    [3.18, 'color', '#left-bg', {to: '#dedbd5', dur: 0.5}],
+    [3.18, 'draw', '#tick', {dur: 0.6}],
+    [3.54, 'fade', '#verdict', {dur: 0.45}],
+    [5.78, 'highlight', '#verdict-text', {words: 'खाते पर दर्ज', color: '#f2b705', opacity: 0.35, dur: 0.45}],
+    [8.45, 'fade', '#condition', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
