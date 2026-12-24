@@ -4,8 +4,8 @@
 <g id="table">
 <path id="table-card" d="M118 160 H1802 Q1820 160 1820 178 V982 Q1820 1000 1802 1000 H118 Q100 1000 100 982 V178 Q100 160 118 160 Z" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
 <path id="header-bg" d="M114 162 H1806 Q1818 162 1818 174 V248 Q1818 260 1806 260 H114 Q102 260 102 248 V174 Q102 162 114 162 Z" fill="#9e1b1b"/>
-<g id="head-text"><text x="155" y="226" font-size="44" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" fill="#fff">जवाब · response</text>
-<text x="1120" y="226" font-size="44" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" fill="#fff">नतीजा</text></g>
+<g id="head-text"><text x="155" y="226" font-size="48" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" fill="#fff">जवाब · response</text>
+<text x="1120" y="226" font-size="48" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" fill="#fff">नतीजा</text></g>
 <path id="row-bg1" d="M102 260 H1818 V400 H102 Z" fill="#fff" stroke="none"/>
 <path id="divider1" d="M102 400 H1818" stroke="#ead9a8" stroke-width="2"/><g id="row1">
 <text id="r1a" x="155" y="312" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#6f6a63">PAN existing and valid,</text>
@@ -38,7 +38,7 @@
 </g>
 <g id="v4" transform="translate(1062 750)"><circle r="28" fill="#4b4f58"/><path d="M-11 -11L11 11M11 -11L-11 11" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/></g>
 <path id="row-bg5" d="M102 820 H1818 V960 H102 Z" fill="#fff" stroke="none"/>
-<path id="divider5" d="M102 960 H1818" stroke="#ead9a8" stroke-width="2"/><rect id="mark5" x="120" y="636" width="865" height="90" rx="12" fill="#fde9a6"/><g id="row5">
+<path id="divider5" d="M102 960 H1818" stroke="#ead9a8" stroke-width="2"/><path id="active5-held" d="M132 828 H973 Q985 828 985 840 V940 Q985 952 973 952 H132 Q120 952 120 940 V840 Q120 828 132 828 Z" fill="#fde9a6"/><rect id="mark5" x="120" y="636" width="865" height="90" rx="12" fill="#fde9a6"/><g id="row5">
 <text id="r5a" x="155" y="904" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#2b2622">Aadhaar-PAN link inoperative</text>
 <rect id="high-tds-band" x="1107" y="829" width="575" height="52" rx="10" fill="#fde9a6"/><text id="v5a" x="1120" y="872" font-family="Inter, sans-serif" font-size="42" font-weight="650" fill="#8a5d00">higher-TDS treatment</text>
 <text id="v5b" x="1120" y="928" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#8a5d00">ऊँचे TDS वाला treatment</text>
@@ -46,10 +46,11 @@
 <g id="v5" transform="translate(1062 890)"><circle r="28" fill="#f2b705"/><path d="M0 -13 V7 M0 16v1" fill="none" stroke="#2b2622" stroke-width="5.5" stroke-linecap="round"/></g>
 <path id="vertical-divider" d="M1005 260 V960" fill="none" stroke="#ead9a8" stroke-width="3"/>
 <g id="note">
-<rect x="1100" y="970" width="675" height="60" rx="18" fill="#f3ead6"/>
-<text x="1437.5" y="1010" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" text-anchor="middle" fill="#2b2622">नकली या बेमेल PAN से अलग</text>
-<path d="M1538 1020H1608" stroke="#9e1b1b" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="1100" y="966" width="675" height="64" rx="18" fill="#f3ead6"/>
+<text id="note-text" x="1437.5" y="1010" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" text-anchor="middle" fill="#2b2622">नकली या बेमेल PAN से अलग</text>
+
 </g>
+<path id="active5-held-end" d="M132 636 H973 Q985 636 985 648 V714 Q985 726 973 726 H132 Q120 726 120 714 V648 Q120 636 132 636 Z" fill="none" stroke="none"/>
 <path id="table-card-end" d="M118 160 H1802 Q1820 160 1820 178 V724 Q1820 742 1802 742 H118 Q100 742 100 724 V178 Q100 160 118 160 Z" fill="none" stroke="none"/>
 <path id="header-bg-end" d="M114 162 H1806 Q1818 162 1818 174 V210 Q1818 222 1806 222 H114 Q102 222 102 210 V174 Q102 162 114 162 Z" fill="none" stroke="none"/>
 <path id="row-bg1-end" d="M102 222 H1818 V324 H102 Z" fill="none" stroke="none"/>
@@ -123,6 +124,8 @@
  [0,'move','#v4a',{by:[0,-164],spring:'fast'}],
  [0,'move','#v4b',{by:[0,-176],spring:'fast'}],
  [0,'move','#v4',{by:[0,-171],spring:'fast'}],
+ [0,'morph','#active5-held',{to:'#active5-held-end',dur:.6,ease:'inOut'}],
+ [0,'out','#active5-held',{dur:.3,scale:1}],
  [0,'morph','#row-bg5',{to:'#row-bg5-end',dur:.6,ease:'inOut'}],
  [0,'move','#divider5',{by:[0,-228],spring:'fast'}],
  [0,'move','#r5a',{by:[0,-211],spring:'fast'}],
@@ -132,6 +135,7 @@
  [0,'move','#v5',{by:[0,-209],spring:'fast'}],
  [0,'morph','#vertical-divider',{to:'#vertical-divider-end',dur:.6,ease:'inOut'}],
  [0,'move','#note',{by:[0,-228],spring:'fast'}],
+ [0,'underline','#note-text',{words:'अलग',color:'#9e1b1b',width:4,gap:7,dur:.01}],
  [0,'move','#codes-heading',{by:[0,-227],spring:'fast'}],
  [1.24,'pulse','#codes-heading',{amount:.035}],
  [2.78,'pop','#y',{from:.95}],
