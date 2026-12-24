@@ -1,0 +1,43 @@
+<section class="vs-scene" id="s002" data-in="fade" data-in-dur="0.4" data-section="BIG PICTURE" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <!-- The Act card is the anchor from the first frame. -->
+    <g id="act-card">
+      <rect x="260" y="200" width="1400" height="320" rx="10" fill="#9e1b1b"/>
+      <rect x="277" y="217" width="1366" height="286" rx="5" fill="none" stroke="#e4a8a0" stroke-width="5" stroke-dasharray="5 13"/>
+      <text id="act-name" x="325" y="316" fill="#ffffff" font-family="Inter, sans-serif" font-size="59" font-weight="700">Government Savings Promotion Act</text>
+      <text id="act-hindi" x="325" y="406" fill="#fde9a6" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">सरकारी बचत संवर्धन अधिनियम</text>
+      <text id="act-year" x="1560" y="443" text-anchor="end" fill="#f2b705" font-family="Inter, sans-serif" font-size="110" font-weight="800">1873</text>
+    </g>
+    <g id="link-arrow" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M960 528 L960 584 M944 569 L960 585 L976 569"/>
+    </g>
+    <g id="rules-card">
+      <rect x="260" y="600" width="1400" height="320" rx="10" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+      <rect x="277" y="617" width="1366" height="286" rx="5" fill="none" stroke="#c79483" stroke-width="4" stroke-dasharray="5 13"/>
+      <text x="325" y="700" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="58" font-weight="700">Government Savings Promotion</text>
+      <text x="325" y="770" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="58" font-weight="700">General Rules</text>
+      <text id="rules-year" x="737" y="770" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="58" font-weight="700">2018</text>
+      <text id="rules-hindi" x="325" y="847" fill="#6f6a63" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42">सरकारी बचत संवर्धन सामान्य नियम</text>
+      <g id="gspr-pill">
+        <rect x="1275" y="798" width="300" height="72" rx="36" fill="#9e1b1b"/>
+        <text x="1425" y="846" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="35" font-weight="700">GSPR 2018</text>
+      </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'type', '#act-name', {cps: 30}],
+      [2.12, 'pop', '#act-year'],
+      [2.62, 'fade', '#act-hindi', {dur: 0.5}],
+      [5.38, 'slide', '#rules-card', {from: 'down', dist: 90, spring: 'soft'}],
+      [5.38, 'draw', '#link-arrow', {dur: 0.6}],
+      [7.72, 'fade', '#rules-year', {dur: 0.25}],
+      [7.72, 'stamp', '#gspr-pill'],
+      [8.2, 'fade', '#rules-hindi', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
