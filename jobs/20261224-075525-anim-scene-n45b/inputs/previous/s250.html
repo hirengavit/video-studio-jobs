@@ -1,0 +1,47 @@
+<section class="vs-scene" id="s250" data-section="RECAP" data-series="POSB · KYC" data-in="fade" data-in-dur="0.5" data-dur="8.940">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="envelope">
+  <rect x="140" y="150" width="1640" height="860" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M156 152L960 342L1764 152Z" fill="#f3ead6"/>
+  <path d="M156 152L960 342L1764 152" stroke="#ead9a8" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <text x="960" y="205" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="700" fill="#6f6a63" text-anchor="middle">दोहराव</text>
+  <text x="960" y="276" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="56" font-weight="800" fill="#9e1b1b" text-anchor="middle">Part 9 और 10</text>
+  <g id="seal">
+   <circle cx="960" cy="342" r="42" fill="#9e1b1b"/>
+   <circle cx="960" cy="342" r="32" fill="none" stroke="#fde9a6" stroke-width="2.5" stroke-dasharray="4 6"/>
+   <text x="960" y="355" font-family="Inter, sans-serif" font-size="40" font-weight="800" fill="#fde9a6" text-anchor="middle">4</text>
+  </g>
+ </g>
+ <path d="M180 520H1740 M180 605H1740 M180 745H1740 M180 875H1740" stroke="#ead9a8" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <g id="r1">
+  <g id="phone-generic" transform="translate(180 350) scale(.5)">
+   <rect x="0" y="0" width="200" height="320" rx="28" fill="#f3ead6" stroke="#2b2622" stroke-width="5"/>
+   <rect x="18" y="32" width="164" height="244" rx="14" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+   <circle cx="100" cy="150" r="49" fill="#fde9a6" stroke="#9e1b1b" stroke-width="4"/>
+   <path d="M73 150 L91 168 L128 126" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+   <circle cx="100" cy="298" r="9" fill="#9e1b1b"/>
+  </g>
+  <text id="r1en" x="360" y="408" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">DREAM · biometric</text>
+  <text id="r1hi" x="360" y="467" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#6f6a63">BO में biometric लेनदेन</text>
+ </g>
+ <g id="kc1"><circle cx="321" cy="396" r="24" fill="#e3f1e8"/></g>
+ <path id="tk1" d="M308 395l9 10 18-22" stroke="#2e7d4f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [5.78,'fade','#r1',{dur:0.45}],
+  [6.59,'highlight','#r1en',{words:'DREAM',color:'#f2b705',opacity:0.35,dur:0.4}],
+  [7.26,'pop','#kc1',{from:0.7,spring:'soft'}],
+  [7.26,'draw','#tk1',{dur:0.35}]
+ ],
+ update(t, section, $) {
+   const p=Math.max(0,Math.min(1,(t-4.60)/.60));
+   const scale=1+.25*Math.sin(Math.PI*p);
+   $("#seal")[0].setAttribute("transform","translate(960 342) scale("+scale+") translate(-960 -342)");
+ }
+}
+</script>
+</section>
