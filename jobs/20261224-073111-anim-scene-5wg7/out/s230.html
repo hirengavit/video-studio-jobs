@@ -1,0 +1,28 @@
+<section class="vs-scene" id="s230" data-in="fade" data-in-dur="0.6" data-section="KEY POINTS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <defs>
+      <clipPath id="family-clip"><rect x="700" y="300" width="350" height="410"/></clipPath>
+    </defs>
+    <path d="M610 700 H1510" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+    <g clip-path="url(#family-clip)">
+      <use href="piece:person-icons" transform="translate(-188 323) scale(1.3)"/>
+    </g>
+    <use href="piece:passbook" transform="translate(1250 412) scale(0.9)"/>
+    <text id="line1" x="960" y="820" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600" fill="#2b2622">हर claim के पीछे एक परिवार</text>
+    <text id="line2a" x="958" y="920" text-anchor="end" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#2b2622">सही form + सही नियम</text>
+    <text id="line2b" x="974" y="920" text-anchor="start" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="600" fill="#2b2622">= इंतज़ार छोटा</text>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [8.08, {zoom: 1.05}]],
+    on: [
+      [0.24, 'words', '#line1', {gap: 0.12}],
+      [1.66, 'highlight', '#line1', {words: 'परिवार', color: '#fde9a6', opacity: 0.8}],
+      [3.10, 'fade', '#line2a', {dur: 0.5}],
+      [6.02, 'fade', '#line2b', {dur: 0.5}],
+      [6.64, 'underline', '#line2b', {words: 'छोटा', color: '#9e1b1b', width: 4}]
+    ]
+  }
+  </script>
+</section>
