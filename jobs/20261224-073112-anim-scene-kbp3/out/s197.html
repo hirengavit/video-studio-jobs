@@ -1,0 +1,40 @@
+<section class="vs-scene" id="s197" data-in="fade" data-in-dur="0.4" data-section="PART 10 · PASSBOOKS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- The archival image is fully clipped because its record fields may contain private data. -->
+  <defs><clipPath id="private-photo-clip"><rect width="0" height="0"/></clipPath></defs>
+  <image href="photo:nsc-certificate-paper" x="0" y="0" width="1" height="1" clip-path="url(#private-photo-clip)"/>
+  <g transform="translate(150 440) rotate(-2 286 198)">
+    <use href="piece:security-certificate" transform="scale(1.1)"/>
+    <text x="286" y="104" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#2b2622">Certificate</text>
+  </g>
+  <g id="date" transform="translate(765 200)">
+    <use href="piece:postmark-ring" transform="scale(0.9)"/>
+    <text x="99" y="91" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">2018 से</text>
+    <text x="99" y="142" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="39" font-weight="700" fill="#9e1b1b">पहले</text>
+  </g>
+  <g id="lost"><rect x="820" y="420" width="340" height="84" rx="14" fill="#4b4f58"/><text x="990" y="475" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#fff">खोया</text></g>
+  <g id="stolen"><rect x="820" y="520" width="340" height="84" rx="14" fill="#4b4f58"/><text x="990" y="575" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#fff">चोरी</text></g>
+  <g id="damaged"><rect x="820" y="620" width="340" height="84" rx="14" fill="#4b4f58"/><text x="990" y="675" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#fff">बिगड़ा</text></g>
+  <g id="torn"><rect x="820" y="720" width="340" height="84" rx="14" fill="#4b4f58"/><text x="990" y="775" text-anchor="middle" font-family="Noto Sans Devanagari, Inter, sans-serif" font-size="48" font-weight="600" fill="#fff">कटा-फटा</text></g>
+  <path id="arrow" d="M1200 635 H1350 M1318 606 L1350 635 L1318 664" fill="none" stroke="#2b2622" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <g id="book" transform="translate(1430 415)">
+    <use href="piece:passbook" transform="scale(1.35)"/>
+    <text x="162" y="115" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">PASSBOOK</text>
+  </g>
+  <path d="M1400 850 H1790" stroke="#2b2622" stroke-width="3"/>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.52, 'stamp', '#date'],
+    [3.26, 'pop', '#lost'],
+    [4.41, 'pop', '#stolen'],
+    [5.64, 'pop', '#damaged'],
+    [7.39, 'pop', '#torn'],
+    [8.43, 'draw', '#arrow', {dur: 0.65}],
+    [9.26, 'pop', '#book']
+  ]
+}
+</script>
+</section>
