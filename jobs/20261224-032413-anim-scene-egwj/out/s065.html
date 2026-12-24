@@ -1,0 +1,59 @@
+<section class="vs-scene" id="s065" data-in="cut" data-section="PART 3 · KYC AND ADDRESS" data-series="POSB · KYC" data-dur="12.900">
+<svg viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="intro-panel"><rect x="360" y="360" width="1200" height="460" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/></g>
+ <g id="timeline">
+  <rect x="140" y="300" width="1640" height="600" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+  <g id="node1">
+   <circle cx="340" cy="660" r="130" fill="#fbf7ee" stroke="#ead9a8" stroke-width="3"/>
+   <use href="piece:posb-passbook" transform="translate(235 588) scale(.35)"/>
+   <text x="340" y="849" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="57" font-weight="750" fill="#2b2622">खाता खुला</text>
+  </g>
+  <g id="opening-aadhaar">
+   <rect x="184" y="355" width="312" height="114" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+   <text x="340" y="427" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="750" fill="#2b2622">Aadhaar</text>
+   <path d="M340 469 V521" stroke="#ead9a8" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <g id="fallback">
+   <text x="548" y="423" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="47" font-weight="750" fill="#6f6a63">या</text>
+   <rect x="620" y="315" width="880" height="195" rx="20" fill="#fbf7ee" stroke="#f2b705" stroke-width="4"/>
+   <text x="1060" y="371" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="700" fill="#6f6a63">अगर Aadhaar अभी नहीं बना</text>
+   <text x="1060" y="441" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="750" fill="#2b2622">Aadhaar enrolment application का proof</text>
+   <path d="M640 510 V524 H340" stroke="#ead9a8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <text id="needed" x="935" y="610" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="750" fill="#9e1b1b">Aadhaar number</text>
+  <g id="track">
+   <rect x="478" y="650" width="854" height="20" rx="10" fill="#f2b705"/>
+   <path d="M1315 625 L1348 660 L1315 695" fill="none" stroke="#f2b705" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle id="future-node" cx="1542.5" cy="660" r="120" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="12 11"/>
+  <g id="deadline">
+   <rect x="1360" y="535" width="365" height="250" rx="24" fill="#9e1b1b"/>
+   <rect x="1370" y="545" width="345" height="230" rx="18" fill="none" stroke="#fbf7ee" stroke-width="5" stroke-dasharray="2 16" stroke-linecap="round"/>
+   <text x="1542.5" y="657" text-anchor="middle" font-family="Inter, sans-serif" font-size="128" font-weight="800" fill="#fff">6</text>
+   <text x="1542.5" y="738" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="66" font-weight="750" fill="#fde9a6">महीने</text>
+   <text x="1542.5" y="849" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="750" fill="#9e1b1b">के अंदर</text>
+  </g>
+ </g>
+ <text id="aadhaar-word" x="960" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="96" font-weight="800" fill="#9e1b1b">Aadhaar</text>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ update(t,section,$){
+  const u=Math.max(0,Math.min(1,t/.52));
+  const k=u*u*(3-2*u);
+  const h=$("#aadhaar-word")[0];
+  h.setAttribute("y",String(625-381*k));h.setAttribute("font-size",String(96-12*k));
+ },
+ on:[
+ [0,"out","#intro-panel",{dur:.45,scale:1}],
+ [.10,"fade","#timeline",{dur:.42}],
+ [1.30,'pop','#opening-aadhaar',{spring:'soft'}],
+ [4.66,'slide','#fallback',{from:'right',dist:75,spring:'soft'}],
+ [8.52,'fade','#needed',{dur:.35}],
+ [9.52,'grow','#track',{axis:'x',origin:'left',spring:'soft'}],
+ [11.34,'stamp','#deadline',{from:1.06,rot:0,spring:'soft'}]
+ ]
+}</script>
+</section>
+
