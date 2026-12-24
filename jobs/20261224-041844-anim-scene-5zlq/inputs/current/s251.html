@@ -1,0 +1,63 @@
+<section class="vs-scene" id="s251" data-section="RECAP" data-series="POSB · KYC" data-in="cut" data-dur="9.610">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+ <rect width="1920" height="1080" fill="#fbf7ee"/>
+ <g id="envelope">
+  <rect x="140" y="150" width="1640" height="860" rx="26" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <path d="M156 152L960 310L1764 152Z" fill="#f3ead6"/>
+  <path d="M156 152L960 310L1764 152" stroke="#ead9a8" stroke-width="4" fill="none" stroke-linejoin="round"/>
+  <text x="960" y="205" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="35" font-weight="700" fill="#6f6a63" text-anchor="middle">दोहराव</text>
+  <text x="960" y="268" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="800" fill="#9e1b1b" text-anchor="middle">Part 9 और 10</text>
+  <g id="seal">
+   <circle cx="960" cy="310" r="36" fill="#9e1b1b"/>
+   <circle cx="960" cy="310" r="27" fill="none" stroke="#fde9a6" stroke-width="2.5" stroke-dasharray="4 6"/>
+   <text x="960" y="323" font-family="Inter, sans-serif" font-size="36" font-weight="800" fill="#fde9a6" text-anchor="middle">4</text>
+  </g>
+ </g>
+ <path d="M180 520H1740 M180 605H1740 M180 745H1740 M180 875H1740" stroke="#ead9a8" stroke-width="3" fill="none" stroke-linecap="round"/>
+ <g id="r1">
+  <use href="piece:phone-fingerprint" transform="translate(200 347) scale(.28)"/>
+  <text id="r1en" x="360" y="408" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#2b2622">DREAM · biometric</text>
+  <text id="r1hi" x="360" y="467" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="600" fill="#6f6a63">BO में biometric लेनदेन</text>
+ </g>
+ <g id="kc1"><circle cx="321" cy="396" r="24" fill="#e3f1e8"/></g>
+ <path id="tk1" d="M308 395l9 10 18-22" stroke="#2e7d4f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+ <text id="per-day" x="360" y="508" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" font-weight="600" fill="#6f6a63">एक खाता · एक दिन</text>
+ <g id="deposit">
+  <rect x="1060" y="365" width="300" height="128" rx="19" fill="#fde9a6"/>
+  <text x="1210" y="414" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="43" font-weight="700" fill="#8a5d00">जमा</text>
+  <text id="deposit-value" x="1210" y="471" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="800" fill="#8a5d00">₹50,000 तक</text>
+ </g>
+ <g id="withdrawal">
+  <rect x="1400" y="365" width="340" height="128" rx="19" fill="#fde9a6"/>
+  <text x="1570" y="414" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="700" fill="#8a5d00">POSA निकासी</text>
+  <text id="withdrawal-value" x="1570" y="471" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" font-weight="800" fill="#8a5d00">₹20,000 तक</text>
+ </g>
+ <g id="joint-chip">
+   <rect x="190" y="531" width="230" height="63" rx="19" fill="#ececed" stroke="#c9c8c6" stroke-width="2"/>
+   <text x="218" y="575" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="#4b4f58">Joint</text>
+   <path id="joint-x" d="M355 549 L389 583 M389 549 L355 583" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+ </g>
+ <g id="minor-chip">
+   <rect x="435" y="531" width="290" height="63" rx="19" fill="#ececed" stroke="#c9c8c6" stroke-width="2"/>
+   <text x="452" y="575" font-family="Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">minor-type</text>
+   <path id="minor-x" d="M675 549 L709 583 M709 549 L675 583" stroke="#4b4f58" stroke-width="6" stroke-linecap="round"/>
+ </g>
+</svg>
+<script type="text/scene">
+{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0.00,'highlight','#r1en',{words:'DREAM',color:'#f2b705',opacity:0.35,dur:0.01}],
+  [1.11,'fade','#per-day',{dur:0.35}],
+  [2.12,'pop','#deposit',{from:0.96,spring:'soft'}],
+  [3.14,'fade','#deposit-value',{dur:0.3}],
+  [4.28,'pop','#withdrawal',{from:0.96,spring:'soft'}],
+  [5.72,'fade','#withdrawal-value',{dur:0.3}],
+  [6.92,'pop','#joint-chip',{from:0.96,spring:'soft'}],
+  [7.78,'pop','#minor-chip',{from:0.96,spring:'soft'}],
+  [9.00,'draw','#joint-x,#minor-x',{dur:0.35}]
+ ]
+}
+</script>
+</section>
