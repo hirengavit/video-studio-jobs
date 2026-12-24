@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s147" data-in="cut" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="form">
+      <use href="piece:complaint-form-sheet" transform="translate(170 215) scale(1.35)"/>
+      <text x="413" y="284" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="36" font-weight="700">GSPR Form 16</text>
+    </g>
+    <g id="card">
+      <rect x="760" y="170" width="1040" height="830" rx="18" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="820" y="255" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="60" font-weight="700">GSPR Form 16</text>
+      <text x="820" y="310" fill="#6f6a63" font-family="Inter, sans-serif" font-size="36">from 6 July 2023</text>
+      <path d="M820 340 H1740" stroke="#ead9a8" stroke-width="3"/>
+    </g>
+    <g fill="#2b2622" font-family="Inter, sans-serif" font-size="44" font-weight="600">
+      <text id="holder" x="840" y="425">Holder</text>
+      <text id="joint" x="840" y="530">Joint holders</text>
+      <text id="address" x="840" y="635">Address</text>
+      <text id="scheme" x="840" y="740">Scheme</text>
+      <text id="account" x="1300" y="425">Account number</text>
+      <text id="opening" x="1300" y="530">Opening date</text>
+      <text id="extensions" x="1300" y="635">Extensions</text>
+      <text id="nominees" x="1300" y="740">Nominees</text>
+    </g>
+    <text id="source" x="820" y="925" fill="#6f6a63" font-family="Inter, sans-serif" font-size="30">GSPR 2018, Form 16, from 6 July 2023</text>
+    <g id="idchip">
+      <rect x="165" y="880" width="500" height="82" rx="14" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="187" y="898" width="53" height="42" rx="5" fill="#ffffff" stroke="#2b2622" stroke-width="3"/>
+      <circle cx="203" cy="912" r="5" fill="#6f6a63"/>
+      <path d="M194 931 Q203 919 212 931 M218 909 H232 M218 918 H232 M218 927 H229" fill="none" stroke="#6f6a63" stroke-width="2"/>
+      <text x="258" y="934" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="600">पहचान के documents</text>
+    </g>
+    <g id="openingform">
+      <text x="165" y="1020" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600">नया Account Opening Form</text>
+    </g>
+    <g id="band">
+      <rect x="760" y="860" width="1040" height="130" rx="14" fill="#f3ead6"/>
+      <text x="815" y="940" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600">सिर्फ balance नहीं</text>
+      <text id="record" x="1270" y="940" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="600">पूरा record भी</text>
+    </g>
+    <g id="slip"><use href="piece:nomination-slip" transform="translate(450 65)"/></g>
+    <g id="nomlabel">
+      <rect x="160" y="775" width="510" height="74" rx="10" fill="#fde9a6"/>
+      <text x="415" y="826" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="600">nomination साथ जाता है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.66, 'fade', '#openingform', {dur: 0.4}],
+      [3.49, 'color', '#holder, #joint, #address, #scheme, #account, #opening, #extensions, #nominees', {to: '#6f6a63', dur: 0.4}],
+      [4.15, 'out', '#source', {dur: 0.3, scale: 1}],
+      [4.61, 'slide', '#band', {from: 'down', dist: 100, spring: 'soft'}],
+      [6.51, 'fade', '#record', {dur: 0.3}],
+      [6.51, 'highlight', '#record', {color: '#f2b705', opacity: 0.35, dur: 0.4}],
+      [10.95, 'pop', '#slip'],
+      [10.95, 'fade', '#nomlabel', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
