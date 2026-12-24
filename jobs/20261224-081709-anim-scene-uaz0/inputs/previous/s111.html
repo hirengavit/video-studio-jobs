@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s111" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 6 · LOSS AND FRAUD" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="left-card">
+      <rect x="100" y="200" width="800" height="740" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M128 200H872Q900 200 900 228V370H100V228Q100 200 128 200Z" fill="#9e1b1b"/>
+      <text x="500" y="279" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="66" fill="#fff">Deceased claim</text>
+      <text x="500" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="42" fill="#fff">मृत्यु दावा</text>
+      <line x1="272" y1="696" x2="728" y2="696" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:passbook" transform="translate(320 395) scale(0.92)"/>
+      <use href="piece:claim-envelope-black" transform="translate(440 460) scale(0.65)"/>
+      <text id="left-line" x="500" y="788" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="47" fill="#2b2622">गुज़रे depositor का पैसा किसे</text>
+    </g>
+    <g id="right-card">
+      <rect x="1020" y="200" width="800" height="740" rx="28" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+      <path d="M1048 200H1792Q1820 200 1820 228V370H1020V228Q1020 200 1048 200Z" fill="#f2b705"/>
+      <text x="1420" y="279" text-anchor="middle" font-family="Inter, sans-serif" font-weight="800" font-size="61" fill="#2b2622">Loss / fraud claim</text>
+      <text x="1420" y="338" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="600" font-size="42" fill="#2b2622">हानि / धोखा दावा</text>
+      <line x1="1192" y1="696" x2="1648" y2="696" stroke="#ead9a8" stroke-width="3"/>
+      <use href="piece:passbook" transform="translate(1275 395) scale(0.92)"/>
+      <g id="rupee" fill="none" stroke="#6f6a63" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="13 10">
+        <path d="M1512 452H1601M1512 478H1601M1513 452C1579 452 1578 526 1512 526L1592 615"/>
+      </g>
+      <text id="right-line" x="1420" y="788" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-weight="700" font-size="50" fill="#2b2622">खोया · हड़पा ·</text>
+    </g>
+    <g id="different" fill="none" stroke="#2b2622" stroke-width="9" stroke-linecap="round">
+      <path d="M930 535H990M930 570H990M982 520L938 585"/>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [2.08, 'words', '#left-line', {gap: 0.3, dist: 12}],
+      [5.08, 'slide', '#right-card', {from: 'right', dist: 180, spring: 'soft'}],
+      [6.36, 'draw', '#different', {dur: 0.55}],
+      [8.74, 'move', '#rupee', {by: [24, -12], spring: 'slow'}],
+      [9.34, 'words', '#right-line', {gap: 0.65, dist: 12}]
+    ]
+  }
+  </script>
+</section>
