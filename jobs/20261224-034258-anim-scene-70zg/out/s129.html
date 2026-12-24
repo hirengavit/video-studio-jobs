@@ -60,9 +60,11 @@
  update(t, section, $) {
    const frac = Math.max(0,Math.min(1,(t-3.07)/1.2));
    const eased = frac*frac*(3-2*frac);
+   const down = 37*eased;
+   $("#table")[0].setAttribute("transform","translate(0 "+down+")");
    $("#med-balance")[0].setAttribute("y",590-38*eased);
    const rise = Math.max(0,Math.min(1,(t-7.00)/0.32));
-   $("#tag-rise")[0].setAttribute("transform","translate(0 "+(6*(1-rise)*(1-rise))+")");
+   $("#tag-rise")[0].setAttribute("transform","translate(0 "+(down+6*(1-rise)*(1-rise))+")");
  }
 }
 </script>
