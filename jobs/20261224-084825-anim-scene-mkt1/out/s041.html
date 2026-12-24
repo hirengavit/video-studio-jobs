@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s041" data-in="cut" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="eff">
+
+  
+  <!-- Perforated postal stamp -->
+  <g id="stamp-card">
+    <rect x="140" y="220" width="640" height="680" rx="12" fill="#9e1b1b"/>
+    <rect x="166" y="246" width="588" height="628" rx="5" fill="none" stroke="#d77c71" stroke-width="3"/>
+    <path d="M140 240v640 M780 240v640" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <path d="M160 220h600 M160 900h600" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <text x="460" y="358" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#ffffff">Nomination</text>
+    <path d="M270 400h380" stroke="#d77c71" stroke-width="3"/>
+    <text id="free" x="460" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="800" fill="#ffffff">FREE</text>
+    <text id="no-fee" x="460" y="700" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#fde9a6">कोई fee नहीं</text>
+  </g>
+  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600" fill="#2b2622">
+    <g id="row1"><rect x="900" y="245" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="331" font-family="Noto Sans Devanagari">करना</text><text x="1540" y="331" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row2"><rect x="900" y="405" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="491" font-family="Noto Sans Devanagari">बदलना</text><text x="1540" y="491" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row3"><rect x="900" y="565" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="651" font-family="Noto Sans Devanagari">cancel करना</text><text x="1540" y="651" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+  </g>
+  <g fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path id="tick1" d="M1652 310l17 17 34-38"/>
+    <path id="tick2" d="M1652 470l17 17 34-38"/>
+    <path id="tick3" d="M1652 630l17 17 34-38"/>
+  </g>
+
+  <g id="date-mark">
+    <use href="piece:postmark-ring" transform="translate(900 745) scale(1.2)"/>
+    <text x="1032" y="817" text-anchor="middle" font-family="Inter, sans-serif" font-size="32" font-weight="700" fill="#9e1b1b">Fee removed</text>
+    <text id="effective-date" x="1032" y="866" text-anchor="middle" font-family="Inter, sans-serif" font-size="33" font-weight="700" fill="#9e1b1b">2 April 2025</text>
+  </g>
+  <g id="order-label" fill="#6f6a63" font-family="Inter, sans-serif" font-size="37" font-weight="600">
+    <text x="1460" y="810">SB Order 05/2025</text>
+  </g>
+  <g id="order-date" fill="#6f6a63" font-size="35">
+    <text id="order-date-text" x="1460" y="864" font-family="Inter, sans-serif">· 3 April 2025</text>
+    <text x="1460" y="916" font-family="'Noto Sans Devanagari', Inter, sans-serif">सबको भेजा</text>
+  </g>
+
+  <g id="effective-pill"><rect x="1170" y="950" width="545" height="74" rx="37" fill="#2e7d4f"/><text x="1442" y="1001" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" font-weight="700" fill="#fff">लागू: 2 April से</text></g>
+</g>
+<g id="net">
+  <use href="piece:system-screen-icon" transform="translate(160 200) scale(1.8)"/>
+  <text id="internet-title" x="520" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Internet Banking</text>
+  <g id="nominee-button"><rect x="310" y="480" width="420" height="85" rx="16" fill="#9e1b1b"/><text x="520" y="536" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#fff">+ nominee जोड़ें</text></g>
+  <g id="net-date"><use href="piece:postmark-ring" transform="translate(1040 290) scale(1.8)"/><text x="1238" y="467" text-anchor="middle" font-family="Inter, sans-serif" font-size="31" font-weight="700" fill="#9e1b1b">Internet Banking</text><text x="1238" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="700" fill="#9e1b1b">4 May 2026</text></g>
+</g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ shots: [[0, '#eff'], [4.95, '#net']],
+ on: [
+  [0.62, 'highlight', '#effective-date', {color: '#f2b705', opacity: 0.35, dur: 0.45}],
+  [2.78, 'strike', '#order-date-text', {color: '#4b4f58', dur: 0.35, dim: 0.7}],
+  [4.00, 'pop', '#effective-pill'],
+  [5.15, 'stamp', '#net-date'],
+  [7.39, 'type', '#internet-title', {cps: 20}],
+  [9.21, 'pop', '#nominee-button']
+ ]
+}
+</script>
+</section>
