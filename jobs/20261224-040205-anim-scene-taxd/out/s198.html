@@ -1,0 +1,78 @@
+<section class="vs-scene" id="s198" data-in="cut" data-section="PART 8 · eKYC" data-series="POSB · KYC" data-dur="9.29">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="rd">
+    <rect x="100" y="180" width="1720" height="800" rx="24" fill="#fff" stroke="#ead9a8" stroke-width="4"/>
+    <text x="960" y="265" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="800" fill="#9e1b1b">RD, PPF, RD Loan, PPF Loan — तय eKYC काम</text>
+    <g id="rd-chip">
+      <rect x="135" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="333" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#2b2622">RD</text>
+    </g>
+    <g id="ppf-chip">
+      <rect x="551" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="749" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="65" font-weight="800" fill="#2b2622">PPF</text>
+    </g>
+    <rect id="rd-loan-slot" x="967" y="330" width="396" height="130" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <rect id="ppf-loan-slot" x="1383" y="330" width="396" height="130" rx="18" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+    <g id="rd-loan-chip">
+      <rect x="967" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1165" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">RD Loan</text>
+    </g>
+    <g id="ppf-loan-chip">
+      <rect x="1383" y="330" width="396" height="130" rx="18" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1581" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="800" fill="#2b2622">PPF Loan</text>
+    </g>
+  
+    <g id="cv">
+      <use href="piece:invoice-sheet" transform="translate(604 472) scale(.64)"/>
+      <text x="700" y="772" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">credit voucher</text>
+    </g>
+    <g id="dv">
+      <use href="piece:invoice-sheet" transform="translate(1124 472) scale(.64)"/>
+      <text x="1220" y="772" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">debit voucher</text>
+    </g>
+    <path id="cv-cross" d="M604 480 L796 720 M796 480 L604 720" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+    <path id="dv-cross" d="M1124 480 L1316 720 M1316 480 L1124 720" fill="none" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"/>
+    <g id="waiver">
+      <rect x="460" y="818" width="1000" height="104" rx="20" fill="#fbf7ee" stroke="#2e7d4f" stroke-width="3"/>
+      <text id="waiver-text" x="960" y="880" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2e7d4f">नहीं लगते · रकम कोई भी</text>
+    </g>
+    <g id="pm2">
+      <circle cx="1600" cy="560" r="105" fill="#fff" stroke="#9e1b1b" stroke-width="4"/>
+      <circle cx="1600" cy="560" r="96" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="1600" y="552" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="750" fill="#9e1b1b">SB Order</text>
+      <text x="1600" y="600" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="800" fill="#9e1b1b">07A/2025</text>
+    </g>
+    <g id="trap">
+      <rect x="560" y="740" width="800" height="90" rx="16" fill="#f3ead6" stroke="#4b4f58" stroke-width="3"/>
+      <text id="trap-text" x="960" y="800" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="46" font-weight="750" fill="#4b4f58">₹20,000 सीमा (POSA वाली)</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+  [0,'highlight','#waiver-text',{words:'रकम कोई भी',color:'#f2b705',opacity:.33,pad:5,dur:.01}],
+  [1.88,'stamp','#pm2',{from:1.03,rot:0,spring:'soft'}],
+  [4.74,'fade','#trap',{dur:.35}],
+  [7.28,'strike','#trap-text',{color:'#4b4f58',width:6,dur:.4}]
+ ],
+ update(t, section, $) {
+   const k=Math.max(0,Math.min(1,(t-.55)/.95));
+   const e=k*k*(3-2*k);
+   for(const sel of ["#rd-chip","#ppf-chip","#rd-loan-chip","#ppf-loan-chip"]) {
+     const r=$(sel+" rect")[0], label=$(sel+" text")[0];
+     r.setAttribute("y",330-36*e);
+     r.setAttribute("height",130-58*e);
+     label.setAttribute("y",413-66*e);
+   }
+   for(const sel of ["#rd-loan-slot","#ppf-loan-slot"]) {
+     $(sel)[0].setAttribute("y",330-36*e);
+     $(sel)[0].setAttribute("height",130-58*e);
+   }
+   for(const sel of ["#cv","#dv","#cv-cross","#dv-cross"]) $(sel)[0].setAttribute("transform","translate(0 "+(-76*e)+")");
+   $("#waiver")[0].setAttribute("transform","translate(0 "+(42*e)+")");
+ }
+}</script>
+</section>
+
