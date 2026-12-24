@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s061" data-in="fade" data-in-dur="0.4" data-section="PART 3 · CLAIM WITH NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="minor">
+      <rect x="110" y="285" width="450" height="610" rx="28" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <svg x="205" y="375" width="260" height="380" viewBox="280 115 115 180" overflow="hidden"><use href="piece:person-icons"/></svg>
+      <path d="M185 765 H485" stroke="#2b2622" stroke-width="3"/>
+      <text x="335" y="835" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Minor nominee</text>
+    </g>
+    <g id="arrow1" fill="none" stroke="#9e1b1b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M575 500 H670 M650 483 L670 500 L650 517"/>
+    </g>
+    <g id="card1">
+      <rect x="700" y="265" width="1080" height="285" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="700" y="265" width="15" height="285" rx="7" fill="#9e1b1b"/>
+      <svg x="755" y="309" width="155" height="190" viewBox="0 0 380 380" overflow="hidden"><use href="piece:authority-letter"/><rect x="0" y="390" width="380" height="90" fill="#ffffff"/></svg>
+      <text x="965" y="380" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="600" fill="#2b2622">Depositor ने</text>
+      <text id="appointed" x="965" y="459" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">नियुक्त किया व्यक्ति</text>
+    </g>
+    <g id="arrow2" fill="none" stroke="#6f6a63" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M575 710 H670" stroke-dasharray="12 12"/><path d="M650 693 L670 710 L650 727"/>
+    </g>
+    <g id="card2">
+      <rect x="700" y="615" width="1080" height="285" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <rect x="700" y="615" width="15" height="285" rx="7" fill="#9e1b1b"/>
+      <svg x="752" y="660" width="170" height="190" viewBox="450 15 230 280" overflow="hidden"><use href="piece:person-icons"/></svg>
+      <text x="965" y="730" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="51" font-weight="600" fill="#2b2622">कोई नियुक्त नहीं</text>
+      <text id="guardian-label" x="965" y="810" font-family="Inter, sans-serif" font-size="55" font-weight="700" fill="#2b2622">→ guardian</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.12, 'draw', '#arrow1', {dur: 0.55}],
+      [1.12, 'slide', '#card1', {from: 'right', dist: 150}],
+      [3.88, 'highlight', '#appointed', {words: 'नियुक्त', color: '#f2b705', opacity: 0.35}],
+      [6.50, 'draw', '#arrow2', {dur: 0.55}],
+      [6.50, 'slide', '#card2', {from: 'right', dist: 150}],
+      [9.50, 'highlight', '#guardian-label', {words: 'guardian', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
