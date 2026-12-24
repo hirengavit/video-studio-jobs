@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s075" data-in="cut" data-section="PART 3 · KYC AND ADDRESS" data-series="POSB · KYC" data-dur="10.08">
+<svg viewBox="0 0 1920 1080">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<g id="temp">
+ <g id="temporary">
+  <rect x="160" y="300" width="540" height="400" rx="24" fill="#ffffff" stroke="#4b4f58" stroke-width="5"/>
+  <path d="M174 315 L430 465 L686 315" fill="#f3ead6" stroke="#ead9a8" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="430" cy="465" r="24" fill="#4b4f58"/>
+  <text x="430" y="547" text-anchor="middle" font-family="Inter, sans-serif" font-size="49" font-weight="750" fill="#4b4f58">Temporary proof</text>
+  <text x="430" y="624" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="53" font-weight="750" fill="#2b2622">अस्थायी proof</text>
+ </g>
+ <g id="deadline-cal">
+  <use href="piece:due-date-calendar" transform="translate(910 165) scale(1.35)"/>
+ </g>
+ <g id="deadline">
+  <rect x="1370" y="260" width="430" height="245" rx="23" fill="#9e1b1b"/>
+  <rect x="1377" y="267" width="416" height="231" rx="18" fill="none" stroke="#fbf7ee" stroke-width="11" stroke-dasharray="0 24" stroke-linecap="round"/>
+  <text x="1585" y="365" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="70" font-weight="800" fill="#ffffff">3 महीने</text>
+  <text x="1585" y="439" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#fde9a6">के अंदर</text>
+ </g>
+
+ <text id="new-address" x="1480" y="600" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600" fill="#2b2622">नए पते वाला</text>
+ <g id="aadhaar">
+  <rect x="760" y="640" width="336" height="170" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <g transform="translate(928 699) scale(.80)" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-29 -1 L0 -26 L29 -1 Z"/><rect x="-22" y="-1" width="44" height="33" rx="2"/><path d="M-6 32 V13 H6 V32" fill="none"/>
+  </g>
+  <text x="928" y="780" font-family="Inter, sans-serif" text-anchor="middle" font-size="46" font-weight="700" fill="#2b2622">Aadhaar</text>
+ </g>
+ <g id="pan">
+  <rect x="1112" y="640" width="336" height="170" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <g transform="translate(1280 699) scale(.80)" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-29 -1 L0 -26 L29 -1 Z"/><rect x="-22" y="-1" width="44" height="33" rx="2"/><path d="M-6 32 V13 H6 V32" fill="none"/>
+  </g>
+  <text x="1280" y="780" font-family="Inter, sans-serif" text-anchor="middle" font-size="46" font-weight="700" fill="#2b2622">PAN</text>
+ </g>
+ <g id="ovd">
+  <rect x="1464" y="640" width="336" height="170" rx="20" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+  <g transform="translate(1632 699) scale(.80)" fill="#f3ead6" stroke="#2b2622" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+   <path d="M-29 -1 L0 -26 L29 -1 Z"/><rect x="-22" y="-1" width="44" height="33" rx="2"/><path d="M-6 32 V13 H6 V32" fill="none"/>
+  </g>
+  <text x="1632" y="780" font-family="Inter, sans-serif" text-anchor="middle" font-size="46" font-weight="700" fill="#2b2622">certified OVD</text>
+ </g>
+ <g id="later">
+  <rect x="160" y="860" width="1640" height="120" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+  <text x="980" y="936" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="54" font-weight="700" fill="#2b2622">पता फिर बदले → फिर नया document</text>
+ </g>
+</g>
+</svg>
+<script type="text/scene">{
+ camera:[[0,{zoom:1}]],
+ on:[
+ [0,'fade','#new-address',{dur:.45}],
+ [1.38,'pop','#aadhaar',{from:.93,spring:'soft'}],
+ [2.26,'pop','#pan',{from:.93,spring:'soft'}],
+ [3.24,'pop','#ovd',{from:.93,spring:'soft'}],
+ [6.04,'slide','#later',{from:'down',dist:45,spring:'soft'}]
+ ]
+}</script>
+</section>
