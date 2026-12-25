@@ -1,0 +1,27 @@
+<section class="vs-scene" id="s059" data-in="cut" data-section="PART 3 · CLAIM WITH NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:ledger-card" transform="translate(210 200) scale(1)"/>
+    <text x="390" y="285" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="52" font-weight="700">Eligible balance</text>
+    <text id="whole" x="390" y="337" fill="#6f6a63" font-family="Noto Sans Devanagari" font-size="40">पात्र शेष राशि</text>
+    <text id="ratio" x="1640" y="320" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="54" font-weight="700">B : C = 3 : 2</text>
+    <text id="balance-label" x="390" y="430" fill="#2b2622" font-family="Inter, sans-serif" font-size="50" font-weight="600">Balance</text>
+    <text id="balance" x="1640" y="430" text-anchor="end" fill="#2b2622" font-family="Inter, sans-serif" font-size="58" font-weight="700">₹1,00,000</text>
+    <text id="b-label" x="390" y="530" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">B  (3/5)</text>
+    <text id="b-amount" x="1640" y="530" text-anchor="end" fill="#2e7d4f" font-family="Inter, sans-serif" font-size="60" font-weight="700">₹60,000</text>
+    <text id="c-label" x="390" y="630" fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="700">C  (2/5)</text>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.68, 'fade', '#whole', {dur: 0.35}],
+      [1.9, 'fade', '#b-label', {dur: 0.3}],
+      [2.6, 'fade', '#c-label', {dur: 0.3}],
+      [3.5, 'pulse', '#ratio', {amount: 0.1}],
+      [6.16, 'fade', '#balance-label', {dur: 0.3}],
+      [6.92, 'type', '#balance', {cps: 20}],
+      [9.64, 'pop', '#b-amount']
+    ]
+  }
+  </script>
+</section>
