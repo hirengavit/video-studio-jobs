@@ -1,0 +1,29 @@
+<section class="vs-scene" id="s210" data-in="cut" data-section="PART 11 · CLOSURE" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+<rect width="1920" height="1080" fill="#fbf7ee"/>
+<rect x="260" y="220" width="1400" height="680" rx="22" fill="#fff" stroke="#ead9a8" stroke-width="3"/>
+<path d="M365 820 H720" stroke="#2b2622" stroke-width="3"/>
+<use id="passbook" href="piece:passbook" transform="translate(376 436) scale(1.2)"/>
+<g id="old-title"><text x="800" y="435" font-family="Inter" font-size="60" font-weight="700" fill="#2b2622">Post Office Savings</text><text x="800" y="510" font-family="Inter" font-size="60" font-weight="700" fill="#2b2622">Account</text><text x="800" y="585" font-family="Noto Sans Devanagari" font-size="44" fill="#6f6a63">डाकघर बचत खाता</text></g>
+<g id="pill"><rect x="800" y="675" width="520" height="90" rx="45" fill="#2e7d4f"/><text x="1060" y="735" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="46" font-weight="700" fill="#fff">कभी भी बंद ✓</text></g>
+<g id="row1"><text x="800" y="435" font-family="Inter" font-size="48" font-weight="700" fill="#2b2622">Closure application</text><text x="800" y="493" font-family="Noto Sans Devanagari" font-size="36" fill="#6f6a63">बंद करने का आवेदन</text></g>
+<g id="row2"><text x="800" y="580" font-family="Inter" font-size="48" font-weight="700" fill="#2b2622">Passbook</text></g>
+<g id="cheque"><text x="800" y="639" font-family="Noto Sans Devanagari" font-size="40" fill="#2b2622"><tspan font-family="Noto Sans Devanagari">+ बचा </tspan><tspan font-family="Inter">cheque book</tspan><tspan font-family="Noto Sans Devanagari"> जमा</tspan></text><path id="tick" d="M1250 607 l15 15 l30 -34" fill="none" stroke="#2e7d4f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="note"><rect x="780" y="692" width="820" height="150" rx="16" fill="#fde9a6"/><text x="810" y="748" font-family="Noto Sans Devanagari" font-size="39" fill="#4b4f58"><tspan font-family="Inter">Passbook</tspan><tspan font-family="Noto Sans Devanagari"> के बिना → सिर्फ</tspan></text><text id="authority" x="810" y="810" font-family="Noto Sans Devanagari" font-size="39" font-weight="700" fill="#2b2622"><tspan font-family="Inter">Head Postmaster</tspan><tspan font-family="Noto Sans Devanagari"> की </tspan><tspan font-family="Inter">authority</tspan></text></g>
+</svg>
+<script type="text/scene">
+{
+ on: [
+  [0, 'out', '#old-title', {dur: 0.15}],
+  [0.18, 'move', '#pill', {by: [0,-404], spring: 'fast'}],
+  [0.4, 'slide', '#row1', {from: 'right', dist: 100, spring: 'fast'}],
+  [2.92, 'fade', '#row2', {dur: 0.4}],
+  [4.42, 'fade', '#cheque', {dur: 0.35}],
+  [5.3, 'draw', '#tick', {dur: 0.45}],
+  [6.04, 'fade', '#note', {dur: 0.35}],
+  [8.1, 'fade', '#authority', {dur: 0.35}],
+  [8.42, 'highlight', '#authority', {words: 'Head Postmaster', color: '#f2b705', opacity: 0.35}]
+ ]
+}
+</script>
+</section>
