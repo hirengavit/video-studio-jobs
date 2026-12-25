@@ -1,0 +1,52 @@
+<section class="vs-scene" id="s091" data-in="fade" data-in-dur="0.4" data-section="PART 4 · CLAIM WITHOUT NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="banner">
+      <rect x="120" y="170" width="1680" height="210" rx="26" fill="#9e1b1b"/>
+      <path d="M190 298 L228 226 L266 298 Z" fill="#f2b705" stroke="#f2b705" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M228 251 V276" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round"/><circle cx="228" cy="288" r="5" fill="#9e1b1b"/>
+      <text x="315" y="245" font-family="Noto Sans Devanagari" font-size="38" font-weight="700" fill="#fde9a6">EXAM TRAP · परीक्षा का जाल</text>
+      <text id="prompt" x="315" y="330" font-family="Noto Sans Devanagari" font-size="58" font-weight="700" fill="#ffffff">छोटा claim + dispute</text>
+    </g>
+    <g id="left-card">
+      <rect x="120" y="415" width="810" height="370" rx="26" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+      <text x="175" y="485" font-family="Noto Sans Devanagari" font-size="36" font-weight="700" fill="#6f6a63">विकल्प</text>
+      <g id="form-stamp"><rect x="700" y="450" width="170" height="108" rx="12" fill="#9e1b1b"/>
+      <text x="785" y="518" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">13-15</text></g>
+      <text id="wrong1" x="175" y="590" font-family="Noto Sans Devanagari" font-size="52" font-weight="700" fill="#2b2622">Form 13, 14, 15 से</text>
+      <text id="wrong2" x="175" y="675" font-family="Noto Sans Devanagari" font-size="52" font-weight="700" fill="#2b2622">भुगतान</text>
+    </g>
+    <g id="cross" stroke="#4b4f58" stroke-width="13" stroke-linecap="round"><path d="M791 650 l54 54 M845 650 l-54 54"/></g>
+    <g id="right-card">
+      <rect x="970" y="415" width="830" height="370" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1025" y="485" font-family="Noto Sans Devanagari" font-size="36" font-weight="700" fill="#6f6a63">सही प्रमाणपत्र</text>
+      <rect x="1570" y="450" width="170" height="108" rx="12" fill="#9e1b1b"/>
+      <text x="1655" y="520" text-anchor="middle" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#ffffff">SC</text>
+      <text x="1025" y="635" font-family="Inter, sans-serif" font-size="49" font-weight="800" fill="#2b2622">Succession certificate</text>
+      <text x="1025" y="705" font-family="Noto Sans Devanagari" font-size="42" font-weight="600" fill="#6f6a63">उत्तराधिकार प्रमाणपत्र</text>
+    </g>
+    <path id="tick" d="M1600 688 l25 25 53 -57" fill="none" stroke="#2e7d4f" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="remember">
+      <rect x="120" y="850" width="1680" height="110" rx="26" fill="#f3ead6"/>
+      <text x="960" y="920" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">Dispute के बाद: सिर्फ court का certificate</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [1.47, 'words', '#prompt', {gap: 0.25}],
+      [1.9, 'pop', '#left-card'],
+      [3.95, 'words', '#wrong1', {gap: 0.25}],
+      [5.75, 'words', '#wrong2'],
+      [4.8, 'stamp', '#form-stamp'],
+      [7.59, 'strike', '#wrong1', {color: '#4b4f58', width: 7}],
+      [7.59, 'strike', '#wrong2', {color: '#4b4f58', width: 7}],
+      [7.59, 'stamp', '#cross'],
+      [7.65, 'pop', '#right-card'],
+      [7.65, 'draw', '#tick', {dur: 0.3}],
+      [7.9, 'fade', '#remember', {dur: 0.3}],
+    ],
+  }
+  </script>
+</section>
