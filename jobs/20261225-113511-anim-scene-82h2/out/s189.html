@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s189" data-in="fade" data-in-dur="0.4" data-section="PART 10 · PASSBOOKS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text id="opening" x="960" y="540" text-anchor="middle" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="64" font-weight="700">Accounts Office की ज़िम्मेदारी नहीं</text>
+    <text id="carried" x="960" y="220" text-anchor="middle" fill="#6f6a63" font-family="Noto Sans Devanagari" font-size="44">Accounts Office की ज़िम्मेदारी नहीं</text>
+
+    <g id="lost">
+      <rect x="226" y="454" width="308" height="405" rx="18" fill="none" stroke="#4b4f58" stroke-width="4" stroke-dasharray="14 12"/>
+      <g id="lost-solid"><use href="piece:passbook" transform="translate(248 480) scale(1.1)"/></g>
+    </g>
+    <text id="lost-label" x="376" y="937" text-anchor="middle" fill="#4b4f58" font-family="Noto Sans Devanagari" font-size="48">खो गई</text>
+    <text id="stolen-label" x="376" y="1000" text-anchor="middle" fill="#4b4f58" font-family="Noto Sans Devanagari" font-size="48">/ चोरी</text>
+
+    <path id="arrow1" d="M570 653 H748 M724 630 L748 653 L724 676" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="application">
+      <use href="piece:complaint-form-sheet" transform="translate(798 400) scale(0.9)"/>
+      <text x="960" y="450" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="39" font-weight="700">Application</text>
+    </g>
+    <g id="fee">
+      <rect x="1015" y="805" width="170" height="72" rx="36" fill="#f3ead6" stroke="#2b2622" stroke-width="3"/>
+      <text x="1100" y="854" text-anchor="middle" fill="#2b2622" font-family="Inter, sans-serif" font-size="42" font-weight="700">₹ fee</text>
+    </g>
+    <path id="arrow2" d="M1185 653 H1363 M1339 630 L1363 653 L1339 676" fill="none" stroke="#6f6a63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="duplicate">
+      <use href="piece:passbook" transform="translate(1408 480) scale(1.1)"/>
+      <text x="1540" y="925" text-anchor="middle" fill="#9e1b1b" font-family="Caveat, cursive" font-size="68" font-weight="700" transform="rotate(-3 1540 925)">Duplicate</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    update(t, section, $) {
+      const opacity = 1 - 0.65 * Math.max(0, Math.min(1, (t - 2.62) / 0.4));
+      $('#lost-solid').forEach(el => el.setAttribute('opacity', opacity));
+    },
+    on: [
+      [1.75, 'out', '#opening', {dur: 0.3}],
+      [2.10, 'fade', '#carried', {dur: 0.3}],
+      [2.10, 'pop', '#lost'],
+      [2.62, 'fade', '#lost-label', {dur: 0.3}],
+      [3.96, 'fade', '#stolen-label', {dur: 0.3}],
+      [5.40, 'draw', '#arrow1', {dur: 0.4}],
+      [5.40, 'pop', '#application'],
+      [6.58, 'pop', '#fee'],
+      [7.30, 'draw', '#arrow2', {dur: 0.4}],
+      [7.30, 'pop', '#duplicate']
+    ]
+  }
+  </script>
+</section>
