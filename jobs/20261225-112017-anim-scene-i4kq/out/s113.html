@@ -1,0 +1,49 @@
+<section class="vs-scene" id="s113" data-in="fade" data-in-dur="0.4" data-section="PART 6 · LOSS AND FRAUD" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="limit-card">
+      <rect x="100" y="200" width="660" height="560" rx="28" fill="#9e1b1b"/>
+      <rect x="111" y="211" width="638" height="538" rx="22" fill="none" stroke="#fbf7ee" stroke-width="12" stroke-dasharray="0 25" stroke-linecap="round"/>
+      <text x="150" y="302" font-family="Noto Sans Devanagari" font-size="45" font-weight="700" fill="#fde9a6">अधिकतम सीमा</text>
+      <g id="amount">
+        <text x="430" y="463" text-anchor="middle" font-family="Inter, sans-serif" font-size="110" font-weight="800" fill="#ffffff">₹25,000</text>
+        <text x="430" y="530" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="42" font-weight="700" fill="#fde9a6">तक</text>
+      </g>
+      <g id="kicker">
+        <line x1="150" y1="582" x2="710" y2="582" stroke="#b8403a" stroke-width="3"/>
+        <text x="430" y="650" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#ffffff">loss या fraud claim · हर case</text>
+      </g>
+    </g>
+    <g id="authorities">
+      <rect x="820" y="200" width="1000" height="760" rx="28" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="875" y="285" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#9e1b1b">स्वीकृति अधिकारी</text>
+      <line x1="875" y1="315" x2="1765" y2="315" stroke="#ead9a8" stroke-width="3"/>
+      <g id="row1">
+        <text x="875" y="385" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#2b2622">Head of Postal Division (any class)</text>
+        <text x="875" y="447" font-family="Noto Sans Devanagari" font-size="38" font-weight="500" fill="#6f6a63">डाक मंडल प्रमुख · किसी भी श्रेणी के</text>
+      </g>
+      <line x1="875" y1="477" x2="1765" y2="477" stroke="#ead9a8" stroke-width="2"/>
+      <g id="row2">
+        <text x="875" y="550" font-family="Inter, sans-serif" font-size="52" font-weight="800" fill="#2b2622">Group A Postmasters</text>
+        <text x="875" y="612" font-family="Noto Sans Devanagari" font-size="38" font-weight="500" fill="#6f6a63">ग्रुप A के पोस्टमास्टर</text>
+      </g>
+    </g>
+    <g id="date-mark">
+      <use href="piece:postmark-ring" transform="translate(200 790)"/>
+      <rect x="236" y="868" width="148" height="64" fill="#fbf7ee"/>
+      <text x="310" y="890" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">5 June</text>
+      <text x="310" y="938" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="800" fill="#9e1b1b">2023</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.34, 'fade', '#row2', {dur: 0.5}],
+      [3.75, 'pop', '#limit-card'],
+      [5.00, 'fade', '#kicker', {dur: 0.5}],
+      [8.38, 'stamp', '#date-mark', {from: 1.6, rot: -5}],
+    ],
+  }
+  </script>
+</section>
