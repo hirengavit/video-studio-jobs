@@ -26,19 +26,24 @@
     <path id="tick3" d="M1652 630l17 17 34-38"/>
   </g>
 
-  <g id="date-mark">
-    <use href="piece:postmark-ring" transform="translate(900 745) scale(1.2)"/>
-    <text x="1032" y="859" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#9e1b1b">Fee</text>
-    <text x="1032" y="881" text-anchor="middle" font-family="Inter, sans-serif" font-size="20" font-weight="700" fill="#9e1b1b">removed</text>
-    <rect x="956" y="884" width="152" height="24" rx="3" fill="#fde9a6"/>
-    <text id="effective-date" x="1032" y="903" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="700" fill="#9e1b1b">2 April 2025</text>
+  <g id="date-mark" fill="none" stroke="#9e1b1b">
+    <circle cx="1040" cy="856" r="140" stroke-width="5"/>
+    <circle cx="1040" cy="856" r="128" stroke-width="3"/>
+    <rect x="947" y="827" width="186" height="51" rx="3" fill="#fde9a6" stroke="none"/>
+    <rect x="978" y="888" width="124" height="44" rx="3" fill="#fde9a6" stroke="none"/>
+    <g fill="#9e1b1b" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700">
+      <text x="1040" y="806" font-size="34">Fee removed</text>
+      <text id="effective-date" x="1040" y="872" font-size="56">2 April</text>
+      <text id="effective-year" x="1040" y="926" font-size="46">2025</text>
+    </g>
+    <path d="M1190 805 Q1210 793 1230 805 T1270 805 T1310 805 T1350 805 T1390 805 M1190 836 Q1210 824 1230 836 T1270 836 T1310 836 T1350 836 T1390 836 M1190 867 Q1210 855 1230 867 T1270 867 T1310 867 T1350 867 T1390 867 M1190 898 Q1210 886 1230 898 T1270 898 T1310 898 T1350 898 T1390 898" stroke-width="5"/>
   </g>
-  <g id="order-label" fill="#6f6a63" font-family="Inter, sans-serif" font-size="37" font-weight="600">
-    <text x="1460" y="810">SB Order 05/2025</text>
+  <g id="order-label" fill="#6f6a63">
+    <text x="1430" y="800" font-family="Inter, sans-serif" font-size="42" font-weight="700">SB Order 05/2025</text>
   </g>
-  <g id="order-date" fill="#6f6a63" font-size="35">
-    <text id="order-date-text" x="1460" y="864" font-family="Inter, sans-serif">· 3 April 2025</text>
-    <text x="1460" y="916" font-family="Noto Sans Devanagari">सबको भेजा</text>
+  <g id="order-date" fill="#6f6a63" font-size="42">
+    <text id="order-date-text" x="1430" y="860" font-family="Inter, sans-serif">3 April 2025</text>
+    <text x="1430" y="920" font-family="Noto Sans Devanagari">सबको भेजा</text>
   </g>
 
   <g id="effective-pill"><rect x="1170" y="950" width="545" height="74" rx="37" fill="#2e7d4f"/><text x="1442" y="1001" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="42" font-weight="700" fill="#fff">लागू: <tspan font-family="Inter, sans-serif">2 April</tspan> से</text></g>
@@ -56,7 +61,7 @@
  camera: [[0, {zoom: 1}]],
  shots: [[0, '#eff'], [4.95, '#net']],
  on: [
-  [0.62, 'pulse', '#effective-date', {amount: 0.06}],
+  [0.62, 'pulse', '#effective-date, #effective-year', {amount: 0.06}],
   [2.78, 'strike', '#order-date-text', {color: '#4b4f58', dur: 0.35, dim: 0.7}],
   [4.00, 'pop', '#effective-pill'],
   [5.15, 'stamp', '#net-date'],
