@@ -1,0 +1,76 @@
+<section class="vs-scene" id="s229" data-in="cut" data-section="KEY POINTS" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <rect x="100" y="170" width="1720" height="830" rx="30" fill="#9e1b1b"/>
+  <path d="M102 970 L530 732 M1818 970 L1390 732" fill="none" stroke="#b8403a" stroke-width="4"/>
+  <path d="M102 190 L960 480 L1818 190" fill="none" stroke="#b8403a" stroke-width="4"/>
+  <g id="condition">
+    <rect x="180" y="280" width="1560" height="130" rx="18" fill="#ffffff"/>
+    <text x="235" y="364" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#2b2622">Nomination</text>
+    <text x="654" y="364" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#4b4f58">✗</text>
+    <text x="770" y="364" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#2b2622">Legal evidence</text>
+    <text x="1324" y="364" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#4b4f58">✗</text>
+  </g>
+  <g id="dispute">
+    <rect x="180" y="440" width="1560" height="240" rx="18" fill="#ffffff"/>
+    <text x="235" y="520" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#2b2622">Dispute (भुगतान से पहले)</text>
+    <text x="765" y="520" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">→</text>
+    <text x="855" y="520" font-family="Inter, sans-serif" font-size="45" font-weight="700" fill="#2b2622">Succession certificate</text>
+    <text x="855" y="575" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622">उत्तराधिकार प्रमाणपत्र</text>
+  </g>
+  <g id="note">
+    <text x="235" y="635" font-family="Noto Sans Devanagari" font-size="42" font-weight="700" fill="#2b2622">रकम कितनी भी हो</text>
+  </g>
+  <g id="tick2">
+    <circle cx="1660" cy="600" r="38" fill="#e4f2e8"/>
+    <path d="M1642 600 l13 13 26 -30" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="claim">
+    <rect x="180" y="710" width="640" height="110" rx="18" fill="#ffffff"/>
+    <text x="500" y="782" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="47" font-weight="700" fill="#2b2622">Claim कौन मंज़ूर करे?</text>
+  </g>
+  <g id="status">
+    <rect x="860" y="710" width="720" height="110" rx="55" fill="#f3ead6"/>
+    <text x="1220" y="782" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">Office का status</text>
+  </g>
+  <g id="tick3">
+    <circle cx="1680" cy="765" r="38" fill="#ffffff"/>
+    <path d="M1662 765 l13 13 26 -30" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g id="comparison">
+    <rect x="180" y="440" width="1560" height="240" rx="18" fill="#ffffff"/>
+    <path d="M960 455 V665" stroke="#ead9a8" stroke-width="3"/>
+    <text x="570" y="515" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Office transfer</text>
+    <text x="1350" y="515" text-anchor="middle" font-family="Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Pledge</text>
+    <g id="transfer-result">
+      <rect x="260" y="565" width="620" height="90" rx="45" fill="#e4f2e8"/>
+      <text x="570" y="625" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#2e7d4f">Nomination साथ जाता ✓</text>
+    </g>
+    <g id="pledge-result">
+      <rect x="1040" y="565" width="620" height="90" rx="45" fill="#edeef0"/>
+      <text id="pledge-text" x="1350" y="625" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#4b4f58">Nomination cancel</text>
+    </g>
+  </g>
+  <g id="tick4">
+    <circle cx="1780" cy="560" r="38" fill="#ffffff"/>
+    <path d="M1762 560 l13 13 26 -30" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="205" y="976" font-family="Inter, sans-serif" font-size="32" fill="#f3ead6">SB Order 05/2019 · SB Order 36/2020, 6 November 2020</text>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.96, 'pop', '#status'],
+    [0.96, 'pop', '#tick3'],
+    [3.0, 'out', '#dispute', {dur:0.35}],
+    [3.0, 'out', '#note', {dur:0.35}],
+    [3.0, 'out', '#tick2', {dur:0.35}],
+    [3.78, 'slide', '#comparison', {from:'left', dist:100}],
+    [5.08, 'pop', '#transfer-result'],
+    [7.56, 'pop', '#pledge-result'],
+    [8.50, 'strike', '#pledge-text', {color:'#4b4f58'}],
+    [8.80, 'pop', '#tick4']
+  ]
+}
+</script>
+</section>
