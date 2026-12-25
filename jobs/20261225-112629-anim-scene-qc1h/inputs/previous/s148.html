@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s148" data-section="PART 8 · CHANGE OF HOLDER" data-series="POSB" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}'>
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <defs><clipPath id="adult-clip"><rect x="40" y="0" width="145" height="300"/></clipPath></defs>
+  <g id="title">
+    <text x="150" y="295" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="48" font-weight="700">PART 8 · भाग 8</text>
+    <text x="150" y="420" fill="#2b2622" font-family="Inter, sans-serif" font-size="88" font-weight="700">Change of Holder</text>
+    <text x="150" y="505" fill="#9e1b1b" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600">दूसरे holder को transfer</text>
+    <path d="M150 535 H750" stroke="#f2b705" stroke-width="9" stroke-linecap="round"/>
+    <rect x="1280" y="220" width="430" height="550" rx="18" fill="#9e1b1b"/>
+    <rect x="1310" y="250" width="370" height="400" fill="#fbf7ee"/>
+    <use href="piece:passbook" transform="translate(1380 280) scale(1.0)"/>
+    <text x="1645" y="730" text-anchor="end" fill="#fff" font-family="Inter, sans-serif" font-size="64" font-weight="700">08</text>
+  </g>
+  <g id="compare">
+    <rect x="120" y="235" width="780" height="570" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <g id="left">
+      <use href="piece:post-office-icon" transform="translate(165 385) scale(0.65)"/>
+      <use href="piece:post-office-icon" transform="translate(650 385) scale(0.65)"/>
+      <g transform="translate(404 345) scale(0.8)"><g clip-path="url(#adult-clip)"><use href="piece:person-icons"/></g></g>
+      <path d="M365 540 H420 M555 540 H635" fill="none" stroke="#6f6a63" stroke-width="4" stroke-dasharray="8 10"/>
+      <text x="510" y="680" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">Office transfer · depositor वही</text>
+    </g>
+    <g id="right-figures">
+      <rect x="1020" y="235" width="780" height="570" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <g transform="translate(1090 345) scale(0.8)"><g clip-path="url(#adult-clip)"><use href="piece:person-icons"/></g></g>
+      <g transform="translate(1630 345) scale(0.8)"><g clip-path="url(#adult-clip)"><use href="piece:person-icons"/></g></g>
+      <text x="1410" y="680" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="600">Holder transfer · holder बदलता है</text>
+    </g>
+    <g id="book"><use href="piece:passbook" transform="translate(1110 402) scale(0.55)"/></g>
+    <g id="condition">
+      <rect x="340" y="880" width="1240" height="120" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text id="condition-text" x="960" y="956" text-anchor="middle" fill="#2b2622" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="600">सिर्फ जब scheme इजाज़त दे</text>
+    </g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ shots: [[0,'#title'],[1.2,'#compare']],
+ on: [
+  [1.76,'highlight','#left text',{words:'depositor वही',color:'#f2b705',opacity:0.35}],
+  [3.04,'fade','#right-figures',{dur:0.3}],
+  [3.04,'fade','#book',{dur:0.3}],
+  [5.10,'move','#book',{by:[460,0],spring:'soft'}],
+  [6.08,'highlight','#right-figures text',{words:'holder बदलता है',color:'#f2b705',opacity:0.35}],
+  [9.10,'fade','#condition',{dur:0.4}],
+  [9.70,'underline','#condition-text',{words:'scheme',color:'#9e1b1b',width:4}]
+ ]
+}
+</script>
+</section>
