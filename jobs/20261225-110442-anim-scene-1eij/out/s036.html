@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s036" data-in="cut" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <text x="140" y="245" font-family="Noto Sans Devanagari" font-size="64" font-weight="700" fill="#9e1b1b">दो हालात</text>
+  <rect x="140" y="300" width="760" height="600" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <rect x="1020" y="300" width="760" height="600" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+  <circle cx="210" cy="370" r="42" fill="#9e1b1b"/><text x="210" y="387" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">1</text>
+  <circle cx="1090" cy="370" r="42" fill="#9e1b1b"/><text x="1090" y="387" text-anchor="middle" font-family="Inter, sans-serif" font-size="50" font-weight="700" fill="#ffffff">2</text>
+  <defs><clipPath id="people-clip"><rect x="370" y="425" width="330" height="335"/></clipPath></defs>
+  <g clip-path="url(#people-clip)" opacity="0.45"><use href="piece:person-icons" transform="translate(-650 320) scale(1.5)"/></g>
+  <path d="M372 612 C 470 622, 600 616, 700 600" stroke="#4b4f58" stroke-width="8" stroke-linecap="round"/>
+  <text id="first-label" x="520" y="815" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="50" font-weight="600" fill="#2b2622">सारे nominees की death</text>
+  <use id="book" href="piece:passbook" transform="translate(1260 420) scale(0.9)"/>
+  <use id="lock" href="piece:padlock-icon" transform="translate(1435 515) scale(0.7)"/>
+  <text id="second-label" x="1400" y="785" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#2b2622">security के तौर पर transfer</text>
+  <g id="pledge-tag">
+    <rect x="1510" y="330" width="235" height="110" rx="16" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+    <text x="1627" y="378" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">= Pledge</text>
+    <text id="pledge-hi" x="1627" y="421" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="38" fill="#6f6a63">गिरवी</text>
+  </g>
+  <g id="slip"><use href="piece:nomination-slip" transform="translate(1380 300) scale(1.2)"/></g>
+  <text id="no-return" x="1735" y="860" text-anchor="end" font-family="Noto Sans Devanagari" font-size="46" font-weight="700" fill="#4b4f58">वापस नहीं आता</text>
+  <g id="bottom-band">
+    <rect x="140" y="920" width="1640" height="90" rx="16" fill="#f3ead6"/>
+    <text x="960" y="980" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">दोनों में → नया nomination</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  on: [
+    [0.36, 'pop', '#pledge-tag'],
+    [0.86, 'fade', '#pledge-hi', {dur: 0.3}],
+    [1.30, 'reveal', '#bottom-band', {dur: 0.5}],
+    [4.12, 'out', '#lock', {dur: 0.4}],
+    [7.54, 'fade', '#slip', {dur: 0.35}],
+    [9.06, 'strike', '#slip', {color: '#4b4f58', width: 8, dur: 0.35, dim: 0.6}],
+    [9.06, 'fade', '#no-return', {dur: 0.3}]
+  ]
+}
+</script>
+</section>
