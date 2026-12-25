@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s039" data-in="fade" data-in-dur="0.4" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Perforated postal stamp -->
+  <g id="stamp-card">
+    <rect x="140" y="220" width="640" height="680" rx="12" fill="#9e1b1b"/>
+    <rect x="166" y="246" width="588" height="628" rx="5" fill="none" stroke="#d77c71" stroke-width="3"/>
+    <path d="M140 240v640 M780 240v640" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <path d="M160 220h600 M160 900h600" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <text x="460" y="358" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#ffffff">Nomination</text>
+    <path d="M270 400h380" stroke="#d77c71" stroke-width="3"/>
+    <text id="free" x="460" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="800" fill="#ffffff">FREE</text>
+    <text id="no-fee" x="460" y="700" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#fde9a6">कोई fee नहीं</text>
+  </g>
+  <g font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="600" fill="#2b2622">
+    <g id="row1"><rect x="900" y="245" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="331" font-family="Noto Sans Devanagari">करना</text><text x="1540" y="331" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row2"><rect x="900" y="405" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="491" font-family="Noto Sans Devanagari">बदलना</text><text x="1540" y="491" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row3"><rect x="900" y="565" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="651" font-family="Noto Sans Devanagari">cancel करना</text><text x="1540" y="651" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+  </g>
+  <g fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path id="tick1" d="M1652 310l17 17 34-38"/>
+    <path id="tick2" d="M1652 470l17 17 34-38"/>
+    <path id="tick3" d="M1652 630l17 17 34-38"/>
+  </g>
+  <text id="next-line" x="920" y="790" font-family="Noto Sans Devanagari" font-size="42" fill="#6f6a63">बदलने / cancel की fee…</text>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}], [6.24, {zoom: 1.05, x: 0}]],
+ on: [
+   [1.22, 'stamp', '#free'],
+   [2.00, 'pop', '#row1'], [2.50, 'pop', '#row2'], [3.30, 'pop', '#row3'],
+   [5.38, 'draw', '#tick1', {dur: 0.35}], [5.53, 'draw', '#tick2', {dur: 0.35}], [5.68, 'draw', '#tick3', {dur: 0.35}],
+   [5.38, 'fade', '#no-fee', {dur: 0.4}], [6.24, 'fade', '#next-line', {dur: 0.5}]
+ ]
+}
+</script>
+</section>
