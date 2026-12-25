@@ -1,0 +1,51 @@
+<section class="vs-scene" id="s118" data-in="fade" data-in-dur="0.4" data-section="PART 6 · LOSS AND FRAUD" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Fraud limit card -->
+  <g id="fraud-card">
+    <rect x="100" y="260" width="800" height="560" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M120 260 H880 Q900 260 900 280 V380 H100 V280 Q100 260 120 260Z" fill="#9e1b1b"/>
+    <text x="150" y="339" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#ffffff">Fraud claim</text>
+    <text x="150" y="465" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">सीमा</text>
+    <text id="fraud-amount" x="150" y="595" font-family="Inter, sans-serif" font-size="92" font-weight="700" fill="#9e1b1b">₹25,000</text>
+    <path d="M150 650 H850" stroke="#ead9a8" stroke-width="3"/>
+    <text x="150" y="727" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="34" fill="#6f6a63">₹25,000 · 5 June 2023</text>
+  </g>
+  <!-- Deceased-claim limits -->
+  <g id="deceased-card">
+    <rect x="1020" y="260" width="800" height="560" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <path d="M1040 260 H1800 Q1820 260 1820 280 V380 H1020 V280 Q1020 260 1040 260Z" fill="#9e1b1b"/>
+    <text x="1070" y="339" font-family="Inter, sans-serif" font-size="60" font-weight="700" fill="#ffffff">Deceased claim</text>
+    <text x="1070" y="451" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">सीमाएँ</text>
+    <text x="1070" y="530" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">₹50,000</text>
+    <path d="M1070 558 H1770" stroke="#ead9a8" stroke-width="2"/>
+    <text x="1070" y="625" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">₹1,00,000</text>
+    <path d="M1070 653 H1770" stroke="#ead9a8" stroke-width="2"/>
+    <text x="1070" y="720" font-family="Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">₹5,00,000</text>
+    <text x="1070" y="785" font-family="Inter, sans-serif" font-size="30" fill="#6f6a63">SB Order 36/2020 · 6 November 2020</text>
+  </g>
+  <g id="different-pill">
+    <rect x="791" y="177" width="338" height="65" rx="32" fill="#f3ead6" stroke="#ead9a8" stroke-width="2"/>
+    <text x="960" y="221" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="39" font-weight="700" fill="#4b4f58">अलग table</text>
+  </g>
+  <g id="not-equal" fill="none" stroke="#4b4f58" stroke-width="9" stroke-linecap="round">
+    <path d="M928 510 H992 M928 550 H992 M983 492 L936 568"/>
+  </g>
+  <g id="next-line">
+    <rect x="100" y="868" width="1720" height="112" rx="16" fill="#f3ead6"/>
+    <text x="960" y="943" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">अब: पैसा वापस खाते में कैसे?</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [2.96, 'pulse', '#fraud-amount', {amount: 0.1}],
+    [4.86, 'slide', '#deceased-card', {from: 'right', dist: 180}],
+    [6.63, 'draw', '#not-equal', {dur: 0.5}],
+    [6.63, 'pop', '#different-pill'],
+    [10.37, 'reveal', '#next-line', {dur: 0.6}]
+  ]
+}
+</script>
+</section>
