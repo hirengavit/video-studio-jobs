@@ -1,0 +1,36 @@
+<section class="vs-scene" id="s160" data-in="cut" data-section="PART 8 · CHANGE OF HOLDER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="alive">
+      <text x="960" y="230" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="64" font-weight="800" fill="#2b2622">Joint holder जीवित हो</text>
+      <g id="rd"><rect x="250" y="350" width="300" height="140" rx="25" fill="#9e1b1b"/><text x="400" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">RD</text></g>
+      <g id="td"><rect x="620" y="350" width="300" height="140" rx="25" fill="#9e1b1b"/><text x="770" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">TD</text></g>
+      <rect x="990" y="350" width="300" height="140" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <rect x="1360" y="350" width="300" height="140" rx="25" fill="#f3ead6" stroke="#ead9a8" stroke-width="4"/>
+      <g id="nsc"><rect x="990" y="350" width="300" height="140" rx="25" fill="#9e1b1b"/><text x="1140" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">NSC</text></g>
+      <g id="kvp"><rect x="1360" y="350" width="300" height="140" rx="25" fill="#9e1b1b"/><text x="1510" y="449" text-anchor="middle" font-family="Inter, sans-serif" font-size="72" font-weight="800" fill="#ffffff">KVP</text></g>
+      <path d="M650 790 H1270" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <g fill="#a0a2a7" stroke="#2b2622" stroke-width="3"><circle cx="777" cy="583" r="29"/><path d="M727 790 V682 Q727 626 777 626 Q827 626 827 682 V790 Z"/></g>
+      <g id="survivor"><svg x="1055" y="548" width="175" height="250" viewBox="45 0 140 300" preserveAspectRatio="xMidYMax meet"><use href="piece:person-icons"/></svg></g>
+      <text x="777" y="856" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="38" fill="#6f6a63">गुज़र गए</text>
+      <text x="1142" y="856" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="38" fill="#6f6a63">जीवित</text>
+      <g id="continue"><rect x="1330" y="540" width="432" height="104" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1546" y="609" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">खाता चलाएँ</text></g>
+      <g id="close"><rect x="1330" y="664" width="432" height="104" rx="22" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/><text x="1546" y="733" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">बंद करें</text></g>
+      <text id="condition" x="960" y="960" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="56" font-weight="700" fill="#2b2622">जब तक एक भी depositor जीवित है</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'pop', '#nsc'],
+      [1.32, 'pop', '#kvp'],
+      [2.28, 'pulse', '#survivor', {amount: 0.10}],
+      [5.26, 'pop', '#continue'],
+      [6.76, 'pop', '#close'],
+      [8.04, 'words', '#condition', {gap: 0.22}],
+      [9.66, 'highlight', '#condition', {words: 'एक भी', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
