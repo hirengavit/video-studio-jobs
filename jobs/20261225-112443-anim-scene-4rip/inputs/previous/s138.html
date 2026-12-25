@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s138" data-in="cut" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="confuse">
+      <use href="piece:passbook" transform="translate(464 565) scale(0.8)"/>
+      <use href="piece:passbook" transform="translate(1264 565) scale(0.8)"/>
+      <path d="M400 823 H1520" fill="none" stroke="#d8cfbf" stroke-width="3"/>
+      <text id="caption" x="960" y="307" text-anchor="middle" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">दो खातों के बीच पैसा भेजना</text>
+      <g id="money-arrow" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M720 700 H1180 M1150 675 L1180 700 L1150 725"/>
+        <circle cx="950" cy="700" r="48" fill="#fbf7ee"/>
+        <path d="M931 680 H968 M931 691 H968 M937 680 C970 680 970 707 937 707 L961 725"/>
+      </g>
+      <g id="cross" stroke="#4b4f58" stroke-width="9" stroke-linecap="round"><path d="M1470 248 l50 50 M1520 248 l-50 50"/></g>
+      <text id="difference" x="960" y="440" text-anchor="middle" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#4b4f58">≠ office transfer</text>
+    </g>
+    <g id="form">
+      <use href="piece:complaint-form-sheet" transform="translate(430 260) scale(1.5)"/>
+      <text x="700" y="338" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#ffffff">GSPR Form 5</text>
+      <text id="form-title" x="1100" y="500" font-family="Inter, sans-serif" font-size="80" font-weight="700" fill="#9e1b1b">GSPR Form 5</text>
+      <text id="translation" x="1100" y="585" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="40" fill="#6f6a63">Application · आवेदन</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#confuse'], [6.2, '#form']],
+    on: [
+      [2.26, 'draw', '#money-arrow', {dur: 0.9}],
+      [2.26, 'words', '#caption', {gap: 0.12}],
+      [4.78, 'strike', '#caption', {color: '#4b4f58', width: 5, dim: 0.8}],
+      [4.78, 'pop', '#cross'],
+      [4.78, 'fade', '#difference', {dur: 0.4}],
+      [7.48, 'words', '#form-title', {gap: 0.16}],
+      [8.1, 'fade', '#translation', {dur: 0.4}],
+      [8.6, 'underline', '#form-title', {words: 'Form 5', color: '#9e1b1b', width: 4}]
+    ]
+  }
+  </script>
+</section>
