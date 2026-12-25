@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s142" data-in="cut" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="form" transform="translate(285 184) scale(1.7)">
+      <use href="piece:complaint-form-sheet"/>
+      <text x="180" y="58" text-anchor="middle" fill="#ffffff" font-family="Inter, sans-serif" font-size="28" font-weight="700">GSPR Form 5</text>
+      <g font-family="Inter, sans-serif" font-size="24" font-weight="700" fill="#6f6a63">
+        <text x="54" y="135">1</text><text x="54" y="195">2</text><text x="54" y="255">3</text>
+      </g>
+      <g id="lines" fill="none" stroke="#2b2622" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round">
+        <path id="signature-1" d="M92 137 C105 131 110 121 114 124 C119 127 106 142 112 140 C120 138 126 123 131 124 C136 125 125 140 130 139 C142 137 146 125 151 127 C156 129 145 140 151 139 C165 137 174 129 179 130 C185 131 176 139 181 139 C194 138 203 131 210 132 C220 133 211 139 217 139 C232 138 245 135 258 135 L268 134"/>
+        <path id="signature-2" d="M92 198 C103 192 108 181 113 184 C118 187 105 201 111 200 C120 198 124 184 130 185 C136 186 126 200 132 199 C143 197 149 187 154 188 C160 190 149 200 155 199 C168 197 177 190 183 190 C190 191 181 199 188 199 C201 198 210 192 216 192 C224 193 219 199 225 199 C239 198 254 195 268 194"/>
+        <path id="signature-3" d="M92 257 C103 253 109 241 114 244 C119 247 106 261 112 260 C120 258 127 243 132 244 C138 246 126 260 133 259 C144 257 149 247 155 248 C161 250 151 260 157 259 C170 257 179 250 185 250 C191 251 183 259 190 259 C203 258 212 252 219 252 C227 253 220 259 227 259 C240 258 255 255 268 254"/>
+      </g>
+    </g>
+    <g id="main-term">
+      <text x="1000" y="380" font-family="Inter, sans-serif" font-size="61" font-weight="700" fill="#2b2622">3 specimen</text>
+      <text x="1000" y="458" font-family="Inter, sans-serif" font-size="61" font-weight="700" fill="#2b2622">signatures</text>
+    </g>
+    <text id="hindi" x="1000" y="535" font-family="Noto Sans Devanagari" font-size="42" fill="#6f6a63">3 नमूना हस्ताक्षर</text>
+    <g id="pen" transform="translate(1005 660)">
+      <rect x="0" y="0" width="116" height="116" rx="20" fill="#f3ead6"/>
+      <g transform="translate(20 20) rotate(-42 38 38)" fill="none" stroke="#9e1b1b" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M26 6 H50 V53 L38 72 L26 53 Z" fill="#ffffff"/><path d="M26 17 H50 M38 52 V66"/>
+      </g>
+    </g>
+    <g id="counter" font-family="Noto Sans Devanagari" fill="#2b2622">
+      <text x="1150" y="705" font-size="41">+ Postmaster / Manager</text>
+      <text x="1150" y="770" font-family="Noto Sans Devanagari" font-size="41">का</text>
+      <text id="countersign" x="1218" y="770" font-family="Inter, sans-serif" font-size="41" font-weight="700">countersign</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [7.02, {zoom: 1}], [8.5, {zoom: 1.04}]],
+    on: [
+      [2.66, 'write', '#signature-1', {dur: 0.8}],
+      [3.01, 'write', '#signature-2', {dur: 0.8}],
+      [3.36, 'write', '#signature-3', {dur: 0.8}],
+      [2.66, 'fade', '#main-term', {dur: 0.35}],
+      [3.20, 'fade', '#hindi', {dur: 0.45}],
+      [5.22, 'pop', '#pen'],
+      [5.22, 'fade', '#counter', {dur: 0.45}],
+      [7.02, 'underline', '#countersign', {color: '#9e1b1b', width: 4, dur: 0.5}]
+    ]
+  }
+  </script>
+</section>
