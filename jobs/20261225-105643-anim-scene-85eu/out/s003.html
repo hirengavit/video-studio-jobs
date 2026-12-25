@@ -1,0 +1,41 @@
+<section class="vs-scene" id="s003" data-in="cut" data-section="BIG PICTURE" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="act-card">
+      <rect x="260" y="200" width="640" height="200" rx="10" fill="#9e1b1b"/>
+      <rect x="273" y="213" width="614" height="174" rx="5" fill="none" stroke="#e4a8a0" stroke-width="4" stroke-dasharray="5 13"/>
+      <text id="act-name" x="294" y="254" fill="#fff" font-family="Inter, sans-serif" font-size="34" font-weight="700">Government Savings</text>
+      <text x="294" y="298" fill="#fff" font-family="Inter, sans-serif" font-size="34" font-weight="700">Promotion Act</text>
+      <text id="act-hindi" x="294" y="352" fill="#fde9a6" font-family="Noto Sans Devanagari" font-size="36">सरकारी बचत संवर्धन अधिनियम</text>
+      <text id="act-year" x="865" y="302" text-anchor="end" fill="#f2b705" font-family="Inter, sans-serif" font-size="57" font-weight="800">1873</text>
+    </g>
+    <g id="rules-card">
+      <rect x="260" y="440" width="640" height="200" rx="10" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+      <rect x="273" y="453" width="614" height="174" rx="5" fill="none" stroke="#c79483" stroke-width="4" stroke-dasharray="5 13"/>
+      <text x="294" y="495" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="34" font-weight="700">Government Savings Promotion</text>
+      <text x="294" y="539" fill="#9e1b1b" font-family="Inter, sans-serif" font-size="34" font-weight="700">General Rules <tspan id="rules-year">2018</tspan></text>
+      <text id="rules-hindi" x="294" y="588" fill="#6f6a63" font-family="Noto Sans Devanagari" font-size="36">सरकारी बचत संवर्धन सामान्य नियम</text>
+    </g>
+    <g id="scheme-card"><rect x="860" y="200" width="940" height="130" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="908" y="280" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="48">हर scheme के अपने नियम</text></g>
+    <g id="amend-card"><rect x="860" y="360" width="940" height="130" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="908" y="440" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="48">बाद के संशोधन</text></g>
+    <g id="orders-card"><rect x="860" y="520" width="940" height="130" rx="12" fill="#fff" stroke="#ead9a8" stroke-width="3"/><text x="908" y="600" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="48">विभाग के आदेश (SB Orders)</text></g>
+    <g id="common-band"><rect x="120" y="760" width="820" height="200" rx="12" fill="#f3ead6"/><text x="160" y="829" fill="#2b2622" font-family="Inter, sans-serif" font-size="43" font-weight="700">General Rules →</text><text id="common-phrase" x="160" y="900" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="43">सब schemes की साझा प्रक्रिया</text></g>
+    <g id="specific-band"><rect x="960" y="760" width="840" height="200" rx="12" fill="#fde9a6"/><text x="1000" y="829" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="43">कुछ बातें →</text><text id="specific-phrase" x="1000" y="900" fill="#2b2622" font-family="Noto Sans Devanagari" font-size="43">scheme के नियम तय करते हैं</text></g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0, 'move', '#act-card', {by: [-140, 0], spring: 'soft'}],
+      [0, 'move', '#rules-card', {by: [-140, 0], spring: 'soft'}],
+      [0.60, 'slide', '#scheme-card', {from: 'right', dist: 120, spring: 'soft'}],
+      [2.20, 'slide', '#amend-card', {from: 'right', dist: 120, spring: 'soft'}],
+      [4.20, 'slide', '#orders-card', {from: 'right', dist: 120, spring: 'soft'}],
+      [6.07, 'fade', '#common-band', {dur: 0.4}],
+      [8.31, 'highlight', '#common-phrase', {words: 'साझा प्रक्रिया', color: '#f2b705', opacity: 0.35}],
+      [10.09, 'fade', '#specific-band', {dur: 0.4}],
+      [11.05, 'highlight', '#specific-phrase', {words: 'scheme के नियम', color: '#f2b705', opacity: 0.35}]
+    ]
+  }
+  </script>
+</section>
