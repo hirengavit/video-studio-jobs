@@ -1,0 +1,42 @@
+<section class="vs-scene" id="s095" data-in="wipe" data-in-dur="0.5" data-in-opts='{"from":"right"}' data-section="PART 5 · SANCTION LIMITS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="title">
+      <rect x="140" y="203" width="9" height="43" rx="4" fill="#f2b705"/>
+      <text x="170" y="239" font-family="Noto Sans Devanagari" font-size="38" font-weight="700" fill="#9e1b1b">PART 5 · भाग 5</text>
+      <text x="140" y="365" font-family="Inter, sans-serif" font-size="100" font-weight="800" fill="#2b2622">Sanction limits</text>
+      <text x="140" y="455" font-family="Noto Sans Devanagari" font-size="60" font-weight="700" fill="#9e1b1b">सीमा और जल्दी settlement</text>
+      <path d="M143 489 C370 477 674 497 975 482" fill="none" stroke="#f2b705" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g id="stamp">
+      <rect x="1180" y="180" width="540" height="440" rx="18" fill="#9e1b1b"/>
+      <rect x="1180" y="180" width="540" height="440" rx="18" fill="none" stroke="#fbf7ee" stroke-width="14" stroke-dasharray="0 26" stroke-linecap="round"/>
+      <rect x="1215" y="215" width="470" height="320" rx="10" fill="#fbf7ee"/>
+      <path d="M1270 500 H1635" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+      <use href="piece:passbook" transform="translate(1300 250) scale(0.78)"/>
+      <use href="piece:claim-envelope-black" transform="translate(1425 288) rotate(-8 140 170) scale(0.68)"/>
+      <text x="1225" y="595" font-family="Inter, sans-serif" font-size="54" font-weight="800" fill="#ffffff">05</text>
+    </g>
+    <g id="left-card">
+      <rect x="140" y="680" width="790" height="300" rx="22" fill="#f3ead6" stroke="#9e1b1b" stroke-width="4"/>
+      <text id="amount" x="185" y="784" font-family="Noto Sans Devanagari" font-size="72" font-weight="800" fill="#8f8880"><tspan font-family="Inter">₹5,00,000</tspan><tspan font-family="Noto Sans Devanagari"> सीमा</tspan></text>
+      <text id="question" x="185" y="883" font-family="Noto Sans Devanagari" font-size="48" font-weight="600" fill="#2b2622">बिना legal evidence भुगतान?</text>
+    </g>
+    <g id="right-card">
+      <rect x="990" y="680" width="790" height="300" rx="22" fill="#f3ead6" stroke="#b9aea0" stroke-width="4"/>
+      <text x="1035" y="785" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#8f8880">Sanction limit</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    on: [
+      [0.64, 'pulse', '#left-card', {amount: 0.025}],
+      [0.64, 'pulse', '#right-card', {amount: 0.025}],
+      [2.36, 'color', '#amount', {to: '#9e1b1b', dur: 0.3}],
+      [5.28, 'words', '#question', {gap: 0.2, dist: 10}],
+      [6.52, 'highlight', '#question', {words: 'legal evidence', color: '#f2b705', opacity: 0.35, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
