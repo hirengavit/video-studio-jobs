@@ -1,0 +1,33 @@
+<section class="vs-scene" id="s164" data-in="cut" data-section="PART 8 · CHANGE OF HOLDER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="new">
+      <rect x="160" y="235" width="1600" height="610" rx="28" fill="#f3ead6"/>
+      <use href="piece:passbook" transform="translate(300 355) scale(1.15)"/>
+      <path d="M260 737 H650" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+      <text id="newcaption" x="735" y="485" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">नया guardian →</text>
+      <text id="rightcaption" x="735" y="582" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="58" font-weight="700" fill="#2b2622">खाता चलाने का हक़दार</text>
+      <path id="tick" d="M742 674 l25 25 51 -57" fill="none" stroke="#2e7d4f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="trap">
+      <rect x="160" y="260" width="1600" height="360" rx="28" fill="#ffffff" stroke="#d7d5cf" stroke-width="3"/>
+      <rect x="225" y="302" width="180" height="64" rx="32" fill="#e4e5e8"/>
+      <text x="315" y="346" text-anchor="middle" font-family="Inter, sans-serif" font-size="34" font-weight="800" fill="#4b4f58">Option</text>
+      <text id="option1" x="225" y="463" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">guardian की death से बच्चे का खाता</text>
+      <text id="option2" x="225" y="550" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">deceased खाता बन गया</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#new'], [3.9, '#trap']],
+    on: [
+      [0.38, 'words', '#newcaption', {gap: 0.12, dist: 12}],
+      [1.28, 'words', '#rightcaption', {gap: 0.18, dist: 12}],
+      [2.62, 'draw', '#tick', {dur: 0.45}],
+      [4.32, 'words', '#option1', {gap: 0.27, dist: 12}],
+      [7.62, 'words', '#option2', {gap: 0.2, dist: 12}],
+      [7.75, 'highlight', '#option2', {words: 'deceased खाता', color: '#fde9a6', opacity: 0.7, dur: 0.45}]
+    ]
+  }
+  </script>
+</section>
