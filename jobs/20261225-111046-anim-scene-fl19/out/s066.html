@@ -1,0 +1,38 @@
+<section class="vs-scene" id="s066" data-in="cut" data-section="PART 3 · CLAIM WITH NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="dis">
+      <text x="125" y="260" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="66" font-weight="700" fill="#9e1b1b">सही भुगतान का असर</text>
+      <rect x="125" y="320" width="520" height="465" rx="26" fill="#f3ead6"/>
+      <use href="piece:icon-claim-cheque" transform="translate(190 390) scale(1.6)"/>
+      <g id="payment-card">
+        <rect x="715" y="320" width="1080" height="465" rx="26" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+        <text id="payment" x="785" y="455" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="52" font-weight="700" fill="#2b2622">Act के हिसाब से भुगतान</text>
+        <path d="M785 505 H1710" stroke="#ead9a8" stroke-width="3"/>
+        <text id="discharge" x="785" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="49" font-weight="700" fill="#2b2622">सरकार: आगे की ज़िम्मेदारी से मुक्त</text>
+        <path id="discharge-tick" d="M1660 565 l18 19 38 -43" fill="none" stroke="#2e7d4f" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+        <text id="capacity" x="785" y="695" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="42" fill="#2b2622">nomination में लिखी हैसियत:</text>
+        <g id="owner"><rect x="1350" y="644" width="145" height="68" rx="34" fill="#f3ead6"/><text x="1422" y="690" text-anchor="middle" font-family="Inter" font-size="38" font-weight="700" fill="#2b2622">owner</text></g>
+        <g id="trustee"><rect x="1510" y="644" width="170" height="68" rx="34" fill="#f3ead6"/><text x="1595" y="690" text-anchor="middle" font-family="Inter" font-size="38" font-weight="700" fill="#2b2622">trustee</text></g>
+      </g>
+    </g>
+    <g id="bottom-band">
+      <rect x="125" y="860" width="1670" height="120" rx="22" fill="#f3ead6"/>
+      <rect x="125" y="860" width="12" height="120" rx="6" fill="#9e1b1b"/>
+      <text id="claim" x="185" y="938" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="50" font-weight="700" fill="#2b2622">Post office: सिर्फ savings का claim</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.78, 'highlight', '#discharge', {words: 'मुक्त', color: '#f2b705', opacity: 0.35, dur: 0.4}],
+      [0.78, 'draw', '#discharge-tick', {dur: 0.5}],
+      [2.12, 'words', '#capacity', {gap: 0.12, dist: 10, spring: 'soft'}],
+      [3.40, 'pop', '#owner', {spring: 'soft'}],
+      [4.22, 'pop', '#trustee', {spring: 'soft'}],
+      [6.70, 'reveal', '#bottom-band', {dur: 0.5}],
+      [7.30, 'highlight', '#claim', {words: 'सिर्फ savings', color: '#f2b705', opacity: 0.35, dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
