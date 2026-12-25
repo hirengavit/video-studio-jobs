@@ -1,0 +1,65 @@
+<section class="vs-scene" id="s136" data-in="cut" data-section="PART 7 · OFFICE TRANSFER" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="route">
+    <text id="caption" x="960" y="240" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="56" font-weight="700" fill="#2b2622">उसी depositor का खाता</text>
+    <line x1="180" y1="820" x2="1740" y2="820" stroke="#2b2622" stroke-width="3"/>
+    <use href="piece:post-office-icon" transform="translate(220 544)"/>
+    <use href="piece:post-office-icon" transform="translate(1380 544)"/>
+    <text x="380" y="644" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">Office A</text>
+    <text x="1540" y="644" text-anchor="middle" font-family="Inter, sans-serif" font-size="27" font-weight="700" fill="#2b2622">Office B</text>
+    <g id="vehicle" transform="translate(720 0)">
+      <use href="piece:mail-van-icon" transform="translate(410 595) scale(0.75)"/>
+      <use href="piece:passbook" transform="translate(458 520) scale(0.5)"/>
+    </g>
+    <g id="authorised">
+      <rect x="100" y="870" width="580" height="72" rx="36" fill="#f3ead6"/>
+      <text x="390" y="918" text-anchor="middle" font-family="Inter, sans-serif" font-size="37" font-weight="700" fill="#6f6a63">authorised Accounts Office</text>
+    </g>
+    <g id="rule">
+      <ellipse cx="960" cy="437" rx="300" ry="98" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+      <ellipse cx="960" cy="437" rx="288" ry="86" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+      <text x="960" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#9e1b1b">Rule 13</text>
+      <text x="960" y="477" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="600" fill="#9e1b1b">Transfer between Accounts Offices</text>
+    </g>
+  </g>
+  <g id="rule-relocated">
+    <ellipse cx="800" cy="440" rx="300" ry="115" fill="#fbf7ee" stroke="#9e1b1b" stroke-width="4"/>
+    <ellipse cx="800" cy="440" rx="288" ry="103" fill="none" stroke="#9e1b1b" stroke-width="2"/>
+    <text x="800" y="406" text-anchor="middle" font-family="Inter, sans-serif" font-size="38" font-weight="800" fill="#9e1b1b">Rule 13</text>
+    <text x="800" y="452" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="600" fill="#9e1b1b">Transfer between</text>
+    <text x="800" y="493" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="600" fill="#9e1b1b">Accounts Offices</text>
+  </g>
+  <g id="point1">
+    <text x="210" y="224" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">पैसा किसी और को नहीं</text>
+  </g>
+  <path id="cross1" d="M150 187 l30 30 M180 187 l-30 30" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+  <g id="point2">
+    <text x="210" y="309" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">अवधि फिर से शुरू नहीं</text>
+  </g>
+  <path id="cross2" d="M150 272 l30 30 M180 272 l-30 30" fill="none" stroke="#4b4f58" stroke-width="7" stroke-linecap="round"/>
+  <g id="india">
+    <rect x="1060" y="176" width="720" height="80" rx="40" fill="#f3ead6"/>
+    <text x="1420" y="232" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="52" font-weight="700" fill="#2b2622">पूरे India में कहीं भी</text>
+  </g>
+  <text id="samebank" x="1060" y="312" font-family="Noto Sans Devanagari" font-size="36" font-weight="600" fill="#2b2622">उसी Government Savings Bank के अंदर</text>
+  <text id="otherbank" x="1060" y="368" font-family="Noto Sans Devanagari" font-size="36" font-weight="600" fill="#2b2622">या दूसरे Government Savings Bank</text>
+</svg>
+<script type="text/scene">
+{
+  camera: [[0, {zoom: 1}]],
+  on: [
+    [0, 'out', '#caption', {dur: 0.2}],
+    [0.24, 'fade', '#point1', {dur: 0.35}],
+    [1.36, 'draw', '#cross1', {dur: 0.35}],
+    [2.46, 'fade', '#point2', {dur: 0.35}],
+    [3.52, 'draw', '#cross2', {dur: 0.35}],
+    [5.0, 'out', '#rule', {dur: 0.35}],
+    [5.35, 'fade', '#rule-relocated', {dur: 0.35}],
+    [5.80, 'pop', '#india', {spring: 'soft'}],
+    [8.32, 'fade', '#samebank', {dur: 0.4}],
+    [12.44, 'fade', '#otherbank', {dur: 0.4}]
+  ]
+}
+</script>
+</section>
