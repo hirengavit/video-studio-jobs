@@ -1,0 +1,60 @@
+<section class="vs-scene" id="s006" data-in="cut" data-section="BIG PICTURE" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="row1" opacity="0.82">
+    <rect x="160" y="220" width="1600" height="120" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="160" y="220" width="600" height="120" rx="20" fill="#9e1b1b"/>
+    <text x="205" y="272" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Nomination</text>
+    <text id="hindi1" x="205" y="320" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#fde9a6">नामांकन</text>
+    <text id="meaning1" x="810" y="295" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">depositor के बाद पैसा किसे मिलेगा</text>
+  </g>
+  <g id="row2" opacity="0.82">
+    <rect x="160" y="380" width="1600" height="120" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="160" y="380" width="600" height="120" rx="20" fill="#9e1b1b"/>
+    <text x="205" y="432" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Deceased claim</text>
+    <text x="205" y="480" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#fde9a6">मृत जमाकर्ता का दावा</text>
+    <text id="meaning2" x="810" y="455" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">वो पैसा दिलाता है</text>
+    <use href="piece:claim-envelope-black" transform="translate(1550 370) scale(0.35)"/>
+  </g>
+  <g id="transfer">
+    <rect x="160" y="500" width="1600" height="120" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="160" y="500" width="600" height="120" rx="20" fill="#9e1b1b"/>
+    <text x="205" y="552" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Transfer</text>
+    <text x="205" y="600" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#fde9a6">अंतरण</text>
+    <text id="transfer-meaning" x="810" y="575" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">दूसरे office या दूसरे holder तक</text>
+    <g id="office"><use href="piece:post-office-icon" transform="translate(1580 515) scale(0.3)"/></g>
+  </g>
+  <g id="pledge">
+    <rect x="160" y="660" width="1600" height="120" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="160" y="660" width="600" height="120" rx="20" fill="#9e1b1b"/>
+    <text x="205" y="712" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Pledge</text>
+    <text x="205" y="760" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#fde9a6">गिरवी</text>
+    <text x="810" y="735" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">security बनाता है</text>
+    <g id="lock"><use href="piece:padlock-icon" transform="translate(1590 671) scale(0.4)"/></g>
+  </g>
+  <g id="closure">
+    <rect x="160" y="820" width="1600" height="120" rx="20" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+    <rect x="160" y="820" width="600" height="120" rx="20" fill="#9e1b1b"/>
+    <text x="205" y="872" font-family="Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Closure</text>
+    <text x="205" y="920" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="36" font-weight="600" fill="#fde9a6">खाता बंद</text>
+    <text id="closure-meaning" x="810" y="895" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">खत्म करता है</text>
+    <g transform="translate(1590 832)"><use href="piece:passbook" transform="scale(0.3)"/><rect x="0" y="42" width="72" height="14" rx="2" fill="#4b4f58"/></g>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1}]],
+ on: [
+  [0, 'move', '#row1', {by: [0, -20], spring: 'soft'}],
+  [0, 'move', '#row2', {by: [0, -40], spring: 'soft'}],
+  [0, 'slide', '#transfer', {from: 'left', dist: 100}],
+  [0.88, 'fade', '#transfer-meaning', {dur: 0.35}],
+  [1.54, 'pop', '#office'],
+  [4.32, 'slide', '#pledge', {from: 'left', dist: 100}],
+  [5.30, 'pop', '#lock'],
+  [7.18, 'slide', '#closure', {from: 'left', dist: 100}],
+  [8.06, 'fade', '#closure-meaning', {dur: 0.35}]
+ ]
+}
+</script>
+</section>
