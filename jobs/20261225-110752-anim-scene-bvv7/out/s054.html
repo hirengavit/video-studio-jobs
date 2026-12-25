@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s054" data-in="fade" data-in-dur="0.4" data-section="PART 3 · CLAIM WITH NOMINATION" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="match">
+      <rect x="120" y="210" width="600" height="610" rx="24" fill="#f3ead6"/>
+      <use href="piece:nomination-slip" transform="translate(0 15) scale(2.1)"/>
+      <text id="nom-label" x="420" y="690" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="48" font-weight="700" fill="#2b2622">nomination की details</text>
+      <rect x="1120" y="210" width="680" height="610" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="1460" y="322" text-anchor="middle" font-family="Inter, sans-serif" font-size="64" font-weight="700" fill="#9e1b1b">Account record</text>
+      <text x="1460" y="390" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" fill="#6f6a63">खाते का रिकॉर्ड</text>
+      <path d="M1240 470 H1680 M1240 550 H1680 M1240 630 H1580" fill="none" stroke="#d9d2c6" stroke-width="5" stroke-linecap="round"/>
+      <g id="match-arrow" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M770 510 H1070 M795 490 L770 510 L795 530 M1045 490 L1070 510 L1045 530"/>
+      </g>
+      <text id="match-label" x="920" y="480" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="50" font-weight="700" fill="#2b2622">मिलान</text>
+      <path id="match-tick" d="M877 610 l31 31 61 -67" fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <g id="trap">
+      <rect x="120" y="210" width="740" height="610" rx="24" fill="#f3ead6"/>
+      <use href="piece:passbook" transform="translate(322 260) scale(1.4)"/>
+      <path d="M270 720 H710" fill="none" stroke="#2b2622" stroke-width="3" stroke-linecap="round"/>
+      <text x="490" y="785" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="46" font-weight="700" fill="#2b2622">गुज़रे depositor की passbook</text>
+      <rect id="verdict-card" x="920" y="210" width="880" height="610" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text id="entitled" x="1360" y="440" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="84" font-weight="700" fill="#2b2622">हक़दार?</text>
+      <g id="cross" stroke="#4b4f58" stroke-width="12" stroke-linecap="round"><path d="M1310 500 L1410 600 M1410 500 L1310 600"/></g>
+      <text id="takeaway" x="1360" y="710" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="51" font-weight="700" fill="#4b4f58">passbook हाथ में = हक़ नहीं</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    shots: [[0, '#match'], [4.62, '#trap']],
+    on: [
+      [0.57, 'fade', '#nom-label', {dur: 0.4}],
+      [2.26, 'draw', '#match-arrow', {dur: 0.6}],
+      [2.26, 'fade', '#match-label', {dur: 0.4}],
+      [3.57, 'draw', '#match-tick', {dur: 0.4}],
+      [9.28, 'fade', '#verdict-card', {dur: 0.35}],
+      [9.28, 'fade', '#entitled', {dur: 0.35}],
+      [9.80, 'draw', '#cross', {dur: 0.4}],
+      [9.80, 'fade', '#takeaway', {dur: 0.4}]
+    ]
+  }
+  </script>
+</section>
