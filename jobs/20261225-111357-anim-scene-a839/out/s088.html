@@ -1,0 +1,39 @@
+<section class="vs-scene" id="s088" data-in="cut" data-section="PART 4 · CLAIM WITHOUT NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <g id="boundary">
+    <text id="conditions" x="960" y="220" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="52" font-weight="700" fill="#6f6a63">अंदर होने पर भी: बाकी शर्तें</text>
+    <text x="960" y="430" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="54" font-weight="700" fill="#9e1b1b">सीमा</text>
+    <path id="line" d="M160 560 H1760 M960 480 V625" fill="none" stroke="#2b2622" stroke-width="6" stroke-linecap="round"/>
+    <path d="M960 480 V625" fill="none" stroke="#9e1b1b" stroke-width="8" stroke-linecap="round"/>
+    <g id="inside"><rect x="240" y="660" width="660" height="220" rx="22" fill="#eef6ef" stroke="#2e7d4f" stroke-width="4"/><text x="570" y="755" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#2e7d4f">₹5,00,000 ✓</text><text id="inside-label" x="570" y="830" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="50" font-weight="700" fill="#2e7d4f">अंदर</text></g>
+    <g id="outside"><rect x="1020" y="660" width="660" height="220" rx="22" fill="#f0f0f0" stroke="#4b4f58" stroke-width="4"/><text x="1350" y="755" text-anchor="middle" font-family="Inter" font-size="72" font-weight="700" fill="#4b4f58">₹5,00,001<tspan dx="16">✗</tspan></text><text id="outside-label" x="1350" y="830" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="50" font-weight="700" fill="#4b4f58">बाहर</text></g>
+    <g id="chip1"><rect x="160" y="255" width="375" height="80" rx="18" fill="#f3ead6"/><text x="347" y="309" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622"><tspan font-family="Inter">6</tspan> महीने</text></g>
+    <g id="chip2"><rect x="568" y="255" width="375" height="80" rx="18" fill="#f3ead6"/><text x="755" y="309" text-anchor="middle" font-family="Inter" font-size="40" font-weight="700" fill="#2b2622">documents</text></g>
+    <g id="chip3"><rect x="976" y="255" width="375" height="80" rx="18" fill="#f3ead6"/><text x="1163" y="309" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622"><tspan font-family="Inter">officer</tspan> की तसल्ली</text></g>
+    <g id="chip4"><rect x="1384" y="255" width="375" height="80" rx="18" fill="#f3ead6"/><text id="dispute-word" x="1571" y="309" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="40" font-weight="700" fill="#2b2622">कोई <tspan font-family="Inter">dispute</tspan> नहीं</text></g>
+  </g>
+  <g id="dispute">
+    <use href="piece:post-office-icon" transform="translate(296 400) scale(1.4)"/>
+    <text x="520" y="885" text-anchor="middle" font-family="Inter" font-size="42" font-weight="700" fill="#2b2622">Accounts Office</text>
+    <path d="M260 820 H790" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <path id="fig-ground" d="M1030 820 H1600" fill="none" stroke="#2b2622" stroke-width="4" stroke-linecap="round"/>
+    <text id="dispute-header" x="960" y="230" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="56" font-weight="700" fill="#9e1b1b">भुगतान से पहले <tspan font-family="Inter">dispute</tspan></text>
+    <g id="fig1"><circle cx="1150" cy="535" r="55" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><path d="M1080 770 V665 Q1080 600 1150 600 Q1220 600 1220 665 V770 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><path d="M1115 770 V820 M1185 770 V820" stroke="#2b2622" stroke-width="5"/></g>
+    <g id="fig2"><circle cx="1450" cy="535" r="55" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><path d="M1380 770 V665 Q1380 600 1450 600 Q1520 600 1520 665 V770 Z" fill="#f3ead6" stroke="#2b2622" stroke-width="4"/><path d="M1415 770 V820 M1485 770 V820" stroke="#2b2622" stroke-width="5"/></g>
+    <path id="zigzag" d="M1290 575 l35 38 -30 30 35 38 -30 30" fill="none" stroke="#b88300" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
+<script type="text/scene">
+{
+  shots: [[0, '#boundary'], [5.77, '#dispute']],
+  on: [
+    [0, 'pop', '#chip1'], [1.02, 'pop', '#chip2'], [2.24, 'pop', '#chip3'], [4.00, 'pop', '#chip4'],
+    [4.28, 'underline', '#dispute-word', {words: 'dispute', color: '#8a5d00', width: 4}],
+    [6.65, 'fade', '#dispute-header', {dur: 0.4}],
+    [9.85, 'draw', '#fig-ground', {dur: 0.25}],
+    [10.08, 'pop', '#fig1'], [10.28, 'pop', '#fig2'], [10.70, 'draw', '#zigzag', {dur: 0.5}]
+  ]
+}
+</script>
+</section>
