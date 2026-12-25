@@ -1,0 +1,56 @@
+<section class="vs-scene" id="s040" data-in="cut" data-section="PART 2 · CHANGING NOMINATION" data-series="POSB">
+<svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#fbf7ee"/>
+  <!-- Perforated postal stamp -->
+  <g id="stamp-card">
+    <rect x="140" y="220" width="640" height="680" rx="12" fill="#9e1b1b"/>
+    <rect x="166" y="246" width="588" height="628" rx="5" fill="none" stroke="#d77c71" stroke-width="3"/>
+    <path d="M140 240v640 M780 240v640" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <path d="M160 220h600 M160 900h600" stroke="#fbf7ee" stroke-width="24" stroke-linecap="round" stroke-dasharray="1 38"/>
+    <text x="460" y="358" text-anchor="middle" font-family="Inter, sans-serif" font-size="57" font-weight="700" fill="#ffffff">Nomination</text>
+    <path d="M270 400h380" stroke="#d77c71" stroke-width="3"/>
+    <text id="free" x="460" y="590" text-anchor="middle" font-family="Inter, sans-serif" font-size="140" font-weight="800" fill="#ffffff">FREE</text>
+    <text id="no-fee" x="460" y="700" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="55" font-weight="600" fill="#fde9a6">कोई <tspan font-family="Inter, sans-serif">fee</tspan> नहीं</text>
+  </g>
+  <g font-family="Noto Sans Devanagari" font-size="58" font-weight="600" fill="#2b2622">
+    <g id="row1"><rect x="900" y="245" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="331" font-family="Noto Sans Devanagari">करना</text><text x="1540" y="331" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row2"><rect x="900" y="405" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="491" font-family="Noto Sans Devanagari">बदलना</text><text x="1540" y="491" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+    <g id="row3"><rect x="900" y="565" width="850" height="132" rx="16" fill="#f3ead6"/><text x="956" y="651" font-family="Noto Sans Devanagari"><tspan font-family="Inter, sans-serif">cancel</tspan> करना</text><text x="1540" y="651" font-family="Inter, sans-serif" font-weight="700">₹0</text></g>
+  </g>
+  <g fill="none" stroke="#2e7d4f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path id="tick1" d="M1652 310l17 17 34-38"/>
+    <path id="tick2" d="M1652 470l17 17 34-38"/>
+    <path id="tick3" d="M1652 630l17 17 34-38"/>
+  </g>
+  <text id="next-line" x="920" y="790" font-family="Noto Sans Devanagari" font-size="42" fill="#6f6a63">बदलने / <tspan font-family="Inter, sans-serif">cancel</tspan> की <tspan font-family="Inter, sans-serif">fee…</tspan></text>
+  <g id="date-mark" fill="none" stroke="#9e1b1b">
+    <circle cx="1040" cy="856" r="140" stroke-width="5"/>
+    <circle cx="1040" cy="856" r="128" stroke-width="3"/>
+    <g fill="#9e1b1b" stroke="none" text-anchor="middle" font-family="Inter, sans-serif" font-weight="700">
+      <text x="1040" y="806" font-size="34">Fee removed</text>
+      <text id="effective-date" x="1040" y="872" font-size="56">2 April</text>
+      <text id="effective-year" x="1040" y="926" font-size="46">2025</text>
+    </g>
+    <path d="M1190 805 Q1210 793 1230 805 T1270 805 T1310 805 T1350 805 T1390 805 M1190 836 Q1210 824 1230 836 T1270 836 T1310 836 T1350 836 T1390 836 M1190 867 Q1210 855 1230 867 T1270 867 T1310 867 T1350 867 T1390 867 M1190 898 Q1210 886 1230 898 T1270 898 T1310 898 T1350 898 T1390 898" stroke-width="5"/>
+  </g>
+  <g id="order-label" fill="#6f6a63">
+    <text x="1430" y="800" font-family="Inter, sans-serif" font-size="42" font-weight="700">SB Order 05/2025</text>
+  </g>
+  <g id="order-date" fill="#6f6a63" font-size="42">
+    <text x="1430" y="860" font-family="Inter, sans-serif">3 April 2025</text>
+    <text x="1430" y="920" font-family="Noto Sans Devanagari">सबको भेजा</text>
+  </g>
+</svg>
+<script type="text/scene">
+{
+ camera: [[0, {zoom: 1.05, x: 0}], [2.52, {zoom: 1}]],
+ on: [
+   [0.52, 'out', '#next-line', {dur: 0.2}],
+   [0.52, 'stamp', '#date-mark'],
+   [2.52, 'highlight', '#effective-date, #effective-year', {color: '#f2b705', opacity: 0.35, dur: 0.45, pad: 3}],
+   [4.70, 'fade', '#order-label', {dur: 0.4}],
+   [6.96, 'fade', '#order-date', {dur: 0.4}]
+ ]
+}
+</script>
+</section>
