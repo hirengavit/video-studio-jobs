@@ -1,0 +1,53 @@
+<section class="vs-scene" id="s158" data-in="fade" data-in-dur="0.4" data-section="PART 8 · CHANGE OF HOLDER" data-series="POSB">
+  <svg viewBox="0 0 1920 1080">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <g id="rule">
+      <rect x="120" y="300" width="1680" height="500" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="960" y="470" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="60" font-weight="600" fill="#6f6a63">हर गुज़रे depositor का खाता</text>
+      <text id="rule-statement" x="960" y="640" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="88" font-weight="800" fill="#2b2622">एक ही ब्याज नियम नहीं</text>
+    </g>
+    <g id="trap">
+    <text x="180" y="206" font-family="Noto Sans Devanagari" font-size="43" font-weight="600" fill="#6f6a63">हर गुज़रे depositor का खाता</text>
+    <text id="trap-rule" x="180" y="292" font-family="Noto Sans Devanagari" font-size="58" font-weight="800" fill="#2b2622">एक ही ब्याज नियम नहीं</text>
+    <g id="cross" stroke="#4b4f58" stroke-width="10" stroke-linecap="round"><path d="M104 242 L145 283 M145 242 L104 283"/></g>
+    <g id="banner">
+      <rect x="120" y="340" width="1680" height="135" rx="22" fill="#9e1b1b"/>
+      <path d="M190 430 L220 375 L250 430 Z" fill="#f2b705" stroke="#f2b705" stroke-width="7" stroke-linejoin="round"/>
+      <path d="M220 393 V411" stroke="#9e1b1b" stroke-width="7" stroke-linecap="round"/><circle cx="220" cy="422" r="4" fill="#9e1b1b"/>
+      <text x="295" y="428" font-family="Noto Sans Devanagari" font-size="55" font-weight="800" fill="#ffffff">दो numbers मत मिलाइए</text>
+    </g>
+    <g id="left">
+      <rect x="120" y="520" width="800" height="370" rx="24" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+      <text x="180" y="618" font-family="Inter, sans-serif" font-size="66" font-weight="800" fill="#2b2622">Nominees</text>
+      <text x="180" y="687" font-family="Noto Sans Devanagari" font-size="44" font-weight="600" fill="#6f6a63">नामित व्यक्ति</text>
+      <text id="upto" x="180" y="800" font-family="Noto Sans Devanagari" font-size="44" font-weight="700" fill="#6f6a63">4 तक</text>
+    </g>
+    <g id="stamp4">
+      <rect x="690" y="674" width="158" height="158" rx="15" fill="#9e1b1b"/>
+      <rect x="701" y="685" width="136" height="136" rx="10" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="3 12"/>
+      <text x="769" y="792" text-anchor="middle" font-family="Inter, sans-serif" font-size="108" font-weight="800" fill="#ffffff">4</text>
+    </g>
+    <g id="right">
+      <rect x="1000" y="520" width="800" height="370" rx="24" fill="#ffffff" stroke="#f2b705" stroke-width="5"/>
+      <text x="1060" y="618" font-family="Inter, sans-serif" font-size="66" font-weight="800" fill="#2b2622">Continue</text>
+      <text x="1060" y="687" font-family="Noto Sans Devanagari" font-size="44" font-weight="600" fill="#6f6a63">खाता चलाने वाले</text>
+      <rect x="1570" y="674" width="158" height="158" rx="15" fill="#fbf7ee" stroke="#ead9a8" stroke-width="4" stroke-dasharray="8 10"/>
+    </g>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}]],
+    shots: [[0, '#rule'], [5.3, '#trap']],
+    on: [
+      [2.38, 'words', '#rule-statement', {gap: 0.16, dist: 12}],
+      [3.9, 'highlight', '#rule-statement', {words: 'नहीं', color: '#f2b705'}],
+      [5.40, 'slide', '#banner', {from: 'up', dist: 60, spring: 'soft'}],
+      [7.38, 'pop', '#left'],
+      [7.88, 'stamp', '#stamp4', {rot: -4}],
+      [8.34, 'fade', '#upto', {dur: 0.25}],
+      [8.78, 'fade', '#right', {dur: 0.35}]
+    ]
+  }
+  </script>
+</section>
