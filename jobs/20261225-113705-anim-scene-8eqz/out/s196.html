@@ -1,0 +1,44 @@
+<section class="vs-scene" id="s196" data-in="cut" data-section="PART 10 · PASSBOOKS" data-series="POSB">
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <text x="160" y="238" fill="#9e1b1b" font-family="Noto Sans Devanagari" font-weight="700" font-size="64">Fees: तीन categories</text>
+    <rect x="160" y="290" width="1600" height="540" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="4"/>
+    <rect id="row2-band" x="164" y="470" width="1592" height="180" fill="#fde9a6"/>
+    <rect id="row3-band" x="164" y="650" width="1592" height="176" rx="10" fill="#fde9a6"/>
+    <path d="M160 470H1760 M160 650H1760" fill="none" stroke="#ead9a8" stroke-width="3"/>
+    <g fill="#2b2622" font-family="Inter, sans-serif" font-size="52" font-weight="600">
+      <text x="210" y="395">Duplicate passbook</text>
+      <text x="210" y="575">Statement of account or deposit receipt</text>
+      <text x="210" y="737">Passbook in place of lost or</text>
+      <text x="210" y="799">mutilated certificate</text>
+    </g>
+    <g id="amounts" fill="#2b2622" font-family="Inter, sans-serif" text-anchor="end">
+      <text x="1700" y="405" font-size="72" font-weight="700">₹50</text>
+      <text x="1700" y="559" font-size="72" font-weight="700">₹20</text>
+      <text id="each-case" x="1700" y="610" font-size="38" fill="#6f6a63">each case</text>
+      <text id="amount-10" x="1700" y="739" font-size="72" font-weight="700">₹10</text>
+      <text x="1700" y="790" font-size="38" fill="#6f6a63">each registration</text>
+    </g>
+    <g id="certificate-chip">
+      <rect x="950" y="690" width="418" height="70" rx="12" fill="#ffffff" stroke="#8a5d00" stroke-width="3"/>
+      <text x="1159" y="738" fill="#8a5d00" font-family="Noto Sans Devanagari" font-size="36" font-weight="600" text-anchor="middle">पुराने savings certificates</text>
+    </g>
+    <rect id="tax-band" x="383" y="875" width="64" height="49" rx="5" fill="#f2b705" opacity="0.35"/>
+    <g id="tax-line" font-family="'Noto Sans Devanagari', Inter, sans-serif" font-size="44" fill="#6f6a63">
+      <text id="tax-text" x="160" y="914" font-family="Noto Sans Devanagari">+ applicable tax (सब पर अलग से)</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    camera: [[0, {zoom: 1}], [5.32, {zoom: 1}], [7.0, {zoom: 1.05}]],
+    on: [
+      [1.04, 'underline', '#each-case', {color: '#8a5d00', width: 4, dur: 0.45}],
+      [2.06, 'out', '#tax-band', {dur: 0.2, scale: 1}],
+      [2.06, 'out', '#row2-band', {dur: 0.2, scale: 1}],
+      [2.06, 'fade', '#row3-band', {dur: 0.3}],
+      [5.32, 'pulse', '#amount-10', {amount: 0.1}],
+      [9.18, 'pop', '#certificate-chip']
+    ]
+  }
+  </script>
+</section>
