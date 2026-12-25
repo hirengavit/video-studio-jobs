@@ -1,0 +1,48 @@
+<section class="vs-scene" id="s127" data-section="PART 6 · LOSS AND FRAUD" data-series="POSB" data-in="cut">
+  <!-- Native preview retry. -->
+  <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+    <rect width="1920" height="1080" fill="#fbf7ee"/>
+    <use href="piece:system-screen-icon" transform="translate(180 261) scale(1.4)"/>
+    <text id="heading" x="960" y="245" text-anchor="middle" font-family="Inter, sans-serif" font-size="62" font-weight="700" fill="#9e1b1b">Circle · CBS-CPC</text>
+    <g id="ledger-label" text-anchor="middle">
+      <text x="460" y="775" font-family="Inter, sans-serif" font-size="48" font-weight="700" fill="#2b2622">ledger update</text>
+      <text x="460" y="825" font-family="Noto Sans Devanagari" font-size="39" fill="#6f6a63">बही अद्यतन</text>
+    </g>
+    <text id="hacint" x="460" y="555" text-anchor="middle" font-family="Inter, sans-serif" font-size="59" font-weight="700" fill="#9e1b1b">HACINT</text>
+    <path id="arrow" d="M 700 528 L 1190 528 M 1162 506 L 1190 528 L 1162 550" fill="none" stroke="#2b2622" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="reference" text-anchor="middle" font-family="Inter, sans-serif" fill="#6f6a63" font-size="35" font-weight="600">
+      <text x="945" y="435">transaction</text><text x="945" y="480">reference</text>
+    </g>
+    <g id="register">
+      <use href="piece:register-book" transform="translate(1210.5 278) scale(0.65)"/>
+      <text id="register-caption" x="1360" y="775" text-anchor="middle" font-family="Inter, sans-serif" font-size="43" font-weight="700" fill="#2b2622">Interest Adjustment Register</text>
+    </g>
+    <g id="sign">
+      <use href="piece:icon-sign-pen" transform="translate(1563 366) scale(1.1875)"/>
+      <text x="1690" y="635" text-anchor="middle" font-family="Inter, sans-serif" font-size="44" font-weight="700" fill="#2b2622">Postmaster</text>
+      <text x="1690" y="685" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" fill="#6f6a63">sign</text>
+    </g>
+    <g id="loss-strip">
+      <rect x="100" y="865" width="1720" height="165" rx="20" fill="#f3ead6" stroke="#ead9a8" stroke-width="3"/>
+      <text x="960" y="914" text-anchor="middle" font-family="Noto Sans Devanagari" font-size="43" font-weight="700" fill="#2b2622">कुल विभागीय नुकसान (principal + ब्याज)</text>
+    </g>
+    <g id="payment">
+      <rect x="333" y="940" width="600" height="72" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="633" y="990" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">unclassified payment</text>
+    </g>
+    <g id="deposit">
+      <rect x="987" y="940" width="600" height="72" rx="16" fill="#ffffff" stroke="#ead9a8" stroke-width="3"/>
+      <text x="1287" y="990" text-anchor="middle" font-family="Inter, sans-serif" font-size="42" font-weight="700" fill="#9e1b1b">deposit entries</text>
+    </g>
+  </svg>
+  <script type="text/scene">
+  {
+    on: [
+      [0.4, 'draw', '#sign', {dur: 0.7}],
+      [2.58, 'reveal', '#loss-strip', {dur: 0.5}],
+      [5.98, 'pop', '#payment'],
+      [8.58, 'pop', '#deposit']
+    ]
+  }
+  </script>
+</section>
